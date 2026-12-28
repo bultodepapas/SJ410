@@ -21,7 +21,7 @@ export function engineLabel(name) {
   return names[base] ?? name
 }
 
-// El banco de R36 contiene dos vueltas completas del cigüeñal entre F31 y F151.
+// El banco de R45 contiene dos vueltas completas del cigüeñal entre F31 y F151.
 // La altura de cada barra se obtiene de la misma pista de posición que anima la malla.
 export function pistonGauge(group, clip) {
   return [1, 2, 3, 4].map(number => {

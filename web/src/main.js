@@ -46,6 +46,7 @@ const rigBars = $$('#pistons span')
 const rigs = {
   engine: { start: 31, span: 120, seconds: 5, eye: [-.48,.27,1] },
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
+  piston: { start: 1, span: 240, seconds: 10, eye: [-1.15,.37,1] },
   starter: { probe: 'pinion', axis: 'x', travel: 'Avance', start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
   fender: { probe: 'lens', axis: 'z', travel: 'Tulipa', start: 1, span: 160, seconds: 160/24, eye: [.74,.42,1] },
   cooling: { start: 1, span: 120, seconds: 5, eye: [1,.35,.53] },
@@ -308,7 +309,7 @@ function display(gltf) {
   if (hardware) hardwareFinish(active.scene)
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (mode === 'wipers' && !active.arm) setupWipers(active)
-  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender'].includes(mode), mode)
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender','piston'].includes(mode), mode)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
     active.mixer = new AnimationMixer(active.scene)
@@ -382,6 +383,13 @@ function display(gltf) {
     const center = active.probe.getWorldPosition(new Vector3())
     center.add(new Vector3(.012,-.005,.011))
     view.detail(rigs.starter.eye, center, small.matches ? .245 : .145)
+    return
+  }
+  // Reservar el espacio de los aros y el bulón durante toda la extracción.
+  if (mode === 'piston') {
+    separate(111 / rigs.piston.span)
+    view.fit(rigs.piston.eye, false)
+    separate(0)
     return
   }
   view.fit(hardware ? bench : mode === 'exploded' ? [-.6,.5,1] : inside() ? rigs[mode].eye : cameras[0][1], false)

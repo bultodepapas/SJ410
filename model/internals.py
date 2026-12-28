@@ -7,7 +7,7 @@ import json
 out=Path(sys.argv[-1])
 out.mkdir(exist_ok=True, parents=True)
 s=bpy.context.scene
-assert ('R35' in s.name or 'R36' in s.name) and 'Complete vehicle' in s.name
+assert s.name in {f'SJ413Q R{n} | Complete vehicle' for n in (35,36,45)}
 groups={
     '16.1':('pistons','Cigüeñal y pistones'),
     '16.21':('timing','Distribución'),

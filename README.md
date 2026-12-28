@@ -4,6 +4,8 @@ En el visor, abre **Corte 3D → Transversal** y mueve el deslizador desde el fr
 
 ![Corte longitudinal del SJ413Q con rayado de las superficies](docs/visor-corte.png)
 
+La [revisión R45](docs/pistones/README.md) reconstruye los cuatro pistones, las bielas y los brazos del cigüeñal. En **Motor** puedes ver el ciclo de 720°. En **Internos → Pistón y biela**, detén el despiece en F112 para inspeccionar la corona, los aros y el bulón. En Blender abre la escena 16.
+
 La [revisión R44](docs/opticas/README.md) reconstruye las exploradoras de la defensa y añade los conectores y las guías de luz de los faros según las fotos del carro. En **Vehículo → Luces**, elige **Frente**, **Faro** o **Exploradora** para acercarte. En Blender, la escena 15 permite comparar las ópticas apagadas y encendidas.
 
 La [revisión R43](docs/electricidad/README.md) añade la caja de fusibles y completa conexiones de masa, carga y encendido. En **Electricidad** puedes seguir 54 recorridos, cambiar la posición de la llave y simular averías. La escena 14 de Blender separa las rutas ilustrativas del cableado instalado en el modelo. La referencia principal es el Samurai 1986–87. Falta confirmar el mazo de este Q de 1984.
@@ -33,7 +35,7 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 - **Motor** reúne cigüeñal y pistones, válvulas y balancines y distribución. Las cuatro barras siguen las posiciones animadas de Blender entre F31 y F151, dos vueltas del cigüeñal. El ciclo se repite en el mismo sentido y comienza en pausa si se ha configurado movimiento reducido. La velocidad es ilustrativa.
 - **Reproducción** permite pausar, avanzar y retroceder por pasos, repetir y cambiar la velocidad entre 0,25× y 2×. Los demás bancos vuelven por la misma trayectoria al repetir.
 - **Despiece** separa los conjuntos respecto al chasis. Puedes arrastrar el control o reproducir el movimiento en ambos sentidos.
-- **Internos** abre el tren motriz con 1.232 piezas en ocho conjuntos. Usa el selector para cambiar a **Arranque**, **Tuerca de rueda**, **Guardabarros**, **Refrigeración**, **Filtro de aire**, **Filtro de aceite** o **Limpiaparabrisas**. En este último, el indicador muestra el ángulo de barrido. Aísla **Motor y varillaje** para mirar desde la cabina. Pulsa **Encuadrar** para ver el volante completo.
+- **Internos** abre el tren motriz con 1.232 piezas en ocho conjuntos. Usa el selector para cambiar a **Pistón y biela**, **Arranque**, **Tuerca de rueda**, **Guardabarros**, **Refrigeración**, **Filtro de aire**, **Filtro de aceite** o **Limpiaparabrisas**. En este último, el indicador muestra el ángulo de barrido. Aísla **Motor y varillaje** para mirar desde la cabina. Pulsa **Encuadrar** para ver el volante completo.
 - **Luces** controla los aros, las bajas y altas, tres grupos de auxiliares y los intermitentes delanteros. Pulsa **Apagar todas** para comparar las lentes.
 - **Electricidad** abre el banco de 54 recorridos. Con la llave en **START**, elige **Arranque · mando** y simula **Embrague abierto**. El interruptor pertenece a la variante estadounidense de referencia. En móvil se accede con el icono del rayo.
 - **Herrajes** muestra 137 mallas distribuidas en siete conjuntos de la puerta delantera izquierda. Puedes seleccionar piezas como el resorte, el cilindro o el retenedor.
@@ -41,7 +43,7 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 
 ## Blender
 
-Para editar el carro completo, abre [SJ413Q_1984_R44.blend](model/SJ413Q_1984_R44.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
+Para editar el carro completo, abre [SJ413Q_1984_R45.blend](model/SJ413Q_1984_R45.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
 
 Para revisar los mecanismos de la puerta izquierda, abre [SJ413Q_1984_Herrajes.blend](model/SJ413Q_1984_Herrajes.blend). Compara F1, F34, F66 y F137.
 
@@ -55,7 +57,7 @@ Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despie
 | 144–228 | Separación de los sistemas |
 | 276–360 | Ensamblaje |
 
-El despiece utiliza mallas simplificadas del visor. En R44 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
+El despiece utiliza mallas simplificadas del visor. En R45 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
 
 ### Trabajar con Codex
 
@@ -96,6 +98,6 @@ Al publicar otra exportación del vehículo, usa `node model/pack.mjs --trace` e
 
 ## Regenerar desde los originales
 
-El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. El [procedimiento de R43](docs/electricidad/README.md#reproducción) genera las conexiones físicas y la red del visor a partir de R42. El [procedimiento de R44](docs/opticas/README.md#reproducción) genera la óptica frontal y su banco a partir de R43. Para conservar ediciones manuales, trabaja sobre copias independientes.
+El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. El [procedimiento de R43](docs/electricidad/README.md#reproducción) genera las conexiones físicas y la red del visor a partir de R42. El [procedimiento de R44](docs/opticas/README.md#reproducción) genera la óptica frontal y su banco a partir de R43. El [procedimiento de R45](docs/pistones/README.md#reproducción) parte de R44 y actualiza los internos del motor. Para conservar ediciones manuales, trabaja sobre copias independientes.
 
 El símbolo de Suzuki procede de Simple Icons 14.15.0. Las fuentes locales son Barlow Condensed y Manrope. Los iconos de los controles son de Lucide.

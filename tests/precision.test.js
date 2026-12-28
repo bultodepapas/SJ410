@@ -101,23 +101,24 @@ test('Three.js conserva el avance de 1,25 mm por vuelta, la salida y la vuelta a
 test('la copia reabierta en Blender y los modelos de entrega coinciden con los registros', async () => {
   const {createHash} = await import('node:crypto')
   const {createReadStream} = await import('node:fs')
-  const current = async name => JSON.parse(await load('docs/opticas/datos/'+name+'.json'))
-  const paths = new Map((await load('docs/opticas/SHA256SUMS')).toString().trim()
+  const current = async name => JSON.parse(await load('docs/'+
+    (name.startsWith('despiece') ? 'opticas' : 'pistones')+'/datos/'+name+'.json'))
+  const paths = new Map((await load('docs/pistones/SHA256SUMS')).toString().trim()
     .split(/\r?\n/).map(line => line.split('  ').reverse()))
   const [car,assembly,report] = await Promise.all(['vehiculo','despiece','despiece-objetos'].map(current))
-  assert.equal(paths.size,22)
-  for (const key of ['R35','R36','R37','Herrajes','R38','R39','R40','R41','R42','R43','R44']) {
+  assert.equal(paths.size,24)
+  for (const key of ['R35','R36','R37','Herrajes','R38','R39','R40','R41','R42','R43','R44','R45']) {
     const stem = 'SJ413Q_1984_'+key
-    const folder = {R44:'opticas',R43:'electricidad',R42:'porton',R41:'carroceria',R40:'refrigeracion',R39:'admision'}[key] ?? 'lubricacion'
+    const folder = {R45:'pistones',R44:'opticas',R43:'electricidad',R42:'porton',R41:'carroceria',R40:'refrigeracion',R39:'admision'}[key] ?? 'lubricacion'
     const copy = JSON.parse(await load('docs/'+folder+'/datos/'+stem+'.json'))
     assert.equal(paths.get('model/'+stem+'.blend'),copy.sha256)
   }
-  assert.equal(paths.get('model/SJ413Q_1984_R44.blend'),car.sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_R45.blend'),car.sha256)
   assert.equal(paths.get('model/SJ413Q_1984_Despiece.blend'),assembly.sha256)
   assert.equal(paths.get('web/public/model/sj413q.glb'),report.sha256)
   assert.equal(car.objects,Object.keys(await current('sistemas')).length)
   assert.equal(car.raw['systems.json'],createHash('sha256')
-    .update(await load('docs/opticas/datos/sistemas.json')).digest('hex'))
+    .update(await load('docs/pistones/datos/sistemas.json')).digest('hex'))
   for(const [name,expected] of paths) {
     const hash = createHash('sha256')
     for await(const bytes of createReadStream(new URL('../'+name,import.meta.url))) hash.update(bytes)
