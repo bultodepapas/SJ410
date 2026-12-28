@@ -1,0 +1,52 @@
+{
+ "same": 9336,
+ "changed": [
+  "Backrest",
+  "Backrest.001",
+  "Head restraint",
+  "Head restraint.001",
+  "Rear backrest",
+  "Rear bench",
+  "Seat base",
+  "Seat base.001"
+ ],
+ "frame": 31,
+ "reference": "00",
+ "resolution": [
+  1170,
+  1560
+ ],
+ "exterior_fit_rms_px": 8.41,
+ "R45": {
+  "Head restraint": {
+   "center_top_px": [
+    688.39,
+    541.29
+   ],
+   "width_px": 74.57
+  },
+  "Head restraint.001": {
+   "center_top_px": [
+    476.32,
+    548.68
+   ],
+   "width_px": 75.01
+  }
+ },
+ "R46": {
+  "Head restraint": {
+   "center_top_px": [
+    688.27,
+    539.91
+   ],
+   "width_px": 75.11
+  },
+  "Head restraint.001": {
+   "center_top_px": [
+    476.36,
+    547.29
+   ],
+   "width_px": 74.82
+  }
+ }
+}

@@ -44,7 +44,8 @@ test('los cortes conservan el eje físico, la cara inversa y el espesor hasta am
 test('ocultar respeta los tramos del GLB y deja seleccionar lo que hay debajo sin duplicar mallas', async () => {
   const { scene } = await load('sj413q')
   const vehicle = indexVehicle(scene)
-  assert.equal(vehicle.objects.size, 8707)
+  // Las cuatro ranuras de los tornillos no conservan tramos propios tras la simplificación.
+  assert.equal(vehicle.objects.size, 8707 - 92 + 160)
   const model = inspection(scene.children, vehicle)
   scene.updateMatrixWorld(true)
   const meshes = []

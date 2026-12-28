@@ -6,13 +6,7 @@ import { hatching } from './hatching.js'
 
 const vec = (...args) => new THREE.Vector3(...args)
 const up = vec(0, 1, 0)
-export const cameras = [
-  ['Perspectiva', [-.85, .39, 1]],
-  ['Frontal', [-1, .025, 0]],
-  ['Lateral', [0, .025, 1]],
-  ['Trasera', [1, .025, 0]],
-  ['Superior', [0, 1, .0001]],
-]
+export { cameras } from './cameras.js'
 export const bench = [.0327, .92974, .36676]
 
 // La sombra se calcula desde abajo una vez por pose. El desenfoque

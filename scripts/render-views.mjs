@@ -12,7 +12,7 @@ try {
       contentType: 'text/html',
       body: '<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>',
     })
-    if (path === '/studio.js') return route.fulfill({ path: 'web/src/studio.js' })
+    if (path === '/cameras.js') return route.fulfill({ path: 'web/src/cameras.js' })
     if (path === '/sj413q.glb') return route.fulfill({ path: 'web/public/model/sj413q.glb' })
     if (path.startsWith('/three/')) return route.fulfill({ path: 'node_modules' + path })
     return route.abort()
@@ -23,7 +23,7 @@ try {
     const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js')
     const { MeshoptDecoder } = await import('three/addons/libs/meshopt_decoder.module.js')
     const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js')
-    const { cameras } = await import('/studio.js')
+    const { cameras } = await import('/cameras.js')
     const { scene: model } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('/sj413q.glb')
     const scene = new THREE.Scene()
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })

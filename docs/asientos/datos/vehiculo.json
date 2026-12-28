@@ -1,0 +1,14 @@
+{
+  "blender": "5.3.0",
+  "scene": "SJ413Q R46 | Complete vehicle",
+  "frame": 31,
+  "after_export_frame": 119,
+  "view_layer": "57  |  SJ413Q  |  Cabin R26",
+  "sha256": "c73cede4f37c6236aa28d2ed9adabda1c6367712f99b3d74a9dcb4bf1a2f2c38",
+  "raw": {
+    "scene.json": "2001b35d9a37825fd06883f4f775a203b79a58547e1e241ff6a27ca12ad5b54f",
+    "systems.json": "44d5aeaaf8a518843465fc5c808ab7810e7bbb722aee3c48e075d988b8e25afb",
+    "triangles.bin": "3341b91df1def7f70bc2fec4e50109efd5be7455ee22eb7215d8998596c1f568"
+  },
+  "objects": 9500
+}

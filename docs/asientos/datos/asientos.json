@@ -1,0 +1,935 @@
+{
+ "input_scene": "SJ413Q R45 | Complete vehicle",
+ "scene": "SJ413Q R46 | Complete vehicle",
+ "bank": "R46 / 17 · Asientos",
+ "frame": 31,
+ "removed": [
+  "Backrest",
+  "Backrest / side bolster",
+  "Backrest / side bolster.001",
+  "Backrest / side bolster.002",
+  "Backrest / side bolster.003",
+  "Backrest.001",
+  "Bolster",
+  "Bolster.001",
+  "Bolster.002",
+  "Bolster.003",
+  "Head restraint",
+  "Head restraint.001",
+  "Headrest stalk",
+  "Headrest stalk.001",
+  "Headrest stalk.002",
+  "Headrest stalk.003",
+  "R26 / Seat / back cushion",
+  "R26 / Seat / back cushion.001",
+  "R26 / Seat / back cushion.002",
+  "R26 / Seat / back cushion.003",
+  "R26 / Seat / back cushion.004",
+  "R26 / Seat / back cushion.005",
+  "R26 / Seat / back cushion.006",
+  "R26 / Seat / back cushion.007",
+  "R26 / Seat / cushion roll",
+  "R26 / Seat / cushion roll.001",
+  "R26 / Seat / cushion roll.002",
+  "R26 / Seat / cushion roll.003",
+  "R26 / Seat / cushion roll.004",
+  "R26 / Seat / cushion roll.005",
+  "R26 / Seat / cushion roll.006",
+  "R26 / Seat / cushion roll.007",
+  "R26 / Seat / outer bead",
+  "R26 / Seat / outer bead.001",
+  "R26 / Seat / outer bead.002",
+  "R26 / Seat / outer bead.003",
+  "R26 / Seat / scarlet inner welt",
+  "R26 / Seat / scarlet inner welt.001",
+  "R26 / Seat / scarlet inner welt.002",
+  "R26 / Seat / scarlet inner welt.003",
+  "R26 / Seat / seatback welt",
+  "R26 / Seat / seatback welt.001",
+  "R26 / Seat / seatback welt.002",
+  "R26 / Seat / seatback welt.003",
+  "R26 / Seat / shoulder outline",
+  "R26 / Seat / shoulder outline.001",
+  "R26 / Seat / shoulder outline.002",
+  "R26 / Seat / shoulder outline.003",
+  "Rear / backrest pleat",
+  "Rear / backrest pleat.001",
+  "Rear / backrest pleat.002",
+  "Rear / backrest pleat.003",
+  "Rear / backrest pleat.004",
+  "Rear / backrest pleat.005",
+  "Rear / backrest pleat.006",
+  "Rear / backrest pleat.007",
+  "Rear / backrest pleat.008",
+  "Rear / backrest pleat.009",
+  "Rear / backrest pleat.010",
+  "Rear / cushion pleat",
+  "Rear / cushion pleat.001",
+  "Rear / cushion pleat.002",
+  "Rear / cushion pleat.003",
+  "Rear / cushion pleat.004",
+  "Rear / cushion pleat.005",
+  "Rear / cushion pleat.006",
+  "Rear / cushion pleat.007",
+  "Rear / cushion pleat.008",
+  "Rear / cushion pleat.009",
+  "Rear / cushion pleat.010",
+  "Rear backrest",
+  "Rear bench",
+  "Recliner / button",
+  "Recliner / button.001",
+  "Recliner / button.002",
+  "Recliner / button.003",
+  "Recliner / pivot",
+  "Recliner / pivot.001",
+  "Recliner / pivot.002",
+  "Recliner / pivot.003",
+  "Recliner / side plate",
+  "Recliner / side plate.001",
+  "Recliner / side plate.002",
+  "Recliner / side plate.003",
+  "Seat / adjuster bail",
+  "Seat / adjuster bail.001",
+  "Seat base",
+  "Seat base.001",
+  "Seat slide",
+  "Seat slide.001",
+  "Seat slide.002",
+  "Seat slide.003"
+ ],
+ "created": [
+  "Backrest",
+  "Backrest.001",
+  "Head restraint",
+  "Head restraint.001",
+  "Rear backrest",
+  "Rear bench",
+  "Rear bench / Anclaje 0",
+  "Rear bench / Anclaje 1",
+  "Rear bench / Asa 0",
+  "Rear bench / Asa 1",
+  "Rear bench / Banqueta · Nariz",
+  "Rear bench / Banqueta · Retorno A",
+  "Rear bench / Banqueta · Retorno B",
+  "Rear bench / Bisagra 0",
+  "Rear bench / Bisagra 1",
+  "Rear bench / Dorso · Corona",
+  "Rear bench / Dorso · Retorno A",
+  "Rear bench / Dorso · Retorno B",
+  "Rear bench / Perno 0",
+  "Rear bench / Perno 1",
+  "Rear bench / Tapón 0",
+  "Rear bench / Tapón 1",
+  "SJ D / Apoyacabezas · Canto A",
+  "SJ D / Apoyacabezas · Canto B",
+  "SJ D / Apoyacabezas · Corona",
+  "SJ D / Apoyo 10",
+  "SJ D / Apoyo 11",
+  "SJ D / Apoyo 20",
+  "SJ D / Apoyo 21",
+  "SJ D / Barra corredera",
+  "SJ D / Brazo del respaldo",
+  "SJ D / Bulón",
+  "SJ D / Carril 1",
+  "SJ D / Carril 2",
+  "SJ D / Carro 1",
+  "SJ D / Carro 2",
+  "SJ D / Casquillo 1",
+  "SJ D / Casquillo 2",
+  "SJ D / Cojín · Nariz",
+  "SJ D / Cojín · Vivo exterior A",
+  "SJ D / Cojín · Vivo exterior B",
+  "SJ D / Cojín · Vivo interior A",
+  "SJ D / Cojín · Vivo interior B",
+  "SJ D / Eje",
+  "SJ D / Empuñadura",
+  "SJ D / Entrada 1",
+  "SJ D / Entrada 2",
+  "SJ D / Escuadra",
+  "SJ D / Espiral",
+  "SJ D / Faldón de tapa",
+  "SJ D / Labio 1",
+  "SJ D / Labio 2",
+  "SJ D / Muelle",
+  "SJ D / Nervio 0",
+  "SJ D / Nervio 1",
+  "SJ D / Nervio 2",
+  "SJ D / Nervio 3",
+  "SJ D / Nervio 4",
+  "SJ D / Palanca",
+  "SJ D / Pasador espiral",
+  "SJ D / Pasador muelle 0",
+  "SJ D / Pasador muelle 1",
+  "SJ D / Patín 1",
+  "SJ D / Patín 2",
+  "SJ D / Pivote interior",
+  "SJ D / Ranura 0",
+  "SJ D / Ranura 1",
+  "SJ D / Rebaje",
+  "SJ D / Remache 0",
+  "SJ D / Remache 1",
+  "SJ D / Resalte",
+  "SJ D / Respaldo · Contorno A",
+  "SJ D / Respaldo · Contorno B",
+  "SJ D / Respaldo · Corona",
+  "SJ D / Respaldo · Vivo exterior A",
+  "SJ D / Respaldo · Vivo exterior B",
+  "SJ D / Respaldo · Vivo interior A",
+  "SJ D / Respaldo · Vivo interior B",
+  "SJ D / Retén espiral",
+  "SJ D / Sector",
+  "SJ D / Separador 0",
+  "SJ D / Separador 1",
+  "SJ D / Tapa",
+  "SJ D / Tapón interior",
+  "SJ D / Tope 10",
+  "SJ D / Tope 11",
+  "SJ D / Tope 20",
+  "SJ D / Tope 21",
+  "SJ D / Tornillo",
+  "SJ D / Trinquete",
+  "SJ D / Varilla 1",
+  "SJ D / Varilla 2",
+  "SJ I / Apoyacabezas · Canto A",
+  "SJ I / Apoyacabezas · Canto B",
+  "SJ I / Apoyacabezas · Corona",
+  "SJ I / Apoyo 10",
+  "SJ I / Apoyo 11",
+  "SJ I / Apoyo 20",
+  "SJ I / Apoyo 21",
+  "SJ I / Barra corredera",
+  "SJ I / Brazo del respaldo",
+  "SJ I / Bulón",
+  "SJ I / Carril 1",
+  "SJ I / Carril 2",
+  "SJ I / Carro 1",
+  "SJ I / Carro 2",
+  "SJ I / Casquillo 1",
+  "SJ I / Casquillo 2",
+  "SJ I / Cojín · Nariz",
+  "SJ I / Cojín · Vivo exterior A",
+  "SJ I / Cojín · Vivo exterior B",
+  "SJ I / Cojín · Vivo interior A",
+  "SJ I / Cojín · Vivo interior B",
+  "SJ I / Eje",
+  "SJ I / Empuñadura",
+  "SJ I / Entrada 1",
+  "SJ I / Entrada 2",
+  "SJ I / Escuadra",
+  "SJ I / Espiral",
+  "SJ I / Faldón de tapa",
+  "SJ I / Labio 1",
+  "SJ I / Labio 2",
+  "SJ I / Muelle",
+  "SJ I / Nervio 0",
+  "SJ I / Nervio 1",
+  "SJ I / Nervio 2",
+  "SJ I / Nervio 3",
+  "SJ I / Nervio 4",
+  "SJ I / Palanca",
+  "SJ I / Pasador espiral",
+  "SJ I / Pasador muelle 0",
+  "SJ I / Pasador muelle 1",
+  "SJ I / Patín 1",
+  "SJ I / Patín 2",
+  "SJ I / Pivote interior",
+  "SJ I / Ranura 0",
+  "SJ I / Ranura 1",
+  "SJ I / Rebaje",
+  "SJ I / Remache 0",
+  "SJ I / Remache 1",
+  "SJ I / Resalte",
+  "SJ I / Respaldo · Contorno A",
+  "SJ I / Respaldo · Contorno B",
+  "SJ I / Respaldo · Corona",
+  "SJ I / Respaldo · Vivo exterior A",
+  "SJ I / Respaldo · Vivo exterior B",
+  "SJ I / Respaldo · Vivo interior A",
+  "SJ I / Respaldo · Vivo interior B",
+  "SJ I / Retén espiral",
+  "SJ I / Sector",
+  "SJ I / Separador 0",
+  "SJ I / Separador 1",
+  "SJ I / Tapa",
+  "SJ I / Tapón interior",
+  "SJ I / Tope 10",
+  "SJ I / Tope 11",
+  "SJ I / Tope 20",
+  "SJ I / Tope 21",
+  "SJ I / Tornillo",
+  "SJ I / Trinquete",
+  "SJ I / Varilla 1",
+  "SJ I / Varilla 2",
+  "Seat base",
+  "Seat base.001"
+ ],
+ "physical": {
+  "Backrest": {
+   "object": "Backrest",
+   "set": "I"
+  },
+  "Backrest.001": {
+   "object": "Backrest.001",
+   "set": "D"
+  },
+  "Head restraint": {
+   "object": "Head restraint",
+   "set": "I"
+  },
+  "Head restraint.001": {
+   "object": "Head restraint.001",
+   "set": "D"
+  },
+  "Rear backrest": {
+   "object": "Rear backrest",
+   "set": "T"
+  },
+  "Rear bench": {
+   "object": "Rear bench",
+   "set": "T"
+  },
+  "Rear bench / Anclaje 0": {
+   "object": "Rear bench / Anclaje 0",
+   "set": "T"
+  },
+  "Rear bench / Anclaje 1": {
+   "object": "Rear bench / Anclaje 1",
+   "set": "T"
+  },
+  "Rear bench / Asa 0": {
+   "object": "Rear bench / Asa 0",
+   "set": "T"
+  },
+  "Rear bench / Asa 1": {
+   "object": "Rear bench / Asa 1",
+   "set": "T"
+  },
+  "Rear bench / Banqueta · Nariz": {
+   "object": "Rear bench / Banqueta · Nariz",
+   "set": "T"
+  },
+  "Rear bench / Banqueta · Retorno A": {
+   "object": "Rear bench / Banqueta · Retorno A",
+   "set": "T"
+  },
+  "Rear bench / Banqueta · Retorno B": {
+   "object": "Rear bench / Banqueta · Retorno B",
+   "set": "T"
+  },
+  "Rear bench / Bisagra 0": {
+   "object": "Rear bench / Bisagra 0",
+   "set": "T"
+  },
+  "Rear bench / Bisagra 1": {
+   "object": "Rear bench / Bisagra 1",
+   "set": "T"
+  },
+  "Rear bench / Dorso · Corona": {
+   "object": "Rear bench / Dorso · Corona",
+   "set": "T"
+  },
+  "Rear bench / Dorso · Retorno A": {
+   "object": "Rear bench / Dorso · Retorno A",
+   "set": "T"
+  },
+  "Rear bench / Dorso · Retorno B": {
+   "object": "Rear bench / Dorso · Retorno B",
+   "set": "T"
+  },
+  "Rear bench / Perno 0": {
+   "object": "Rear bench / Perno 0",
+   "set": "T"
+  },
+  "Rear bench / Perno 1": {
+   "object": "Rear bench / Perno 1",
+   "set": "T"
+  },
+  "Rear bench / Tapón 0": {
+   "object": "Rear bench / Tapón 0",
+   "set": "T"
+  },
+  "Rear bench / Tapón 1": {
+   "object": "Rear bench / Tapón 1",
+   "set": "T"
+  },
+  "SJ D / Apoyacabezas · Canto A": {
+   "object": "SJ D / Apoyacabezas · Canto A",
+   "set": "D"
+  },
+  "SJ D / Apoyacabezas · Canto B": {
+   "object": "SJ D / Apoyacabezas · Canto B",
+   "set": "D"
+  },
+  "SJ D / Apoyacabezas · Corona": {
+   "object": "SJ D / Apoyacabezas · Corona",
+   "set": "D"
+  },
+  "SJ D / Apoyo 10": {
+   "object": "SJ D / Apoyo 10",
+   "set": "D"
+  },
+  "SJ D / Apoyo 11": {
+   "object": "SJ D / Apoyo 11",
+   "set": "D"
+  },
+  "SJ D / Apoyo 20": {
+   "object": "SJ D / Apoyo 20",
+   "set": "D"
+  },
+  "SJ D / Apoyo 21": {
+   "object": "SJ D / Apoyo 21",
+   "set": "D"
+  },
+  "SJ D / Barra corredera": {
+   "object": "SJ D / Barra corredera",
+   "set": "D"
+  },
+  "SJ D / Brazo del respaldo": {
+   "object": "SJ D / Brazo del respaldo",
+   "set": "D"
+  },
+  "SJ D / Bulón": {
+   "object": "SJ D / Bulón",
+   "set": "D"
+  },
+  "SJ D / Carril 1": {
+   "object": "SJ D / Carril 1",
+   "set": "D"
+  },
+  "SJ D / Carril 2": {
+   "object": "SJ D / Carril 2",
+   "set": "D"
+  },
+  "SJ D / Carro 1": {
+   "object": "SJ D / Carro 1",
+   "set": "D"
+  },
+  "SJ D / Carro 2": {
+   "object": "SJ D / Carro 2",
+   "set": "D"
+  },
+  "SJ D / Casquillo 1": {
+   "object": "SJ D / Casquillo 1",
+   "set": "D"
+  },
+  "SJ D / Casquillo 2": {
+   "object": "SJ D / Casquillo 2",
+   "set": "D"
+  },
+  "SJ D / Cojín · Nariz": {
+   "object": "SJ D / Cojín · Nariz",
+   "set": "D"
+  },
+  "SJ D / Cojín · Vivo exterior A": {
+   "object": "SJ D / Cojín · Vivo exterior A",
+   "set": "D"
+  },
+  "SJ D / Cojín · Vivo exterior B": {
+   "object": "SJ D / Cojín · Vivo exterior B",
+   "set": "D"
+  },
+  "SJ D / Cojín · Vivo interior A": {
+   "object": "SJ D / Cojín · Vivo interior A",
+   "set": "D"
+  },
+  "SJ D / Cojín · Vivo interior B": {
+   "object": "SJ D / Cojín · Vivo interior B",
+   "set": "D"
+  },
+  "SJ D / Eje": {
+   "object": "SJ D / Eje",
+   "set": "D"
+  },
+  "SJ D / Empuñadura": {
+   "object": "SJ D / Empuñadura",
+   "set": "D"
+  },
+  "SJ D / Entrada 1": {
+   "object": "SJ D / Entrada 1",
+   "set": "D"
+  },
+  "SJ D / Entrada 2": {
+   "object": "SJ D / Entrada 2",
+   "set": "D"
+  },
+  "SJ D / Escuadra": {
+   "object": "SJ D / Escuadra",
+   "set": "D"
+  },
+  "SJ D / Espiral": {
+   "object": "SJ D / Espiral",
+   "set": "D"
+  },
+  "SJ D / Faldón de tapa": {
+   "object": "SJ D / Faldón de tapa",
+   "set": "D"
+  },
+  "SJ D / Labio 1": {
+   "object": "SJ D / Labio 1",
+   "set": "D"
+  },
+  "SJ D / Labio 2": {
+   "object": "SJ D / Labio 2",
+   "set": "D"
+  },
+  "SJ D / Muelle": {
+   "object": "SJ D / Muelle",
+   "set": "D"
+  },
+  "SJ D / Nervio 0": {
+   "object": "SJ D / Nervio 0",
+   "set": "D"
+  },
+  "SJ D / Nervio 1": {
+   "object": "SJ D / Nervio 1",
+   "set": "D"
+  },
+  "SJ D / Nervio 2": {
+   "object": "SJ D / Nervio 2",
+   "set": "D"
+  },
+  "SJ D / Nervio 3": {
+   "object": "SJ D / Nervio 3",
+   "set": "D"
+  },
+  "SJ D / Nervio 4": {
+   "object": "SJ D / Nervio 4",
+   "set": "D"
+  },
+  "SJ D / Palanca": {
+   "object": "SJ D / Palanca",
+   "set": "D"
+  },
+  "SJ D / Pasador espiral": {
+   "object": "SJ D / Pasador espiral",
+   "set": "D"
+  },
+  "SJ D / Pasador muelle 0": {
+   "object": "SJ D / Pasador muelle 0",
+   "set": "D"
+  },
+  "SJ D / Pasador muelle 1": {
+   "object": "SJ D / Pasador muelle 1",
+   "set": "D"
+  },
+  "SJ D / Patín 1": {
+   "object": "SJ D / Patín 1",
+   "set": "D"
+  },
+  "SJ D / Patín 2": {
+   "object": "SJ D / Patín 2",
+   "set": "D"
+  },
+  "SJ D / Pivote interior": {
+   "object": "SJ D / Pivote interior",
+   "set": "D"
+  },
+  "SJ D / Ranura 0": {
+   "object": "SJ D / Ranura 0",
+   "set": "D"
+  },
+  "SJ D / Ranura 1": {
+   "object": "SJ D / Ranura 1",
+   "set": "D"
+  },
+  "SJ D / Rebaje": {
+   "object": "SJ D / Rebaje",
+   "set": "D"
+  },
+  "SJ D / Remache 0": {
+   "object": "SJ D / Remache 0",
+   "set": "D"
+  },
+  "SJ D / Remache 1": {
+   "object": "SJ D / Remache 1",
+   "set": "D"
+  },
+  "SJ D / Resalte": {
+   "object": "SJ D / Resalte",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Contorno A": {
+   "object": "SJ D / Respaldo · Contorno A",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Contorno B": {
+   "object": "SJ D / Respaldo · Contorno B",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Corona": {
+   "object": "SJ D / Respaldo · Corona",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Vivo exterior A": {
+   "object": "SJ D / Respaldo · Vivo exterior A",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Vivo exterior B": {
+   "object": "SJ D / Respaldo · Vivo exterior B",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Vivo interior A": {
+   "object": "SJ D / Respaldo · Vivo interior A",
+   "set": "D"
+  },
+  "SJ D / Respaldo · Vivo interior B": {
+   "object": "SJ D / Respaldo · Vivo interior B",
+   "set": "D"
+  },
+  "SJ D / Retén espiral": {
+   "object": "SJ D / Retén espiral",
+   "set": "D"
+  },
+  "SJ D / Sector": {
+   "object": "SJ D / Sector",
+   "set": "D"
+  },
+  "SJ D / Separador 0": {
+   "object": "SJ D / Separador 0",
+   "set": "D"
+  },
+  "SJ D / Separador 1": {
+   "object": "SJ D / Separador 1",
+   "set": "D"
+  },
+  "SJ D / Tapa": {
+   "object": "SJ D / Tapa",
+   "set": "D"
+  },
+  "SJ D / Tapón interior": {
+   "object": "SJ D / Tapón interior",
+   "set": "D"
+  },
+  "SJ D / Tope 10": {
+   "object": "SJ D / Tope 10",
+   "set": "D"
+  },
+  "SJ D / Tope 11": {
+   "object": "SJ D / Tope 11",
+   "set": "D"
+  },
+  "SJ D / Tope 20": {
+   "object": "SJ D / Tope 20",
+   "set": "D"
+  },
+  "SJ D / Tope 21": {
+   "object": "SJ D / Tope 21",
+   "set": "D"
+  },
+  "SJ D / Tornillo": {
+   "object": "SJ D / Tornillo",
+   "set": "D"
+  },
+  "SJ D / Trinquete": {
+   "object": "SJ D / Trinquete",
+   "set": "D"
+  },
+  "SJ D / Varilla 1": {
+   "object": "SJ D / Varilla 1",
+   "set": "D"
+  },
+  "SJ D / Varilla 2": {
+   "object": "SJ D / Varilla 2",
+   "set": "D"
+  },
+  "SJ I / Apoyacabezas · Canto A": {
+   "object": "SJ I / Apoyacabezas · Canto A",
+   "set": "I"
+  },
+  "SJ I / Apoyacabezas · Canto B": {
+   "object": "SJ I / Apoyacabezas · Canto B",
+   "set": "I"
+  },
+  "SJ I / Apoyacabezas · Corona": {
+   "object": "SJ I / Apoyacabezas · Corona",
+   "set": "I"
+  },
+  "SJ I / Apoyo 10": {
+   "object": "SJ I / Apoyo 10",
+   "set": "I"
+  },
+  "SJ I / Apoyo 11": {
+   "object": "SJ I / Apoyo 11",
+   "set": "I"
+  },
+  "SJ I / Apoyo 20": {
+   "object": "SJ I / Apoyo 20",
+   "set": "I"
+  },
+  "SJ I / Apoyo 21": {
+   "object": "SJ I / Apoyo 21",
+   "set": "I"
+  },
+  "SJ I / Barra corredera": {
+   "object": "SJ I / Barra corredera",
+   "set": "I"
+  },
+  "SJ I / Brazo del respaldo": {
+   "object": "SJ I / Brazo del respaldo",
+   "set": "I"
+  },
+  "SJ I / Bulón": {
+   "object": "SJ I / Bulón",
+   "set": "I"
+  },
+  "SJ I / Carril 1": {
+   "object": "SJ I / Carril 1",
+   "set": "I"
+  },
+  "SJ I / Carril 2": {
+   "object": "SJ I / Carril 2",
+   "set": "I"
+  },
+  "SJ I / Carro 1": {
+   "object": "SJ I / Carro 1",
+   "set": "I"
+  },
+  "SJ I / Carro 2": {
+   "object": "SJ I / Carro 2",
+   "set": "I"
+  },
+  "SJ I / Casquillo 1": {
+   "object": "SJ I / Casquillo 1",
+   "set": "I"
+  },
+  "SJ I / Casquillo 2": {
+   "object": "SJ I / Casquillo 2",
+   "set": "I"
+  },
+  "SJ I / Cojín · Nariz": {
+   "object": "SJ I / Cojín · Nariz",
+   "set": "I"
+  },
+  "SJ I / Cojín · Vivo exterior A": {
+   "object": "SJ I / Cojín · Vivo exterior A",
+   "set": "I"
+  },
+  "SJ I / Cojín · Vivo exterior B": {
+   "object": "SJ I / Cojín · Vivo exterior B",
+   "set": "I"
+  },
+  "SJ I / Cojín · Vivo interior A": {
+   "object": "SJ I / Cojín · Vivo interior A",
+   "set": "I"
+  },
+  "SJ I / Cojín · Vivo interior B": {
+   "object": "SJ I / Cojín · Vivo interior B",
+   "set": "I"
+  },
+  "SJ I / Eje": {
+   "object": "SJ I / Eje",
+   "set": "I"
+  },
+  "SJ I / Empuñadura": {
+   "object": "SJ I / Empuñadura",
+   "set": "I"
+  },
+  "SJ I / Entrada 1": {
+   "object": "SJ I / Entrada 1",
+   "set": "I"
+  },
+  "SJ I / Entrada 2": {
+   "object": "SJ I / Entrada 2",
+   "set": "I"
+  },
+  "SJ I / Escuadra": {
+   "object": "SJ I / Escuadra",
+   "set": "I"
+  },
+  "SJ I / Espiral": {
+   "object": "SJ I / Espiral",
+   "set": "I"
+  },
+  "SJ I / Faldón de tapa": {
+   "object": "SJ I / Faldón de tapa",
+   "set": "I"
+  },
+  "SJ I / Labio 1": {
+   "object": "SJ I / Labio 1",
+   "set": "I"
+  },
+  "SJ I / Labio 2": {
+   "object": "SJ I / Labio 2",
+   "set": "I"
+  },
+  "SJ I / Muelle": {
+   "object": "SJ I / Muelle",
+   "set": "I"
+  },
+  "SJ I / Nervio 0": {
+   "object": "SJ I / Nervio 0",
+   "set": "I"
+  },
+  "SJ I / Nervio 1": {
+   "object": "SJ I / Nervio 1",
+   "set": "I"
+  },
+  "SJ I / Nervio 2": {
+   "object": "SJ I / Nervio 2",
+   "set": "I"
+  },
+  "SJ I / Nervio 3": {
+   "object": "SJ I / Nervio 3",
+   "set": "I"
+  },
+  "SJ I / Nervio 4": {
+   "object": "SJ I / Nervio 4",
+   "set": "I"
+  },
+  "SJ I / Palanca": {
+   "object": "SJ I / Palanca",
+   "set": "I"
+  },
+  "SJ I / Pasador espiral": {
+   "object": "SJ I / Pasador espiral",
+   "set": "I"
+  },
+  "SJ I / Pasador muelle 0": {
+   "object": "SJ I / Pasador muelle 0",
+   "set": "I"
+  },
+  "SJ I / Pasador muelle 1": {
+   "object": "SJ I / Pasador muelle 1",
+   "set": "I"
+  },
+  "SJ I / Patín 1": {
+   "object": "SJ I / Patín 1",
+   "set": "I"
+  },
+  "SJ I / Patín 2": {
+   "object": "SJ I / Patín 2",
+   "set": "I"
+  },
+  "SJ I / Pivote interior": {
+   "object": "SJ I / Pivote interior",
+   "set": "I"
+  },
+  "SJ I / Ranura 0": {
+   "object": "SJ I / Ranura 0",
+   "set": "I"
+  },
+  "SJ I / Ranura 1": {
+   "object": "SJ I / Ranura 1",
+   "set": "I"
+  },
+  "SJ I / Rebaje": {
+   "object": "SJ I / Rebaje",
+   "set": "I"
+  },
+  "SJ I / Remache 0": {
+   "object": "SJ I / Remache 0",
+   "set": "I"
+  },
+  "SJ I / Remache 1": {
+   "object": "SJ I / Remache 1",
+   "set": "I"
+  },
+  "SJ I / Resalte": {
+   "object": "SJ I / Resalte",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Contorno A": {
+   "object": "SJ I / Respaldo · Contorno A",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Contorno B": {
+   "object": "SJ I / Respaldo · Contorno B",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Corona": {
+   "object": "SJ I / Respaldo · Corona",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Vivo exterior A": {
+   "object": "SJ I / Respaldo · Vivo exterior A",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Vivo exterior B": {
+   "object": "SJ I / Respaldo · Vivo exterior B",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Vivo interior A": {
+   "object": "SJ I / Respaldo · Vivo interior A",
+   "set": "I"
+  },
+  "SJ I / Respaldo · Vivo interior B": {
+   "object": "SJ I / Respaldo · Vivo interior B",
+   "set": "I"
+  },
+  "SJ I / Retén espiral": {
+   "object": "SJ I / Retén espiral",
+   "set": "I"
+  },
+  "SJ I / Sector": {
+   "object": "SJ I / Sector",
+   "set": "I"
+  },
+  "SJ I / Separador 0": {
+   "object": "SJ I / Separador 0",
+   "set": "I"
+  },
+  "SJ I / Separador 1": {
+   "object": "SJ I / Separador 1",
+   "set": "I"
+  },
+  "SJ I / Tapa": {
+   "object": "SJ I / Tapa",
+   "set": "I"
+  },
+  "SJ I / Tapón interior": {
+   "object": "SJ I / Tapón interior",
+   "set": "I"
+  },
+  "SJ I / Tope 10": {
+   "object": "SJ I / Tope 10",
+   "set": "I"
+  },
+  "SJ I / Tope 11": {
+   "object": "SJ I / Tope 11",
+   "set": "I"
+  },
+  "SJ I / Tope 20": {
+   "object": "SJ I / Tope 20",
+   "set": "I"
+  },
+  "SJ I / Tope 21": {
+   "object": "SJ I / Tope 21",
+   "set": "I"
+  },
+  "SJ I / Tornillo": {
+   "object": "SJ I / Tornillo",
+   "set": "I"
+  },
+  "SJ I / Trinquete": {
+   "object": "SJ I / Trinquete",
+   "set": "I"
+  },
+  "SJ I / Varilla 1": {
+   "object": "SJ I / Varilla 1",
+   "set": "I"
+  },
+  "SJ I / Varilla 2": {
+   "object": "SJ I / Varilla 2",
+   "set": "I"
+  },
+  "Seat base": {
+   "object": "Seat base",
+   "set": "I"
+  },
+  "Seat base.001": {
+   "object": "Seat base.001",
+   "set": "D"
+  }
+ },
+ "cameras": [
+  "SJ · banca",
+  "SJ · cojin",
+  "SJ · conductor",
+  "SJ · dorso",
+  "SJ · interior",
+  "SJ · mando",
+  "SJ · montaje",
+  "SJ · pareja",
+  "SJ · reposacabezas"
+ ]
+}
