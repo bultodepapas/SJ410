@@ -35,6 +35,7 @@ const parts = () => mode === 'parts'
 const rigs = {
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
   starter: { start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  air: { start: 1, span: 240, seconds: 10, eye: [-.75,.38,1] },
   oil: { start: 1, span: 264, seconds: 11, eye: [.55,-.44,1] },
   wipers: { start: 333, span: 72, seconds: 3, eye: [-1,.28,.16] },
   thread: { start: 1, span: 520, seconds: 520/24, eye: [.45,.3,1] },
@@ -235,7 +236,7 @@ function separate(t) {
     }
     if (active.probe) {
       const mm = (active.probe.position[active.axis] - active.zero)*1000
-      $('#travel').textContent = 'Avance  ' + millimeters.format(Math.max(0,mm)) + ' mm'
+      $('#travel').textContent = (mode === 'air' ? 'Cartucho  ' : 'Avance  ') + millimeters.format(Math.max(0,mm)) + ' mm'
     }
   } else if (parts()) {
     // La animación del banco original mantiene la primera pose hasta el cuadro 14.
@@ -257,7 +258,7 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware || mode === 'thread' || mode === 'oil')
+  view.setup(active.scene, hardware || ['thread','oil','air'].includes(mode), mode === 'air')
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
@@ -268,8 +269,8 @@ function display(gltf) {
     active.action.play()
     active.action.paused = true
   }
-  if (['thread','starter','oil'].includes(mode) && !active.probe) {
-    const id = { thread: 'nut', starter: 'pinion', oil: 'can' }[mode]
+  if (['thread','starter','oil','air'].includes(mode) && !active.probe) {
+    const id = { thread: 'nut', starter: 'pinion', oil: 'can', air: 'element' }[mode]
     const group = active.systems.find(g => g.userData.id === id)
     let root = group.meshes[0]
     if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
@@ -381,7 +382,7 @@ function loop(now) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
-      needsFrame = !inside() || mode === 'thread' || mode === 'oil'
+      needsFrame = !inside() || ['thread','oil','air'].includes(mode)
     }
     if (needsFrame) {
       view.fit(null, false)
@@ -416,7 +417,7 @@ $('#clear').onclick = clearSelection
 $('#distance').oninput = event => {
   pause()
   separate(Number(event.target.value)/Number(event.target.max))
-  needsFrame = !inside() || mode === 'thread' || mode === 'oil'
+  needsFrame = !inside() || ['thread','oil','air'].includes(mode)
 }
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)

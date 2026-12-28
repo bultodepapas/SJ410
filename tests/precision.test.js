@@ -101,22 +101,22 @@ test('Three.js conserva el avance de 1,25 mm por vuelta, la salida y la vuelta a
 test('la copia reabierta en Blender y los modelos de entrega coinciden con los registros', async () => {
   const {createHash} = await import('node:crypto')
   const {createReadStream} = await import('node:fs')
-  const current = async name => JSON.parse(await load('docs/lubricacion/datos/'+name+'.json'))
-  const paths = new Map((await load('docs/lubricacion/SHA256SUMS')).toString().trim()
+  const current = async name => JSON.parse(await load('docs/admision/datos/'+name+'.json'))
+  const paths = new Map((await load('docs/admision/SHA256SUMS')).toString().trim()
     .split(/\r?\n/).map(line => line.split('  ').reverse()))
   const [car,assembly,report] = await Promise.all(['vehiculo','despiece','despiece-objetos'].map(current))
-  assert.equal(paths.size,13)
-  for (const key of ['R35','R36','R37','Herrajes','R38']) {
+  assert.equal(paths.size,15)
+  for (const key of ['R35','R36','R37','Herrajes','R38','R39']) {
     const stem = 'SJ413Q_1984_'+key
-    const copy = await current(stem)
+    const copy = key === 'R39' ? await current(stem) : JSON.parse(await load('docs/lubricacion/datos/'+stem+'.json'))
     assert.equal(paths.get('model/'+stem+'.blend'),copy.sha256)
   }
-  assert.equal(paths.get('model/SJ413Q_1984_R38.blend'),car.sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_R39.blend'),car.sha256)
   assert.equal(paths.get('model/SJ413Q_1984_Despiece.blend'),assembly.sha256)
   assert.equal(paths.get('web/public/model/sj413q.glb'),report.sha256)
   assert.equal(car.objects,Object.keys(await current('sistemas')).length)
   assert.equal(car.raw['systems.json'],createHash('sha256')
-    .update(await load('docs/lubricacion/datos/sistemas.json')).digest('hex'))
+    .update(await load('docs/admision/datos/sistemas.json')).digest('hex'))
   for(const [name,expected] of paths) {
     const hash = createHash('sha256')
     for await(const bytes of createReadStream(new URL('../'+name,import.meta.url))) hash.update(bytes)

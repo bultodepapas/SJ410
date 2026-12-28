@@ -56,7 +56,7 @@ function vector(values, id) {
   return new Vector3().fromArray(values)
 }
 
-test('el SJ413Q agrupa 9.273 objetos y ambas puertas giran hacia afuera', async () => {
+test('el SJ413Q agrupa 9.271 objetos y ambas puertas giran hacia afuera', async () => {
   const { scene } = await loadModel('sj413q.glb')
   const systems = new Map(scene.children.map(group => [group.userData.id, group]))
   assert.equal(scene.children.length, 20)
@@ -72,8 +72,8 @@ test('el SJ413Q agrupa 9.273 objetos y ambas puertas giran hacia afuera', async 
     total += parts
     assert.equal(vector(offset, id).length() === 0, id === 'frame', id)
   }
-  // 9.231 originales, 17 enlaces por puerta, 8 tramos del mazo el apoyo del parabrisas y 4 piezas del filtro.
-  assert.equal(total, 9231 + 2 * 17 + 8 + 1 + 4)
+  // R39 sustituye 45 objetos de admisión de R38 por 38 piezas.
+  assert.equal(total, 9278 - 45 + 38)
 
   // Eje Y vertical, lado izquierdo en +Z. El eje de giro atraviesa la puerta.
   for (const [id, side] of [['left', 1], ['right', -1]]) {

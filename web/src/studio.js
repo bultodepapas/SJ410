@@ -114,7 +114,7 @@ export function studio(canvas, onNavigate) {
   const ray = new THREE.Raycaster()
   const small = matchMedia('(max-width:760px) and (orientation:portrait)')
   const short = matchMedia('(max-height:550px) and (orientation:landscape)')
-  let dirty = true, flight, active, isBench, isSolo, shadowDirty = false
+  let dirty = true, flight, active, isBench, isSolo, mobileTop = 79, shadowDirty = false
   const invalidate = () => { dirty = true }
   controls.addEventListener('change', invalidate)
   controls.addEventListener('start', () => {
@@ -124,7 +124,7 @@ export function studio(canvas, onNavigate) {
 
   function measure() {
     const w = canvas.clientWidth, h = canvas.clientHeight
-    const top = small.matches ? 79 : short.matches ? 8 : 20
+    const top = small.matches ? mobileTop : short.matches ? 8 : 20
     const bottom = small.matches ? 159 : short.matches ? 55 : Math.min(138, h*.18)
     camera.aspect = w/h
     camera.setViewOffset(w, h, 0, (bottom-top)/2, w, h)
@@ -250,7 +250,8 @@ export function studio(canvas, onNavigate) {
       measure()
       move(vec(...eye).normalize(), center, distance, false)
     },
-    setup(model, parts) {
+    setup(model, parts, reserveForGauge = false) {
+      mobileTop = reserveForGauge ? 132 : 79
       if (active) scene.remove(active)
       active = model
       scene.add(active)

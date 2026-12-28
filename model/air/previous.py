@@ -1,0 +1,23 @@
+"""Objetos de R38 sustituidos y vecinos del vano usados en la comprobación."""
+retired = ['Carb air duct', 'Intake convolutions', 'Intake convolutions.001', 'Intake convolutions.002',
+ 'Intake convolutions.003', 'Intake convolutions.004', 'Intake convolutions.005',
+ 'Intake convolutions.006', 'Intake convolutions.007', 'Intake convolutions.008',
+ 'Intake convolutions.009', 'Band clip', 'Band clip.001', 'Band clip.002', 'Band clip.003',
+ 'Air cleaner body', 'R16 / Outlet spigot', 'R16 / Filter seam', 'R16 / Filter seam.001',
+ 'R16 / Filter seam.002', 'R16 / Filter seam.003', 'Air cleaner pressing',
+ 'R16 / Pressed radial web', 'R16 / Lid latch', 'R16 / Latch loop',
+ 'R16 / Pressed radial web.001', 'R16 / Pressed radial web.002', 'R16 / Lid latch.001',
+ 'R16 / Latch loop.001', 'R16 / Pressed radial web.003', 'R16 / Pressed radial web.004',
+ 'R16 / Lid latch.002', 'R16 / Latch loop.002', 'R16 / Pressed radial web.005',
+ 'Filter lid stud', 'R16 / Filter centre emboss', 'R16 / Filter strap',
+ 'R16 / Filter strap.001', 'R16 / Canister cradle', 'R16 / Replaceable filter media',
+ 'R16 / Filter end cap', 'R16 / Filter end cap.001', 'R16 / Inlet ferrule', 'Cold intake',
+ 'Air inlet lip']
+nearby = ['Vacuum tube', 'Carb hat', 'Air cleaner stay', 'Air cleaner foot', 'Air cleaner stay.001',
+ 'Air cleaner foot.001', 'Crankcase breather', 'Battery post', 'Battery tray',
+ 'Electrolyte mat', 'Battery lower shoe', 'Battery / 12V 35Ah', 'Battery lid seam',
+ 'Battery lid', 'Lead post', 'Battery clamp', 'Lead post.001', 'Battery clamp.001',
+ 'B+ starter feed', 'B- engine return', 'B+ fuse lead', 'Starter trigger to bulkhead',
+ 'R16 / Red corrugated loom', 'R16 / Harness clip', 'Fuel hose to carb', 'Wheel tub.002',
+ 'Front wing return.001', 'R29 / Inner wing / rolled stiffener.001',
+ 'R30 / Hood / crowned shell']
