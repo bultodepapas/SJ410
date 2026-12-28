@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Suzuki SJ413Q · 1984 | Visor 3D</title>
+    <meta name="description" content="Explora el Suzuki SJ413Q de 1984 en 3D, separa sus sistemas y examina las manijas y cerraduras de las puertas.">
+    <meta name="theme-color" content="#eef1f2">
+    <link rel="icon" href="./suzuki.svg">
+    <link rel="stylesheet" href="./src/style.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand"><img src="./suzuki.svg" width="32" height="32" alt="">SUZUKI</div>
+      <nav aria-label="Modo de inspección">
+        <button data-mode="car" aria-pressed="true"><i data-lucide="box"></i>Vehículo</button>
+        <button data-mode="exploded" aria-pressed="false"><i data-lucide="layers"></i>Despiece</button>
+        <button data-mode="parts" aria-pressed="false"><i data-lucide="bolt"></i>Herrajes</button>
+      </nav>
+      <div class="tools">
+        <button id="help" aria-label="Información y controles" title="Información y controles"><i data-lucide="circle-help"></i></button>
+        <button id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa"><i data-lucide="maximize"></i></button>
+      </div>
+    </header>
+    <main id="viewer" aria-label="Visor del SJ413Q">
+      <canvas id="stage" tabindex="0" aria-label="Modelo 3D. Gira con las flechas, acerca o aleja con más y menos, pulsa Inicio para encuadrar."></canvas>
+      <div id="heading">
+        <h1>SJ413Q</h1>
+        <p id="subtitle">1984 <b></b> 4×4 <b></b> Serie SJ</p>
+        <button class="floating" id="systems" aria-controls="panel" aria-expanded="false">
+          <i data-lucide="list-tree"></i><span>Sistemas</span><i data-lucide="chevron-down"></i>
+        </button>
+        <section id="panel" class="floating" aria-label="Inspección por sistemas" hidden>
+          <div class="row"><h2>Sistemas</h2><button aria-label="Cerrar sistemas" id="closePanel"><i data-lucide="x"></i></button></div>
+          <div id="items"></div>
+          <button id="showAll"><i data-lucide="rotate-ccw"></i>Mostrar todo</button>
+        </section>
+      </div>
+      <div id="rail" class="floating" role="group" aria-label="Controles de vista">
+        <button id="near" title="Acercar (+)" aria-label="Acercar"><i data-lucide="plus"></i></button>
+        <button id="far" title="Alejar (−)" aria-label="Alejar"><i data-lucide="minus"></i></button>
+        <button id="fit" title="Encuadrar (Inicio)" aria-label="Encuadrar"><i data-lucide="scan"></i></button>
+        <hr>
+        <button id="grid" title="Cuadrícula" aria-label="Cuadrícula" aria-pressed="false"><i data-lucide="grid-3x3"></i></button>
+        <button id="spin" title="Giro automático" aria-label="Giro automático" aria-pressed="false"><i data-lucide="rotate-3d"></i></button>
+      </div>
+      <div id="loader" role="status" aria-live="polite">
+        <span>Cargando el SJ413Q…</span>
+        <progress aria-label="Descarga del modelo" max="1"></progress>
+        <button hidden>Reintentar</button>
+      </div>
+      <div id="selection" hidden class="floating">
+        <div><small></small><strong></strong></div>
+        <button id="isolate">Aislar</button>
+        <button id="clear" aria-label="Quitar selección"><i data-lucide="x"></i></button>
+      </div>
+      <footer>
+        <div id="guide"><i data-lucide="mouse"></i><span>Arrastra para girar<br>Desplaza para acercar</span></div>
+        <div id="cameras" role="group" aria-label="Cámaras"></div>
+        <button id="restore" class="floating" hidden><i data-lucide="rotate-ccw"></i>Volver al despiece</button>
+        <div id="motion" class="floating" hidden>
+          <button id="play" aria-label="Reproducir despiece" title="Reproducir despiece"><i data-lucide="play"></i></button>
+          <label for="distance">Separación</label>
+          <input id="distance" type="range" step="1" min="0" max="100" value="0">
+          <output for="distance">0 %</output>
+        </div>
+        <div id="openings" class="floating" role="group" aria-label="Aperturas">
+          <button id="hood" aria-label="Abrir capó" aria-pressed="false" title="Abrir capó"><i data-lucide="car-front"></i><span>Capó</span></button>
+          <button id="doors" aria-label="Abrir puertas" aria-pressed="false" title="Abrir puertas"><i data-lucide="door-open"></i><span>Puertas</span></button>
+        </div>
+      </footer>
+    </main>
+    <dialog id="info">
+      <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
+      <p>Modelo de Blender de la revisión R34. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <h3>Explorar el modelo</h3>
+      <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
+      <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó y las puertas.</p>
+      <h3>Despiece y herrajes</h3>
+      <p>Mueve el control de separación o reproduce la animación. <b>Herrajes</b> muestra siete conjuntos de la puerta delantera izquierda, con vistas de ambos lados de la manija.</p>
+      <p>Las separaciones son ilustrativas. Las dimensiones internas y algunos recorridos son aproximados. Para reparar el carro, consulta el manual de su versión.</p>
+    </dialog>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

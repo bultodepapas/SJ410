@@ -1,0 +1,283 @@
+import * as THREE from 'three'
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+
+const vec = (...args) => new THREE.Vector3(...args)
+const up = vec(0, 1, 0)
+export const cameras = [
+  ['Perspectiva', [-.85, .39, 1]],
+  ['Frontal', [-1, .025, 0]],
+  ['Lateral', [0, .025, 1]],
+  ['Trasera', [1, .025, 0]],
+  ['Superior', [0, 1, .0001]],
+]
+export const bench = [.0327, .92974, .36676]
+
+// La sombra se calcula desde abajo una vez por pose. El desenfoque
+// aumenta al alejarse del punto de contacto de cada rueda con el suelo.
+function shadowMap(renderer, scene) {
+  const size = 512
+  const map = new THREE.WebGLRenderTarget(size, size)
+  const camera = new THREE.OrthographicCamera(-3, 3, 3, -3, .01, 6)
+  camera.up.set(0, 0, 1)
+  const depth = new THREE.ShaderMaterial({
+    side: THREE.DoubleSide,
+    vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+    fragmentShader: 'void main(){float h=gl_FragCoord.z; gl_FragColor=vec4(vec3(exp(-h*10.)),1.);}',
+  })
+  const material = new THREE.ShaderMaterial({
+    transparent: true, depthWrite: false,
+    uniforms: { tex: { value: map.texture } },
+    vertexShader: `
+      varying vec2 vUv;
+      void main() {
+        vUv = vec2(uv.x,1.-uv.y);
+        gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.);
+      }`,
+    fragmentShader: `
+      uniform sampler2D tex;
+      varying vec2 vUv;
+      void main() {
+        float alpha = 0.;
+        for(int i=0;i<36;i++) {
+          float t = float(i) * 2.399963;
+          vec2 delta = vec2(cos(t),sin(t)) * sqrt(float(i)/36.);
+          alpha += texture2D(tex,vUv + delta*.009).r * .48;
+          alpha += texture2D(tex,vUv + delta*.047).r * .52;
+        }
+        gl_FragColor = vec4(.049,.069,.089,alpha/36.);
+      }`,
+  })
+  const plane = new THREE.Mesh(new THREE.PlaneGeometry(1,1), material)
+  plane.rotation.x = -Math.PI/2
+  plane.visible = false
+  scene.add(plane)
+  return {
+    plane,
+    bake(target, width) {
+      plane.visible = false
+      plane.position.copy(target)
+      plane.scale.setScalar(width)
+      camera.left = camera.bottom = -width/2
+      camera.right = camera.top = width/2
+      camera.far = width
+      camera.near = .0001
+      camera.position.copy(target)
+      camera.lookAt(target.clone().add(up))
+      camera.updateProjectionMatrix()
+      scene.overrideMaterial = depth
+      renderer.setRenderTarget(map)
+      renderer.render(scene, camera)
+      renderer.setRenderTarget(null)
+      scene.overrideMaterial = null
+      plane.visible = true
+    },
+  }
+}
+
+function floorGrid() {
+  const grid = new THREE.GridHelper(15, 60, 0x546b7d, 0x61798b)
+  grid.material.transparent = true
+  grid.material.depthWrite = false
+  grid.material.opacity = .19
+  grid.visible = false
+  return grid
+}
+
+export function studio(canvas, onNavigate) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' })
+  renderer.setClearColor(0x000000, 0)
+  renderer.toneMapping = THREE.ACESFilmicToneMapping
+  renderer.toneMappingExposure = 1.04
+  const scene = new THREE.Scene()
+  const env = new RoomEnvironment()
+  const pmrem = new THREE.PMREMGenerator(renderer)
+  scene.environment = pmrem.fromScene(env, .035).texture
+  scene.environmentIntensity = .94
+  env.dispose()
+  pmrem.dispose()
+  const key = new THREE.DirectionalLight(0xfff8ee, 2.4)
+  key.position.set(-3, 5, 2.5)
+  const rim = new THREE.DirectionalLight(0xd0e4ff, 2)
+  rim.position.set(2, 3, -4)
+  const grid = floorGrid()
+  const shadow = shadowMap(renderer, scene)
+  scene.add(key, rim, grid)
+  const camera = new THREE.PerspectiveCamera(30, 1, .004, 100)
+  const controls = new OrbitControls(camera, canvas)
+  controls.enableDamping = true
+  controls.dampingFactor = .12
+  controls.rotateSpeed = .72
+  controls.zoomSpeed = .95
+  controls.autoRotateSpeed = 1.25
+  const pointer = new THREE.Vector2()
+  const ray = new THREE.Raycaster()
+  const small = matchMedia('(max-width:760px) and (orientation:portrait)')
+  const short = matchMedia('(max-height:550px) and (orientation:landscape)')
+  let dirty = true, flight, active, isBench, isSolo, shadowDirty = false
+  const invalidate = () => { dirty = true }
+  controls.addEventListener('change', invalidate)
+  controls.addEventListener('start', () => {
+    flight = null
+    onNavigate()
+  })
+
+  function measure() {
+    const w = canvas.clientWidth, h = canvas.clientHeight
+    const top = small.matches ? 79 : short.matches ? 8 : 20
+    const bottom = small.matches ? 159 : short.matches ? 55 : Math.min(138, h*.18)
+    camera.aspect = w/h
+    camera.setViewOffset(w, h, 0, (bottom-top)/2, w, h)
+    camera.updateProjectionMatrix()
+    return {
+      width: small.matches ? .94 : short.matches ? .74 : .79,
+      height: Math.max(.32, (h-top-bottom)/h * (small.matches ? .94 : .91)),
+    }
+  }
+
+  function bounds() {
+    const box = new THREE.Box3()
+    const pieces = []
+    active.updateMatrixWorld(true)
+    active.traverseVisible(o => {
+      if (!o.isMesh) return
+      if (!o.geometry.boundingBox) o.geometry.computeBoundingBox()
+      const part = o.geometry.boundingBox.clone().applyMatrix4(o.matrixWorld)
+      pieces.push(part)
+      box.union(part)
+    })
+    return { box, pieces }
+  }
+
+  // Encuadra las ocho esquinas de cada malla en la orientación elegida.
+  // Al mirar de lado no se reserva espacio para las esquinas vacías del carro.
+  function framing(direction) {
+    const { width, height } = measure()
+    const { box, pieces } = bounds()
+    const center = box.getCenter(vec())
+    const right = vec().crossVectors(up, direction).normalize()
+    const vertical = vec().crossVectors(direction, right)
+    const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov/2))
+    const point = vec()
+    let distance = 0
+    for (const { min, max } of pieces) {
+      for (let i = 0; i < 8; i++) {
+        point.set(i&1 ? max.x : min.x, i&2 ? max.y : min.y, i&4 ? max.z : min.z).sub(center)
+        const x = Math.abs(point.dot(right)) / (width*camera.aspect*tan)
+        const y = Math.abs(point.dot(vertical)) / (height*tan)
+        distance = Math.max(distance, point.dot(direction) + Math.max(x,y))
+      }
+    }
+    return { center, distance }
+  }
+
+  function direction() {
+    return camera.position.clone().sub(controls.target).normalize()
+  }
+
+  function move(dir, target, distance, smooth) {
+    if (smooth && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const start = new THREE.Spherical().setFromVector3(direction())
+      const end = new THREE.Spherical().setFromVector3(dir)
+      end.theta = start.theta + Math.atan2(Math.sin(end.theta-start.theta), Math.cos(end.theta-start.theta))
+      flight = { start, end, target, distance, origin: controls.target.clone(),
+        radius: controls.getDistance(), time: performance.now() }
+    } else {
+      flight = null
+      controls.target.copy(target)
+      camera.position.copy(target).addScaledVector(dir, distance)
+      camera.lookAt(target)
+    }
+    invalidate()
+  }
+
+  function fit(view, smooth = true) {
+    if (!active) return
+    const dir = view ? vec(...view).normalize() : direction()
+    const { center, distance } = framing(dir)
+    move(dir, center, distance, smooth)
+  }
+
+  function resize() {
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8))
+    renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
+    fit(null, false)
+    invalidate()
+  }
+  new ResizeObserver(resize).observe(canvas)
+  resize()
+
+  function refreshGround() {
+    shadowDirty = false
+    const { box } = bounds()
+    const center = box.getCenter(vec())
+    center.y = box.min.y - (isBench ? .0003 : .003)
+    grid.position.copy(center)
+    grid.scale.setScalar(isBench ? .08 : 1)
+    if (isSolo) {
+      shadow.plane.visible = false
+      return
+    }
+    const visible = grid.visible
+    grid.visible = false
+    shadow.bake(center, isBench ? .55 : 5.7)
+    grid.visible = visible
+  }
+
+  function draw(delta) {
+    if (!active) return
+    if (flight) {
+      const { start, end, target, distance, origin, radius, time } = flight
+      const t = Math.min(1, (performance.now() - time)/540)
+      const k = 1 - (1-t)**4
+      const mix = (a,b) => a + (b-a)*k
+      controls.target.lerpVectors(origin, target, k)
+      camera.position.setFromSphericalCoords(mix(radius, distance), mix(start.phi, end.phi),
+        mix(start.theta, end.theta)).add(controls.target)
+      if (t === 1) flight = null
+      dirty = true
+    }
+    controls.update(delta)
+    if (!dirty) return
+    if (shadowDirty) refreshGround()
+    shadow.plane.visible = !isSolo && camera.position.y > shadow.plane.position.y
+    renderer.render(scene, camera)
+    dirty = false
+  }
+  return {
+    fit, draw, grid, controls, invalidate,
+    setup(model, parts) {
+      if (active) scene.remove(active)
+      active = model
+      scene.add(active)
+      isBench = parts
+      camera.near = parts ? .0005 : .004
+      controls.minDistance = parts ? .025 : .25
+      controls.maxDistance = parts ? 3 : 28
+      controls.autoRotate = false
+      dirty = shadowDirty = true
+    },
+    ground(hide) {
+      isSolo = hide
+      shadowDirty = dirty = true
+    },
+    zoom(factor) {
+      if (!active) return
+      move(direction(), controls.target.clone(), controls.getDistance()*factor, true)
+    },
+    rotate(horizontal, vertical) {
+      const s = new THREE.Spherical().setFromVector3(direction())
+      s.theta += horizontal
+      s.phi += vertical
+      move(vec().setFromSpherical(s.makeSafe()), controls.target.clone(), controls.getDistance(), false)
+    },
+    pick(event) {
+      const rect = canvas.getBoundingClientRect()
+      pointer.set((event.clientX-rect.left)/rect.width*2-1, 1-(event.clientY-rect.top)/rect.height*2)
+      ray.setFromCamera(pointer, camera)
+      const meshes = []
+      active.traverseVisible(o => { if (o.isMesh) meshes.push(o) })
+      return ray.intersectObjects(meshes, false)[0]?.object
+    },
+  }
+}

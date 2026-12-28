@@ -1,0 +1,28 @@
+{
+  "name": "sj413q",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite web --host 127.0.0.1",
+    "build": "vite build web --base ./",
+    "preview": "vite preview web --host 127.0.0.1",
+    "check": "node --test tests/*.test.js",
+    "offline": "vite build web --base ./ && node scripts/offline.mjs",
+    "views": "node scripts/render-views.mjs",
+    "check:viewer": "node tests/viewer.mjs",
+    "pack:model": "node model/pack.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/barlow-condensed": "^6.0.0",
+    "lucide": "0.544.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "meshoptimizer": "0.25.0",
+    "playwright": "^1.66.1",
+    "vite": "^7.3.8"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

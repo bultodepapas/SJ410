@@ -1,0 +1,420 @@
+import { AnimationMixer, LoopOnce, Vector3 } from 'three'
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
+import {
+  createIcons, createElement, Box, Layers, Bolt, CircleHelp, Maximize, Minimize,
+  ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
+  DoorOpen, DoorClosed, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
+} from 'lucide'
+import { studio, cameras, bench } from './studio.js'
+
+const $ = selector => document.querySelector(selector)
+const $$ = selector => [...document.querySelectorAll(selector)]
+const canvas = $('#stage')
+const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
+const cache = new Map()
+// El HTML portátil incluye los recursos. La versión web los descarga a demanda.
+const embedded = JSON.parse($('#embedded')?.textContent || '{}')
+$('#embedded')?.remove()
+const asset = path => embedded[path] || './' + path
+const initialSubtitle = $('#subtitle').innerHTML
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const small = matchMedia('(max-width:760px)')
+const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
+createIcons({ icons: { Box, Layers, Bolt, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
+  CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
+
+let view, active, mode, request = 0, selected, restore = [], pointerDown
+let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
+let needsFrame = false
+const parts = () => mode === 'parts'
+const groups = () => active.scene.children
+const visible = () => groups().filter(group => group.visible)
+const setPressed = (el, value) => el.setAttribute('aria-pressed', String(value))
+
+function controlName(el, text) {
+  el.title = text
+  el.setAttribute('aria-label', text)
+}
+
+function spin(enabled) {
+  view.controls.autoRotate = enabled
+  setPressed($('#spin'), enabled)
+}
+
+function setView(index) {
+  $$('#cameras button').forEach((button, i) => setPressed(button, i === index))
+}
+
+function chooseView(index) {
+  spin(false)
+  setView(index)
+  view.fit(cameras[index][1])
+}
+
+cameras.forEach(([label], index) => {
+  const button = document.createElement('button')
+  const img = new Image()
+  img.src = asset('views/' + index + '.png')
+  img.alt = ''
+  img.draggable = false
+  button.append(img, label)
+  button.onclick = () => chooseView(index)
+  $('#cameras').append(button)
+})
+
+function openPanel(show) {
+  $('#systems').setAttribute('aria-expanded', String(show))
+  $('#panel').hidden = !show
+  if (show) $('#closePanel').focus({ preventScroll: true })
+}
+
+function syncPanel() {
+  const count = visible().length
+  $('#showAll').disabled = count === groups().length
+  const singleSystem = count === 1 && mode === 'exploded'
+  if (singleSystem) pause()
+  $('#motion').hidden = mode === 'car' || singleSystem
+  $('#restore').hidden = !singleSystem
+  $('#hood').hidden = mode !== 'car' || !visible().some(group => group.userData.id === 'hood')
+  $('#doors').hidden = mode !== 'car' || !visible().some(group => group.userData.pivot)
+  $('#openings').hidden = $('#hood').hidden && $('#doors').hidden
+  $('#systems span').textContent = count === 1 ? visible()[0].userData.label : parts() ? 'Conjuntos' : 'Sistemas'
+  $$('#items .item').forEach((row, i) => {
+    const group = groups()[i]
+    const solo = group.visible && count === 1
+    row.classList.toggle('off', !group.visible)
+    row.classList.toggle('on', solo)
+    const [focus, eye] = row.children
+    setPressed(focus, solo)
+    focus.title = solo ? 'Mostrar todo' : 'Aislar ' + group.userData.label
+    controlName(eye, (group.visible ? 'Ocultar ' : 'Mostrar ') + group.userData.label)
+    eye.replaceChildren(icon(group.visible ? Eye : EyeOff))
+    eye.disabled = solo
+  })
+}
+
+function buildPanel() {
+  $('#items').replaceChildren(...groups().map(group => {
+    const row = document.createElement('div')
+    row.className = 'item'
+    const focus = document.createElement('button')
+    focus.append(icon(Focus), group.userData.label)
+    focus.onclick = () => {
+      isolate(group.visible && visible().length === 1 ? null : group)
+      if (small.matches) openPanel(false)
+    }
+    const eye = document.createElement('button')
+    eye.onclick = () => {
+      clearSelection()
+      group.visible = !group.visible
+      visibilityChanged(true)
+    }
+    row.append(focus, eye)
+    return row
+  }))
+  syncPanel()
+}
+
+function visibilityChanged(refit = true) {
+  syncPanel()
+  view.ground(visible().length !== groups().length || mode === 'exploded')
+  if (refit) view.fit()
+}
+
+function isolate(group) {
+  clearSelection()
+  groups().forEach(g => { g.visible = !group || group === g })
+  visibilityChanged()
+}
+
+function clearSelection() {
+  new Set(restore.map(([mesh]) => mesh.material)).forEach(mat => mat.dispose())
+  restore.forEach(([mesh, original]) => {
+    mesh.material = original
+  })
+  restore = []
+  selected = null
+  $('#selection').hidden = true
+  view.invalidate()
+}
+
+function inspect(mesh) {
+  clearSelection()
+  if (!mesh) return
+  let group = mesh
+  while (group.parent !== active.scene) group = group.parent
+  selected = group
+  const { label, parts: total } = group.userData
+  $('#selection small').textContent = parts() ? label : total.toLocaleString('es-CO') + ' objetos en Blender'
+  $('#selection strong').textContent = parts() ? mesh.userData.part : label
+  $('#selection').hidden = false
+  $('#isolate').textContent = visible().length === 1 ? 'Ver todo' : parts() ? 'Aislar conjunto' : 'Aislar'
+  const target = parts() ? mesh : group
+  const copies = new Map()
+  target.traverse(child => {
+    if (!child.isMesh) return
+    const original = child.material
+    if (!copies.has(original)) {
+      const highlight = original.clone()
+      highlight.emissive.setHex(0xd83223)
+      highlight.emissiveIntensity = .47
+      copies.set(original, highlight)
+    }
+    restore.push([child, original])
+    child.material = copies.get(original)
+  })
+  view.invalidate()
+}
+
+// Eje transversal R13 / Bonnet hinges, en metros. La guía R30 indica 58°.
+function animateHood(value) {
+  const bonnet = groups().find(group => group.userData.id === 'hood')
+  const hinge = new Vector3(.378, .775, 0)
+  bonnet.rotation.z = -value * 58 * Math.PI / 180
+  bonnet.position.copy(hinge).applyQuaternion(bonnet.quaternion).negate().add(hinge)
+  view.invalidate()
+}
+
+function toggleHood(open) {
+  hoodTarget = open ? 1 : 0
+  controlName($('#hood'), open ? 'Cerrar capó' : 'Abrir capó')
+  setPressed($('#hood'), open)
+}
+
+function animateDoors(value) {
+  for (const group of groups()) {
+    const { pivot, angle } = group.userData
+    if (!pivot) continue
+    const hinge = new Vector3(...pivot)
+    group.rotation.y = value * angle
+    group.position.copy(hinge).applyQuaternion(group.quaternion).negate().add(hinge)
+  }
+  view.invalidate()
+}
+
+function toggleDoors(open) {
+  doorTarget = open ? 1 : 0
+  controlName($('#doors'), open ? 'Cerrar puertas' : 'Abrir puertas')
+  $('#doors svg').replaceWith(icon(open ? DoorClosed : DoorOpen))
+  setPressed($('#doors'), open)
+}
+
+function pause() {
+  playing = false
+  $('#play').replaceChildren(icon(Play))
+  controlName($('#play'), 'Reproducir despiece')
+}
+
+function separate(t) {
+  distance = t
+  $('#distance').value = Math.round(t*100)
+  $('output').value = Math.round(t*100) + ' %'
+  if (parts()) {
+    // La animación del banco original mantiene la primera pose hasta el cuadro 14.
+    active.action.time = Math.min(active.animations[0].duration, (13 + 52*t)/24)
+    active.mixer.update(0)
+  } else {
+    for (const group of groups()) {
+      group.position.fromArray(group.userData.offset).multiplyScalar(t)
+    }
+  }
+  view.invalidate()
+}
+
+function display(gltf) {
+  active = gltf
+  const car = mode === 'car'
+  const hardware = parts()
+  view.setup(active.scene, hardware)
+  if (hardware && !active.action) {
+    active.mixer = new AnimationMixer(active.scene)
+    active.action = active.mixer.clipAction(active.animations[0])
+    active.action.setLoop(LoopOnce, 1)
+    active.action.clampWhenFinished = true
+    active.action.play()
+    active.action.paused = true
+  }
+  groups().forEach(g => { g.visible = true })
+  spin(false)
+  pause()
+  toggleDoors(false)
+  doors = 0
+  toggleHood(false)
+  hood = 0
+  if (!hardware) {
+    animateDoors(0)
+    animateHood(0)
+  }
+  $('#panel h2').textContent = hardware ? 'Herrajes de puerta' : 'Sistemas'
+  $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : initialSubtitle
+  $('#motion').hidden = car
+  $('#cameras').hidden = !car
+  $('#guide').hidden = hardware
+  $('#loader').hidden = true
+  $('#viewer').classList.remove('loading')
+  $('#viewer').dataset.mode = mode
+  setView(0)
+  buildPanel()
+  separate(0)
+  if (mode === 'exploded') {
+    if (reduced.matches) separate(.78)
+    else startPlayback(1)
+  }
+  view.ground(mode === 'exploded')
+  view.fit(hardware ? bench : mode === 'exploded' ? [-.88,.56,1] : cameras[0][1], false)
+}
+
+async function load(next) {
+  const token = ++request
+  if (active) clearSelection()
+  active = null
+  mode = next
+  openPanel(false)
+  needsFrame = false
+  const file = parts() ? 'parts' : 'sj413q'
+  $$('nav button').forEach(el => setPressed(el, el.dataset.mode === mode))
+  $('#viewer').classList.add('loading')
+  $('#loader').hidden = false
+  $('#loader span').textContent = parts() ? 'Cargando herrajes…' : 'Cargando el SJ413Q…'
+  $('#loader button').hidden = true
+  $('progress').hidden = false
+  $('progress').removeAttribute('value')
+  try {
+    if (!cache.has(file)) cache.set(file, loader.loadAsync(asset('model/' + file + '.glb'), event => {
+      if (mode === next && event.total) $('progress').value = event.loaded / event.total
+    }))
+    const gltf = await cache.get(file)
+    if (token === request) display(gltf)
+  } catch (error) {
+    cache.delete(file)
+    if (token !== request) return
+    console.error(error)
+    $('#loader span').textContent = 'No se pudo cargar el modelo. Comprueba tu conexión.'
+    $('progress').hidden = true
+    $('#loader button').hidden = false
+  }
+}
+
+function startPlayback(sign) {
+  direction = sign
+  playing = true
+  $('#play').replaceChildren(icon(Pause))
+  controlName($('#play'), 'Pausar despiece')
+}
+
+function loop(now) {
+  const dt = Math.min(.075, (now - lastFrame)/1000)
+  lastFrame = now
+  if (active) {
+    if (mode === 'car' && hood !== hoodTarget) {
+      hood = reduced.matches ? hoodTarget : Math.max(0, Math.min(1, hood + (hoodTarget ? dt : -dt)*.91))
+      animateHood(hood*hood*(3-2*hood))
+      needsFrame = true
+    }
+    if (mode === 'car' && doors !== doorTarget) {
+      doors = reduced.matches ? doorTarget : Math.max(0, Math.min(1, doors + (doorTarget ? dt : -dt)*1.1))
+      animateDoors(doors*doors*(3-2*doors))
+      if (doors === doorTarget && visible().length === groups().length) view.ground(false)
+      needsFrame = true
+    }
+    if (playing) {
+      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 2.17 : 1.65))))
+      if (distance === 0 || distance === 1) {
+        pause()
+        if (parts()) view.ground(visible().length !== groups().length)
+      }
+      needsFrame = true
+    }
+    if (needsFrame) {
+      view.fit(null, false)
+      needsFrame = false
+    }
+    view.draw(dt)
+  }
+  requestAnimationFrame(loop)
+}
+
+$$('nav button').forEach(el => { el.onclick = () => load(el.dataset.mode) })
+$('#loader button').onclick = () => load(mode)
+$('#hood').onclick = () => toggleHood(!hoodTarget)
+$('#doors').onclick = () => toggleDoors(!doorTarget)
+$('#near').onclick = () => view.zoom(.8)
+$('#far').onclick = () => view.zoom(1.25)
+$('#fit').onclick = () => view.fit()
+$('#spin').onclick = () => {
+  spin(!view.controls.autoRotate)
+  setView(-1)
+}
+$('#grid').onclick = () => {
+  setPressed($('#grid'), view.grid.visible = !view.grid.visible)
+  view.invalidate()
+}
+$('#restore').onclick = $('#showAll').onclick = () => isolate(null)
+$('#systems').onclick = () => openPanel($('#panel').hidden)
+$('#closePanel').onclick = () => { openPanel(false); $('#systems').focus() }
+$('#isolate').onclick = () => isolate(visible().length === 1 ? null : selected)
+$('#clear').onclick = clearSelection
+$('#distance').oninput = event => {
+  pause()
+  separate(Number(event.target.value)/100)
+  needsFrame = true
+}
+$('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
+$('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)
+$('#help').onclick = () => $('#info').showModal()
+if (!document.fullscreenEnabled) $('#fullscreen').hidden = true
+$('#fullscreen').onclick = async () => {
+  if (document.fullscreenElement) await document.exitFullscreen()
+  else await document.documentElement.requestFullscreen()
+}
+document.addEventListener('fullscreenchange', () => {
+  const full = Boolean(document.fullscreenElement)
+  $('#fullscreen').replaceChildren(icon(full ? Minimize : Maximize))
+  controlName($('#fullscreen'), full ? 'Salir de pantalla completa' : 'Pantalla completa')
+})
+canvas.addEventListener('pointerdown', e => {
+  pointerDown = e.button === 0 && e.isPrimary ? [e.clientX, e.clientY] : null
+  openPanel(false)
+})
+canvas.addEventListener('pointerup', e => {
+  if (!active || !pointerDown) return
+  if (Math.hypot(e.clientX-pointerDown[0],e.clientY-pointerDown[1]) < 5) inspect(view.pick(e))
+  pointerDown = null
+})
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('#info').open && active) {
+    if (!$('#panel').hidden) openPanel(false)
+    else if (selected) clearSelection()
+    else isolate(null)
+  }
+})
+canvas.addEventListener('keydown', e => {
+  if (!active) return
+  const step = .14
+  const shortcuts = {
+    ArrowLeft: () => view.rotate(-step,0), ArrowRight: () => view.rotate(step,0),
+    ArrowUp: () => view.rotate(0,-step), ArrowDown: () => view.rotate(0,step),
+    '+': () => view.zoom(.8), '=': () => view.zoom(.8), '-': () => view.zoom(1.25),
+    Home: () => view.fit(),
+  }
+  if (shortcuts[e.key]) {
+    e.preventDefault()
+    spin(false)
+    setView(-1)
+    shortcuts[e.key]()
+  }
+})
+
+let lastFrame = performance.now()
+try {
+  view = studio(canvas, () => { spin(false); setView(-1) })
+  load('car')
+  requestAnimationFrame(loop)
+} catch (error) {
+  console.error(error)
+  $('#viewer').classList.add('loading')
+  $('progress').hidden = true
+  $('#loader span').textContent = 'Se necesita WebGL 2. Activa la aceleración gráfica del navegador y vuelve a cargar la página.'
+  $$('nav button').forEach(button => { button.disabled = true })
+}

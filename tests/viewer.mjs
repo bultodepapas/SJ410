@@ -1,0 +1,85 @@
+// La prueba usa Chrome local y bloquea toda petición HTTP de la copia portátil.
+import assert from 'node:assert/strict'
+import { mkdir } from 'node:fs/promises'
+import { chromium } from 'playwright'
+
+const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' })
+page.setDefaultTimeout(45_000)
+const issues = []
+page.on('pageerror', error => issues.push(error.message.slice(0, 200)))
+page.on('console', msg => { if (msg.type() === 'error') issues.push(msg.text().slice(0, 200)) })
+await page.route(/^https?:/, route => {
+  issues.push('Dependencia externa en el visor portátil')
+  return route.abort()
+})
+await mkdir('.work/screens', { recursive: true })
+const click = selector => page.locator(selector).click()
+async function mode(name) {
+  await click('nav [data-mode=' + name + ']')
+  await page.waitForSelector('#viewer[data-mode=' + name + ']:not(.loading)')
+}
+async function shot(name) {
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))))
+  await page.screenshot({ path: '.work/screens/' + name + '.png' })
+  console.log(name)
+}
+try {
+  await page.goto(new URL('../SJ413Q.html', import.meta.url).href)
+  await page.waitForSelector('#viewer[data-mode=car]:not(.loading)')
+  assert.equal(await page.locator('#items .item').count(), 20)
+  assert.equal(await page.locator('#cameras img').evaluateAll(imgs => imgs.filter(i => i.naturalWidth).length), 5)
+  assert.ok(await page.locator('.brand img').evaluate(img => img.naturalWidth > 0))
+  await shot('desktop')
+  await page.mouse.click(733, 480)
+  await page.waitForSelector('#selection:not([hidden])')
+  await shot('selection')
+  await click('#clear')
+  await click('#hood')
+  await click('#doors')
+  await shot('open')
+  await click('#grid')
+  await click('#near')
+  await click('#fit')
+  await click('#grid')
+  await mode('exploded')
+  await page.locator('#distance').press('End')
+  await shot('exploded')
+  await click('#systems')
+  await click('[aria-label="Ocultar carrocería" i]')
+  await click('#showAll')
+  await click('[title="Aislar Motor y auxiliares"]')
+  await page.waitForSelector('#restore:visible')
+  assert.equal(await page.locator('.item.off').count(), 19)
+  await shot('engine')
+  await click('#restore')
+  await click('#closePanel')
+  await mode('parts')
+  assert.equal(await page.locator('#items .item').count(), 7)
+  await click('#play')
+  await page.waitForFunction(() => document.querySelector('output').value === '100 %')
+  await shot('hardware')
+  await click('#play')
+  await page.waitForFunction(() => document.querySelector('output').value === '0 %')
+  await mode('car')
+  await page.setViewportSize({ width: 390, height: 844 })
+  await shot('mobile')
+  await click('#cameras button:nth-child(2)')
+  await click('#doors')
+  await shot('front-open')
+  await click('#systems')
+  await shot('list')
+  await click('#closePanel')
+  await click('#help')
+  await page.keyboard.press('Escape')
+  await page.setViewportSize({ width: 812, height: 375 })
+  await click('#cameras button:nth-child(5)')
+  await shot('landscape')
+  assert.deepEqual(issues, [])
+} catch (error) {
+  console.error(issues)
+  await shot('failure')
+  throw error
+} finally {
+  await browser.close()
+}

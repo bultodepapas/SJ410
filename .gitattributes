@@ -1,0 +1,6 @@
+# Conservar los originales de Drive byte por byte al clonar en Windows.
+references/R34/** binary
+*.glb binary
+*.blend binary
+*.png binary
+*.sh text eol=lf
