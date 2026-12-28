@@ -1,0 +1,177 @@
+{
+  "image": "00",
+  "size": [
+    1170,
+    1560
+  ],
+  "camera_mm": [
+    -2351.51,
+    -38.45,
+    1409.48
+  ],
+  "angles_rad": [
+    0.016147,
+    0.337402,
+    0.03637
+  ],
+  "focal_px": 944.47,
+  "fit_rms_px": 8.41,
+  "points": [
+    {
+      "name": "faro D",
+      "fit": true,
+      "observed": [
+        346,
+        897
+      ],
+      "projected": [
+        338.5,
+        906.5
+      ],
+      "error_px": 12.13
+    },
+    {
+      "name": "faro I",
+      "fit": true,
+      "observed": [
+        829,
+        885
+      ],
+      "projected": [
+        834.1,
+        892.1
+      ],
+      "error_px": 8.71
+    },
+    {
+      "name": "intermitente D",
+      "fit": true,
+      "observed": [
+        340,
+        1051
+      ],
+      "projected": [
+        338.9,
+        1041.1
+      ],
+      "error_px": 9.92
+    },
+    {
+      "name": "intermitente I",
+      "fit": true,
+      "observed": [
+        838,
+        1037
+      ],
+      "projected": [
+        841.1,
+        1027.6
+      ],
+      "error_px": 9.89
+    },
+    {
+      "name": "parante D",
+      "fit": true,
+      "observed": [
+        350,
+        634
+      ],
+      "projected": [
+        356.6,
+        638.4
+      ],
+      "error_px": 7.93
+    },
+    {
+      "name": "parante I",
+      "fit": true,
+      "observed": [
+        816,
+        618
+      ],
+      "projected": [
+        808.0,
+        623.3
+      ],
+      "error_px": 9.55
+    },
+    {
+      "name": "techo exterior D",
+      "fit": true,
+      "observed": [
+        473,
+        403
+      ],
+      "projected": [
+        465.6,
+        400.4
+      ],
+      "error_px": 7.83
+    },
+    {
+      "name": "techo exterior I",
+      "fit": true,
+      "observed": [
+        680,
+        396
+      ],
+      "projected": [
+        685.5,
+        392.2
+      ],
+      "error_px": 6.74
+    },
+    {
+      "name": "techo interior D",
+      "fit": true,
+      "observed": [
+        533,
+        398
+      ],
+      "projected": [
+        538.0,
+        397.7
+      ],
+      "error_px": 5.04
+    },
+    {
+      "name": "techo interior I",
+      "fit": true,
+      "observed": [
+        614,
+        394
+      ],
+      "projected": [
+        612.8,
+        394.9
+      ],
+      "error_px": 1.49
+    },
+    {
+      "name": "defensa D",
+      "fit": false,
+      "observed": [
+        528,
+        978
+      ],
+      "projected": [
+        524.6,
+        982.9
+      ],
+      "error_px": 5.94
+    },
+    {
+      "name": "defensa I",
+      "fit": false,
+      "observed": [
+        648,
+        972
+      ],
+      "projected": [
+        647.7,
+        979.5
+      ],
+      "error_px": 7.46
+    }
+  ]
+}

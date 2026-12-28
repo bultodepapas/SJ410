@@ -2,7 +2,7 @@ import { AnimationMixer, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import {
-  createIcons, createElement, Box, Layers, Cog, Bolt, Zap, CircleHelp, Maximize, Minimize,
+  createIcons, createElement, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, Minimize,
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
 } from 'lucide'
@@ -11,6 +11,7 @@ import { rearOpening } from './tailgate.js'
 import { setupWipers } from './wipers.js'
 import { internalSystems } from './internals.js'
 import { hardwareFinish } from './parts-materials.js'
+import { lampControls } from './lamps.js'
 import { wireViewer } from './electrical.js'
 import { studio, cameras, bench } from './studio.js'
 
@@ -19,7 +20,7 @@ const $$ = selector => [...document.querySelectorAll(selector)]
 const canvas = $('#stage')
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
 const cache = new Map()
-let circuitViewer
+let circuitViewer, lamps
 // El HTML portátil incluye los recursos. La versión web los descarga a demanda.
 const embedded = JSON.parse($('#embedded')?.textContent || '{}')
 $('#embedded')?.remove()
@@ -28,7 +29,7 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { Box, Layers, Cog, Bolt, Zap, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
+createIcons({ icons: { Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, restore = [], pointerDown
@@ -63,6 +64,7 @@ function spin(enabled) {
 }
 
 function setView(index) {
+  $('#viewer').classList.remove('optics-detail')
   $$('#cameras button').forEach((button, i) => setPressed(button, i === index))
 }
 
@@ -84,6 +86,7 @@ cameras.forEach(([label], index) => {
 })
 
 function openPanel(show) {
+  lamps?.close()
   $('#systems').setAttribute('aria-expanded', String(show))
   $('#panel').hidden = !show
   if (show) $('#closePanel').focus({ preventScroll: true })
@@ -366,6 +369,7 @@ async function load(next) {
     if (file === 'sj413q' && !circuitViewer) {
       // Instantánea armada antes de aplicar las aperturas o el despiece.
       circuitViewer = wireViewer(gltf.scene.clone())
+      lamps = lampControls(gltf.scene, () => view.invalidate(), clearSelection, reduced)
       $('#electric').disabled = false
       $('#electric').onclick = circuitViewer
     }
@@ -421,12 +425,31 @@ function loop(now) {
       view.fit(null, false)
       needsFrame = false
     }
+    if (mode === 'car' || mode === 'exploded') lamps?.tick(now)
     view.draw(dt)
   }
   requestAnimationFrame(loop)
 }
 
 $$('nav button').forEach(el => { el.onclick = () => load(el.dataset.mode) })
+$$('#lamp-views button').forEach(button => {
+  button.onclick = () => {
+    // Blanco, dirección de la cámara y encuadre mínimo para cada detalle.
+    const [target,eye,width,height] = {
+      nose:[[-.63,.432,0],[-1,.16,.035],1.84,1.08],
+      head:[[-.52,.492,.535],[-1,.12,.2],.39,.42],
+      pod:[[-.71,.418,.121],[-1,.23,.32],.22,.21],
+    }[button.dataset.closeup]
+    spin(false)
+    clearSelection()
+    setView(-1)
+    const aspect = canvas.clientWidth/canvas.clientHeight
+    const distance = Math.max(width/aspect, height)/(2*Math.tan(Math.PI/12))
+    $('#viewer').classList.add('optics-detail')
+    view.detail(eye,new Vector3(...target),distance)
+    lamps.close()
+  }
+})
 $('#testRig').onchange = event => load(event.target.value)
 $('#loader button').onclick = () => load(mode)
 $('#tailgate').onclick = () => {
@@ -443,7 +466,10 @@ $('#hood').onclick = () => toggleHood(!hoodTarget)
 $('#doors').onclick = () => toggleDoors(!doorTarget)
 $('#near').onclick = () => view.zoom(.8)
 $('#far').onclick = () => view.zoom(1.25)
-$('#fit').onclick = () => view.fit()
+$('#fit').onclick = () => {
+  $('#viewer').classList.remove('optics-detail')
+  view.fit()
+}
 $('#spin').onclick = () => {
   spin(!view.controls.autoRotate)
   setView(-1)
@@ -486,7 +512,8 @@ canvas.addEventListener('pointerup', e => {
 })
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#info').open && !$('#wiring').open && active) {
-    if (!$('#panel').hidden) openPanel(false)
+    if (!$('#lamp-panel').hidden) lamps.close()
+    else if (!$('#panel').hidden) openPanel(false)
     else if (selected) clearSelection()
     else isolate(null)
   }

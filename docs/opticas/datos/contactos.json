@@ -1,0 +1,637 @@
+{
+  "frame": 31,
+  "neighbors": 40,
+  "contacts": {
+    "R44 / Fundición I": [
+      "Auxiliary stay.001",
+      "R17 / Cast worklight rim.001",
+      "R44 / Aleta I-1",
+      "R44 / Aleta I-2",
+      "R44 / Aleta I-3",
+      "R44 / Aleta I0",
+      "R44 / Aleta I1",
+      "R44 / Aleta I2",
+      "R44 / Aleta I3",
+      "R44 / Aleta I4",
+      "R44 / Aleta partida I-1",
+      "R44 / Aleta partida I1",
+      "R44 / Latiguillo I",
+      "R44 / Mejilla I-1",
+      "R44 / Mejilla I1",
+      "R44 / Prensaestopa I",
+      "R44 / Talón I"
+    ],
+    "R44 / Mejilla I-1": [
+      "R17 / Cast worklight rim.001",
+      "R44 / Fundición I",
+      "R44 / Tornillo I-1 -1",
+      "R44 / Tornillo I-1 1"
+    ],
+    "R44 / Tornillo I-1 -1": [
+      "R44 / Mejilla I-1"
+    ],
+    "R44 / Tornillo I-1 1": [
+      "R44 / Mejilla I-1"
+    ],
+    "R44 / Mejilla I1": [
+      "R17 / Cast worklight rim.001",
+      "R44 / Fundición I",
+      "R44 / Tornillo I1 -1",
+      "R44 / Tornillo I1 1"
+    ],
+    "R44 / Tornillo I1 -1": [
+      "R44 / Mejilla I1"
+    ],
+    "R44 / Tornillo I1 1": [
+      "R44 / Mejilla I1"
+    ],
+    "R44 / Aleta partida I-1": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta partida I1": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I-3": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I-2": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I-1": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I0": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I1": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I2": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I3": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Aleta I4": [
+      "R44 / Fundición I"
+    ],
+    "R44 / Talón I": [
+      "Auxiliary stay.001",
+      "R44 / Fundición I"
+    ],
+    "R44 / Copa I 1-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 1-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 1-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 1-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 1-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 1-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 1-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 2-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 2-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-1": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-2": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-3": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-4": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-5": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Copa I 3-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / LED I 3-6": [
+      "R17 / LED backplate.001"
+    ],
+    "R44 / Prensaestopa I": [
+      "R44 / Fundición I",
+      "R44 / Latiguillo I"
+    ],
+    "R44 / Latiguillo I": [
+      "R44 / Conector auxiliar I",
+      "R44 / Fundición I",
+      "R44 / Prensaestopa I"
+    ],
+    "R44 / Conector auxiliar I": [
+      "R44 / Empaque auxiliar I",
+      "R44 / Latiguillo I",
+      "R44 / Pestaña auxiliar I"
+    ],
+    "R44 / Empaque auxiliar I": [
+      "R44 / Conector auxiliar I",
+      "R44 / Zócalo desmontable"
+    ],
+    "R44 / Pestaña auxiliar I": [
+      "R44 / Conector auxiliar I"
+    ],
+    "R44 / Guardapolvo I": [
+      "Optics R30 / steel bucket",
+      "R44 / Pasacables I"
+    ],
+    "R44 / Pasacables I": [
+      "R44 / Funda de faro I",
+      "R44 / Guardapolvo I"
+    ],
+    "R44 / Funda de faro I": [
+      "R44 / Derivación del aro I",
+      "R44 / Faro I vía 1",
+      "R44 / Faro I vía 2",
+      "R44 / Faro I vía 3",
+      "R44 / Pasacables I"
+    ],
+    "R44 / Faro I vía 1": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Funda de faro I"
+    ],
+    "R44 / Faro I vía 2": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Funda de faro I"
+    ],
+    "R44 / Faro I vía 3": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Funda de faro I"
+    ],
+    "R44 / Cuerpo H4 I": [
+      "R44 / Faro I vía 1",
+      "R44 / Faro I vía 2",
+      "R44 / Faro I vía 3",
+      "R44 / Pala H4 I 1",
+      "R44 / Pala H4 I 2",
+      "R44 / Pala H4 I 3",
+      "R44 / Reborde H4 I"
+    ],
+    "R44 / Reborde H4 I": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Pala H4 I 1",
+      "R44 / Pala H4 I 2",
+      "R44 / Pala H4 I 3"
+    ],
+    "R44 / Pala H4 I 1": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Reborde H4 I"
+    ],
+    "R44 / Pala H4 I 2": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Reborde H4 I"
+    ],
+    "R44 / Pala H4 I 3": [
+      "R44 / Cuerpo H4 I",
+      "R44 / Reborde H4 I"
+    ],
+    "R44 / Derivación del aro I": [
+      "R44 / Aislante del aro I",
+      "R44 / Funda de faro I"
+    ],
+    "R44 / Aislante del aro I": [
+      "R44 / Derivación del aro I",
+      "R44 / Pin del aro I"
+    ],
+    "R44 / Pin del aro I": [
+      "R44 / Aislante del aro I"
+    ],
+    "R44 / Guía lateral I-1": [
+      "R44 / Anclaje de guía I-1 471",
+      "R44 / Anclaje de guía I-1 513"
+    ],
+    "R44 / Anclaje de guía I-1 471": [
+      "R44 / Guía lateral I-1",
+      "R44 / Lengüeta I-1 471"
+    ],
+    "R44 / Lengüeta I-1 471": [
+      "Optics R30 / Running light carrier",
+      "R44 / Anclaje de guía I-1 471"
+    ],
+    "R44 / Anclaje de guía I-1 513": [
+      "R44 / Guía lateral I-1",
+      "R44 / Lengüeta I-1 513"
+    ],
+    "R44 / Lengüeta I-1 513": [
+      "Optics R30 / Running light carrier",
+      "R44 / Anclaje de guía I-1 513"
+    ],
+    "R44 / Guía lateral I1": [
+      "R44 / Anclaje de guía I1 471",
+      "R44 / Anclaje de guía I1 513"
+    ],
+    "R44 / Anclaje de guía I1 471": [
+      "R44 / Guía lateral I1",
+      "R44 / Lengüeta I1 471"
+    ],
+    "R44 / Lengüeta I1 471": [
+      "Optics R30 / Running light carrier",
+      "R44 / Anclaje de guía I1 471"
+    ],
+    "R44 / Anclaje de guía I1 513": [
+      "R44 / Guía lateral I1",
+      "R44 / Lengüeta I1 513"
+    ],
+    "R44 / Lengüeta I1 513": [
+      "Optics R30 / Running light carrier",
+      "R44 / Anclaje de guía I1 513"
+    ],
+    "R44 / Fundición D": [
+      "Auxiliary stay.003",
+      "R17 / Cast worklight rim.003",
+      "R44 / Aleta D-1",
+      "R44 / Aleta D-2",
+      "R44 / Aleta D-3",
+      "R44 / Aleta D0",
+      "R44 / Aleta D1",
+      "R44 / Aleta D2",
+      "R44 / Aleta D3",
+      "R44 / Aleta D4",
+      "R44 / Aleta partida D-1",
+      "R44 / Aleta partida D1",
+      "R44 / Latiguillo D",
+      "R44 / Mejilla D-1",
+      "R44 / Mejilla D1",
+      "R44 / Prensaestopa D",
+      "R44 / Talón D"
+    ],
+    "R44 / Mejilla D-1": [
+      "R17 / Cast worklight rim.003",
+      "R44 / Fundición D",
+      "R44 / Tornillo D-1 -1",
+      "R44 / Tornillo D-1 1"
+    ],
+    "R44 / Tornillo D-1 -1": [
+      "R44 / Mejilla D-1"
+    ],
+    "R44 / Tornillo D-1 1": [
+      "R44 / Mejilla D-1"
+    ],
+    "R44 / Mejilla D1": [
+      "R17 / Cast worklight rim.003",
+      "R44 / Fundición D",
+      "R44 / Tornillo D1 -1",
+      "R44 / Tornillo D1 1"
+    ],
+    "R44 / Tornillo D1 -1": [
+      "R44 / Mejilla D1"
+    ],
+    "R44 / Tornillo D1 1": [
+      "R44 / Mejilla D1"
+    ],
+    "R44 / Aleta partida D-1": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta partida D1": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D-3": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D-2": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D-1": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D0": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D1": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D2": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D3": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Aleta D4": [
+      "R44 / Fundición D"
+    ],
+    "R44 / Talón D": [
+      "Auxiliary stay.003",
+      "R44 / Fundición D"
+    ],
+    "R44 / Copa D 1-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 1-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 1-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 1-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 1-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 1-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 1-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 2-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 2-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-1": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-2": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-3": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-4": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-5": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Copa D 3-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / LED D 3-6": [
+      "R17 / LED backplate.003"
+    ],
+    "R44 / Prensaestopa D": [
+      "R44 / Fundición D",
+      "R44 / Latiguillo D"
+    ],
+    "R44 / Latiguillo D": [
+      "R44 / Conector auxiliar D",
+      "R44 / Fundición D",
+      "R44 / Prensaestopa D"
+    ],
+    "R44 / Conector auxiliar D": [
+      "R44 / Empaque auxiliar D",
+      "R44 / Latiguillo D",
+      "R44 / Pestaña auxiliar D"
+    ],
+    "R44 / Empaque auxiliar D": [
+      "R44 / Conector auxiliar D",
+      "R44 / Zócalo desmontable"
+    ],
+    "R44 / Pestaña auxiliar D": [
+      "R44 / Conector auxiliar D"
+    ],
+    "R44 / Guardapolvo D": [
+      "Optics R30 / steel bucket.001",
+      "R44 / Pasacables D"
+    ],
+    "R44 / Pasacables D": [
+      "R44 / Funda de faro D",
+      "R44 / Guardapolvo D"
+    ],
+    "R44 / Funda de faro D": [
+      "R44 / Derivación del aro D",
+      "R44 / Faro D vía 1",
+      "R44 / Faro D vía 2",
+      "R44 / Faro D vía 3",
+      "R44 / Pasacables D"
+    ],
+    "R44 / Faro D vía 1": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Funda de faro D"
+    ],
+    "R44 / Faro D vía 2": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Funda de faro D"
+    ],
+    "R44 / Faro D vía 3": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Funda de faro D"
+    ],
+    "R44 / Cuerpo H4 D": [
+      "R44 / Faro D vía 1",
+      "R44 / Faro D vía 2",
+      "R44 / Faro D vía 3",
+      "R44 / Pala H4 D 1",
+      "R44 / Pala H4 D 2",
+      "R44 / Pala H4 D 3",
+      "R44 / Reborde H4 D"
+    ],
+    "R44 / Reborde H4 D": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Pala H4 D 1",
+      "R44 / Pala H4 D 2",
+      "R44 / Pala H4 D 3"
+    ],
+    "R44 / Pala H4 D 1": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Reborde H4 D"
+    ],
+    "R44 / Pala H4 D 2": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Reborde H4 D"
+    ],
+    "R44 / Pala H4 D 3": [
+      "R44 / Cuerpo H4 D",
+      "R44 / Reborde H4 D"
+    ],
+    "R44 / Derivación del aro D": [
+      "R44 / Aislante del aro D",
+      "R44 / Funda de faro D"
+    ],
+    "R44 / Aislante del aro D": [
+      "R44 / Derivación del aro D",
+      "R44 / Pin del aro D"
+    ],
+    "R44 / Pin del aro D": [
+      "R44 / Aislante del aro D"
+    ],
+    "R44 / Guía lateral D-1": [
+      "R44 / Anclaje de guía D-1 471",
+      "R44 / Anclaje de guía D-1 513"
+    ],
+    "R44 / Anclaje de guía D-1 471": [
+      "R44 / Guía lateral D-1",
+      "R44 / Lengüeta D-1 471"
+    ],
+    "R44 / Lengüeta D-1 471": [
+      "Optics R30 / Running light carrier.001",
+      "R44 / Anclaje de guía D-1 471"
+    ],
+    "R44 / Anclaje de guía D-1 513": [
+      "R44 / Guía lateral D-1",
+      "R44 / Lengüeta D-1 513"
+    ],
+    "R44 / Lengüeta D-1 513": [
+      "Optics R30 / Running light carrier.001",
+      "R44 / Anclaje de guía D-1 513"
+    ],
+    "R44 / Guía lateral D1": [
+      "R44 / Anclaje de guía D1 471",
+      "R44 / Anclaje de guía D1 513"
+    ],
+    "R44 / Anclaje de guía D1 471": [
+      "R44 / Guía lateral D1",
+      "R44 / Lengüeta D1 471"
+    ],
+    "R44 / Lengüeta D1 471": [
+      "Optics R30 / Running light carrier.001",
+      "R44 / Anclaje de guía D1 471"
+    ],
+    "R44 / Anclaje de guía D1 513": [
+      "R44 / Guía lateral D1",
+      "R44 / Lengüeta D1 513"
+    ],
+    "R44 / Lengüeta D1 513": [
+      "Optics R30 / Running light carrier.001",
+      "R44 / Anclaje de guía D1 513"
+    ],
+    "R44 / Zócalo desmontable": [
+      "R44 / Empaque auxiliar D",
+      "R44 / Empaque auxiliar I",
+      "R44 / Pie del zócalo"
+    ],
+    "R44 / Pie del zócalo": [
+      "R30 / Grille / lower apron",
+      "R44 / Zócalo desmontable"
+    ]
+  }
+}

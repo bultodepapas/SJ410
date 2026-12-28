@@ -1,4 +1,4 @@
-"""Prepara un control de interferencias desde las mallas F31 de R43 sin reducir."""
+"""Prepara un control de interferencias desde las mallas F31 sin reducir."""
 import json, sys
 from pathlib import Path
 import numpy as np
@@ -14,7 +14,8 @@ for g in json.loads((raw/'scene.json').read_text())['groups']:
             start+=n
             if len(w):
                 bounds[name]=[w.min(0).tolist(),w.max(0).tolist()]
-fresh=[item['object'] for item in json.loads((root/'electricidad.json').read_text())['physical'].values()]
+manifest=sys.argv[3] if len(sys.argv)>3 else 'electricidad.json'
+fresh=[item['object'] for item in json.loads((root/manifest).read_text())['physical'].values()]
 def near(a,b):
     return all(a[0][i]<=b[1][i]+.3 and b[0][i]<=a[1][i]+.3 for i in range(3))
 pairs={n:[k for k,b in bounds.items() if k!=n and near(bounds[n],b)] for n in fresh}

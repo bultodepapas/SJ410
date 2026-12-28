@@ -258,3 +258,34 @@ dialog::backdrop { background: #16263570 }
   #travel { margin-top: 4px; font-size: 11px }
   #viewer[data-mode="starter"] #heading::before { right: 0; bottom: -155px }
 }
+
+#lamps { pointer-events:auto; font-size:14px; padding:0 13px; height:46px; margin-left:5px }
+#viewer:not([data-mode="car"]) #lamps, .loading #lamps { display:none }
+#lamps small { min-width:18px; background:var(--fog); color:var(--ink); padding:2px 5px; border-radius:5px }
+#lamp-panel { position:absolute; left:0; top:0; width:246px; pointer-events:auto; padding:8px; overflow:auto; max-height:calc(100dvh - var(--top) - 145px) }
+#lamp-panel .row { padding-left:10px }
+#lamp-panel h2 { font-size:17px }
+#lamp-controls { display:grid; grid-template-columns:1fr 1fr; gap:5px; padding:5px 0 }
+#lamp-controls button { font-size:13px; background:var(--fog); height:37px }
+#lamp-controls button:last-child { grid-column:1/-1 }
+#lamp-controls button[aria-pressed=true] { color:white; background:var(--ink) }
+#lamp-controls button[aria-pressed=true]::before { content:''; width:7px; height:7px; border-radius:50%; background:#ffce69 }
+#lamp-off { width:100%; height:36px; color:var(--red); font-size:13px }
+@media(max-width:760px) and (min-height:561px) {
+  #lamps { position:absolute; top:49px; right:0; height:36px; font-size:13px }
+  #lamp-panel { left:auto; right:0 }
+}
+@media(max-height:560px) {
+  #lamps { height:36px; font-size:12px; gap:5px }
+  #lamp-panel { max-height:calc(100dvh - var(--top) - 30px) }
+}
+#heading:has(#lamp-panel:not([hidden])) :is(#lamps,#systems) { visibility:hidden }
+#lamp-views { display:flex; border-bottom:1px solid var(--line); padding-bottom:5px }
+#lamp-views button { flex:1; padding:0 8px; color:#325980; font-size:12px; height:32px }
+@media(max-width:760px) {
+  #heading:has(#lamp-panel:not([hidden])) :is(h1,#subtitle) { visibility:hidden }
+}
+#viewer.optics-detail :is(h1,#subtitle,#guide) { visibility:hidden }
+@media(min-width:761px) {
+  #viewer.optics-detail :is(h1,#subtitle) { display:none }
+}

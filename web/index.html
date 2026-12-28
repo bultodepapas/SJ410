@@ -73,6 +73,17 @@
         <button class="floating" id="systems" aria-controls="panel" aria-expanded="false">
           <i data-lucide="list-tree"></i><span>Sistemas</span><i data-lucide="chevron-down"></i>
         </button>
+        <button id="lamps" class="floating" aria-controls="lamp-panel" aria-expanded="false" aria-label="Luces">
+          <i data-lucide="lightbulb"></i>Luces<small>1</small>
+        </button>
+        <section class="floating" id="lamp-panel" hidden aria-label="Luces delanteras">
+          <div class="row"><h2>Luces delanteras</h2><button id="lamp-close" aria-label="Cerrar luces"><i data-lucide="x"></i></button></div>
+          <div id="lamp-views" role="group" aria-label="Acercamientos">
+            <button data-closeup="nose">Frente</button><button data-closeup="head">Faro</button><button data-closeup="pod">Exploradora</button>
+          </div>
+          <div id="lamp-controls"></div>
+          <button id="lamp-off">Apagar todas</button>
+        </section>
         <p id="travel" hidden></p>
         <section id="panel" class="floating" aria-label="Inspección por sistemas" hidden>
           <div class="row"><h2>Sistemas</h2><button aria-label="Cerrar sistemas" id="closePanel"><i data-lucide="x"></i></button></div>
@@ -117,10 +128,12 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p>Modelo de Blender de la revisión R43. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p>Modelo de Blender de la revisión R44. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
       <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
+      <h3>Luces delanteras</h3>
+      <p>En <b>Vehículo → Luces</b>, prueba los aros, bajas, altas, exploradoras y los intermitentes delanteros. El encendido es ilustrativo e independiente de la prueba de fallos eléctricos.</p>
       <h3>Electricidad</h3>
       <p>Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
       <h3>Despiece y herrajes</h3>

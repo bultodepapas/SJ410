@@ -171,6 +171,9 @@ def pbr(mat):
         color, alpha = [.036, .054, .065], .46
     elif name.startswith(('R17 / Optical poly', 'R31 / Sealed poly', 'R17 / Headlamp', 'R17 / Projector')):
         color, alpha = [.53, .62, .67], .29
+    elif name.startswith(('R17 / Bumper beam cover','R17 / Dichroic driving lens')):
+        # Las dos cubiertas R17 eran opacas en el GLB y tapaban los reflectores.
+        color, alpha = ([.28,.35,.62],.32) if 'Dichroic' in name else ([.61,.69,.72],.17)
     elif 'Onyx body' in name:
         color, metal, rough = [.008, .011, .016], .48, .245
     if name.startswith("R41 / Policarbonato"):
@@ -277,12 +280,16 @@ def export(out):
             mat = obj.material_slots[slot].material if slot < len(obj.material_slots) else None
             # La geometría de una bisagra fija y una móvil puede compartir acabado.
             motion = tail_part(obj) if rig and key == 'tail' else None
-            slot_id = mat, motion
+            channel = obj.get('sj_light')
+            slot_id = mat, motion, channel
             if slot_id not in lookup:
                 lookup[slot_id] = len(materials)
                 desc = pbr(mat)
                 if motion:
                     desc['extras'] = dict(tailMotion=motion)
+                if channel:
+                    desc.setdefault('extras',{})['lamp'] = channel
+                    desc['name'] += ' · '+channel
                 materials.append(desc)
             batch = key, subset, lookup[slot_id]
             batches[batch].extend(data)

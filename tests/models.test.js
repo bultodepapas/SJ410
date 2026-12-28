@@ -56,7 +56,7 @@ function vector(values, id) {
   return new Vector3().fromArray(values)
 }
 
-test('el SJ413Q agrupa 9.298 objetos y ambas puertas giran hacia afuera', async () => {
+test('el SJ413Q agrupa 9.428 objetos y ambas puertas giran hacia afuera', async () => {
   const { scene } = await loadModel('sj413q.glb')
   const systems = new Map(scene.children.map(group => [group.userData.id, group]))
   assert.equal(scene.children.length, 20)
@@ -72,8 +72,8 @@ test('el SJ413Q agrupa 9.298 objetos y ambas puertas giran hacia afuera', async 
     total += parts
     assert.equal(vector(offset, id).length() === 0, id === 'frame', id)
   }
-  // R43 añade 83 objetos al coche de R42.
-  assert.equal(total, 9215 + 83)
+  // R44 sustituye las dos cajas y 36 componentes ópticos por 168 piezas.
+  assert.equal(total, 9298 - 38 + 168)
 
   // Eje Y vertical, lado izquierdo en +Z. El eje de giro atraviesa la puerta.
   for (const [id, side] of [['left', 1], ['right', -1]]) {

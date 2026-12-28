@@ -1,0 +1,1329 @@
+{
+  "removed": [
+    "Auxiliary housing.001",
+    "Auxiliary housing.003",
+    "R17 / Faceted well.006",
+    "R17 / 4.5 mm LED.006",
+    "R17 / Die encapsulant.006",
+    "R17 / Faceted well.007",
+    "R17 / 4.5 mm LED.007",
+    "R17 / Die encapsulant.007",
+    "R17 / Faceted well.008",
+    "R17 / 4.5 mm LED.008",
+    "R17 / Die encapsulant.008",
+    "R17 / Faceted well.009",
+    "R17 / 4.5 mm LED.009",
+    "R17 / Die encapsulant.009",
+    "R17 / Faceted well.010",
+    "R17 / 4.5 mm LED.010",
+    "R17 / Die encapsulant.010",
+    "R17 / Faceted well.011",
+    "R17 / 4.5 mm LED.011",
+    "R17 / Die encapsulant.011",
+    "R17 / Faceted well.018",
+    "R17 / 4.5 mm LED.018",
+    "R17 / Die encapsulant.018",
+    "R17 / Faceted well.019",
+    "R17 / 4.5 mm LED.019",
+    "R17 / Die encapsulant.019",
+    "R17 / Faceted well.020",
+    "R17 / 4.5 mm LED.020",
+    "R17 / Die encapsulant.020",
+    "R17 / Faceted well.021",
+    "R17 / 4.5 mm LED.021",
+    "R17 / Die encapsulant.021",
+    "R17 / Faceted well.022",
+    "R17 / 4.5 mm LED.022",
+    "R17 / Die encapsulant.022",
+    "R17 / Faceted well.023",
+    "R17 / 4.5 mm LED.023",
+    "R17 / Die encapsulant.023"
+  ],
+  "physical": {
+    "Fundición I": {
+      "object": "R44 / Fundición I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 165464.153,
+      "euler": 2
+    },
+    "Mejilla I-1": {
+      "object": "R44 / Mejilla I-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18658.098,
+      "euler": 2
+    },
+    "Tornillo I-1 -1": {
+      "object": "R44 / Tornillo I-1 -1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Tornillo I-1 1": {
+      "object": "R44 / Tornillo I-1 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Mejilla I1": {
+      "object": "R44 / Mejilla I1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18658.052,
+      "euler": 2
+    },
+    "Tornillo I1 -1": {
+      "object": "R44 / Tornillo I1 -1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Tornillo I1 1": {
+      "object": "R44 / Tornillo I1 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Aleta partida I-1": {
+      "object": "R44 / Aleta partida I-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 691.388,
+      "euler": 2
+    },
+    "Aleta partida I1": {
+      "object": "R44 / Aleta partida I1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 691.388,
+      "euler": 2
+    },
+    "Aleta I-3": {
+      "object": "R44 / Aleta I-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3034.673,
+      "euler": 2
+    },
+    "Aleta I-2": {
+      "object": "R44 / Aleta I-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3644.718,
+      "euler": 2
+    },
+    "Aleta I-1": {
+      "object": "R44 / Aleta I-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4010.756,
+      "euler": 2
+    },
+    "Aleta I0": {
+      "object": "R44 / Aleta I0",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4132.875,
+      "euler": 2
+    },
+    "Aleta I1": {
+      "object": "R44 / Aleta I1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4010.756,
+      "euler": 2
+    },
+    "Aleta I2": {
+      "object": "R44 / Aleta I2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3644.763,
+      "euler": 2
+    },
+    "Aleta I3": {
+      "object": "R44 / Aleta I3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3034.673,
+      "euler": 2
+    },
+    "Aleta I4": {
+      "object": "R44 / Aleta I4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 2180.532,
+      "euler": 2
+    },
+    "Talón I": {
+      "object": "R44 / Talón I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 5200.021,
+      "euler": 2
+    },
+    "Copa I 1-1": {
+      "object": "R44 / Copa I 1-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 1-1": {
+      "object": "R44 / LED I 1-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 1-2": {
+      "object": "R44 / Copa I 1-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 1-2": {
+      "object": "R44 / LED I 1-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 1-3": {
+      "object": "R44 / Copa I 1-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.121,
+      "euler": 0
+    },
+    "LED I 1-3": {
+      "object": "R44 / LED I 1-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 1-4": {
+      "object": "R44 / Copa I 1-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 1-4": {
+      "object": "R44 / LED I 1-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 1-5": {
+      "object": "R44 / Copa I 1-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 1-5": {
+      "object": "R44 / LED I 1-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 1-6": {
+      "object": "R44 / Copa I 1-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 1-6": {
+      "object": "R44 / LED I 1-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 2-1": {
+      "object": "R44 / Copa I 2-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.123,
+      "euler": 0
+    },
+    "LED I 2-1": {
+      "object": "R44 / LED I 2-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa I 2-2": {
+      "object": "R44 / Copa I 2-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 2-2": {
+      "object": "R44 / LED I 2-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa I 2-3": {
+      "object": "R44 / Copa I 2-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 2-3": {
+      "object": "R44 / LED I 2-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 2-4": {
+      "object": "R44 / Copa I 2-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 2-4": {
+      "object": "R44 / LED I 2-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 2-5": {
+      "object": "R44 / Copa I 2-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 2-5": {
+      "object": "R44 / LED I 2-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 2-6": {
+      "object": "R44 / Copa I 2-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 2-6": {
+      "object": "R44 / LED I 2-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 3-1": {
+      "object": "R44 / Copa I 3-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 3-1": {
+      "object": "R44 / LED I 3-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa I 3-2": {
+      "object": "R44 / Copa I 3-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 3-2": {
+      "object": "R44 / LED I 3-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa I 3-3": {
+      "object": "R44 / Copa I 3-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.121,
+      "euler": 0
+    },
+    "LED I 3-3": {
+      "object": "R44 / LED I 3-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 3-4": {
+      "object": "R44 / Copa I 3-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 3-4": {
+      "object": "R44 / LED I 3-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 3-5": {
+      "object": "R44 / Copa I 3-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 3-5": {
+      "object": "R44 / LED I 3-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa I 3-6": {
+      "object": "R44 / Copa I 3-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED I 3-6": {
+      "object": "R44 / LED I 3-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Prensaestopa I": {
+      "object": "R44 / Prensaestopa I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 831.396,
+      "euler": 0
+    },
+    "Latiguillo I": {
+      "object": "R44 / Latiguillo I",
+      "system": "front"
+    },
+    "Conector auxiliar I": {
+      "object": "R44 / Conector auxiliar I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4788.002,
+      "euler": 2
+    },
+    "Empaque auxiliar I": {
+      "object": "R44 / Empaque auxiliar I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 449.999,
+      "euler": 2
+    },
+    "Pestaña auxiliar I": {
+      "object": "R44 / Pestaña auxiliar I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 240.0,
+      "euler": 2
+    },
+    "Guardapolvo I": {
+      "object": "R44 / Guardapolvo I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 22466.0,
+      "euler": 0
+    },
+    "Pasacables I": {
+      "object": "R44 / Pasacables I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4525.962,
+      "euler": 0
+    },
+    "Funda de faro I": {
+      "object": "R44 / Funda de faro I",
+      "system": "front"
+    },
+    "Faro I vía 1": {
+      "object": "R44 / Faro I vía 1",
+      "system": "front"
+    },
+    "Faro I vía 2": {
+      "object": "R44 / Faro I vía 2",
+      "system": "front"
+    },
+    "Faro I vía 3": {
+      "object": "R44 / Faro I vía 3",
+      "system": "front"
+    },
+    "Cuerpo H4 I": {
+      "object": "R44 / Cuerpo H4 I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 8840.023,
+      "euler": 2
+    },
+    "Reborde H4 I": {
+      "object": "R44 / Reborde H4 I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 1848.014,
+      "euler": 2
+    },
+    "Pala H4 I 1": {
+      "object": "R44 / Pala H4 I 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.258,
+      "euler": 2
+    },
+    "Pala H4 I 2": {
+      "object": "R44 / Pala H4 I 2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.258,
+      "euler": 2
+    },
+    "Pala H4 I 3": {
+      "object": "R44 / Pala H4 I 3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.257,
+      "euler": 2
+    },
+    "Derivación del aro I": {
+      "object": "R44 / Derivación del aro I",
+      "system": "front"
+    },
+    "Aislante del aro I": {
+      "object": "R44 / Aislante del aro I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 317.234,
+      "euler": 0
+    },
+    "Pin del aro I": {
+      "object": "R44 / Pin del aro I",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 111.192,
+      "euler": 2
+    },
+    "Guía lateral I-1": {
+      "object": "R44 / Guía lateral I-1",
+      "system": "front"
+    },
+    "Anclaje de guía I-1 471": {
+      "object": "R44 / Anclaje de guía I-1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.211,
+      "euler": 2
+    },
+    "Lengüeta I-1 471": {
+      "object": "R44 / Lengüeta I-1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Anclaje de guía I-1 513": {
+      "object": "R44 / Anclaje de guía I-1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.211,
+      "euler": 2
+    },
+    "Lengüeta I-1 513": {
+      "object": "R44 / Lengüeta I-1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Guía lateral I1": {
+      "object": "R44 / Guía lateral I1",
+      "system": "front"
+    },
+    "Anclaje de guía I1 471": {
+      "object": "R44 / Anclaje de guía I1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.212,
+      "euler": 2
+    },
+    "Lengüeta I1 471": {
+      "object": "R44 / Lengüeta I1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Anclaje de guía I1 513": {
+      "object": "R44 / Anclaje de guía I1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.212,
+      "euler": 2
+    },
+    "Lengüeta I1 513": {
+      "object": "R44 / Lengüeta I1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Fundición D": {
+      "object": "R44 / Fundición D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 165464.153,
+      "euler": 2
+    },
+    "Mejilla D-1": {
+      "object": "R44 / Mejilla D-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18658.052,
+      "euler": 2
+    },
+    "Tornillo D-1 -1": {
+      "object": "R44 / Tornillo D-1 -1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Tornillo D-1 1": {
+      "object": "R44 / Tornillo D-1 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Mejilla D1": {
+      "object": "R44 / Mejilla D1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18658.098,
+      "euler": 2
+    },
+    "Tornillo D1 -1": {
+      "object": "R44 / Tornillo D1 -1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Tornillo D1 1": {
+      "object": "R44 / Tornillo D1 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 70.156,
+      "euler": 2
+    },
+    "Aleta partida D-1": {
+      "object": "R44 / Aleta partida D-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 691.388,
+      "euler": 2
+    },
+    "Aleta partida D1": {
+      "object": "R44 / Aleta partida D1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 691.388,
+      "euler": 2
+    },
+    "Aleta D-3": {
+      "object": "R44 / Aleta D-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3034.673,
+      "euler": 2
+    },
+    "Aleta D-2": {
+      "object": "R44 / Aleta D-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3644.718,
+      "euler": 2
+    },
+    "Aleta D-1": {
+      "object": "R44 / Aleta D-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4010.756,
+      "euler": 2
+    },
+    "Aleta D0": {
+      "object": "R44 / Aleta D0",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4132.875,
+      "euler": 2
+    },
+    "Aleta D1": {
+      "object": "R44 / Aleta D1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4010.756,
+      "euler": 2
+    },
+    "Aleta D2": {
+      "object": "R44 / Aleta D2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3644.763,
+      "euler": 2
+    },
+    "Aleta D3": {
+      "object": "R44 / Aleta D3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3034.673,
+      "euler": 2
+    },
+    "Aleta D4": {
+      "object": "R44 / Aleta D4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 2180.532,
+      "euler": 2
+    },
+    "Talón D": {
+      "object": "R44 / Talón D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 5200.021,
+      "euler": 2
+    },
+    "Copa D 1-1": {
+      "object": "R44 / Copa D 1-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 1-1": {
+      "object": "R44 / LED D 1-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 1-2": {
+      "object": "R44 / Copa D 1-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 1-2": {
+      "object": "R44 / LED D 1-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 1-3": {
+      "object": "R44 / Copa D 1-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 1-3": {
+      "object": "R44 / LED D 1-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 1-4": {
+      "object": "R44 / Copa D 1-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.121,
+      "euler": 0
+    },
+    "LED D 1-4": {
+      "object": "R44 / LED D 1-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 1-5": {
+      "object": "R44 / Copa D 1-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 1-5": {
+      "object": "R44 / LED D 1-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 1-6": {
+      "object": "R44 / Copa D 1-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 1-6": {
+      "object": "R44 / LED D 1-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 2-1": {
+      "object": "R44 / Copa D 2-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 2-1": {
+      "object": "R44 / LED D 2-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 2-2": {
+      "object": "R44 / Copa D 2-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 2-2": {
+      "object": "R44 / LED D 2-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 2-3": {
+      "object": "R44 / Copa D 2-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 2-3": {
+      "object": "R44 / LED D 2-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 2-4": {
+      "object": "R44 / Copa D 2-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 2-4": {
+      "object": "R44 / LED D 2-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 2-5": {
+      "object": "R44 / Copa D 2-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 2-5": {
+      "object": "R44 / LED D 2-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa D 2-6": {
+      "object": "R44 / Copa D 2-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.123,
+      "euler": 0
+    },
+    "LED D 2-6": {
+      "object": "R44 / LED D 2-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa D 3-1": {
+      "object": "R44 / Copa D 3-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 3-1": {
+      "object": "R44 / LED D 3-1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 3-2": {
+      "object": "R44 / Copa D 3-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 3-2": {
+      "object": "R44 / LED D 3-2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 3-3": {
+      "object": "R44 / Copa D 3-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 3-3": {
+      "object": "R44 / LED D 3-3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 3-4": {
+      "object": "R44 / Copa D 3-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.121,
+      "euler": 0
+    },
+    "LED D 3-4": {
+      "object": "R44 / LED D 3-4",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.384,
+      "euler": 2
+    },
+    "Copa D 3-5": {
+      "object": "R44 / Copa D 3-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 3-5": {
+      "object": "R44 / LED D 3-5",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Copa D 3-6": {
+      "object": "R44 / Copa D 3-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 67.122,
+      "euler": 0
+    },
+    "LED D 3-6": {
+      "object": "R44 / LED D 3-6",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 18.383,
+      "euler": 2
+    },
+    "Prensaestopa D": {
+      "object": "R44 / Prensaestopa D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 831.396,
+      "euler": 0
+    },
+    "Latiguillo D": {
+      "object": "R44 / Latiguillo D",
+      "system": "front"
+    },
+    "Conector auxiliar D": {
+      "object": "R44 / Conector auxiliar D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4788.002,
+      "euler": 2
+    },
+    "Empaque auxiliar D": {
+      "object": "R44 / Empaque auxiliar D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 449.999,
+      "euler": 2
+    },
+    "Pestaña auxiliar D": {
+      "object": "R44 / Pestaña auxiliar D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 240.0,
+      "euler": 2
+    },
+    "Guardapolvo D": {
+      "object": "R44 / Guardapolvo D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 22466.0,
+      "euler": 0
+    },
+    "Pasacables D": {
+      "object": "R44 / Pasacables D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 4525.962,
+      "euler": 0
+    },
+    "Funda de faro D": {
+      "object": "R44 / Funda de faro D",
+      "system": "front"
+    },
+    "Faro D vía 1": {
+      "object": "R44 / Faro D vía 1",
+      "system": "front"
+    },
+    "Faro D vía 2": {
+      "object": "R44 / Faro D vía 2",
+      "system": "front"
+    },
+    "Faro D vía 3": {
+      "object": "R44 / Faro D vía 3",
+      "system": "front"
+    },
+    "Cuerpo H4 D": {
+      "object": "R44 / Cuerpo H4 D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 8840.023,
+      "euler": 2
+    },
+    "Reborde H4 D": {
+      "object": "R44 / Reborde H4 D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 1848.014,
+      "euler": 2
+    },
+    "Pala H4 D 1": {
+      "object": "R44 / Pala H4 D 1",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.258,
+      "euler": 2
+    },
+    "Pala H4 D 2": {
+      "object": "R44 / Pala H4 D 2",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.258,
+      "euler": 2
+    },
+    "Pala H4 D 3": {
+      "object": "R44 / Pala H4 D 3",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 64.257,
+      "euler": 2
+    },
+    "Derivación del aro D": {
+      "object": "R44 / Derivación del aro D",
+      "system": "front"
+    },
+    "Aislante del aro D": {
+      "object": "R44 / Aislante del aro D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 317.234,
+      "euler": 0
+    },
+    "Pin del aro D": {
+      "object": "R44 / Pin del aro D",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 111.192,
+      "euler": 2
+    },
+    "Guía lateral D-1": {
+      "object": "R44 / Guía lateral D-1",
+      "system": "front"
+    },
+    "Anclaje de guía D-1 471": {
+      "object": "R44 / Anclaje de guía D-1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.212,
+      "euler": 2
+    },
+    "Lengüeta D-1 471": {
+      "object": "R44 / Lengüeta D-1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Anclaje de guía D-1 513": {
+      "object": "R44 / Anclaje de guía D-1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.212,
+      "euler": 2
+    },
+    "Lengüeta D-1 513": {
+      "object": "R44 / Lengüeta D-1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Guía lateral D1": {
+      "object": "R44 / Guía lateral D1",
+      "system": "front"
+    },
+    "Anclaje de guía D1 471": {
+      "object": "R44 / Anclaje de guía D1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.211,
+      "euler": 2
+    },
+    "Lengüeta D1 471": {
+      "object": "R44 / Lengüeta D1 471",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Anclaje de guía D1 513": {
+      "object": "R44 / Anclaje de guía D1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 117.211,
+      "euler": 2
+    },
+    "Lengüeta D1 513": {
+      "object": "R44 / Lengüeta D1 513",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 79.2,
+      "euler": 2
+    },
+    "Zócalo desmontable": {
+      "object": "R44 / Zócalo desmontable",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 8064.012,
+      "euler": 2
+    },
+    "Pie del zócalo": {
+      "object": "R44 / Pie del zócalo",
+      "system": "front",
+      "bad": 0,
+      "volume_mm3": 3312.008,
+      "euler": 2
+    }
+  },
+  "measurements": {
+    "flood_width_mm": 96,
+    "flood_depth_mm": 66.5,
+    "flood_height_mm": 78,
+    "reflectors_each": 18,
+    "fins_each": 9,
+    "centres_mm": 242,
+    "headlight_spacing_mm": 1070
+  },
+  "channels": {
+    "turn": [
+      "Front marker",
+      "Front marker.001"
+    ],
+    "halo": [
+      "Optics R30 / Daylight halo",
+      "Optics R30 / Daylight halo.001",
+      "R44 / Guía lateral I-1",
+      "R44 / Guía lateral I1",
+      "R44 / Guía lateral D-1",
+      "R44 / Guía lateral D1"
+    ],
+    "high": [
+      "Optics R30 / Projector phosphor",
+      "Optics R30 / Projector phosphor.002",
+      "Optics R30 / Projector phosphor.003",
+      "Optics R30 / Projector phosphor.004",
+      "Optics R30 / Projector phosphor.006",
+      "Optics R30 / Projector phosphor.007",
+      "Optics R30 / Convex projector",
+      "Optics R30 / Convex projector.002",
+      "Optics R30 / Convex projector.003",
+      "Optics R30 / Convex projector.004",
+      "Optics R30 / Convex projector.006",
+      "Optics R30 / Convex projector.007"
+    ],
+    "low": [
+      "Optics R30 / Projector phosphor.001",
+      "Optics R30 / Projector phosphor.005",
+      "Optics R30 / Convex projector.001",
+      "Optics R30 / Convex projector.005"
+    ],
+    "pods": [
+      "R44 / LED I 1-1",
+      "R44 / LED I 1-2",
+      "R44 / LED I 1-3",
+      "R44 / LED I 1-4",
+      "R44 / LED I 1-5",
+      "R44 / LED I 1-6",
+      "R44 / LED I 2-1",
+      "R44 / LED I 2-2",
+      "R44 / LED I 2-3",
+      "R44 / LED I 2-4",
+      "R44 / LED I 2-5",
+      "R44 / LED I 2-6",
+      "R44 / LED I 3-1",
+      "R44 / LED I 3-2",
+      "R44 / LED I 3-3",
+      "R44 / LED I 3-4",
+      "R44 / LED I 3-5",
+      "R44 / LED I 3-6",
+      "R44 / LED D 1-1",
+      "R44 / LED D 1-2",
+      "R44 / LED D 1-3",
+      "R44 / LED D 1-4",
+      "R44 / LED D 1-5",
+      "R44 / LED D 1-6",
+      "R44 / LED D 2-1",
+      "R44 / LED D 2-2",
+      "R44 / LED D 2-3",
+      "R44 / LED D 2-4",
+      "R44 / LED D 2-5",
+      "R44 / LED D 2-6",
+      "R44 / LED D 3-1",
+      "R44 / LED D 3-2",
+      "R44 / LED D 3-3",
+      "R44 / LED D 3-4",
+      "R44 / LED D 3-5",
+      "R44 / LED D 3-6",
+      "R17 / Worklamp glass.001",
+      "R17 / Worklamp glass.003"
+    ],
+    "pillar": [
+      "R31 / Optics / cover glass",
+      "R31 / Optics / emitter",
+      "R31 / Optics / emitter.001",
+      "R31 / Optics / emitter.002",
+      "R31 / Optics / emitter.003",
+      "R31 / Optics / emitter.004",
+      "R31 / Optics / emitter.005",
+      "R31 / Optics / cover glass.001",
+      "R31 / Optics / emitter.006",
+      "R31 / Optics / emitter.007",
+      "R31 / Optics / emitter.008",
+      "R31 / Optics / emitter.009",
+      "R31 / Optics / emitter.010",
+      "R31 / Optics / emitter.011"
+    ],
+    "roof": [
+      "R21 / Axial burner",
+      "R21 / Lens",
+      "R21 / Axial burner.001",
+      "R21 / Lens.001",
+      "R21 / Axial burner.002",
+      "R21 / Lens.002",
+      "R21 / Axial burner.003",
+      "R21 / Lens.003"
+    ]
+  },
+  "animation": {
+    "1": [],
+    "13": [],
+    "24": [],
+    "31": [
+      "halo"
+    ],
+    "43": [
+      "halo"
+    ],
+    "54": [
+      "halo"
+    ],
+    "55": [
+      "halo",
+      "low"
+    ],
+    "67": [
+      "halo",
+      "low"
+    ],
+    "78": [
+      "halo",
+      "low"
+    ],
+    "79": [
+      "halo",
+      "high"
+    ],
+    "91": [
+      "halo",
+      "high"
+    ],
+    "102": [
+      "halo",
+      "high"
+    ],
+    "103": [
+      "pods"
+    ],
+    "115": [
+      "pods"
+    ],
+    "126": [
+      "pods"
+    ],
+    "127": []
+  }
+}
