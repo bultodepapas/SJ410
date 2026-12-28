@@ -1,5 +1,7 @@
 # Suzuki SJ413Q · 1984
 
+La [auditoría de Blender y del visor](docs/auditoria/README.md) documenta interferencias, movimientos y piezas pendientes. El [plan de reparación](docs/auditoria/plan.md) ordena las correcciones y sus pruebas de aceptación.
+
 El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.html` se puede abrir con doble clic en un navegador con WebGL 2, incluso sin conexión. Para crear esa copia después de clonar el repositorio, ejecuta `pnpm install --frozen-lockfile` y `pnpm offline` con Node.js 24 y pnpm 11. El HTML generado se guarda fuera del control de versiones.
 
 ![Vista del SJ413Q en perspectiva con los controles y las cinco cámaras](docs/visor.png)

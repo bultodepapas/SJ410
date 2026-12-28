@@ -1,0 +1,338 @@
+{
+  "frames": 1083,
+  "channels": 564,
+  "world_objects": 212,
+  "engine": {
+    "cam_2x_error_deg": 0.0,
+    "crank_f70_75_deg": [
+      234.0000133,
+      264.0000073
+    ],
+    "input_f70_75_deg": [
+      221.9999993,
+      221.9999993
+    ],
+    "crank_f509_517_deg": [
+      2844.0000655,
+      2892.0006679
+    ],
+    "starter_travel_mm": 13.500005,
+    "starter_rotation_deg": 576.000016,
+    "cylinders": [
+      {
+        "cylinder": 1,
+        "origin_spacing_mm": [
+          108.9999597,
+          109.0000116
+        ],
+        "stroke_mm": 76.991111,
+        "first_vs_2H_max_mm": 0.0
+      },
+      {
+        "cylinder": 2,
+        "origin_spacing_mm": [
+          108.9999598,
+          109.0000141
+        ],
+        "stroke_mm": 76.991111,
+        "first_vs_2H_max_mm": 0.0
+      },
+      {
+        "cylinder": 3,
+        "origin_spacing_mm": [
+          108.9999598,
+          109.0000141
+        ],
+        "stroke_mm": 76.991111,
+        "first_vs_2H_max_mm": 0.0
+      },
+      {
+        "cylinder": 4,
+        "origin_spacing_mm": [
+          108.9999597,
+          109.0000116
+        ],
+        "stroke_mm": 76.991111,
+        "first_vs_2H_max_mm": 0.0
+      }
+    ]
+  },
+  "gear_samples": [
+    {
+      "frame": 40,
+      "input_output": 3.6521746,
+      "transfer_rear": 1.4090905
+    },
+    {
+      "frame": 124,
+      "input_output": 1.9478261,
+      "transfer_rear": 1.4090908
+    },
+    {
+      "frame": 208,
+      "input_output": 1.4235635,
+      "transfer_rear": 1.4090908
+    },
+    {
+      "frame": 292,
+      "input_output": 1.0000011,
+      "transfer_rear": 1.4090915
+    },
+    {
+      "frame": 376,
+      "input_output": 0.7954543,
+      "transfer_rear": 1.4090894
+    },
+    {
+      "frame": 460,
+      "input_output": -3.466169,
+      "transfer_rear": 1.4091051
+    },
+    {
+      "frame": 781,
+      "input_output": 1.0,
+      "transfer_rear": 1.4090892
+    },
+    {
+      "frame": 902,
+      "input_output": 1.0,
+      "transfer_rear": 1.4090892
+    },
+    {
+      "frame": 1023,
+      "input_output": 1.0,
+      "transfer_rear": 2.2687759
+    }
+  ],
+  "openings": {
+    "Door swing -1": [
+      -54.0000015,
+      0.0
+    ],
+    "Door swing 1": [
+      0.0,
+      54.0000015
+    ],
+    "R13 / Bonnet hinges": [
+      0.0,
+      57.9999993
+    ],
+    "R13 / Rear door": [
+      0.0,
+      103.9999983
+    ],
+    "R16 / Rear lift glass": [
+      -85.9999978,
+      0.0
+    ],
+    "R15 / Wiper sweep": [
+      -0.0,
+      69.9995967
+    ],
+    "R15 / Wiper sweep.001": [
+      -0.0,
+      69.9995967
+    ],
+    "Hand lever axis": [
+      0.0,
+      9.9999997
+    ]
+  },
+  "window_travel_mm": [
+    319.999963,
+    319.999963
+  ],
+  "suspension": {
+    "Front": {
+      "center_z_mm": [
+        0.0,
+        32.0000015
+      ],
+      "roll_deg": [
+        -3.8000032,
+        3.8000032
+      ]
+    },
+    "Rear": {
+      "center_z_mm": [
+        0.0,
+        34.0000018
+      ],
+      "roll_deg": [
+        -4.9000058,
+        4.9000058
+      ]
+    }
+  },
+  "turn_775_785": {
+    "wheels": {
+      "FL": {
+        "center_f781_mm": [
+          35.3245959,
+          -600.1519561,
+          -5.2879686
+        ],
+        "axis_error_max": 1e-07,
+        "center_error_max_mm": 3.4e-05,
+        "carcass_radius_mm": 344.1918747,
+        "yaw_deg": [
+          15.2969486,
+          15.2969545
+        ],
+        "angle_per_frame_deg": [
+          1.2134746,
+          1.2135017
+        ],
+        "mean_deg_per_frame": 1.2134852,
+        "axis_intersect_rear_y_mm": -7892.9834936
+      },
+      "FR": {
+        "center_f781_mm": [
+          -34.6583575,
+          600.4368067,
+          -0.9625095
+        ],
+        "axis_error_max": 1e-07,
+        "center_error_max_mm": 4.14e-05,
+        "carcass_radius_mm": 344.1918381,
+        "yaw_deg": [
+          14.9900334,
+          14.9900391
+        ],
+        "angle_per_frame_deg": [
+          1.0438809,
+          1.0439179
+        ],
+        "mean_deg_per_frame": 1.0439045,
+        "axis_intersect_rear_y_mm": -7110.3373993
+      },
+      "RL": {
+        "center_f781_mm": [
+          2030.0002098,
+          -610.0000143,
+          0.0
+        ],
+        "axis_error_max": 0.0,
+        "center_error_max_mm": 4.35e-05,
+        "carcass_radius_mm": 344.1919598,
+        "yaw_deg": [
+          -4.1e-06,
+          -3.7e-06
+        ],
+        "angle_per_frame_deg": [
+          1.1778374,
+          1.1778739
+        ],
+        "mean_deg_per_frame": 1.1778572
+      },
+      "RR": {
+        "center_f781_mm": [
+          2030.0002098,
+          610.0000143,
+          -0.0001192
+        ],
+        "axis_error_max": 0.0,
+        "center_error_max_mm": 4.36e-05,
+        "carcass_radius_mm": 344.1919211,
+        "yaw_deg": [
+          6.1e-06,
+          6.5e-06
+        ],
+        "angle_per_frame_deg": [
+          1.0006662,
+          1.0007156
+        ],
+        "mean_deg_per_frame": 1.0006897
+      }
+    },
+    "rear_left_right": 1.1770454,
+    "rolling_ratio_per_front_axis": [
+      0.8565209,
+      0.8419758
+    ]
+  },
+  "grid": {
+    "rows": 21,
+    "columns": 9,
+    "reset_from_frames": [
+      529,
+      538,
+      547,
+      556,
+      565,
+      574,
+      583,
+      592,
+      601,
+      610,
+      619,
+      628,
+      637,
+      646,
+      655,
+      664,
+      673,
+      682,
+      691,
+      700
+    ],
+    "kingpin_jump_529_530_deg": -55.783231
+  },
+  "resets": [
+    {
+      "start": 520,
+      "end": 521,
+      "crank_channel_delta_deg": -48.0006024,
+      "crank_orientation_deg": 48.000604,
+      "piston1_delta_z_mm": -28.7776589,
+      "rear_wheels_deg": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "start": 720,
+      "end": 721,
+      "crank_channel_delta_deg": -2844.0000655,
+      "crank_orientation_deg": 35.9999358,
+      "piston1_delta_z_mm": 23.3813822,
+      "rear_wheels_deg": [
+        139.3803939,
+        139.3803939
+      ]
+    },
+    {
+      "start": 841,
+      "end": 842,
+      "crank_channel_delta_deg": -719.9999654,
+      "crank_orientation_deg": 3.46e-05,
+      "piston1_delta_z_mm": -2.98e-05,
+      "rear_wheels_deg": [
+        137.4673467,
+        123.9580228
+      ]
+    },
+    {
+      "start": 962,
+      "end": 963,
+      "crank_channel_delta_deg": -719.9999654,
+      "crank_orientation_deg": 3.46e-05,
+      "piston1_delta_z_mm": -2.98e-05,
+      "rear_wheels_deg": [
+        130.7126933,
+        130.7126933
+      ]
+    }
+  ],
+  "panel": {
+    "clutch_range": [
+      1.0,
+      1.0
+    ],
+    "crank_range_1_505": [
+      0.0,
+      0.0
+    ],
+    "max_crank_error_721_1083_deg": 3.46e-05
+  }
+}

@@ -1,0 +1,7479 @@
+{
+ "Kingpin pivot -1": {
+  "mode": "QUATERNION",
+  "parent": "R06 / Front live axle",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4710000157356262,
+    "max": -0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.966894805431366,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.01410645991563797,
+    "max": 0.015386996790766716
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03652956709265709,
+    "max": 0.03984559327363968
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.23063857853412628,
+    "max": 0.25157517194747925
+   }
+  ],
+  "hidden": false
+ },
+ "Kingpin pivot 1": {
+  "mode": "QUATERNION",
+  "parent": "R06 / Front live axle",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4710000157356262,
+    "max": 0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.966894805431366,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015386996790766716,
+    "max": 0.01410645991563797
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03652956709265709,
+    "max": 0.03984559327363968
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.25157517194747925,
+    "max": 0.23063857853412628
+   }
+  ],
+  "hidden": false
+ },
+ "Steering damper slide": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.31154149770736694,
+    "max": -0.1971265971660614
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.186208114027977,
+    "max": -0.14807745814323425
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.09000000357627869,
+    "max": 0.09000000357627869
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9971686601638794,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.002522100228816271,
+    "max": 0.00022971222642809153
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.004796214867383242,
+    "max": 0.003692128462716937
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.05799001455307007,
+    "max": 0.0750429779291153
+   }
+  ],
+  "hidden": false
+ },
+ "Steering damper anchor": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.26200002431869507,
+    "max": -0.26200002431869507
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.25600001215934753,
+    "max": 0.25600001215934753
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.11600000411272049,
+    "max": 0.11600000411272049
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9971686601638794,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.002522100228816271,
+    "max": 0.00022971222642809153
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.004796214867383242,
+    "max": 0.003692128462716937
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.05799001455307007,
+    "max": 0.0750429779291153
+   }
+  ],
+  "hidden": false
+ },
+ "Track linkage": {
+  "mode": "QUATERNION",
+  "parent": "R06 / Front live axle",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.14300000667572021,
+    "max": -0.12537895143032074
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.06681686639785767,
+    "max": 0.06681686639785767
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.006874945014715195,
+    "max": 0.00800000037997961
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9998497366905212,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009772542864084244,
+    "max": 0.009772542864084244
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -7.27705135733503e-12,
+    "max": 7.276841455794436e-12
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.014317337423563004,
+    "max": 0.014317337423563004
+   }
+  ],
+  "hidden": false
+ },
+ "Drag linkage": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.15297812223434448,
+    "max": -0.12700000405311584
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3109952509403229,
+    "max": -0.16974350810050964
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.07700000703334808,
+    "max": 0.07700000703334808
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9984630346298218,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.008129095658659935,
+    "max": 0.0415378101170063
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0029030877631157637,
+    "max": 0.0010699293343350291
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.046706926077604294,
+    "max": 0.0024425173178315163
+   }
+  ],
+  "hidden": false
+ },
+ "Sector axis": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.2370000183582306,
+    "max": -0.2370000183582306
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.24000000953674316,
+    "max": -0.24000000953674316
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.09100000560283661,
+    "max": 0.09100000560283661
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9391046762466431,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.34363120794296265,
+    "max": 0.3395146429538727
+   }
+  ],
+  "hidden": false
+ },
+ "Equalizer travel": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 1.4585000276565552,
+    "max": 1.4720001220703125
+   },
+   {
+    "path": "location:1",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -0.13500000536441803,
+    "max": -0.13500000536441803
+   },
+   {
+    "path": "location:2",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.31700000166893005,
+    "max": 0.31700000166893005
+   }
+  ],
+  "hidden": false
+ },
+ "Brake actuator -1": {
+  "mode": "XYZ",
+  "parent": "R06 / Rear live axle",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 0.1745329201221466
+   }
+  ],
+  "hidden": false
+ },
+ "Brake actuator 1": {
+  "mode": "XYZ",
+  "parent": "R06 / Rear live axle",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 0.1745329201221466
+   }
+  ],
+  "hidden": false
+ },
+ "Range sliding dog": {
+  "mode": "XYZ",
+  "parent": "R12 / R15 Rear output",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 366,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.228200078010559,
+    "max": 1.2398000955581665
+   }
+  ],
+  "hidden": false
+ },
+ "Front sliding dog": {
+  "mode": "XYZ",
+  "parent": "R12 / R15 Rear output",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 366,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.15500009059906,
+    "max": 1.1710001230239868
+   }
+  ],
+  "hidden": false
+ },
+ "4H / selector rail": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 366,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.2140001058578491,
+    "max": 1.2300001382827759
+   }
+  ],
+  "hidden": false
+ },
+ "4H / selector rail.001": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 366,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.2140001058578491,
+    "max": 1.2256001234054565
+   }
+  ],
+  "hidden": false
+ },
+ "R15 / Starter drive": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1083,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3684999942779541,
+    "max": 0.38199999928474426
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 1083,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -10.053096771240234,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "Door swing -1": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:2",
+    "count": 5,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -0.942477822303772,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "Door swing 1": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:2",
+    "count": 5,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 0.942477822303772
+   }
+  ],
+  "hidden": false
+ },
+ "R16 / Rear lift glass": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.5009831190109253,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "Steering wheel axis": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.8490000367164612,
+    "max": 0.8490000367164612
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3490000069141388,
+    "max": -0.3490000069141388
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7190000414848328,
+    "max": 0.7190000414848328
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.8690298795700073,
+    "max": 0.8684071898460388
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08503691107034683,
+    "max": 0.08509787917137146
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.48737871646881104,
+    "max": 0.4870295226573944
+   }
+  ],
+  "hidden": false
+ },
+ "Hand lever axis": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 4,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 0.1745329201221466
+   }
+  ],
+  "hidden": false
+ },
+ "R26 / Sweep / equaliser datum": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [
+   "COPY_LOCATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R26 / Sweep / moving boss": {
+  "mode": "XYZ",
+  "parent": "R15 / Wiper sweep",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R26 / Motor / crank axis": {
+  "mode": "AXIS_ANGLE",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "Crank radius mm": 18.897653335392505
+  },
+  "tracks": [
+   {
+    "path": "rotation_axis_angle:0",
+    "count": 289,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 6.2831854820251465
+   }
+  ],
+  "hidden": false
+ },
+ "R26 / Motor / link origin": {
+  "mode": "AXIS_ANGLE",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "Rod length mm": 477.7665525111771
+  },
+  "tracks": [
+   {
+    "path": "rotation_axis_angle:0",
+    "count": 289,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.024955343455076218,
+    "max": 0.05429353192448616
+   },
+   {
+    "path": "location:0",
+    "count": 289,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.5339561700820923,
+    "max": 0.5367681980133057
+   },
+   {
+    "path": "location:1",
+    "count": 289,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0549280121922493,
+    "max": -0.017072169110178947
+   },
+   {
+    "path": "location:2",
+    "count": 289,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7438748478889465,
+    "max": 0.7491349577903748
+   }
+  ],
+  "hidden": false
+ },
+ "R26 / Cabin configuration": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "Fascia": 0
+  },
+  "tracks": [],
+  "hidden": false
+ },
+ "R15 / Wiper sweep": {
+  "mode": "AXIS_ANGLE",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_axis_angle:0",
+    "count": 292,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0,
+    "max": 1.2217234373092651
+   }
+  ],
+  "hidden": false
+ },
+ "R15 / Wiper sweep.001": {
+  "mode": "AXIS_ANGLE",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_axis_angle:0",
+    "count": 292,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0,
+    "max": 1.2217234373092651
+   }
+  ],
+  "hidden": false
+ },
+ "R28 / LH / Mirror aim": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [
+   "rotation_euler",
+   "rotation_euler"
+  ],
+  "props": {
+   "Neutral yaw °": 18.677422201679242,
+   "Neutral elevation °": 6.389335833770081,
+   "Yaw offset": 0.0,
+   "Tilt offset": 0.0
+  },
+  "tracks": [],
+  "hidden": false
+ },
+ "R28 / RH / Mirror aim": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [
+   "rotation_euler",
+   "rotation_euler"
+  ],
+  "props": {
+   "Neutral yaw °": -33.52147723226155,
+   "Neutral elevation °": 2.7578753799312654,
+   "Yaw offset": 0.0,
+   "Tilt offset": 0.0
+  },
+  "tracks": [],
+  "hidden": false
+ },
+ "R31 / LH  •  tilt axis": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [
+   "rotation_euler"
+  ],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R31 / RH  •  tilt axis": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [
+   "rotation_euler"
+  ],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Front LH  |  wheel centre": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Front LH  |  spring seat": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Front RH  |  wheel centre": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Front RH  |  spring seat": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Rear LH  |  wheel centre": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Rear LH  |  spring seat": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Rear RH  |  wheel centre": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "Rear RH  |  spring seat": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R06 / Front live axle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027369139716029167,
+    "max": 1.490116224855953e-10
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9994462132453918,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03315507248044014,
+    "max": 0.03315507248044014
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 9.3826100055594e-05
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0028283498249948025,
+    "max": 0.0028283498249948025
+   }
+  ],
+  "hidden": false
+ },
+ "R06 / Rear live axle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0282034873962402,
+    "max": 2.032590627670288
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9990725517272949,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04274700954556465,
+    "max": 0.04274700954556465
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0002208353253081441,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005161308217793703,
+    "max": 0.005161308217793703
+   }
+  ],
+  "hidden": false
+ },
+ "FL / clip -1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.22833290696144104,
+    "max": -0.2242169976234436
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.32115113735198975,
+    "max": -0.3180338442325592
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0445348285138607,
+    "max": -0.010061975568532944
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9974647760391235,
+    "max": 0.9995331764221191
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.019587870687246323,
+    "max": 0.019345443695783615
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.025214247405529022,
+    "max": 0.0682881772518158
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003419263754040003,
+    "max": 0.005150485783815384
+   }
+  ],
+  "hidden": false
+ },
+ "FL / clip 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.22232715785503387,
+    "max": 0.22561131417751312
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3221336007118225,
+    "max": -0.3170332908630371
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.047506626695394516,
+    "max": -0.013071497902274132
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9983972311019897,
+    "max": 0.9998999834060669
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.020104248076677322,
+    "max": 0.020351089537143707
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.052339181303977966,
+    "max": -0.008875533007085323
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.007041463162750006,
+    "max": 0.005426760762929916
+   }
+  ],
+  "hidden": false
+ },
+ "FL / shackle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.43700000643730164,
+    "max": -0.43700000643730164
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3200000524520874,
+    "max": -0.3200000524520874
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.1015000119805336,
+    "max": 0.1015000119805336
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9986440539360046,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.011479603126645088,
+    "max": 0.05205804109573364
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "FL / cylinder": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.08066646754741669,
+    "max": 0.08507139980792999
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.39456501603126526,
+    "max": -0.383707731962204
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0844225361943245,
+    "max": -0.03272883966565132
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9999668002128601,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0063508967868983746,
+    "max": 0.00807469803839922
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.001056328066624701,
+    "max": 0.0033228120300918818
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0001428738614777103,
+    "max": 0.00020701817993540317
+   }
+  ],
+  "hidden": false
+ },
+ "FL / rod": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.07400000095367432,
+    "max": 0.07400000095367432
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3930000066757202,
+    "max": -0.3930000066757202
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.30000001192092896,
+    "max": 0.30000001192092896
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9999668002128601,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0063508967868983746,
+    "max": 0.00807469803839922
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.001056328066624701,
+    "max": 0.0033228120300918818
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0001428738614777103,
+    "max": 0.00020701817993540317
+   }
+  ],
+  "hidden": false
+ },
+ "FR / clip -1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.22833290696144104,
+    "max": -0.2242169976234436
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3180338442325592,
+    "max": 0.32115113735198975
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0445348285138607,
+    "max": -0.010061975568532944
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9974647760391235,
+    "max": 0.9995331764221191
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.019345443695783615,
+    "max": 0.019587870687246323
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.025214247405529022,
+    "max": 0.0682881772518158
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005150485783815384,
+    "max": 0.003419263754040003
+   }
+  ],
+  "hidden": false
+ },
+ "FR / clip 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.22232715785503387,
+    "max": 0.22561131417751312
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3170332908630371,
+    "max": 0.3221336007118225
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.047506626695394516,
+    "max": -0.013071497902274132
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9983972311019897,
+    "max": 0.9998999834060669
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.020351089537143707,
+    "max": 0.020104248076677322
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.052339181303977966,
+    "max": -0.008875533007085323
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005426760762929916,
+    "max": 0.007041463162750006
+   }
+  ],
+  "hidden": false
+ },
+ "FR / shackle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.43700000643730164,
+    "max": -0.43700000643730164
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3200000524520874,
+    "max": 0.3200000524520874
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.1015000119805336,
+    "max": 0.1015000119805336
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9986440539360046,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.011479603126645088,
+    "max": 0.05205804109573364
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "FR / cylinder": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.08066646754741669,
+    "max": 0.08507139980792999
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.383707731962204,
+    "max": 0.39456501603126526
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0844225361943245,
+    "max": -0.03272883966565132
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9999668002128601,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00807469803839922,
+    "max": 0.0063508967868983746
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.001056328066624701,
+    "max": 0.0033228120300918818
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00020701817993540317,
+    "max": 0.0001428738614777103
+   }
+  ],
+  "hidden": false
+ },
+ "FR / rod": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.07400000095367432,
+    "max": 0.07400000095367432
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3930000066757202,
+    "max": 0.3930000066757202
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.30000001192092896,
+    "max": 0.30000001192092896
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9999668002128601,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00807469803839922,
+    "max": 0.0063508967868983746
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.001056328066624701,
+    "max": 0.0033228120300918818
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00020701817993540317,
+    "max": 0.0001428738614777103
+   }
+  ],
+  "hidden": false
+ },
+ "RL / clip -1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.734915018081665,
+    "max": 1.7422873973846436
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4370265603065491,
+    "max": -0.43160995841026306
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.06473297625780106,
+    "max": -0.012190945446491241
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9950373768806458,
+    "max": 0.999905526638031
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.019345812499523163,
+    "max": 0.019932890310883522
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.010036962106823921,
+    "max": 0.09697667509317398
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00648182537406683,
+    "max": 0.009944568388164043
+   }
+  ],
+  "hidden": false
+ },
+ "RL / clip 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.312565326690674,
+    "max": 2.323312520980835
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.43554893136024475,
+    "max": -0.43301159143447876
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.062478892505168915,
+    "max": -0.00823691114783287
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.99420565366745,
+    "max": 0.9995697140693665
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.01994284801185131,
+    "max": 0.01915142498910427
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10563529282808304,
+    "max": -0.025828061625361443
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0054357023909688,
+    "max": 0.0018465726170688868
+   }
+  ],
+  "hidden": false
+ },
+ "RL / shackle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.5270004272460938,
+    "max": 2.5270004272460938
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.43500006198883057,
+    "max": -0.43500006198883057
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.1015000119805336,
+    "max": 0.1015000119805336
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9956381916999817,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.046403076499700546,
+    "max": 0.09329836070537567
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "RL / cylinder": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.109462261199951,
+    "max": 2.1175906658172607
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.37474173307418823,
+    "max": -0.362514466047287
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.11316512525081635,
+    "max": -0.047860004007816315
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9995434284210205,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0294509120285511,
+    "max": 0.0283680260181427
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.007759637199342251,
+    "max": 0.009932472370564938
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0026432513259351254,
+    "max": 0.0018692831508815289
+   }
+  ],
+  "hidden": false
+ },
+ "RL / rod": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0900001525878906,
+    "max": 2.0900001525878906
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.21800000965595245,
+    "max": -0.21800000965595245
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.22100001573562622,
+    "max": 0.22100001573562622
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9995434284210205,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0294509120285511,
+    "max": 0.0283680260181427
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.007759637199342251,
+    "max": 0.009932472370564938
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0026432513259351254,
+    "max": 0.0018692831508815289
+   }
+  ],
+  "hidden": false
+ },
+ "RR / clip -1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.734915018081665,
+    "max": 1.7422873973846436
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.43160995841026306,
+    "max": 0.4370265603065491
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.06473298370838165,
+    "max": -0.012190946377813816
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9950373768806458,
+    "max": 0.999905526638031
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.01993289776146412,
+    "max": 0.01934582181274891
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.010036956518888474,
+    "max": 0.0969766303896904
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.00994456559419632,
+    "max": 0.0064818235114216805
+   }
+  ],
+  "hidden": false
+ },
+ "RR / clip 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.312565326690674,
+    "max": 2.323312520980835
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.43301159143447876,
+    "max": 0.43554893136024475
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.06247885525226593,
+    "max": -0.008236909285187721
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.99420565366745,
+    "max": 0.9995697140693665
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.019151408225297928,
+    "max": 0.019942831248044968
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10563544183969498,
+    "max": -0.025828074663877487
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0018465734319761395,
+    "max": 0.0054357037879526615
+   }
+  ],
+  "hidden": false
+ },
+ "RR / shackle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.5270004272460938,
+    "max": 2.5270004272460938
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.43500006198883057,
+    "max": 0.43500006198883057
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.1015000119805336,
+    "max": 0.1015000119805336
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9956381320953369,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0464031957089901,
+    "max": 0.09329882264137268
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "RR / cylinder": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.109462261199951,
+    "max": 2.1175906658172607
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.362514466047287,
+    "max": 0.37474173307418823
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.11316512525081635,
+    "max": -0.047860004007816315
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9995434284210205,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0283680260181427,
+    "max": 0.0294509120285511
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.007759637199342251,
+    "max": 0.009932472370564938
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0018692831508815289,
+    "max": 0.0026432513259351254
+   }
+  ],
+  "hidden": false
+ },
+ "RR / rod": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0900001525878906,
+    "max": 2.0900001525878906
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.21800000965595245,
+    "max": 0.21800000965595245
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.22100001573562622,
+    "max": 0.22100001573562622
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9995434284210205,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0283680260181427,
+    "max": 0.0294509120285511
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.007759637199342251,
+    "max": 0.009932472370564938
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0018692831508815289,
+    "max": 0.0026432513259351254
+   }
+  ],
+  "hidden": false
+ },
+ "Intermediate / slip half": {
+  "mode": "QUATERNION",
+  "parent": "R08 / cardan",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9240000247955322,
+    "max": 0.9240000247955322
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2750000059604645,
+    "max": 0.2750000059604645
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "Intermediate / tube half": {
+  "mode": "QUATERNION",
+  "parent": "R08 / cardan",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0520000457763672,
+    "max": 1.0520000457763672
+   },
+   {
+    "path": "location:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "location:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.24300001561641693,
+    "max": 0.24300001561641693
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 674,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "Front / slip half": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.25726309418678284,
+    "max": 0.2600000202655792
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13023614883422852,
+    "max": 0.13317923247814178
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9971500635147095,
+    "max": 0.9969679713249207
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.029171105474233627,
+    "max": 0.033283594995737076
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08420872688293457,
+    "max": 0.08428098261356354
+   }
+  ],
+  "hidden": false
+ },
+ "Front / tube half": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0399999618530273,
+    "max": 1.040000081062317
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.15299999713897705,
+    "max": 0.15300001204013824
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.06599999964237213,
+    "max": 0.06599999964237213
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9971500635147095,
+    "max": 0.9969679713249207
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.029171105474233627,
+    "max": 0.033283594995737076
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08420872688293457,
+    "max": 0.08428098261356354
+   }
+  ],
+  "hidden": false
+ },
+ "Rear / slip half": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.3930000066757202,
+    "max": 1.3930000066757202
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.15299999713897705,
+    "max": 0.15300001204013824
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.06599999964237213,
+    "max": 0.06599999964237213
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9840243458747864,
+    "max": 0.979267954826355
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.12421584874391556,
+    "max": 0.1213105320930481
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1806618571281433,
+    "max": 0.18311534821987152
+   }
+  ],
+  "hidden": false
+ },
+ "Rear / tube half": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.7671055793762207,
+    "max": 1.7725906372070312
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10491324961185455,
+    "max": 0.11028585582971573
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9840243458747864,
+    "max": 0.979267954826355
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.12421584874391556,
+    "max": 0.1213105320930481
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1806618571281433,
+    "max": 0.18311534821987152
+   }
+  ],
+  "hidden": false
+ },
+ "LH / stabilizer drop link": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08132613450288773,
+    "max": -0.07693249732255936
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.39280012249946594,
+    "max": -0.38347700238227844
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08661128580570221,
+    "max": -0.03505014628171921
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9997742772102356,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.014076031744480133,
+    "max": 0.020460210740566254
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005726953968405724,
+    "max": 0.007710267324000597
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -3.638634532565632e-12,
+    "max": 3.638351338958179e-12
+   }
+  ],
+  "hidden": false
+ },
+ "RH / stabilizer drop link": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08132613450288773,
+    "max": -0.07693249732255936
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.38347700238227844,
+    "max": 0.39280012249946594
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08661128580570221,
+    "max": -0.03505014628171921
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9997742772102356,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.020460210740566254,
+    "max": 0.014076031744480133
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005726953968405724,
+    "max": 0.007710267324000597
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -3.638351338958179e-12,
+    "max": 3.638634532565632e-12
+   }
+  ],
+  "hidden": false
+ },
+ "Column spindle 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.20000000298023224,
+    "max": -0.20000000298023224
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.25600001215934753,
+    "max": -0.25600001215934753
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.21800000965595245,
+    "max": 0.21800000965595245
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.7511484622955322,
+    "max": 0.7506102919578552
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0693841427564621,
+    "max": 0.06943389773368835
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.6564659476280212,
+    "max": 0.6559955477714539
+   }
+  ],
+  "hidden": false
+ },
+ "Column spindle 2": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.08100000023841858,
+    "max": -0.08100000023841858
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.2670000195503235,
+    "max": -0.2670000195503235
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.32200002670288086,
+    "max": 0.32200002670288086
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9483259320259094,
+    "max": 0.94764643907547
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.07323730736970901,
+    "max": 0.07328981906175613
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.308705598115921,
+    "max": 0.30848440527915955
+   }
+  ],
+  "hidden": false
+ },
+ "Column spindle 3": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3460000157356262,
+    "max": 0.3460000157356262
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.30000001192092896,
+    "max": -0.30000001192092896
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4610000252723694,
+    "max": 0.4610000252723694
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9197665452957153,
+    "max": 0.9191074371337891
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0885886698961258,
+    "max": 0.08865219354629517
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3823125958442688,
+    "max": 0.3820386826992035
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / crank": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "spin": 1
+  },
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 387,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -3.1415927410125732,
+    "max": 50.47493362426758
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / cam": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "spin": 0.5
+  },
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 387,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.5707963705062866,
+    "max": 25.23746681213379
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / pump": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "spin": 1.1296296296296295
+  },
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 387,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -3.5488362312316895,
+    "max": 57.01795959472656
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / alternator": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "spin": 2.103448275862069
+  },
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 387,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -6.608177661895752,
+    "max": 106.17141723632812
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rod 1": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.038495566695928574,
+    "max": 0.038495566695928574
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2365044504404068,
+    "max": 0.31349557638168335
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.5745035409927368,
+    "max": 0.14741168916225433
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / piston 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3455028831958771,
+    "max": 0.42249399423599243
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rod 2": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.038495566695928574,
+    "max": 0.038495566695928574
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2365044504404068,
+    "max": 0.31349557638168335
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.14741168916225433,
+    "max": 0.5745035409927368
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / piston 2": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3455028831958771,
+    "max": 0.42249399423599243
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rod 3": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.038495566695928574,
+    "max": 0.038495566695928574
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2365044504404068,
+    "max": 0.31349557638168335
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.14741168916225433,
+    "max": 0.5745035409927368
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / piston 3": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3455028831958771,
+    "max": 0.42249399423599243
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rod 4": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.038495566695928574,
+    "max": 0.038495566695928574
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2365044504404068,
+    "max": 0.31349557638168335
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.5745035409927368,
+    "max": 0.14741168916225433
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / piston 4": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3455028831958771,
+    "max": 0.42249399423599243
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / exhaust 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.05300000309944153,
+    "max": 0.05347089841961861
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.017000000923871994,
+    "max": -0.014309149235486984
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker exhaust 1": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.3227080702781677
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / inlet 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.06252910196781158,
+    "max": 0.06300000101327896
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.014309149235486984,
+    "max": 0.017000000923871994
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker inlet 1": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3227080702781677,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / exhaust 2": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13900001347064972,
+    "max": 0.1394709050655365
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.017000000923871994,
+    "max": -0.014309149235486984
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker exhaust 2": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.3227080702781677
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / inlet 2": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.14852911233901978,
+    "max": 0.14900000393390656
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.014309149235486984,
+    "max": 0.017000000923871994
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker inlet 2": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3227080702781677,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / exhaust 3": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.22500000894069672,
+    "max": 0.2254709154367447
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.017000000923871994,
+    "max": -0.014309149235486984
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker exhaust 3": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.3227080702781677
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / inlet 3": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.23452910780906677,
+    "max": 0.23500001430511475
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.014309149235486984,
+    "max": 0.017000000923871994
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker inlet 3": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3227080702781677,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / exhaust 4": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.3110000193119049,
+    "max": 0.3114708960056305
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.017000000923871994,
+    "max": -0.014309149235486984
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker exhaust 4": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.3227080702781677
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / inlet 4": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.32052913308143616,
+    "max": 0.32100000977516174
+   },
+   {
+    "path": "location:1",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.014309149235486984,
+    "max": 0.017000000923871994
+   },
+   {
+    "path": "location:2",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4583401679992676,
+    "max": 0.4650000333786011
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / rocker inlet 4": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 885,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3227080702781677,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / transfer input": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "spin": 1
+  },
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "BEZIER",
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.517498970031738
+   }
+  ],
+  "hidden": false
+ },
+ "R08 / cardan": {
+  "mode": "AXIS_ANGLE",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_axis_angle:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "BEZIER",
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.52806282043457
+   },
+   {
+    "path": "rotation_axis_angle:1",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "BEZIER",
+     "LINEAR"
+    ],
+    "min": 0.9701425433158875,
+    "max": 0.9701425433158875
+   },
+   {
+    "path": "rotation_axis_angle:2",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "BEZIER",
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_axis_angle:3",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "BEZIER",
+     "LINEAR"
+    ],
+    "min": -0.24253563582897186,
+    "max": -0.24253563582897186
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Input": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 23.247785568237305
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Output": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.517498970031738
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Counter": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -15.277115821838379,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Third": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 16.330711364746094
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Second": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 11.935247421264648
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / First": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 6.36546516418457
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Fifth": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 29.225788116455078
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Reverse": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -6.707026481628418,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Idler": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 13.749404907226562
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Range counter": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -15.579755783081055,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / High free": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 10.302741050720215
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Low free": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 6.398828029632568
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Rail 3-4": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.5519999861717224,
+    "max": 0.5640000104904175
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Sleeve 3-4": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.5519999861717224,
+    "max": 0.5640000104904175
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.517498970031738
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Rail 1-2": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.6464999914169312,
+    "max": 0.6585000157356262
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Sleeve 1-2": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.6464999914169312,
+    "max": 0.6585000157356262
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.517498970031738
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Rail 5-R": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7369999885559082,
+    "max": 0.7490000128746033
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Sleeve 5-R": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7369999885559082,
+    "max": 0.7490000128746033
+   },
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 14.517498970031738
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Gate lever": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.3524301052093506,
+    "max": 0.3524301052093506
+   },
+   {
+    "path": "rotation_euler:1",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.14686891436576843,
+    "max": 0.14686891436576843
+   },
+   {
+    "path": "rotation_euler:2",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.026197373867034912,
+    "max": 0.026197373867034912
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Throwout": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4498000144958496,
+    "max": 0.453000009059906
+   }
+  ],
+  "hidden": false
+ },
+ "R09 / Clutch release": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_euler:1",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.07999999821186066,
+    "max": -0.0
+   },
+   {
+    "path": "rotation_euler:2",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03099999949336052
+   }
+  ],
+  "hidden": false
+ },
+ "R10 / tensioner": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 383,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -52.77068328857422,
+    "max": 3.284482717514038
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Front pinion": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027369139716029167,
+    "max": 1.490116363633831e-10
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13170768320560455,
+    "max": 0.13199999928474426
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9999884963035583,
+    "max": 0.9999983310699463
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0028273880016058683,
+    "max": 0.0028273463249206543
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027186828665435314,
+    "max": 0.0026476786006242037
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Front carrier": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027369139716029167,
+    "max": 1.490116363633831e-10
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13170768320560455,
+    "max": 0.13199999928474426
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2503133714199066,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.030703997239470482,
+    "max": 0.032937921583652496
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.96816486120224,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03085678070783615,
+    "max": 0.03025149181485176
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Front cross 0": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.25726309418678284,
+    "max": 0.2600000202655792
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13023614883422852,
+    "max": 0.13317923247814178
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9993740916252136,
+    "max": 0.9994146227836609
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9995585083961487,
+    "max": 0.9994974732398987
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04219462722539902,
+    "max": 0.04381061717867851
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04378122836351395,
+    "max": 0.04381834715604782
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Front cross 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0399999618530273,
+    "max": 1.040000081062317
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.15299999713897705,
+    "max": 0.15300001204013824
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.06599999964237213,
+    "max": 0.06599999964237213
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9993740320205688,
+    "max": 0.9994146227836609
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9995585083961487,
+    "max": 0.999500572681427
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04219462722539902,
+    "max": 0.04381061717867851
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04378122836351395,
+    "max": 0.04381834715604782
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FL halfshaft": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027369139716029167,
+    "max": 1.490116363633831e-10
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13170768320560455,
+    "max": 0.13199999928474426
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2503133714199066,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.030703997239470482,
+    "max": 0.032937921583652496
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.96816486120224,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03085678070783615,
+    "max": 0.03025149181485176
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FL hub": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4710000157356262,
+    "max": -0.4699569642543793
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2434946745634079,
+    "max": 0.9999608397483826
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.23031455278396606,
+    "max": 0.25962337851524353
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9680247902870178,
+    "max": 2.945147251076641e-11
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.23178911209106445,
+    "max": 0.24411718547344208
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FL bisector": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4710000157356262,
+    "max": -0.4699569642543793
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.24860283732414246,
+    "max": 0.9999901652336121
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.12292744219303131,
+    "max": 0.13752903044223785
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9681215882301331,
+    "max": 7.295440293542121e-12
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1166919693350792,
+    "max": 0.12304667383432388
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FL rollers": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4710000157356262,
+    "max": -0.4699569642543793
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7136186957359314,
+    "max": 0.9999608397483826
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1721683293581009,
+    "max": 0.21592149138450623
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.6794573664665222,
+    "max": 2.945147251076641e-11
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.23178911209106445,
+    "max": 0.24629516899585724
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FL spindle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.4710000157356262,
+    "max": -0.46995699405670166
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9650617241859436,
+    "max": 0.9999995231628418
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.037924762815237045,
+    "max": 0.05572368949651718
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04612964764237404,
+    "max": 0.05033157393336296
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.23310071229934692,
+    "max": 0.25377434492111206
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FR halfshaft": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.0027369139716029167,
+    "max": 1.490116363633831e-10
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.13170768320560455,
+    "max": 0.13199999928474426
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.03200000151991844
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2503133714199066,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.030703997239470482,
+    "max": 0.032937921583652496
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.96816486120224,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.03085678070783615,
+    "max": 0.03025149181485176
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FR hub": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4699569642543793,
+    "max": 0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.242305725812912,
+    "max": 0.9999608397483826
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.25888389348983765,
+    "max": 0.23247130215168
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9680494070053101,
+    "max": 4.771275596837654e-10
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.24851715564727783,
+    "max": 0.23108842968940735
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FR bisector": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4699569642543793,
+    "max": 0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2483033835887909,
+    "max": 0.9999901652336121
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1374817192554474,
+    "max": 0.12330558151006699
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9681285619735718,
+    "max": 1.170673974426606e-10
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.1252644807100296,
+    "max": 0.11633921414613724
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FR rollers": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.4699569642543793,
+    "max": 0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.7101342082023621,
+    "max": 0.9999673962593079
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.21207959949970245,
+    "max": 0.17632482945919037
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.6794768571853638,
+    "max": 4.771275596837654e-10
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.24851715564727783,
+    "max": 0.23164823651313782
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / FR spindle": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.003761583473533392,
+    "max": 0.001558216055855155
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.46995699405670166,
+    "max": 0.4710000157356262
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.015215035527944565,
+    "max": 0.04721503704786301
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.9650617241859436,
+    "max": 0.9999968409538269
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.05572368949651718,
+    "max": 0.037924762815237045
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04612964764237404,
+    "max": 0.05033157393336296
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.25377434492111206,
+    "max": 0.23310071229934692
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Rear pinion": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0270917415618896,
+    "max": 2.032590627670288
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10759954899549484,
+    "max": 0.1080000028014183
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -1.0,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9999884963035583,
+    "max": 0.9999960660934448
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.005161189008504152,
+    "max": 0.005161561071872711
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.004962261766195297,
+    "max": 0.004833804909139872
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Rear carrier": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0270917415618896,
+    "max": 2.032590627670288
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10759954899549484,
+    "max": 0.1080000028014183
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2467997521162033,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04018530994653702,
+    "max": 0.03598187863826752
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9689500331878662,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04178186133503914,
+    "max": 0.04251554235816002
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Rear cross 0": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.3930000066757202,
+    "max": 1.3930000066757202
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.15299999713897705,
+    "max": 0.15300001204013824
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.06599999964237213,
+    "max": 0.06599999964237213
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9974440932273865,
+    "max": 0.998140275478363
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9984233975410461,
+    "max": 0.996652364730835
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10052920132875443,
+    "max": 0.08654654026031494
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10512808710336685,
+    "max": 0.10047250241041183
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / Rear cross 1": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.7671055793762207,
+    "max": 1.7725906372070312
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10491324961185455,
+    "max": 0.11028585582971573
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9974440932273865,
+    "max": 0.998140275478363
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9984233975410461,
+    "max": 0.9966497421264648
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10052920132875443,
+    "max": 0.08654654026031494
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.10550954192876816,
+    "max": 0.10047249495983124
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / RL halfshaft": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0270917415618896,
+    "max": 2.032590627670288
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10759954899549484,
+    "max": 0.1080000028014183
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2467997521162033,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04018530994653702,
+    "max": 0.03598187863826752
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9689500331878662,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04178186133503914,
+    "max": 0.04251554235816002
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / RR halfshaft": {
+  "mode": "QUATERNION",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 2.0270917415618896,
+    "max": 2.032590627670288
+   },
+   {
+    "path": "location:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.10759954899549484,
+    "max": 0.1080000028014183
+   },
+   {
+    "path": "location:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.009225038811564445,
+    "max": 0.03400000184774399
+   },
+   {
+    "path": "rotation_quaternion:0",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.2467997521162033,
+    "max": 1.0
+   },
+   {
+    "path": "rotation_quaternion:1",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04018530994653702,
+    "max": 0.03598187863826752
+   },
+   {
+    "path": "rotation_quaternion:2",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.9689500331878662,
+    "max": 0.0
+   },
+   {
+    "path": "rotation_quaternion:3",
+    "count": 1058,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.04178186133503914,
+    "max": 0.04251554235816002
+   }
+  ],
+  "hidden": false
+ },
+ "R13 / Bonnet hinges": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 1.0122909545898438
+   }
+  ],
+  "hidden": false
+ },
+ "R13 / Prop rod": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -0.8379986882209778,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R13 / Rear door": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:2",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 1.8151423931121826
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / R15 Front output": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 10.302741050720215
+   }
+  ],
+  "hidden": false
+ },
+ "R12 / R15 Rear output": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 869,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 10.302741050720215
+   }
+  ],
+  "hidden": false
+ },
+ "R15 / Test inputs and indication": {
+  "mode": "XYZ",
+  "parent": null,
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "4WD indicator": 0.0,
+   "Low range": 0.0,
+   "Crank degrees": 0.0,
+   "Steering degrees": 0.0,
+   "Terrain source": 31.0,
+   "Clutch engaged": 1.0
+  },
+  "tracks": [
+   {
+    "path": "[\"4WD indicator\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 1.0
+   },
+   {
+    "path": "[\"Low range\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 1.0
+   },
+   {
+    "path": "[\"Crank degrees\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 720.0
+   },
+   {
+    "path": "[\"Steering degrees\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -2.1578900814056396,
+    "max": 15.143489837646484
+   },
+   {
+    "path": "[\"Terrain source\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 31.0,
+    "max": 265.0
+   },
+   {
+    "path": "[\"Clutch engaged\"]:0",
+    "count": 363,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.0,
+    "max": 1.0
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / LH / Main": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.8509465456008911
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / LH / Follower": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.8509465456008911,
+    "max": -0.0
+   },
+   {
+    "path": "location:0",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.8949999809265137,
+    "max": 0.8949999809265137
+   },
+   {
+    "path": "location:2",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.38100001215934753,
+    "max": 0.7009999752044678
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / LH / Lift": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "Travel mm": 320.0,
+   "Rail length mm": 471.0,
+   "Arm centres mm": 455.0
+  },
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.121000051498413,
+    "max": 1.121000051498413
+   },
+   {
+    "path": "location:2",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.38100001215934753,
+    "max": 0.7009999752044678
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / LH / Anchor": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / LH / Hand crank": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -13.615144729614258,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / LH / A": {
+  "mode": "XYZ",
+  "parent": "R14 / LH / Main",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / LH / C": {
+  "mode": "XYZ",
+  "parent": "R14 / LH / Main",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / LH / D": {
+  "mode": "XYZ",
+  "parent": "R14 / LH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / LH / B": {
+  "mode": "XYZ",
+  "parent": "R14 / LH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / LH / E": {
+  "mode": "XYZ",
+  "parent": "R14 / LH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / Main": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.0,
+    "max": 0.8509465456008911
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / RH / Follower": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -0.8509465456008911,
+    "max": -0.0
+   },
+   {
+    "path": "location:0",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.8949999809265137,
+    "max": 0.8949999809265137
+   },
+   {
+    "path": "location:2",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.38100001215934753,
+    "max": 0.7009999752044678
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / RH / Lift": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {
+   "Travel mm": 320.0,
+   "Rail length mm": 471.0,
+   "Arm centres mm": 455.0
+  },
+  "tracks": [
+   {
+    "path": "location:0",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 1.121000051498413,
+    "max": 1.121000051498413
+   },
+   {
+    "path": "location:2",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": 0.38100001215934753,
+    "max": 0.7009999752044678
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / RH / Anchor": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / Hand crank": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:1",
+    "count": 505,
+    "muted": false,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "min": -13.615144729614258,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R14 / RH / A": {
+  "mode": "XYZ",
+  "parent": "R14 / RH / Main",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / C": {
+  "mode": "XYZ",
+  "parent": "R14 / RH / Main",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / D": {
+  "mode": "XYZ",
+  "parent": "R14 / RH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / B": {
+  "mode": "XYZ",
+  "parent": "R14 / RH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R14 / RH / E": {
+  "mode": "XYZ",
+  "parent": "R14 / RH / Follower",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R24 / LH / Raise handle": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -0.40142571926116943,
+    "max": -0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R24 / RH / Raise handle": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -0.0,
+    "max": 0.40142571926116943
+   }
+  ],
+  "hidden": false
+ },
+ "R24 / LH / Striker release": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": -1.186823844909668,
+    "max": 0.0
+   }
+  ],
+  "hidden": false
+ },
+ "R24 / RH / Striker release": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [],
+  "drivers": [],
+  "props": {},
+  "tracks": [
+   {
+    "path": "rotation_euler:0",
+    "count": 6,
+    "muted": false,
+    "interpolation": [
+     "BEZIER"
+    ],
+    "min": 0.0,
+    "max": 1.186823844909668
+   }
+  ],
+  "hidden": false
+ },
+ "R34 / LH cylinder / Turn key": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [
+   "LIMIT_ROTATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R34 / LH release / Pull inside": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [
+   "LIMIT_ROTATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R34 / LH lock button / Depress": {
+  "mode": "XYZ",
+  "parent": "Door swing -1",
+  "constraints": [
+   "LIMIT_LOCATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R34 / RH cylinder / Turn key": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [
+   "LIMIT_ROTATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R34 / RH release / Pull inside": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [
+   "LIMIT_ROTATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ },
+ "R34 / RH lock button / Depress": {
+  "mode": "XYZ",
+  "parent": "Door swing 1",
+  "constraints": [
+   "LIMIT_LOCATION"
+  ],
+  "drivers": [],
+  "props": {},
+  "tracks": [],
+  "hidden": false
+ }
+}

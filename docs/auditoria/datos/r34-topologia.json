@@ -1,0 +1,272 @@
+{
+ "mesh_objects": {
+  "visible": 8936,
+  "other": 1324
+ },
+ "unique_meshes": 10248,
+ "findings": {
+  "Rear drum  /  220 ID.001": {
+   "edge_zero": 8
+  },
+  "Rear drum  /  220 ID.003": {
+   "edge_zero": 8
+  },
+  "Banjo casing.003": {
+   "edge_zero": 8
+  },
+  "Banjo casing.005": {
+   "edge_zero": 16
+  },
+  "Piston 1.001": {
+   "edge_zero": 8
+  },
+  "Piston 2.001": {
+   "edge_zero": 8
+  },
+  "Piston 3.001": {
+   "edge_zero": 8
+  },
+  "Piston 4.001": {
+   "edge_zero": 8
+  },
+  "Cam sprocket web.001": {
+   "edge_zero": 32
+  },
+  "Transmission bearing plate.001": {
+   "edge_zero": 34
+  },
+  "R22 / North light": {
+   "boundary": 4
+  },
+  "R22 / Upright": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright": {
+   "boundary": 4
+  },
+  "R22 / Upright.001": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.001": {
+   "boundary": 4
+  },
+  "R22 / Upright.002": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.002": {
+   "boundary": 4
+  },
+  "R22 / Upright.003": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.003": {
+   "boundary": 4
+  },
+  "R22 / Upright.004": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.004": {
+   "boundary": 4
+  },
+  "R22 / Upright.005": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.005": {
+   "boundary": 4
+  },
+  "R22 / Upright.006": {
+   "boundary": 4
+  },
+  "R22 / Edge of upright.006": {
+   "boundary": 4
+  },
+  "R22 / Lintel": {
+   "boundary": 4
+  },
+  "R22 / Skylight": {
+   "boundary": 4
+  },
+  "R34 / LH outside / Bridge • folded steel": {
+   "tiny": 1
+  },
+  "R34 / RH outside / Bridge • folded steel": {
+   "tiny": 3
+  }
+ },
+ "objects": [
+  [
+   "Rear drum  /  220 ID",
+   "Rear drum  /  220 ID.001",
+   "visible",
+   "18.1  Drum LH"
+  ],
+  [
+   "Rear drum  /  220 ID.001",
+   "Rear drum  /  220 ID.003",
+   "visible",
+   "18.1  Drum RH"
+  ],
+  [
+   "Banjo casing",
+   "Banjo casing.003",
+   "visible",
+   "02.1   Housing & final drive"
+  ],
+  [
+   "Banjo casing.001",
+   "Banjo casing.005",
+   "visible",
+   "03.1   Housing & final drive"
+  ],
+  [
+   "Piston 1",
+   "Piston 1.001",
+   "other",
+   "16.1   Crankshaft, pistons & rods"
+  ],
+  [
+   "Piston 2",
+   "Piston 2.001",
+   "other",
+   "16.1   Crankshaft, pistons & rods"
+  ],
+  [
+   "Piston 3",
+   "Piston 3.001",
+   "other",
+   "16.1   Crankshaft, pistons & rods"
+  ],
+  [
+   "Piston 4",
+   "Piston 4.001",
+   "other",
+   "16.1   Crankshaft, pistons & rods"
+  ],
+  [
+   "Cam sprocket web",
+   "Cam sprocket web.001",
+   "other",
+   "16.21   Timing drive and tensioner"
+  ],
+  [
+   "Transmission bearing plate",
+   "Transmission bearing plate.001",
+   "visible",
+   "12.1   Bellhousing and clutch cable"
+  ],
+  [
+   "R22 / North light",
+   "R22 / North light",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright",
+   "R22 / Upright",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright",
+   "R22 / Edge of upright",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.001",
+   "R22 / Upright.001",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.001",
+   "R22 / Edge of upright.001",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.002",
+   "R22 / Upright.002",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.002",
+   "R22 / Edge of upright.002",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.003",
+   "R22 / Upright.003",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.003",
+   "R22 / Edge of upright.003",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.004",
+   "R22 / Upright.004",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.004",
+   "R22 / Edge of upright.004",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.005",
+   "R22 / Upright.005",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.005",
+   "R22 / Edge of upright.005",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Upright.006",
+   "R22 / Upright.006",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Edge of upright.006",
+   "R22 / Edge of upright.006",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Lintel",
+   "R22 / Lintel",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R22 / Skylight",
+   "R22 / Skylight",
+   "other",
+   "R22 | Reflection panels • studio"
+  ],
+  [
+   "R34 / LH outside / Bridge • folded steel",
+   "R34 / LH outside / Bridge • folded steel",
+   "visible",
+   "R34 | LH outside"
+  ],
+  [
+   "R34 / RH outside / Bridge • folded steel",
+   "R34 / RH outside / Bridge • folded steel",
+   "visible",
+   "R34 | RH outside"
+  ]
+ ]
+}

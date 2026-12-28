@@ -1,0 +1,593 @@
+{
+ "blender": "5.3.0",
+ "source_version": [
+  5,
+  3,
+  31
+ ],
+ "scene": "SJ413Q R34 | Complete vehicle",
+ "view_layer": "57  |  SJ413Q  |  Cabin R26",
+ "layers": 63,
+ "start": 1,
+ "end": 1083,
+ "initial": 31,
+ "fps": 24.0,
+ "camera": "R34 | Outside",
+ "unit": 1.0,
+ "objects": {
+  "CAMERA": 322,
+  "MESH": 10260,
+  "CURVE": 287,
+  "EMPTY": 176,
+  "FONT": 21,
+  "LIGHT": 33
+ },
+ "visible": {
+  "CAMERA": 150,
+  "MESH": 8936,
+  "CURVE": 275,
+  "EMPTY": 168,
+  "FONT": 20,
+  "LIGHT": 22
+ },
+ "animated": {
+  "EMPTY": 147,
+  "MESH": 102,
+  "FONT": 1
+ },
+ "constraints": {
+  "COPY_LOCATION": 1,
+  "LIMIT_ROTATION": 4,
+  "LIMIT_LOCATION": 2
+ },
+ "modifiers": {
+  "BEVEL": 9004,
+  "WEIGHTED_NORMAL": 9004,
+  "SOLIDIFY": 9,
+  "HOOK": 2
+ },
+ "shape_keys": 49,
+ "rigid_bodies": 0,
+ "rigid_world": false,
+ "physical_constraints": 0,
+ "drivers": 135,
+ "invalid": [],
+ "images": {
+  "packed": 75
+ },
+ "missing_local_images": [],
+ "external_libraries": 0,
+ "markers": [
+  [
+   1,
+   "RH lock"
+  ],
+  [
+   31,
+   "Straight / inspection"
+  ],
+  [
+   61,
+   "LH lock"
+  ],
+  [
+   76,
+   "Center"
+  ],
+  [
+   91,
+   "Parking lever"
+  ],
+  [
+   100,
+   "Release"
+  ],
+  [
+   119,
+   "Door inspection"
+  ],
+  [
+   145,
+   "Ride height"
+  ],
+  [
+   169,
+   "Heave"
+  ],
+  [
+   193,
+   "Static datum"
+  ],
+  [
+   217,
+   "RH front high"
+  ],
+  [
+   241,
+   "LH front high"
+  ],
+  [
+   265,
+   "Return"
+  ],
+  [
+   145,
+   "Fixed handwheel"
+  ],
+  [
+   265,
+   "Coupled test A"
+  ],
+  [
+   289,
+   "Lock + compression"
+  ],
+  [
+   337,
+   "Cross A / right"
+  ],
+  [
+   361,
+   "Cross B / left"
+  ],
+  [
+   385,
+   "Coupled test B"
+  ],
+  [
+   409,
+   "Opposite + compression"
+  ],
+  [
+   457,
+   "Cross A / left"
+  ],
+  [
+   481,
+   "Cross B / right"
+  ],
+  [
+   505,
+   "Straight ahead"
+  ],
+  [
+   19,
+   "Gear 1  /  3.652"
+  ],
+  [
+   103,
+   "Gear 2  /  1.948"
+  ],
+  [
+   187,
+   "Gear 3  /  1.424"
+  ],
+  [
+   271,
+   "Gear 4  /  1.0"
+  ],
+  [
+   355,
+   "Gear 5  /  0.795"
+  ],
+  [
+   439,
+   "Gear R  /  3.466"
+  ],
+  [
+   102,
+   "Bonnet up"
+  ],
+  [
+   120,
+   "All openings"
+  ],
+  [
+   75,
+   "Glass lowered"
+  ],
+  [
+   185,
+   "Glass seated"
+  ],
+  [
+   721,
+   "2H  |  Turn"
+  ],
+  [
+   842,
+   "4H  |  Bump"
+  ],
+  [
+   963,
+   "4L  |  Cross-axle"
+  ],
+  [
+   333,
+   "Wipers | full travel"
+  ],
+  [
+   505,
+   "Starter | throw test"
+  ],
+  [
+   333,
+   "R27   Park"
+  ],
+  [
+   369,
+   "R27   Top of sweep"
+  ],
+  [
+   405,
+   "R27   Return"
+  ],
+  [
+   31,
+   "R28   Mirrors / parked"
+  ],
+  [
+   75,
+   "R28   Mirrors / windows down"
+  ],
+  [
+   120,
+   "R28   Mirrors / doors open"
+  ],
+  [
+   75,
+   "R29   closed"
+  ],
+  [
+   117,
+   "R29   supported"
+  ],
+  [
+   145,
+   "R29   latched"
+  ],
+  [
+   110,
+   "R33   /   Strap midway"
+  ],
+  [
+   99,
+   "R34   /   Full pull"
+  ],
+  [
+   93,
+   "R34   /   At rest"
+  ]
+ ],
+ "channels": [
+  "4WD indicator",
+  "Low range",
+  "Crank degrees",
+  "Steering degrees",
+  "Terrain source",
+  "Clutch engaged"
+ ],
+ "modes": {
+  "Kingpin pivot -1": "QUATERNION",
+  "Kingpin pivot 1": "QUATERNION",
+  "Steering damper slide": "QUATERNION",
+  "Steering damper anchor": "QUATERNION",
+  "Track linkage": "QUATERNION",
+  "Drag linkage": "QUATERNION",
+  "Sector axis": "QUATERNION",
+  "Equalizer travel": "XYZ",
+  "Brake actuator -1": "XYZ",
+  "Brake actuator 1": "XYZ",
+  "R15 / Starter drive": "XYZ",
+  "Door swing -1": "XYZ",
+  "Door swing 1": "XYZ",
+  "R16 / Rear lift glass": "XYZ",
+  "Steering wheel axis": "QUATERNION",
+  "Hand lever axis": "XYZ",
+  "R26 / Sweep / equaliser datum": "XYZ",
+  "R26 / Sweep / moving boss": "XYZ",
+  "R26 / Motor / crank axis": "AXIS_ANGLE",
+  "R26 / Motor / link origin": "AXIS_ANGLE",
+  "R26 / Cabin configuration": "XYZ",
+  "R15 / Wiper sweep": "AXIS_ANGLE",
+  "R15 / Wiper sweep.001": "AXIS_ANGLE",
+  "R28 / LH / Mirror aim": "XYZ",
+  "R28 / RH / Mirror aim": "XYZ",
+  "R31 / LH  •  tilt axis": "XYZ",
+  "R31 / RH  •  tilt axis": "XYZ",
+  "Front LH  |  wheel centre": "XYZ",
+  "Front LH  |  spring seat": "XYZ",
+  "Front RH  |  wheel centre": "XYZ",
+  "Front RH  |  spring seat": "XYZ",
+  "Rear LH  |  wheel centre": "XYZ",
+  "Rear LH  |  spring seat": "XYZ",
+  "Rear RH  |  wheel centre": "XYZ",
+  "Rear RH  |  spring seat": "XYZ",
+  "R06 / Front live axle": "QUATERNION",
+  "R06 / Rear live axle": "QUATERNION",
+  "FL / clip -1": "QUATERNION",
+  "FL / clip 1": "QUATERNION",
+  "FL / shackle": "QUATERNION",
+  "FL / cylinder": "QUATERNION",
+  "FL / rod": "QUATERNION",
+  "FR / clip -1": "QUATERNION",
+  "FR / clip 1": "QUATERNION",
+  "FR / shackle": "QUATERNION",
+  "FR / cylinder": "QUATERNION",
+  "FR / rod": "QUATERNION",
+  "RL / clip -1": "QUATERNION",
+  "RL / clip 1": "QUATERNION",
+  "RL / shackle": "QUATERNION",
+  "RL / cylinder": "QUATERNION",
+  "RL / rod": "QUATERNION",
+  "RR / clip -1": "QUATERNION",
+  "RR / clip 1": "QUATERNION",
+  "RR / shackle": "QUATERNION",
+  "RR / cylinder": "QUATERNION",
+  "RR / rod": "QUATERNION",
+  "Intermediate / slip half": "QUATERNION",
+  "Intermediate / tube half": "QUATERNION",
+  "Front / slip half": "QUATERNION",
+  "Front / tube half": "QUATERNION",
+  "Rear / slip half": "QUATERNION",
+  "Rear / tube half": "QUATERNION",
+  "LH / stabilizer drop link": "QUATERNION",
+  "RH / stabilizer drop link": "QUATERNION",
+  "Column spindle 1": "QUATERNION",
+  "Column spindle 2": "QUATERNION",
+  "Column spindle 3": "QUATERNION",
+  "R08 / crank": "XYZ",
+  "R08 / cam": "XYZ",
+  "R08 / pump": "XYZ",
+  "R08 / alternator": "XYZ",
+  "R08 / rod 1": "XYZ",
+  "R08 / piston 1": "QUATERNION",
+  "R08 / rod 2": "XYZ",
+  "R08 / piston 2": "QUATERNION",
+  "R08 / rod 3": "XYZ",
+  "R08 / piston 3": "QUATERNION",
+  "R08 / rod 4": "XYZ",
+  "R08 / piston 4": "QUATERNION",
+  "R08 / exhaust 1": "QUATERNION",
+  "R08 / rocker exhaust 1": "XYZ",
+  "R08 / inlet 1": "QUATERNION",
+  "R08 / rocker inlet 1": "XYZ",
+  "R08 / exhaust 2": "QUATERNION",
+  "R08 / rocker exhaust 2": "XYZ",
+  "R08 / inlet 2": "QUATERNION",
+  "R08 / rocker inlet 2": "XYZ",
+  "R08 / exhaust 3": "QUATERNION",
+  "R08 / rocker exhaust 3": "XYZ",
+  "R08 / inlet 3": "QUATERNION",
+  "R08 / rocker inlet 3": "XYZ",
+  "R08 / exhaust 4": "QUATERNION",
+  "R08 / rocker exhaust 4": "XYZ",
+  "R08 / inlet 4": "QUATERNION",
+  "R08 / rocker inlet 4": "XYZ",
+  "R08 / transfer input": "XYZ",
+  "R08 / cardan": "AXIS_ANGLE",
+  "R09 / Input": "XYZ",
+  "R09 / Output": "XYZ",
+  "R09 / Counter": "XYZ",
+  "R09 / Third": "XYZ",
+  "R09 / Second": "XYZ",
+  "R09 / First": "XYZ",
+  "R09 / Fifth": "XYZ",
+  "R09 / Reverse": "XYZ",
+  "R09 / Idler": "XYZ",
+  "R09 / Range counter": "XYZ",
+  "R09 / High free": "XYZ",
+  "R09 / Low free": "XYZ",
+  "R09 / Rail 3-4": "XYZ",
+  "R09 / Sleeve 3-4": "XYZ",
+  "R09 / Rail 1-2": "XYZ",
+  "R09 / Sleeve 1-2": "XYZ",
+  "R09 / Rail 5-R": "XYZ",
+  "R09 / Sleeve 5-R": "XYZ",
+  "R09 / Gate lever": "XYZ",
+  "R09 / Throwout": "XYZ",
+  "R09 / Clutch release": "XYZ",
+  "R10 / tensioner": "XYZ",
+  "R12 / Front pinion": "QUATERNION",
+  "R12 / Front carrier": "QUATERNION",
+  "R12 / Front cross 0": "QUATERNION",
+  "R12 / Front cross 1": "QUATERNION",
+  "R12 / FL halfshaft": "QUATERNION",
+  "R12 / FL hub": "QUATERNION",
+  "R12 / FL bisector": "QUATERNION",
+  "R12 / FL rollers": "QUATERNION",
+  "R12 / FL spindle": "QUATERNION",
+  "R12 / FR halfshaft": "QUATERNION",
+  "R12 / FR hub": "QUATERNION",
+  "R12 / FR bisector": "QUATERNION",
+  "R12 / FR rollers": "QUATERNION",
+  "R12 / FR spindle": "QUATERNION",
+  "R12 / Rear pinion": "QUATERNION",
+  "R12 / Rear carrier": "QUATERNION",
+  "R12 / Rear cross 0": "QUATERNION",
+  "R12 / Rear cross 1": "QUATERNION",
+  "R12 / RL halfshaft": "QUATERNION",
+  "R12 / RR halfshaft": "QUATERNION",
+  "R13 / Bonnet hinges": "XYZ",
+  "R13 / Prop rod": "XYZ",
+  "R13 / Rear door": "XYZ",
+  "R12 / R15 Front output": "XYZ",
+  "R12 / R15 Rear output": "XYZ",
+  "R15 / Test inputs and indication": "XYZ",
+  "R14 / LH / Main": "XYZ",
+  "R14 / LH / Follower": "XYZ",
+  "R14 / LH / Lift": "XYZ",
+  "R14 / LH / Anchor": "XYZ",
+  "R14 / LH / Hand crank": "XYZ",
+  "R14 / LH / A": "XYZ",
+  "R14 / LH / C": "XYZ",
+  "R14 / LH / D": "XYZ",
+  "R14 / LH / B": "XYZ",
+  "R14 / LH / E": "XYZ",
+  "R14 / RH / Main": "XYZ",
+  "R14 / RH / Follower": "XYZ",
+  "R14 / RH / Lift": "XYZ",
+  "R14 / RH / Anchor": "XYZ",
+  "R14 / RH / Hand crank": "XYZ",
+  "R14 / RH / A": "XYZ",
+  "R14 / RH / C": "XYZ",
+  "R14 / RH / D": "XYZ",
+  "R14 / RH / B": "XYZ",
+  "R14 / RH / E": "XYZ",
+  "R24 / LH / Raise handle": "XYZ",
+  "R24 / RH / Raise handle": "XYZ",
+  "R24 / LH / Striker release": "XYZ",
+  "R24 / RH / Striker release": "XYZ",
+  "R34 / LH cylinder / Turn key": "XYZ",
+  "R34 / LH release / Pull inside": "XYZ",
+  "R34 / LH lock button / Depress": "XYZ",
+  "R34 / RH cylinder / Turn key": "XYZ",
+  "R34 / RH release / Pull inside": "XYZ",
+  "R34 / RH lock button / Depress": "XYZ"
+ },
+ "actions": {
+  "Kingpin pivot -1": "Kingpin pivot -1Action.001",
+  "Kingpin pivot 1": "Kingpin pivot 1Action.001",
+  "Steering damper slide": "Steering damper slideAction.001",
+  "Steering damper anchor": "Steering damper anchorAction.001",
+  "Track linkage": "Track linkageAction.001",
+  "Drag linkage": "Drag linkageAction.001",
+  "Sector axis": "Sector axisAction.001",
+  "Equalizer travel": "Equalizer travelAction",
+  "Brake actuator -1": "Brake actuator -1Action",
+  "Brake actuator 1": "Brake actuator 1Action",
+  "R15 / Starter drive": "R15 / Starter driveAction",
+  "Door swing -1": "Door swing -1Action",
+  "Door swing 1": "Door swing 1Action",
+  "R16 / Rear lift glass": "R16 / Rear lift glassAction",
+  "Steering wheel axis": "Steering wheel axisAction.001",
+  "Hand lever axis": "Hand lever axisAction",
+  "R26 / Motor / crank axis": "R26 / Motor / crank axisAction",
+  "R26 / Motor / link origin": "R26 / Motor / link originAction",
+  "R15 / Wiper sweep": "R15 / Wiper sweepAction",
+  "R15 / Wiper sweep.001": "R15 / Wiper sweep.001Action",
+  "R06 / Front live axle": "R06 / Front live axleAction",
+  "R06 / Rear live axle": "R06 / Rear live axleAction",
+  "FL / clip -1": "FL / clip -1Action",
+  "FL / clip 1": "FL / clip 1Action",
+  "FL / shackle": "FL / shackleAction",
+  "FL / cylinder": "FL / cylinderAction",
+  "FL / rod": "FL / rodAction",
+  "FR / clip -1": "FR / clip -1Action",
+  "FR / clip 1": "FR / clip 1Action",
+  "FR / shackle": "FR / shackleAction",
+  "FR / cylinder": "FR / cylinderAction",
+  "FR / rod": "FR / rodAction",
+  "RL / clip -1": "RL / clip -1Action",
+  "RL / clip 1": "RL / clip 1Action",
+  "RL / shackle": "RL / shackleAction",
+  "RL / cylinder": "RL / cylinderAction",
+  "RL / rod": "RL / rodAction",
+  "RR / clip -1": "RR / clip -1Action",
+  "RR / clip 1": "RR / clip 1Action",
+  "RR / shackle": "RR / shackleAction",
+  "RR / cylinder": "RR / cylinderAction",
+  "RR / rod": "RR / rodAction",
+  "Intermediate / slip half": "Intermediate / slip halfAction",
+  "Intermediate / tube half": "Intermediate / tube halfAction",
+  "Front / slip half": "Front / slip halfAction.001",
+  "Front / tube half": "Front / tube halfAction.001",
+  "Rear / slip half": "Rear / slip halfAction.001",
+  "Rear / tube half": "Rear / tube halfAction.001",
+  "LH / stabilizer drop link": "LH / stabilizer drop linkAction",
+  "RH / stabilizer drop link": "RH / stabilizer drop linkAction",
+  "Column spindle 1": "Column spindle 1Action",
+  "Column spindle 2": "Column spindle 2Action",
+  "Column spindle 3": "Column spindle 3Action",
+  "R08 / crank": "R08 / crankAction",
+  "R08 / cam": "R08 / camAction",
+  "R08 / pump": "R08 / pumpAction",
+  "R08 / alternator": "R08 / alternatorAction",
+  "R08 / rod 1": "R08 / rod 1Action",
+  "R08 / piston 1": "R08 / piston 1Action",
+  "R08 / rod 2": "R08 / rod 2Action",
+  "R08 / piston 2": "R08 / piston 2Action",
+  "R08 / rod 3": "R08 / rod 3Action",
+  "R08 / piston 3": "R08 / piston 3Action",
+  "R08 / rod 4": "R08 / rod 4Action",
+  "R08 / piston 4": "R08 / piston 4Action",
+  "R08 / exhaust 1": "R08 / exhaust 1Action",
+  "R08 / rocker exhaust 1": "R08 / rocker exhaust 1Action",
+  "R08 / inlet 1": "R08 / inlet 1Action",
+  "R08 / rocker inlet 1": "R08 / rocker inlet 1Action",
+  "R08 / exhaust 2": "R08 / exhaust 2Action",
+  "R08 / rocker exhaust 2": "R08 / rocker exhaust 2Action",
+  "R08 / inlet 2": "R08 / inlet 2Action",
+  "R08 / rocker inlet 2": "R08 / rocker inlet 2Action",
+  "R08 / exhaust 3": "R08 / exhaust 3Action",
+  "R08 / rocker exhaust 3": "R08 / rocker exhaust 3Action",
+  "R08 / inlet 3": "R08 / inlet 3Action",
+  "R08 / rocker inlet 3": "R08 / rocker inlet 3Action",
+  "R08 / exhaust 4": "R08 / exhaust 4Action",
+  "R08 / rocker exhaust 4": "R08 / rocker exhaust 4Action",
+  "R08 / inlet 4": "R08 / inlet 4Action",
+  "R08 / rocker inlet 4": "R08 / rocker inlet 4Action",
+  "R08 / transfer input": "R08 / transfer inputAction.001",
+  "R08 / cardan": "R08 / cardanAction.001",
+  "R09 / Input": "R09 / InputAction",
+  "R09 / Output": "R09 / OutputAction",
+  "R09 / Counter": "R09 / CounterAction",
+  "R09 / Third": "R09 / ThirdAction",
+  "R09 / Second": "R09 / SecondAction",
+  "R09 / First": "R09 / FirstAction",
+  "R09 / Fifth": "R09 / FifthAction",
+  "R09 / Reverse": "R09 / ReverseAction",
+  "R09 / Idler": "R09 / IdlerAction",
+  "R09 / Range counter": "R09 / Range counterAction",
+  "R09 / High free": "R09 / High freeAction",
+  "R09 / Low free": "R09 / Low freeAction",
+  "R09 / Rail 3-4": "R09 / Rail 3-4Action",
+  "R09 / Sleeve 3-4": "R09 / Sleeve 3-4Action",
+  "R09 / Rail 1-2": "R09 / Rail 1-2Action",
+  "R09 / Sleeve 1-2": "R09 / Sleeve 1-2Action",
+  "R09 / Rail 5-R": "R09 / Rail 5-RAction",
+  "R09 / Sleeve 5-R": "R09 / Sleeve 5-RAction",
+  "R09 / Gate lever": "R09 / Gate leverAction",
+  "R09 / Throwout": "R09 / ThrowoutAction",
+  "R09 / Clutch release": "R09 / Clutch releaseAction",
+  "R10 / tensioner": "R10 / tensionerAction",
+  "R12 / Front pinion": "R12 / Front pinionAction",
+  "R12 / Front carrier": "R12 / Front carrierAction",
+  "R12 / Front cross 0": "R12 / Front cross 0Action",
+  "R12 / Front cross 1": "R12 / Front cross 1Action",
+  "R12 / FL halfshaft": "R12 / FL halfshaftAction",
+  "R12 / FL hub": "R12 / FL hubAction",
+  "R12 / FL bisector": "R12 / FL bisectorAction",
+  "R12 / FL rollers": "R12 / FL rollersAction",
+  "R12 / FL spindle": "R12 / FL spindleAction",
+  "R12 / FR halfshaft": "R12 / FR halfshaftAction",
+  "R12 / FR hub": "R12 / FR hubAction",
+  "R12 / FR bisector": "R12 / FR bisectorAction",
+  "R12 / FR rollers": "R12 / FR rollersAction",
+  "R12 / FR spindle": "R12 / FR spindleAction",
+  "R12 / Rear pinion": "R12 / Rear pinionAction",
+  "R12 / Rear carrier": "R12 / Rear carrierAction",
+  "R12 / Rear cross 0": "R12 / Rear cross 0Action",
+  "R12 / Rear cross 1": "R12 / Rear cross 1Action",
+  "R12 / RL halfshaft": "R12 / RL halfshaftAction",
+  "R12 / RR halfshaft": "R12 / RR halfshaftAction",
+  "R13 / Bonnet hinges": "R13 / Bonnet hingesAction",
+  "R13 / Prop rod": "R13 / Prop rodAction",
+  "R13 / Rear door": "R13 / Rear doorAction",
+  "R12 / R15 Front output": "R12 / R15 Front outputAction",
+  "R12 / R15 Rear output": "R12 / R15 Rear outputAction",
+  "R15 / Test inputs and indication": "R15 / Test inputs and indicationAction",
+  "R14 / LH / Main": "R14 / LH / MainAction",
+  "R14 / LH / Follower": "R14 / LH / FollowerAction",
+  "R14 / LH / Lift": "R14 / LH / LiftAction",
+  "R14 / LH / Hand crank": "R14 / LH / Hand crankAction",
+  "R14 / RH / Main": "R14 / RH / MainAction",
+  "R14 / RH / Follower": "R14 / RH / FollowerAction",
+  "R14 / RH / Lift": "R14 / RH / LiftAction",
+  "R14 / RH / Hand crank": "R14 / RH / Hand crankAction",
+  "R24 / LH / Raise handle": "R24 / LH / Raise handleAction",
+  "R24 / RH / Raise handle": "R24 / RH / Raise handleAction",
+  "R24 / LH / Striker release": "R24 / LH / Striker releaseAction",
+  "R24 / RH / Striker release": "R24 / RH / Striker releaseAction"
+ }
+}

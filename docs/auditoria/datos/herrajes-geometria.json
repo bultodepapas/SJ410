@@ -1,0 +1,6110 @@
+{
+  "source": "SJ413Q_R34_Parts.blend",
+  "sha256": "c43a0f0a494816c781d4dcd9d0537ca7ab7256d03b13763f01d8edfd1cbfac70",
+  "blender": "5.3.0",
+  "fps": 24.0,
+  "scale_length": 1.0,
+  "timeline": [
+    1,
+    150
+  ],
+  "scene": "SJ413Q R34 | Door hardware",
+  "types_in_scene": {
+    "CAMERA": 10,
+    "EMPTY": 7,
+    "MESH": 138,
+    "LIGHT": 4
+  },
+  "roots": [
+    "01   Exterior • assembled",
+    "02   Exterior • return",
+    "03   Release • face",
+    "04   Release • carrier",
+    "05   Key • face",
+    "06   Key • cam",
+    "07   Lock • knob"
+  ],
+  "texts": [
+    "00 | R34 • Parts guide"
+  ],
+  "constraints": 0,
+  "drivers": 0,
+  "shape_keys": 0,
+  "actions": 90,
+  "modifiers": {
+    "BEVEL": 118,
+    "WEIGHTED_NORMAL": 118
+  },
+  "materials_with_bump": [
+    "R34 / Cast zinc",
+    "R34 / Charcoal ABS",
+    "R34 / Nylon 6",
+    "R34 / Passivated steel",
+    "R34 / Rubber band",
+    "R34 / Yellow passivation"
+  ],
+  "objects": {
+    "01 / Bowl • inner wall": {
+      "vertices": 1880,
+      "faces": 2080,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 6686.912033,
+      "triangles": 3772,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -67.797148,
+          -29.487367,
+          -18.580008
+        ],
+        [
+          67.602252,
+          27.899413,
+          -17.260002
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -168.797148,
+          0.379966,
+          -117.899413
+        ],
+        [
+          -33.397748,
+          1.699972,
+          -60.512633
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Bowl • scooped return": {
+      "vertices": 360,
+      "faces": 360,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 4632.530612,
+      "triangles": 720,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -79.722059,
+          -38.147266,
+          -18.559963
+        ],
+        [
+          79.472342,
+          36.112538,
+          -9.259968
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -180.722059,
+          0.400012,
+          -126.112538
+        ],
+        [
+          -21.527658,
+          9.700007,
+          -51.852734
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Bowl • stud support": {
+      "vertices": 1920,
+      "faces": 1920,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1308.167485,
+      "triangles": 3840,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -32.423035,
+          3.430018,
+          -17.28541
+        ],
+        [
+          -17.263654,
+          18.589398,
+          -1.829988
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -133.423035,
+          1.674564,
+          -108.589398
+        ],
+        [
+          -118.263654,
+          17.129986,
+          -93.430018
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Bowl • stud support.001": {
+      "vertices": 1920,
+      "faces": 1920,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1308.161776,
+      "triangles": 3840,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          19.189252,
+          -2.907178,
+          -17.28541
+        ],
+        [
+          34.348633,
+          12.252203,
+          -1.829988
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -81.810748,
+          1.674564,
+          -102.252203
+        ],
+        [
+          -66.651367,
+          17.129986,
+          -87.092822
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Bridge • clinch stud": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 412.505558,
+      "triangles": 2880,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -28.843411,
+          7.009919,
+          -18.660002
+        ],
+        [
+          -20.843573,
+          15.009534,
+          5.140012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -129.843411,
+          0.299972,
+          -105.009534
+        ],
+        [
+          -121.843573,
+          24.099987,
+          -97.009919
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Bridge • clinch stud.001": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 412.506095,
+      "triangles": 2880,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          22.769105,
+          0.672709,
+          -18.660002
+        ],
+        [
+          30.768825,
+          8.67231,
+          5.140012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -78.230895,
+          0.299972,
+          -98.67231
+        ],
+        [
+          -70.231175,
+          24.099987,
+          -90.672709
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856777
+    },
+    "01 / Bridge • ear": {
+      "vertices": 668,
+      "faces": 718,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 196.263546,
+      "triangles": 1336,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -39.026957,
+          6.749508,
+          -9.215667
+        ],
+        [
+          -36.119189,
+          18.791379,
+          4.070018
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -140.026957,
+          9.744307,
+          -108.791379
+        ],
+        [
+          -137.119189,
+          23.029992,
+          -96.749508
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Bridge • ear.001": {
+      "vertices": 668,
+      "faces": 718,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 196.263545,
+      "triangles": 1336,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          38.093832,
+          -2.719733,
+          -9.215667
+        ],
+        [
+          41.001599,
+          9.322138,
+          4.070018
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -62.906168,
+          9.744307,
+          -99.322138
+        ],
+        [
+          -59.998401,
+          23.029992,
+          -87.280267
+        ]
+      ],
+      "delta_66_mm": [
+        1.218695,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Bridge • flange nut": {
+      "vertices": 1968,
+      "faces": 1968,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 204.906521,
+      "triangles": 3936,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -30.563237,
+          5.289918,
+          -18.109969
+        ],
+        [
+          -19.123761,
+          16.729519,
+          -14.389984
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -131.563237,
+          0.850005,
+          -106.729519
+        ],
+        [
+          -120.123761,
+          4.569991,
+          -95.289918
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Bridge • flange nut.001": {
+      "vertices": 1968,
+      "faces": 1968,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 204.907221,
+      "triangles": 3936,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          21.049291,
+          -1.047301,
+          -18.109969
+        ],
+        [
+          32.488767,
+          10.392301,
+          -14.389984
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -79.950709,
+          0.850005,
+          -100.392301
+        ],
+        [
+          -68.511233,
+          4.569991,
+          -88.952699
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Bridge • folded steel": {
+      "vertices": 1216,
+      "faces": 1312,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2067.430821,
+      "triangles": 2436,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -41.466359,
+          -4.570673,
+          2.589951
+        ],
+        [
+          43.525935,
+          20.278933,
+          4.14003
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 28,
+      "world_aabb_gltf_mm": [
+        [
+          -142.466359,
+          21.549925,
+          -110.278933
+        ],
+        [
+          -57.474065,
+          23.100004,
+          -85.429327
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Bridge • rolled thread": {
+      "vertices": 3325,
+      "faces": 3320,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 44.204585,
+      "triangles": 6646,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -27.324798,
+          8.528544,
+          -18.514561
+        ],
+        [
+          -22.360617,
+          13.491033,
+          0.625443
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -128.324798,
+          0.445413,
+          -103.491033
+        ],
+        [
+          -123.360617,
+          19.585417,
+          -98.528544
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Bridge • rolled thread.001": {
+      "vertices": 3325,
+      "faces": 3320,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 44.204575,
+      "triangles": 6646,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          24.287528,
+          2.191334,
+          -18.514561
+        ],
+        [
+          29.251827,
+          7.153823,
+          0.625443
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -76.712472,
+          0.445413,
+          -97.153823
+        ],
+        [
+          -71.748173,
+          19.585417,
+          -92.191334
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Bridge • standoff": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 270.654479,
+      "triangles": 3360,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -30.973144,
+          4.87992,
+          -1.749936
+        ],
+        [
+          -18.713667,
+          17.139515,
+          2.589998
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -131.973144,
+          17.210038,
+          -107.139515
+        ],
+        [
+          -119.713667,
+          21.549972,
+          -94.87992
+        ]
+      ],
+      "delta_66_mm": [
+        1.218699,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Bridge • standoff.001": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 270.654402,
+      "triangles": 3360,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          20.639283,
+          -1.457293,
+          -1.749936
+        ],
+        [
+          32.898761,
+          10.802316,
+          2.589998
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -80.360717,
+          17.210038,
+          -100.802316
+        ],
+        [
+          -68.101239,
+          21.549972,
+          -88.542707
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.92547,
+        25.999999
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Cushion • panel seal": {
+      "vertices": 180,
+      "faces": 180,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 28465.819396,
+      "triangles": 360,
+      "material": "R34 / Rubber band",
+      "local_bounds_mm": [
+        [
+          -91.539985,
+          -45.307079,
+          -13.50998
+        ],
+        [
+          91.540086,
+          45.307205,
+          -6.309975
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -192.539985,
+          5.449994,
+          -135.307205
+        ],
+        [
+          -9.459914,
+          12.649999,
+          -44.692921
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Drawn surround": {
+      "vertices": 432,
+      "faces": 432,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 11190.83427,
+      "triangles": 864,
+      "material": "R34 / Obsidian lacquer",
+      "local_bounds_mm": [
+        [
+          -90.57935,
+          -44.607639,
+          -13.509937
+        ],
+        [
+          90.567133,
+          44.508468,
+          -3.759986
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -191.57935,
+          5.450038,
+          -134.508468
+        ],
+        [
+          -10.432867,
+          15.199988,
+          -45.392361
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "01 / Pivot • end collar": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 19.082488,
+      "triangles": 2400,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -54.292235,
+          11.728096,
+          -6.749978
+        ],
+        [
+          -52.439513,
+          17.273218,
+          -1.269986
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -155.292235,
+          12.209997,
+          -107.273218
+        ],
+        [
+          -153.439513,
+          17.689988,
+          -101.728096
+        ]
+      ],
+      "delta_66_mm": [
+        1.218706,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856778
+    },
+    "01 / Pivot • end collar.001": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 19.082488,
+      "triangles": 2400,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          54.365136,
+          -1.591004,
+          -6.749978
+        ],
+        [
+          56.217857,
+          3.954118,
+          -1.269986
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -46.634864,
+          12.209997,
+          -93.954118
+        ],
+        [
+          -44.782143,
+          17.689988,
+          -88.408996
+        ]
+      ],
+      "delta_66_mm": [
+        1.218695,
+        9.925462,
+        26.000001
+      ],
+      "stroke_mm": 27.856777
+    },
+    "01 / Pivot • pin": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 186.963464,
+      "triangles": 2880,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -54.711454,
+          8.749408,
+          -7.660019
+        ],
+        [
+          -35.007345,
+          16.126394,
+          -0.360001
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -155.711454,
+          11.299955,
+          -106.126394
+        ],
+        [
+          -136.007345,
+          18.599974,
+          -98.749408
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.925455,
+        25.999999
+      ],
+      "stroke_mm": 27.856773
+    },
+    "01 / Pivot • pin.001": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 186.963309,
+      "triangles": 2880,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          36.932871,
+          -0.444159,
+          -7.660019
+        ],
+        [
+          56.636979,
+          6.932813,
+          -0.360001
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -64.067129,
+          11.299955,
+          -96.932813
+        ],
+        [
+          -44.363021,
+          18.599974,
+          -89.555841
+        ]
+      ],
+      "delta_66_mm": [
+        1.218695,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Pivot • spring sleeve": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 87.741368,
+      "triangles": 1920,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -45.871173,
+          10.140682,
+          -6.57998
+        ],
+        [
+          -38.157608,
+          16.09547,
+          -1.439973
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -146.871173,
+          12.379995,
+          -106.09547
+        ],
+        [
+          -139.157608,
+          17.520001,
+          -100.140682
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.925462,
+        26.000002
+      ],
+      "stroke_mm": 27.856779
+    },
+    "01 / Pivot • spring sleeve.001": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 87.741368,
+      "triangles": 1920,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          40.083275,
+          -0.413196,
+          -6.57998
+        ],
+        [
+          47.796841,
+          5.541591,
+          -1.439973
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -60.916725,
+          12.379995,
+          -95.541591
+        ],
+        [
+          -53.203159,
+          17.520001,
+          -89.586804
+        ]
+      ],
+      "delta_66_mm": [
+        1.218695,
+        9.925462,
+        26.000002
+      ],
+      "stroke_mm": 27.856779
+    },
+    "01 / Pull • crank": {
+      "vertices": 1176,
+      "faces": 1292,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 3168.81029,
+      "triangles": 2356,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -54.215258,
+          0.679953,
+          -18.619979
+        ],
+        [
+          -44.722249,
+          22.705323,
+          15.470002
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -155.215258,
+          0.339996,
+          -112.705323
+        ],
+        [
+          -145.722249,
+          34.429977,
+          -90.679953
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000001
+      ],
+      "stroke_mm": 59.774579
+    },
+    "01 / Pull • crank.001": {
+      "vertices": 1176,
+      "faces": 1292,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 3168.864644,
+      "triangles": 2356,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          46.081612,
+          -11.634966,
+          -18.619979
+        ],
+        [
+          55.57474,
+          10.390419,
+          15.470002
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -54.918388,
+          0.339996,
+          -100.390419
+        ],
+        [
+          -45.42526,
+          34.429977,
+          -78.365034
+        ]
+      ],
+      "delta_66_mm": [
+        2.193648,
+        17.865829,
+        57.000001
+      ],
+      "stroke_mm": 59.774577
+    },
+    "01 / Pull • cross rib": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -18.9748,
+          -6.218491,
+          9.810018
+        ],
+        [
+          -0.959757,
+          17.411313,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -119.9748,
+          28.769992,
+          -107.411313
+        ],
+        [
+          -101.959757,
+          34.570001,
+          -83.781509
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • cross rib.001": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806222,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -32.870453,
+          -4.512301,
+          9.810018
+        ],
+        [
+          -14.855409,
+          19.117503,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -133.870453,
+          28.769992,
+          -109.117503
+        ],
+        [
+          -115.855409,
+          34.570001,
+          -85.487699
+        ]
+      ],
+      "delta_66_mm": [
+        2.193652,
+        17.865829,
+        57.000004
+      ],
+      "stroke_mm": 59.77458
+    },
+    "01 / Pull • cross rib.002": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          5.096556,
+          -10.501406,
+          9.810018
+        ],
+        [
+          16.95352,
+          16.539183,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -95.903444,
+          28.769992,
+          -106.539183
+        ],
+        [
+          -84.04648,
+          34.570001,
+          -79.498594
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865829,
+        57.000004
+      ],
+      "stroke_mm": 59.77458
+    },
+    "01 / Pull • cross rib.003": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797436,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          18.992201,
+          -12.207596,
+          9.810018
+        ],
+        [
+          30.849284,
+          14.833008,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -82.007799,
+          28.769992,
+          -104.833008
+        ],
+        [
+          -70.150716,
+          34.570001,
+          -77.792404
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • diagonal rib": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -15.89582,
+          -7.923883,
+          9.810018
+        ],
+        [
+          -4.038737,
+          19.11672,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -116.89582,
+          28.769992,
+          -109.11672
+        ],
+        [
+          -105.038737,
+          34.570001,
+          -82.076117
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • diagonal rib.001": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806222,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -29.791473,
+          -6.217708,
+          9.810018
+        ],
+        [
+          -17.934391,
+          20.822896,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -130.791473,
+          28.769992,
+          -110.822896
+        ],
+        [
+          -118.934391,
+          34.570001,
+          -83.782292
+        ]
+      ],
+      "delta_66_mm": [
+        2.193652,
+        17.865829,
+        57.000004
+      ],
+      "stroke_mm": 59.77458
+    },
+    "01 / Pull • diagonal rib.002": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -43.687119,
+          -4.51154,
+          9.810018
+        ],
+        [
+          -31.830036,
+          22.529063,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -144.687119,
+          28.769992,
+          -112.529063
+        ],
+        [
+          -132.830036,
+          34.570001,
+          -85.48846
+        ]
+      ],
+      "delta_66_mm": [
+        2.19366,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • diagonal rib.003": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          2.017576,
+          -8.796013,
+          9.810018
+        ],
+        [
+          20.032501,
+          14.833791,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -98.982424,
+          28.769992,
+          -104.833791
+        ],
+        [
+          -80.967499,
+          34.570001,
+          -81.203987
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865829,
+        57.000004
+      ],
+      "stroke_mm": 59.77458
+    },
+    "01 / Pull • diagonal rib.004": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797436,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          15.913221,
+          -10.502189,
+          9.810018
+        ],
+        [
+          33.928265,
+          13.127601,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -85.086779,
+          28.769992,
+          -103.127601
+        ],
+        [
+          -67.071735,
+          34.570001,
+          -79.497811
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • diagonal rib.005": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          29.808872,
+          -12.208357,
+          9.810018
+        ],
+        [
+          47.823797,
+          11.421447,
+          15.610027
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -71.191128,
+          28.769992,
+          -101.421447
+        ],
+        [
+          -53.176203,
+          34.570001,
+          -77.791643
+        ]
+      ],
+      "delta_66_mm": [
+        2.193648,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • grained crown": {
+      "vertices": 144,
+      "faces": 110,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 11024.843821,
+      "triangles": 284,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          -67.241541,
+          -15.915181,
+          15.220056
+        ],
+        [
+          68.329911,
+          24.778656,
+          18.660019
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -168.241541,
+          34.18003,
+          -114.778656
+        ],
+        [
+          -32.670089,
+          37.619993,
+          -74.084819
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • linkage bush": {
+      "vertices": 2400,
+      "faces": 2400,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 247.789231,
+      "triangles": 4800,
+      "material": "R34 / Violet bushing",
+      "local_bounds_mm": [
+        [
+          46.295949,
+          -3.519825,
+          -17.499921
+        ],
+        [
+          57.420913,
+          5.206035,
+          -9.679911
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -54.704051,
+          1.460053,
+          -95.206035
+        ],
+        [
+          -43.579087,
+          9.280063,
+          -86.480175
+        ]
+      ],
+      "delta_66_mm": [
+        2.193648,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Pull • moulded shell": {
+      "vertices": 360,
+      "faces": 360,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 8229.246356,
+      "triangles": 720,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -70.289655,
+          -18.571378,
+          7.99005
+        ],
+        [
+          71.362204,
+          27.305897,
+          18.440055
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -171.289655,
+          26.950024,
+          -117.305897
+        ],
+        [
+          -29.637796,
+          37.40003,
+          -71.428622
+        ]
+      ],
+      "delta_66_mm": [
+        2.193645,
+        17.865837,
+        57.000004
+      ],
+      "stroke_mm": 59.774582
+    },
+    "01 / Return • torsion coil": {
+      "vertices": 1836,
+      "faces": 1826,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 91.63297,
+      "triangles": 3668,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          -45.334863,
+          8.951485,
+          -7.913414
+        ],
+        [
+          -38.206903,
+          17.379958,
+          7.720049
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -146.334863,
+          11.046561,
+          -107.379958
+        ],
+        [
+          -139.206903,
+          26.680024,
+          -98.951485
+        ]
+      ],
+      "delta_66_mm": [
+        1.218706,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "01 / Return • torsion coil.001": {
+      "vertices": 1836,
+      "faces": 1826,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 91.73726,
+      "triangles": 3668,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          40.672486,
+          -1.625249,
+          -7.913414
+        ],
+        [
+          47.801758,
+          6.815749,
+          7.720049
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -60.327514,
+          11.046561,
+          -96.815749
+        ],
+        [
+          -53.198242,
+          26.680024,
+          -88.374751
+        ]
+      ],
+      "delta_66_mm": [
+        1.218695,
+        9.925462,
+        25.999999
+      ],
+      "stroke_mm": 27.856776
+    },
+    "02 / Bridge • clinch stud": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 412.505558,
+      "triangles": 2880,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          21.259997,
+          3.084615,
+          -5.140008
+        ],
+        [
+          29.259835,
+          11.084233,
+          18.660012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          123.260005,
+          13.819968,
+          -101.084233
+        ],
+        [
+          131.259843,
+          37.619988,
+          -93.084615
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        19.000001
+      ],
+      "stroke_mm": 22.472205
+    },
+    "02 / Bridge • clinch stud.001": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 412.506095,
+      "triangles": 2880,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -30.233936,
+          -4.152383,
+          -5.140013
+        ],
+        [
+          -22.234216,
+          3.847219,
+          18.660006
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          71.766072,
+          13.819963,
+          -93.847219
+        ],
+        [
+          79.765792,
+          37.619982,
+          -85.847617
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        18.999999
+      ],
+      "stroke_mm": 22.472203
+    },
+    "02 / Bridge • ear": {
+      "vertices": 668,
+      "faces": 718,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 196.263546,
+      "triangles": 1336,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          36.403835,
+          3.049903,
+          -4.070014
+        ],
+        [
+          39.509654,
+          15.084183,
+          9.215675
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          138.403842,
+          14.889963,
+          -105.084183
+        ],
+        [
+          141.509662,
+          28.175651,
+          -93.049903
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883222,
+        18.999999
+      ],
+      "stroke_mm": 22.472207
+    },
+    "02 / Bridge • ear.001": {
+      "vertices": 668,
+      "faces": 718,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 196.263545,
+      "triangles": 1336,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -40.53995,
+          -7.763832,
+          -4.070019
+        ],
+        [
+          -37.434131,
+          4.270448,
+          9.21567
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          61.460057,
+          14.889957,
+          -94.270448
+        ],
+        [
+          64.565877,
+          28.175646,
+          -82.236168
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        19.000001
+      ],
+      "stroke_mm": 22.472205
+    },
+    "02 / Bridge • flange nut": {
+      "vertices": 1968,
+      "faces": 1968,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 204.906521,
+      "triangles": 3936,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          19.540181,
+          1.364616,
+          14.389987
+        ],
+        [
+          30.979659,
+          12.804219,
+          18.109975
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          121.540188,
+          33.349963,
+          -102.804219
+        ],
+        [
+          132.979667,
+          37.069951,
+          -91.364616
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        35.0
+      ],
+      "stroke_mm": 36.999999
+    },
+    "02 / Bridge • flange nut.001": {
+      "vertices": 1968,
+      "faces": 1968,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 204.907221,
+      "triangles": 3936,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -31.953883,
+          -5.872398,
+          14.389983
+        ],
+        [
+          -20.514405,
+          5.567205,
+          18.109971
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          70.046124,
+          33.34996,
+          -95.567205
+        ],
+        [
+          81.485602,
+          37.069948,
+          -84.127602
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        34.999996
+      ],
+      "stroke_mm": 36.999996
+    },
+    "02 / Bridge • folded steel": {
+      "vertices": 1216,
+      "faces": 1312,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2067.430821,
+      "triangles": 2436,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -43.079019,
+          -9.477999,
+          -4.14003
+        ],
+        [
+          41.951728,
+          16.609998,
+          -2.589942
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 28,
+      "world_aabb_gltf_mm": [
+        [
+          58.920989,
+          14.819946,
+          -106.609998
+        ],
+        [
+          143.951736,
+          16.370034,
+          -80.522001
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670085,
+        11.883222,
+        19.0
+      ],
+      "stroke_mm": 22.472208
+    },
+    "02 / Bridge • rolled thread": {
+      "vertices": 3325,
+      "faces": 3320,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 44.204585,
+      "triangles": 6646,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          22.782146,
+          4.60894,
+          -0.625439
+        ],
+        [
+          27.735538,
+          9.56004,
+          18.514568
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          124.782154,
+          18.334537,
+          -99.56004
+        ],
+        [
+          129.735546,
+          37.474544,
+          -94.60894
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        19.000001
+      ],
+      "stroke_mm": 22.472205
+    },
+    "02 / Bridge • rolled thread.001": {
+      "vertices": 3325,
+      "faces": 3320,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 44.204575,
+      "triangles": 6646,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -28.711846,
+          -2.628064,
+          -0.625443
+        ],
+        [
+          -23.758336,
+          2.323036,
+          18.514564
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          73.288162,
+          18.334533,
+          -92.323036
+        ],
+        [
+          78.241671,
+          37.47454,
+          -87.371936
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        19.000001
+      ],
+      "stroke_mm": 22.472205
+    },
+    "02 / Bridge • standoff": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 270.654479,
+      "triangles": 3360,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          19.130095,
+          0.954615,
+          -2.589994
+        ],
+        [
+          31.389576,
+          13.214212,
+          1.749942
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          121.130103,
+          16.369982,
+          -103.214212
+        ],
+        [
+          133.389583,
+          20.709918,
+          -90.954615
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883222,
+        19.000001
+      ],
+      "stroke_mm": 22.472209
+    },
+    "02 / Bridge • standoff.001": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 270.654402,
+      "triangles": 3360,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -32.363869,
+          -6.282385,
+          -2.589998
+        ],
+        [
+          -20.104389,
+          5.977229,
+          1.749938
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          69.636138,
+          16.369978,
+          -95.977229
+        ],
+        [
+          81.895619,
+          20.709914,
+          -83.717615
+        ]
+      ],
+      "delta_66_mm": [
+        -1.670077,
+        11.883214,
+        19.000001
+      ],
+      "stroke_mm": 22.472205
+    },
+    "02 / Pivot • end collar": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 19.082488,
+      "triangles": 2400,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          52.745828,
+          8.297162,
+          1.269993
+        ],
+        [
+          54.681608,
+          13.844857,
+          6.749985
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          154.745836,
+          20.229969,
+          -103.844857
+        ],
+        [
+          156.681616,
+          25.709961,
+          -98.297162
+        ]
+      ],
+      "delta_66_mm": [
+        16.834557,
+        2.365947,
+        11.000004
+      ],
+      "stroke_mm": 20.248459
+    },
+    "02 / Pivot • end collar.001": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 19.082488,
+      "triangles": 2400,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -55.655918,
+          -6.913051,
+          1.269983
+        ],
+        [
+          -53.720138,
+          -1.365356,
+          6.749975
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          46.344089,
+          20.22996,
+          -88.634644
+        ],
+        [
+          48.279869,
+          25.709952,
+          -83.086949
+        ]
+      ],
+      "delta_66_mm": [
+        -16.834557,
+        -2.365947,
+        10.999998
+      ],
+      "stroke_mm": 20.248456
+    },
+    "02 / Pivot • pin": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 186.963464,
+      "triangles": 2880,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          35.355691,
+          5.025868,
+          0.360006
+        ],
+        [
+          55.079904,
+          12.709026,
+          7.660026
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          137.355699,
+          19.319982,
+          -102.709026
+        ],
+        [
+          157.079911,
+          26.620002,
+          -95.025868
+        ]
+      ],
+      "delta_66_mm": [
+        -21.7859,
+        -3.061809,
+        17.999997
+      ],
+      "stroke_mm": 28.425341
+    },
+    "02 / Pivot • pin.001": {
+      "vertices": 1442,
+      "faces": 1488,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 186.963309,
+      "triangles": 2880,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -56.054093,
+          -5.777189,
+          0.36
+        ],
+        [
+          -36.329882,
+          1.905953,
+          7.66002
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          45.945915,
+          19.319976,
+          -91.905953
+        ],
+        [
+          65.670126,
+          26.619996,
+          -84.222811
+        ]
+      ],
+      "delta_66_mm": [
+        21.785896,
+        3.061809,
+        18.000005
+      ],
+      "stroke_mm": 28.425343
+    },
+    "02 / Pivot • spring sleeve": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 87.741368,
+      "triangles": 1920,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          38.4997,
+          6.460025,
+          1.439979
+        ],
+        [
+          46.283123,
+          12.524231,
+          6.579987
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          140.499707,
+          20.399955,
+          -102.524231
+        ],
+        [
+          148.28313,
+          25.539963,
+          -96.460025
+        ]
+      ],
+      "delta_66_mm": [
+        2.226755,
+        -15.844293,
+        18.000001
+      ],
+      "stroke_mm": 24.083191
+    },
+    "02 / Pivot • spring sleeve.001": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 87.741368,
+      "triangles": 1920,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -47.257474,
+          -5.592353,
+          1.439972
+        ],
+        [
+          -39.474051,
+          0.471853,
+          6.57998
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          54.742534,
+          20.399948,
+          -90.471853
+        ],
+        [
+          62.525957,
+          25.539956,
+          -84.407647
+        ]
+      ],
+      "delta_66_mm": [
+        2.226766,
+        -15.844293,
+        18.000001
+      ],
+      "stroke_mm": 24.083192
+    },
+    "02 / Pull • crank": {
+      "vertices": 1176,
+      "faces": 1292,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 3168.81029,
+      "triangles": 2356,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          44.946688,
+          -2.851064,
+          -15.470001
+        ],
+        [
+          54.792307,
+          19.24506,
+          18.619988
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          146.946696,
+          3.489975,
+          -109.24506
+        ],
+        [
+          156.792314,
+          37.579964,
+          -87.148936
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • crank.001": {
+      "vertices": 1176,
+      "faces": 1292,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 3168.864644,
+      "triangles": 2356,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -55.120095,
+          -16.91452,
+          -15.47001
+        ],
+        [
+          -45.274358,
+          5.18162,
+          18.619979
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          46.879913,
+          3.489966,
+          -95.18162
+        ],
+        [
+          56.72565,
+          37.579955,
+          -73.08548
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • cross rib": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          1.271479,
+          -10.261009,
+          -15.610026
+        ],
+        [
+          19.689416,
+          13.085635,
+          -9.810011
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          103.271486,
+          3.34995,
+          -103.085635
+        ],
+        [
+          121.689424,
+          9.149965,
+          -79.738991
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • cross rib.001": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806222,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          15.135236,
+          -8.312576,
+          -15.610026
+        ],
+        [
+          33.553173,
+          15.034068,
+          -9.810011
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          117.135244,
+          3.34995,
+          -105.034068
+        ],
+        [
+          135.553181,
+          9.149965,
+          -81.687424
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • cross rib.002": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -16.156446,
+          -15.151835,
+          -15.610027
+        ],
+        [
+          -4.77093,
+          12.089461,
+          -9.810014
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          85.843561,
+          3.349949,
+          -102.089461
+        ],
+        [
+          97.229077,
+          9.149963,
+          -74.848165
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • cross rib.003": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797436,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -30.020315,
+          -17.100276,
+          -15.610029
+        ],
+        [
+          -18.63468,
+          10.141037,
+          -9.810016
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          71.979693,
+          3.349947,
+          -100.141037
+        ],
+        [
+          83.365327,
+          9.149961,
+          -72.899724
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          4.78763,
+          -12.208335,
+          -15.610025
+        ],
+        [
+          16.173265,
+          15.032978,
+          -9.810012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          106.787638,
+          3.349951,
+          -105.032978
+        ],
+        [
+          118.173272,
+          9.149964,
+          -77.791665
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib.001": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806222,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          18.651388,
+          -10.259913,
+          -15.610025
+        ],
+        [
+          30.037023,
+          16.9814,
+          -9.810012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          120.651396,
+          3.349951,
+          -106.9814
+        ],
+        [
+          132.03703,
+          9.149964,
+          -79.740087
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib.002": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.806223,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          32.515145,
+          -8.311495,
+          -15.610023
+        ],
+        [
+          43.900779,
+          18.929818,
+          -9.81001
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          134.515152,
+          3.349953,
+          -108.929818
+        ],
+        [
+          145.900787,
+          9.149966,
+          -81.688505
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib.003": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -19.672598,
+          -13.20451,
+          -15.610028
+        ],
+        [
+          -1.254779,
+          10.142135,
+          -9.810013
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          82.32741,
+          3.349948,
+          -100.142135
+        ],
+        [
+          100.745229,
+          9.149964,
+          -76.79549
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib.004": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797436,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -33.536466,
+          -15.152933,
+          -15.61003
+        ],
+        [
+          -15.118528,
+          8.193695,
+          -9.810014
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          68.463542,
+          3.349946,
+          -98.193695
+        ],
+        [
+          86.881479,
+          9.149962,
+          -74.847067
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • diagonal rib.005": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 168.797435,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -47.400106,
+          -17.101355,
+          -15.610032
+        ],
+        [
+          -28.982287,
+          6.245289,
+          -9.810016
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          54.599902,
+          3.349944,
+          -96.245289
+        ],
+        [
+          73.017721,
+          9.14996,
+          -72.898645
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • grained crown": {
+      "vertices": 144,
+      "faces": 110,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 11024.843821,
+      "triangles": 284,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          -67.818599,
+          -21.373251,
+          -18.660021
+        ],
+        [
+          67.800433,
+          21.501967,
+          -15.220043
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          34.181409,
+          0.299955,
+          -111.501967
+        ],
+        [
+          169.80044,
+          3.739933,
+          -68.626749
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Pull • linkage bush": {
+      "vertices": 2400,
+      "faces": 2400,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 247.789231,
+      "triangles": 4800,
+      "material": "R34 / Violet bushing",
+      "local_bounds_mm": [
+        [
+          -56.848903,
+          -8.840782,
+          9.67991
+        ],
+        [
+          -45.637998,
+          0.022775,
+          17.499921
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          45.151104,
+          28.639886,
+          -90.022775
+        ],
+        [
+          56.362009,
+          36.459897,
+          -81.159218
+        ]
+      ],
+      "delta_66_mm": [
+        -27.727507,
+        -3.896847,
+        -4e-06
+      ],
+      "stroke_mm": 28.000001
+    },
+    "02 / Pull • moulded shell": {
+      "vertices": 360,
+      "faces": 360,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 8229.246356,
+      "triangles": 720,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -70.869158,
+          -24.058773,
+          -18.440059
+        ],
+        [
+          70.869063,
+          24.058831,
+          -7.990037
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          31.130849,
+          0.519917,
+          -114.058831
+        ],
+        [
+          172.869071,
+          10.969939,
+          -65.941227
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "02 / Return • torsion coil": {
+      "vertices": 1836,
+      "faces": 1826,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 91.63297,
+      "triangles": 3668,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          38.532351,
+          5.290876,
+          -7.720045
+        ],
+        [
+          45.759128,
+          13.797221,
+          7.913421
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          140.532358,
+          11.239931,
+          -103.797221
+        ],
+        [
+          147.759136,
+          26.873397,
+          -95.290876
+        ]
+      ],
+      "delta_66_mm": [
+        2.226755,
+        -15.844293,
+        18.000001
+      ],
+      "stroke_mm": 24.083191
+    },
+    "02 / Return • torsion coil.001": {
+      "vertices": 1836,
+      "faces": 1826,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 91.73726,
+      "triangles": 3668,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          -47.278305,
+          -6.782542,
+          -7.720053
+        ],
+        [
+          -40.049415,
+          1.73289,
+          7.913413
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          54.721703,
+          11.239923,
+          -91.73289
+        ],
+        [
+          61.950592,
+          26.87339,
+          -83.217458
+        ]
+      ],
+      "delta_66_mm": [
+        2.226766,
+        -15.844293,
+        18.000001
+      ],
+      "stroke_mm": 24.083192
+    },
+    "03 / Carrier • journal": {
+      "vertices": 760,
+      "faces": 836,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 590.303466,
+      "triangles": 1520,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          25.1889,
+          -17.461476,
+          -12.864992
+        ],
+        [
+          42.286356,
+          -13.44155,
+          6.315009
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -77.811107,
+          1.020003,
+          22.441551
+        ],
+        [
+          -60.713652,
+          20.200003,
+          26.461477
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "03 / Carrier • journal.001": {
+      "vertices": 760,
+      "faces": 836,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 590.303466,
+      "triangles": 1520,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          28.184436,
+          6.935325,
+          -12.86499
+        ],
+        [
+          45.281891,
+          10.955251,
+          6.31501
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -74.815572,
+          1.020005,
+          -1.95525
+        ],
+        [
+          -57.718117,
+          20.200005,
+          2.064676
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "03 / Carrier • wings": {
+      "vertices": 1672,
+      "faces": 1808,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 5581.147031,
+      "triangles": 3352,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          2.303036,
+          -37.349549,
+          -13.585001
+        ],
+        [
+          50.679592,
+          31.29873,
+          -10.965009
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -100.696972,
+          0.299994,
+          -22.298729
+        ],
+        [
+          -52.320415,
+          2.919986,
+          46.34955
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "03 / Fixing • cross recess": {
+      "vertices": 1128,
+      "faces": 1196,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 39.496877,
+      "triangles": 2256,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          8.046545,
+          4.697348,
+          -5.844822
+        ],
+        [
+          15.983125,
+          12.633928,
+          -4.830946
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -94.953462,
+          8.040172,
+          -3.633927
+        ],
+        [
+          -87.016882,
+          9.054049,
+          4.302653
+        ]
+      ],
+      "delta_66_mm": [
+        1.096822,
+        8.932915,
+        21.000003
+      ],
+      "stroke_mm": 22.847322
+    },
+    "03 / Fixing • drive shadow": {
+      "vertices": 608,
+      "faces": 594,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 0.576673,
+      "triangles": 1212,
+      "material": "R34 / Blued steel",
+      "local_bounds_mm": [
+        [
+          9.54061,
+          6.191421,
+          -5.844827
+        ],
+        [
+          14.489047,
+          11.139858,
+          -5.789453
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -93.459398,
+          8.040168,
+          -2.139857
+        ],
+        [
+          -88.510961,
+          8.095541,
+          2.80858
+        ]
+      ],
+      "delta_66_mm": [
+        1.096822,
+        8.932916,
+        21.000001
+      ],
+      "stroke_mm": 22.84732
+    },
+    "03 / Fixing • seat": {
+      "vertices": 1202,
+      "faces": 1248,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 127.889353,
+      "triangles": 2400,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          7.759842,
+          4.410636,
+          -10.994991
+        ],
+        [
+          16.269792,
+          12.920586,
+          -5.844791
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -95.240166,
+          2.890004,
+          -3.920585
+        ],
+        [
+          -86.730216,
+          8.040204,
+          4.589365
+        ]
+      ],
+      "delta_66_mm": [
+        1.096815,
+        8.932914,
+        21.000003
+      ],
+      "stroke_mm": 22.847321
+    },
+    "03 / Fulcrum • rivet": {
+      "vertices": 1730,
+      "faces": 1776,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 384.697472,
+      "triangles": 3456,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          29.276944,
+          -17.625476,
+          -4.99502
+        ],
+        [
+          39.565752,
+          11.337902,
+          2.625017
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -73.723063,
+          8.889975,
+          -2.337901
+        ],
+        [
+          -63.434256,
+          16.510011,
+          26.625477
+        ]
+      ],
+      "delta_66_mm": [
+        1.218691,
+        9.92546,
+        27.000003
+      ],
+      "stroke_mm": 28.792362
+    },
+    "03 / Lever • boss": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2619.401769,
+      "triangles": 1920,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          26.915862,
+          -14.611214,
+          -7.795007
+        ],
+        [
+          42.562398,
+          8.226927,
+          5.425008
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -76.084146,
+          6.089988,
+          0.773074
+        ],
+        [
+          -60.43761,
+          19.310003,
+          23.611215
+        ]
+      ],
+      "delta_66_mm": [
+        -2.315521,
+        -18.858381,
+        37.0
+      ],
+      "stroke_mm": 41.593271
+    },
+    "03 / Lever • swept grip": {
+      "vertices": 504,
+      "faces": 470,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 10407.254473,
+      "triangles": 1004,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -45.111333,
+          -13.198161,
+          0.664955
+        ],
+        [
+          42.55226,
+          9.375079,
+          13.584978
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -148.111341,
+          14.549949,
+          -0.375078
+        ],
+        [
+          -60.447748,
+          27.469972,
+          22.198162
+        ]
+      ],
+      "delta_66_mm": [
+        -2.315514,
+        -18.858381,
+        37.000002
+      ],
+      "stroke_mm": 41.593272
+    },
+    "03 / Tub • countersink": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 232.135924,
+      "triangles": 3360,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          5.196316,
+          1.847062,
+          -8.574984
+        ],
+        [
+          18.833391,
+          15.484137,
+          -5.914946
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -97.803691,
+          5.310011,
+          -6.484136
+        ],
+        [
+          -84.166616,
+          7.970049,
+          7.152939
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        -1e-06,
+        13.0
+      ],
+      "stroke_mm": 13.0
+    },
+    "03 / Tub • floor": {
+      "vertices": 1120,
+      "faces": 1236,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 6399.341816,
+      "triangles": 2244,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -50.493309,
+          -21.941534,
+          -10.825008
+        ],
+        [
+          50.493338,
+          24.088023,
+          -8.574987
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -153.493317,
+          3.059986,
+          -15.088022
+        ],
+        [
+          -52.50667,
+          5.310008,
+          30.941535
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        -1e-06,
+        13.000001
+      ],
+      "stroke_mm": 13.000001
+    },
+    "03 / Tub • radiused lip": {
+      "vertices": 684,
+      "faces": 684,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 22344.289806,
+      "triangles": 1368,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          -64.463592,
+          -35.311034,
+          -10.724983
+        ],
+        [
+          64.463632,
+          37.457483,
+          6.585048
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -167.4636,
+          3.160012,
+          -28.457483
+        ],
+        [
+          -38.536376,
+          20.470042,
+          44.311035
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        -2e-06,
+        13.0
+      ],
+      "stroke_mm": 13.0
+    },
+    "04 / Carrier • journal": {
+      "vertices": 760,
+      "faces": 836,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 590.303466,
+      "triangles": 1520,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -41.989374,
+          -18.318233,
+          -6.315009
+        ],
+        [
+          -24.89882,
+          -14.011088,
+          12.864995
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          56.010634,
+          7.569989,
+          23.011089
+        ],
+        [
+          73.101188,
+          26.749993,
+          27.318234
+        ]
+      ],
+      "delta_66_mm": [
+        -11.883214,
+        -1.67007,
+        21.000005
+      ],
+      "stroke_mm": 24.186776
+    },
+    "04 / Carrier • journal.001": {
+      "vertices": 760,
+      "faces": 836,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 590.303466,
+      "triangles": 1520,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -45.410236,
+          6.022571,
+          -6.315009
+        ],
+        [
+          -28.319682,
+          10.329716,
+          12.864995
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          52.589771,
+          7.569989,
+          -1.329715
+        ],
+        [
+          69.680326,
+          26.749993,
+          2.97743
+        ]
+      ],
+      "delta_66_mm": [
+        -11.883214,
+        -1.670071,
+        21.000002
+      ],
+      "stroke_mm": 24.186773
+    },
+    "04 / Carrier • wings": {
+      "vertices": 1672,
+      "faces": 1808,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 5581.147031,
+      "triangles": 3352,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -51.003273,
+          -38.09157,
+          10.965004
+        ],
+        [
+          -2.057212,
+          30.624654,
+          13.58501
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          46.996734,
+          24.850003,
+          -21.624653
+        ],
+        [
+          95.942796,
+          27.470008,
+          47.091571
+        ]
+      ],
+      "delta_66_mm": [
+        -11.883214,
+        -1.670071,
+        21.000003
+      ],
+      "stroke_mm": 24.186774
+    },
+    "04 / Fixing • cross recess": {
+      "vertices": 1128,
+      "faces": 1196,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 39.496877,
+      "triangles": 2256,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -16.11541,
+          4.358024,
+          4.830944
+        ],
+        [
+          -8.175607,
+          12.297829,
+          5.844822
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          81.884598,
+          18.715943,
+          -3.297828
+        ],
+        [
+          89.824401,
+          19.729821,
+          4.641977
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "04 / Fixing • drive shadow": {
+      "vertices": 608,
+      "faces": 594,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 0.576673,
+      "triangles": 1212,
+      "material": "R34 / Blued steel",
+      "local_bounds_mm": [
+        [
+          -14.601986,
+          5.87145,
+          5.789453
+        ],
+        [
+          -9.689027,
+          10.784411,
+          5.844827
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          83.398021,
+          19.674451,
+          -1.78441
+        ],
+        [
+          88.310981,
+          19.729826,
+          3.12855
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "04 / Fixing • seat": {
+      "vertices": 1202,
+      "faces": 1248,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 127.889353,
+      "triangles": 2400,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -16.396573,
+          4.076873,
+          5.844789
+        ],
+        [
+          -7.89446,
+          12.578989,
+          10.994991
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          81.603435,
+          19.729788,
+          -3.578988
+        ],
+        [
+          90.105548,
+          24.879989,
+          4.923127
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "04 / Fulcrum • rivet": {
+      "vertices": 1730,
+      "faces": 1776,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 384.697472,
+      "triangles": 3456,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -39.720498,
+          -18.380937,
+          -2.625013
+        ],
+        [
+          -28.967276,
+          10.621209,
+          4.995025
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          58.279509,
+          11.259985,
+          -1.621208
+        ],
+        [
+          69.032731,
+          18.880023,
+          27.380938
+        ]
+      ],
+      "delta_66_mm": [
+        -3.618486,
+        25.746975,
+        21.999999
+      ],
+      "stroke_mm": 34.058775
+    },
+    "04 / Lever • boss": {
+      "vertices": 960,
+      "faces": 960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2619.401769,
+      "triangles": 1920,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -42.646872,
+          -15.427032,
+          -5.425009
+        ],
+        [
+          -26.67192,
+          7.577755,
+          7.795012
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          55.353136,
+          8.459989,
+          1.422246
+        ],
+        [
+          71.328088,
+          21.68001,
+          24.427033
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        2e-06,
+        10.000001
+      ],
+      "stroke_mm": 10.000001
+    },
+    "04 / Lever • swept grip": {
+      "vertices": 504,
+      "faces": 470,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 10407.254473,
+      "triangles": 1004,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -42.579432,
+          -13.978027,
+          -13.584981
+        ],
+        [
+          45.155322,
+          9.950078,
+          -0.664951
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          55.420575,
+          0.300018,
+          -0.950077
+        ],
+        [
+          143.15533,
+          13.220048,
+          22.978028
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        1e-06,
+        10.000002
+      ],
+      "stroke_mm": 10.000002
+    },
+    "04 / Tub • countersink": {
+      "vertices": 1680,
+      "faces": 1680,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 232.135924,
+      "triangles": 3360,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          -18.964064,
+          1.509352,
+          5.914944
+        ],
+        [
+          -5.326989,
+          15.14643,
+          8.574984
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          79.035944,
+          19.799942,
+          -6.146429
+        ],
+        [
+          92.673019,
+          22.459983,
+          7.490649
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "04 / Tub • floor": {
+      "vertices": 1120,
+      "faces": 1236,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 6399.341816,
+      "triangles": 2244,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -50.621446,
+          -22.814513,
+          8.574979
+        ],
+        [
+          50.621416,
+          24.707269,
+          10.825015
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          47.378562,
+          22.459977,
+          -15.707268
+        ],
+        [
+          148.621424,
+          24.710013,
+          31.814514
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "04 / Tub • radiused lip": {
+      "vertices": 684,
+      "faces": 684,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 22344.289806,
+      "triangles": 1368,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          -64.736684,
+          -36.342474,
+          -6.585058
+        ],
+        [
+          64.736649,
+          38.235189,
+          10.72499
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          33.263324,
+          7.29994,
+          -29.235188
+        ],
+        [
+          162.736657,
+          24.609988,
+          45.342475
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "05 / Cam • peened hub": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 38.189123,
+      "triangles": 2400,
+      "material": "R34 / Blued steel",
+      "local_bounds_mm": [
+        [
+          -6.229445,
+          -3.269476,
+          -8.070045
+        ],
+        [
+          2.701965,
+          5.662093,
+          -7.080071
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -120.229452,
+          0.299993,
+          94.337907
+        ],
+        [
+          -111.298043,
+          1.289967,
+          103.269476
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "05 / Cam • pierced tail": {
+      "vertices": 1164,
+      "faces": 1262,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 262.73596,
+      "triangles": 2332,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -7.511861,
+          -6.167582,
+          -7.020035
+        ],
+        [
+          17.9192,
+          6.975576,
+          -5.650022
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -121.511869,
+          1.350003,
+          93.024424
+        ],
+        [
+          -96.080807,
+          2.720016,
+          106.167582
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "05 / Cam • pivot socket": {
+      "vertices": 2400,
+      "faces": 2400,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 138.390883,
+      "triangles": 4800,
+      "material": "R34 / Acetal",
+      "local_bounds_mm": [
+        [
+          8.541289,
+          -5.18057,
+          -8.02002
+        ],
+        [
+          16.293946,
+          2.572087,
+          -3.010011
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -105.458718,
+          0.350018,
+          97.427913
+        ],
+        [
+          -97.706062,
+          5.360027,
+          105.18057
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "05 / Core • coin face": {
+      "vertices": 1160,
+      "faces": 1276,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 109.24511,
+      "triangles": 2320,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -8.752647,
+          -5.792633,
+          7.099971
+        ],
+        [
+          5.225127,
+          8.185258,
+          7.940039
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -122.752654,
+          15.470009,
+          91.814742
+        ],
+        [
+          -108.774881,
+          16.310077,
+          105.792633
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650585,
+        3.993906,
+        15.999999
+      ],
+      "stroke_mm": 28.017856
+    },
+    "05 / Core • rotor": {
+      "vertices": 1802,
+      "faces": 1872,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1904.163482,
+      "triangles": 3600,
+      "material": "R34 / Passivated steel",
+      "local_bounds_mm": [
+        [
+          -8.703827,
+          -5.743685,
+          -7.849965
+        ],
+        [
+          5.176301,
+          8.136365,
+          7.089999
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -122.703835,
+          0.520073,
+          91.863635
+        ],
+        [
+          -108.823706,
+          15.460037,
+          105.743685
+        ]
+      ],
+      "delta_66_mm": [
+        -22.65057,
+        3.993906,
+        16.000001
+      ],
+      "stroke_mm": 28.017845
+    },
+    "05 / Core • shutter highlight": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 0.117467,
+      "triangles": 716,
+      "material": "R34 / Chrome cap",
+      "local_bounds_mm": [
+        [
+          -2.675937,
+          -3.66004,
+          7.590037
+        ],
+        [
+          -0.703592,
+          6.026583,
+          7.630032
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 72,
+      "world_aabb_gltf_mm": [
+        [
+          -116.675944,
+          15.960075,
+          93.973417
+        ],
+        [
+          -114.7036,
+          16.00007,
+          103.66004
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650585,
+        3.993914,
+        15.999999
+      ],
+      "stroke_mm": 28.017857
+    },
+    "05 / Core • spring shutter": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 4.31433,
+      "triangles": 716,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          -3.367035,
+          -3.778662,
+          7.159974
+        ],
+        [
+          -0.682208,
+          6.263277,
+          7.590022
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -117.367043,
+          15.530012,
+          93.736723
+        ],
+        [
+          -114.682216,
+          15.96006,
+          103.778662
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650577,
+        3.993914,
+        16.000003
+      ],
+      "stroke_mm": 28.017853
+    },
+    "05 / Core • throat": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1.392622,
+      "triangles": 716,
+      "material": "R34 / Slot",
+      "local_bounds_mm": [
+        [
+          -3.710532,
+          -4.173567,
+          7.089999
+        ],
+        [
+          0.183019,
+          6.566186,
+          7.150022
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -117.71054,
+          15.460037,
+          93.433814
+        ],
+        [
+          -113.816988,
+          15.52006,
+          104.173567
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650585,
+        3.993914,
+        16.000002
+      ],
+      "stroke_mm": 28.017858
+    },
+    "05 / Crown • black reveal": {
+      "vertices": 2000,
+      "faces": 2000,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 45.151502,
+      "triangles": 4000,
+      "material": "R34 / Slot",
+      "local_bounds_mm": [
+        [
+          -9.432421,
+          -6.472542,
+          5.649998
+        ],
+        [
+          5.905125,
+          8.865122,
+          7.129981
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -123.432428,
+          14.020036,
+          91.134878
+        ],
+        [
+          -108.094882,
+          15.50002,
+          106.472542
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650585,
+        3.993906,
+        30.000002
+      ],
+      "stroke_mm": 37.802122
+    },
+    "05 / Crown • rolled chrome": {
+      "vertices": 5184,
+      "faces": 5184,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1142.660346,
+      "triangles": 10368,
+      "material": "R34 / Chrome cap",
+      "local_bounds_mm": [
+        [
+          -15.310578,
+          -12.350458,
+          3.249995
+        ],
+        [
+          11.783078,
+          14.743071,
+          8.070045
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -129.310585,
+          11.620033,
+          85.256929
+        ],
+        [
+          -102.21693,
+          16.440083,
+          112.350458
+        ]
+      ],
+      "delta_66_mm": [
+        -22.650585,
+        3.993906,
+        30.000001
+      ],
+      "stroke_mm": 37.802121
+    },
+    "05 / Housing • cast barrel": {
+      "vertices": 3960,
+      "faces": 3960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1595.983804,
+      "triangles": 7920,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -13.533754,
+          -10.573702,
+          -5.070012
+        ],
+        [
+          10.006265,
+          12.966318,
+          5.639989
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -127.533761,
+          3.300026,
+          87.033682
+        ],
+        [
+          -103.993743,
+          14.010027,
+          110.573702
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "05 / Retainer • U spring": {
+      "vertices": 420,
+      "faces": 408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 253.346817,
+      "triangles": 836,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -16.827417,
+          -13.461784,
+          -1.00002
+        ],
+        [
+          13.495007,
+          17.58827,
+          -0.179979
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -130.827425,
+          7.370018,
+          82.41173
+        ],
+        [
+          -100.505,
+          8.190059,
+          113.461784
+        ]
+      ],
+      "delta_66_mm": [
+        3.472961,
+        19.696161,
+        7.999999
+      ],
+      "stroke_mm": 21.540664
+    },
+    "05 / Retainer • return flange": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 105.290102,
+      "triangles": 716,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -12.253811,
+          12.364112,
+          -5.099954
+        ],
+        [
+          13.61627,
+          17.760699,
+          -0.880004
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -126.253819,
+          3.270084,
+          82.239301
+        ],
+        [
+          -100.383738,
+          7.490034,
+          87.635888
+        ]
+      ],
+      "delta_66_mm": [
+        3.472961,
+        19.696161,
+        7.999999
+      ],
+      "stroke_mm": 21.540664
+    },
+    "05 / Retainer • turned foot": {
+      "vertices": 344,
+      "faces": 334,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 20.665392,
+      "triangles": 684,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -17.6674,
+          -14.323665,
+          -1.563511
+        ],
+        [
+          -12.668782,
+          -6.614425,
+          0.239979
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -131.667407,
+          6.806527,
+          106.614425
+        ],
+        [
+          -126.66879,
+          8.610017,
+          114.323665
+        ]
+      ],
+      "delta_66_mm": [
+        3.472954,
+        19.696154,
+        7.999999
+      ],
+      "stroke_mm": 21.540656
+    },
+    "05 / Retainer • turned foot.001": {
+      "vertices": 344,
+      "faces": 334,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 20.666035,
+      "triangles": 684,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          4.34302,
+          -18.204719,
+          -1.563511
+        ],
+        [
+          9.341755,
+          -10.495459,
+          0.239979
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -109.656988,
+          6.806527,
+          110.495459
+        ],
+        [
+          -104.658253,
+          8.610017,
+          118.204719
+        ]
+      ],
+      "delta_66_mm": [
+        3.472961,
+        19.696161,
+        7.999999
+      ],
+      "stroke_mm": 21.540664
+    },
+    "05 / Seal • dust lip": {
+      "vertices": 2480,
+      "faces": 2480,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 601.561101,
+      "triangles": 4960,
+      "material": "R34 / Rubber band",
+      "local_bounds_mm": [
+        [
+          -16.461445,
+          -13.501466,
+          1.529939
+        ],
+        [
+          12.934097,
+          15.894078,
+          3.229984
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -130.461452,
+          9.899977,
+          84.105922
+        ],
+        [
+          -101.065911,
+          11.600022,
+          113.501466
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Cam • peened hub": {
+      "vertices": 1200,
+      "faces": 1200,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 38.189123,
+      "triangles": 2400,
+      "material": "R34 / Blued steel",
+      "local_bounds_mm": [
+        [
+          -2.8727,
+          -3.304014,
+          7.080071
+        ],
+        [
+          6.055191,
+          5.623736,
+          8.070046
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -37.8727,
+          15.45011,
+          94.376264
+        ],
+        [
+          -28.944809,
+          16.440085,
+          103.304014
+        ]
+      ],
+      "delta_66_mm": [
+        11.737769,
+        2.494939,
+        21.000003
+      ],
+      "stroke_mm": 24.186775
+    },
+    "06 / Cam • pierced tail": {
+      "vertices": 1164,
+      "faces": 1262,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 262.73596,
+      "triangles": 2332,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -17.981744,
+          -6.699417,
+          5.650021
+        ],
+        [
+          7.350104,
+          6.946935,
+          7.020036
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -52.981744,
+          14.02006,
+          93.053065
+        ],
+        [
+          -27.649896,
+          15.390075,
+          106.699417
+        ]
+      ],
+      "delta_66_mm": [
+        11.737769,
+        2.494939,
+        21.000003
+      ],
+      "stroke_mm": 24.186775
+    },
+    "06 / Cam • pivot socket": {
+      "vertices": 2400,
+      "faces": 2400,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 138.390883,
+      "triangles": 4800,
+      "material": "R34 / Acetal",
+      "local_bounds_mm": [
+        [
+          -16.368862,
+          -5.708773,
+          3.010009
+        ],
+        [
+          -8.61944,
+          2.040649,
+          8.020019
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -51.368862,
+          11.380048,
+          97.959351
+        ],
+        [
+          -43.61944,
+          16.390058,
+          105.708773
+        ]
+      ],
+      "delta_66_mm": [
+        11.737771,
+        2.494939,
+        36.0
+      ],
+      "stroke_mm": 37.947332
+    },
+    "06 / Core • coin face": {
+      "vertices": 1160,
+      "faces": 1276,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 109.24511,
+      "triangles": 2320,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -5.396315,
+          -5.827771,
+          -7.940039
+        ],
+        [
+          8.578843,
+          8.147529,
+          -7.09997
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -40.396315,
+          0.43,
+          91.852471
+        ],
+        [
+          -26.421157,
+          1.270069,
+          105.827771
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Core • rotor": {
+      "vertices": 1802,
+      "faces": 1872,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1904.163482,
+      "triangles": 3600,
+      "material": "R34 / Passivated steel",
+      "local_bounds_mm": [
+        [
+          -5.344574,
+          -5.775894,
+          -7.089998
+        ],
+        [
+          8.527102,
+          8.095698,
+          7.849966
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -40.344574,
+          1.280041,
+          91.904302
+        ],
+        [
+          -26.472898,
+          16.220005,
+          105.775894
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Core • shutter highlight": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 0.117467,
+      "triangles": 716,
+      "material": "R34 / Chrome cap",
+      "local_bounds_mm": [
+        [
+          0.367692,
+          -3.668363,
+          -7.63003
+        ],
+        [
+          2.667853,
+          5.95689,
+          -7.590035
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 72,
+      "world_aabb_gltf_mm": [
+        [
+          -34.632308,
+          0.740009,
+          94.04311
+        ],
+        [
+          -32.332147,
+          0.780004,
+          103.668363
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Core • spring shutter": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 4.31433,
+      "triangles": 716,
+      "material": "R34 / Music wire",
+      "local_bounds_mm": [
+        [
+          0.343838,
+          -3.784542,
+          -7.590022
+        ],
+        [
+          3.356885,
+          6.214434,
+          -7.159974
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -34.656162,
+          0.780017,
+          93.785566
+        ],
+        [
+          -31.643115,
+          1.210065,
+          103.784542
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Core • throat": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1.392622,
+      "triangles": 716,
+      "material": "R34 / Slot",
+      "local_bounds_mm": [
+        [
+          -0.520043,
+          -4.201828,
+          -7.150021
+        ],
+        [
+          3.702561,
+          6.521581,
+          -7.089999
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -35.520043,
+          1.220018,
+          93.478419
+        ],
+        [
+          -31.297439,
+          1.28004,
+          104.201828
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Crown • black reveal": {
+      "vertices": 2000,
+      "faces": 2000,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 45.151502,
+      "triangles": 4000,
+      "material": "R34 / Slot",
+      "local_bounds_mm": [
+        [
+          -6.076232,
+          -6.507538,
+          -7.129981
+        ],
+        [
+          9.258537,
+          8.827231,
+          -5.649997
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -41.076232,
+          1.240058,
+          91.172769
+        ],
+        [
+          -25.741463,
+          2.720042,
+          106.507538
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Crown • rolled chrome": {
+      "vertices": 5184,
+      "faces": 5184,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1142.660346,
+      "triangles": 10368,
+      "material": "R34 / Chrome cap",
+      "local_bounds_mm": [
+        [
+          -11.95764,
+          -12.388956,
+          -8.070044
+        ],
+        [
+          15.140145,
+          14.7087,
+          -3.249994
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -46.95764,
+          0.299995,
+          85.2913
+        ],
+        [
+          -19.859855,
+          5.120045,
+          112.388956
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Housing • cast barrel": {
+      "vertices": 3960,
+      "faces": 3960,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 1595.983804,
+      "triangles": 7920,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -10.171595,
+          -10.602967,
+          -5.63999
+        ],
+        [
+          13.354085,
+          12.922712,
+          5.070013
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -45.171595,
+          2.730049,
+          87.077288
+        ],
+        [
+          -21.645915,
+          13.440052,
+          110.602967
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "06 / Retainer • U spring": {
+      "vertices": 420,
+      "faces": 408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 253.346817,
+      "triangles": 836,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -14.046252,
+          -13.858926,
+          0.179979
+        ],
+        [
+          16.995168,
+          17.863367,
+          1.000022
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -49.046252,
+          8.550018,
+          82.136633
+        ],
+        [
+          -18.004832,
+          9.370061,
+          113.858926
+        ]
+      ],
+      "delta_66_mm": [
+        -4.158236,
+        19.562952,
+        7.0
+      ],
+      "stroke_mm": 21.189621
+    },
+    "06 / Retainer • return flange": {
+      "vertices": 360,
+      "faces": 326,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 105.290102,
+      "triangles": 716,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -14.191886,
+          11.796756,
+          0.880004
+        ],
+        [
+          11.519575,
+          18.067634,
+          5.099955
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -49.191886,
+          9.250043,
+          81.932366
+        ],
+        [
+          -23.480425,
+          13.469994,
+          88.203244
+        ]
+      ],
+      "delta_66_mm": [
+        -4.158236,
+        19.562952,
+        7.0
+      ],
+      "stroke_mm": 21.189621
+    },
+    "06 / Retainer • turned foot": {
+      "vertices": 344,
+      "faces": 334,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 20.665392,
+      "triangles": 684,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          12.788355,
+          -13.924326,
+          -0.239978
+        ],
+        [
+          18.000153,
+          -6.137449,
+          1.563512
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -22.211645,
+          8.130061,
+          106.137449
+        ],
+        [
+          -16.999847,
+          9.933551,
+          113.924326
+        ]
+      ],
+      "delta_66_mm": [
+        -4.158234,
+        19.56296,
+        7.0
+      ],
+      "stroke_mm": 21.189627
+    },
+    "06 / Retainer • turned foot.001": {
+      "vertices": 344,
+      "faces": 334,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 20.666035,
+      "triangles": 684,
+      "material": "R34 / Yellow passivation",
+      "local_bounds_mm": [
+        [
+          -9.073332,
+          -18.57117,
+          -0.23998
+        ],
+        [
+          -3.861417,
+          -10.78427,
+          1.56351
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -44.073332,
+          8.130059,
+          110.78427
+        ],
+        [
+          -38.861417,
+          9.933549,
+          118.57117
+        ]
+      ],
+      "delta_66_mm": [
+        -4.158236,
+        19.562952,
+        7.000002
+      ],
+      "stroke_mm": 21.189621
+    },
+    "06 / Seal • dust lip": {
+      "vertices": 2480,
+      "faces": 2480,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 601.561101,
+      "triangles": 4960,
+      "material": "R34 / Rubber band",
+      "local_bounds_mm": [
+        [
+          -13.10368,
+          -13.535113,
+          -3.229984
+        ],
+        [
+          16.286141,
+          15.854849,
+          -1.529938
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          -48.10368,
+          5.140055,
+          84.145151
+        ],
+        [
+          -18.713859,
+          6.840101,
+          113.535113
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "07 / Guide • barb": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 15.459677,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          10.490396,
+          -7.104225,
+          -1.299975
+        ],
+        [
+          14.445932,
+          -5.116393,
+          1.300099
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          97.490404,
+          7.995143,
+          100.116401
+        ],
+        [
+          101.445939,
+          10.595218,
+          102.104233
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "07 / Guide • barb.001": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 15.459163,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          9.129766,
+          2.749627,
+          4.854105
+        ],
+        [
+          13.236337,
+          5.962621,
+          7.322516
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          96.129774,
+          14.149223,
+          89.037387
+        ],
+        [
+          100.236345,
+          16.617634,
+          92.25038
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "07 / Guide • barb.002": {
+      "vertices": 152,
+      "faces": 150,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 15.459163,
+      "triangles": 300,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          9.129766,
+          2.749633,
+          -7.322286
+        ],
+        [
+          13.236337,
+          5.962627,
+          -4.853874
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          96.129773,
+          1.972833,
+          89.037381
+        ],
+        [
+          100.236344,
+          4.441244,
+          92.250375
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "07 / Guide • liner": {
+      "vertices": 1968,
+      "faces": 1968,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2541.612465,
+      "triangles": 3936,
+      "material": "R34 / Nylon 6",
+      "local_bounds_mm": [
+        [
+          -27.476604,
+          -9.910605,
+          -7.300013
+        ],
+        [
+          16.1836,
+          8.556457,
+          7.300144
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          59.523404,
+          1.995105,
+          86.443551
+        ],
+        [
+          103.183608,
+          16.595263,
+          104.910612
+        ]
+      ],
+      "delta_66_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stroke_mm": 0.0
+    },
+    "07 / Guide • snap lip": {
+      "vertices": 1824,
+      "faces": 1824,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 395.711535,
+      "triangles": 3648,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          14.27291,
+          -7.525767,
+          -8.995082
+        ],
+        [
+          18.519607,
+          10.333305,
+          8.995236
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          101.272918,
+          0.300036,
+          84.666703
+        ],
+        [
+          105.519615,
+          18.290354,
+          102.525775
+        ]
+      ],
+      "delta_66_mm": [
+        7.940367,
+        0.974953,
+        0.0
+      ],
+      "stroke_mm": 7.999997
+    },
+    "07 / Knob • mushroom": {
+      "vertices": 2754,
+      "faces": 2816,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 2230.083474,
+      "triangles": 5504,
+      "material": "R34 / Charcoal ABS",
+      "local_bounds_mm": [
+        [
+          0.137098,
+          -4.467665,
+          -6.859903
+        ],
+        [
+          39.684128,
+          10.821574,
+          6.860013
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          87.137105,
+          2.435215,
+          84.178433
+        ],
+        [
+          126.684136,
+          16.155131,
+          99.467673
+        ]
+      ],
+      "delta_66_mm": [
+        25.806203,
+        3.168605,
+        2e-06
+      ],
+      "stroke_mm": 26.000004
+    },
+    "07 / Rod • stub": {
+      "vertices": 482,
+      "faces": 528,
+      "islands": 1,
+      "boundary_edges": 0,
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "non_manifold_vertices": 0,
+      "volume_signed_mm3": 599.677726,
+      "triangles": 960,
+      "material": "R34 / Cast zinc",
+      "local_bounds_mm": [
+        [
+          -40.214187,
+          -7.311361,
+          -1.869927
+        ],
+        [
+          14.554158,
+          3.043868,
+          1.870042
+        ]
+      ],
+      "tiny_triangles_below_1e_8_mm2": 0,
+      "world_aabb_gltf_mm": [
+        [
+          46.785821,
+          7.425191,
+          91.95614
+        ],
+        [
+          101.554166,
+          11.16516,
+          102.311369
+        ]
+      ],
+      "delta_66_mm": [
+        -16.873285,
+        -2.071775,
+        -2e-06
+      ],
+      "stroke_mm": 17.0
+    }
+  },
+  "max_linear_change": 0.0,
+  "max_mesh_residual_mm": 2.842170943040401e-14,
+  "active_meshes": 90,
+  "peak_mm": 59.774582,
+  "peak_object": "01 / Pull • diagonal rib.002",
+  "max_reassembly_delta_mm": 0.0,
+  "progress_spread": 1.5893170184355654e-06,
+  "shared_progress": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0010953,
+    0.0043241,
+    0.0096012,
+    0.0168412,
+    0.0259587,
+    0.0368685,
+    0.0494851,
+    0.0637233,
+    0.0794976,
+    0.0967228,
+    0.1153135,
+    0.1351844,
+    0.15625,
+    0.1784251,
+    0.2016244,
+    0.2257624,
+    0.2507539,
+    0.2765134,
+    0.3029558,
+    0.3299955,
+    0.3575473,
+    0.3855258,
+    0.4138456,
+    0.4424216,
+    0.4711681,
+    0.5000001,
+    0.5288319,
+    0.5575786,
+    0.5861545,
+    0.6144744,
+    0.6424529,
+    0.6700046,
+    0.6970443,
+    0.7234866,
+    0.7492462,
+    0.7742377,
+    0.7983757,
+    0.821575,
+    0.8437501,
+    0.8648158,
+    0.8846866,
+    0.9032772,
+    0.9205024,
+    0.9362768,
+    0.950515,
+    0.9631316,
+    0.9740414,
+    0.9831589,
+    0.9903988,
+    0.9956759,
+    0.9989048,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9987675,
+    0.9951381,
+    0.9892137,
+    0.9810963,
+    0.970888,
+    0.9586907,
+    0.9446064,
+    0.9287372,
+    0.911185,
+    0.8920518,
+    0.8714396,
+    0.8494505,
+    0.8261864,
+    0.8017493,
+    0.7762412,
+    0.7497641,
+    0.7224201,
+    0.694311,
+    0.665539,
+    0.636206,
+    0.606414,
+    0.576265,
+    0.5458611,
+    0.515304,
+    0.484696,
+    0.454139,
+    0.423735,
+    0.393586,
+    0.363794,
+    0.334461,
+    0.305689,
+    0.27758,
+    0.2502358,
+    0.2237588,
+    0.1982508,
+    0.1738136,
+    0.1505495,
+    0.1285604,
+    0.1079483,
+    0.0888151,
+    0.0712629,
+    0.0553936,
+    0.0413093,
+    0.029112,
+    0.0189037,
+    0.0107863,
+    0.004862,
+    0.0012325,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "first_last_moving": [
+    [
+      15,
+      136
+    ]
+  ],
+  "hold_peak": [
+    [
+      66,
+      88
+    ]
+  ]
+}

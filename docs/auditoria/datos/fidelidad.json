@@ -1,0 +1,689 @@
+{
+  "sha256": {
+    "inspection.json": "9d6c9072d59d072463906b46e160aa08ffd596791ae325c9d016a993b88aa684",
+    "guides.txt": "982c0e8a74675b94ddafe41da6dff14dc0e5496173938c8953aadac87630b89f",
+    "SJ413Q_R34.blend": "0831ba3030d1c761249ac308716dd152e546f3009bd9a917329dd92dfbb2d92e",
+    "SJ413Q_R34_Inspection.html": "5505db4c1fca36aaaf3e5c634e9d7a723d56f73bd5e3e723104e03ec1eb392b8",
+    "export.py": "4681c6defdad10e6c44be172e9179fcda629f271205614e88b529265cdb1b93b",
+    "sj413q.glb": "8c3e8dc2d857645d715bc624e070e3f180ae118885d888da6ffdfc7280337625"
+  },
+  "blender": "5.3.0",
+  "objetos_escena": 11099,
+  "objetos_geometricos": 10568,
+  "por_estado": {
+    "visibles": 9231,
+    "internos_16": 1008,
+    "internos_17": 224,
+    "tablero_opcional": 59,
+    "estudio": 27,
+    "cortes_28": 5,
+    "cortes_29": 14
+  },
+  "p07": {
+    "resolucion": [
+      1818,
+      1560
+    ],
+    "mediana_px": 17.191,
+    "rms_px": 22.847,
+    "maximo_px": 53.231,
+    "ruedas_hipotesis": {
+      "FL": {
+        "indice": 9,
+        "referencia_R23_mm": [
+          0.0,
+          -801.0,
+          0.0
+        ],
+        "origen_esmalte_R34_mm": [
+          -0.68,
+          -701.24,
+          -4.02
+        ],
+        "proyeccion_esmalte_px": [
+          994.06,
+          1215.89
+        ],
+        "residuo_si_fuera_el_mismo_punto_px": 57.97
+      },
+      "RL": {
+        "indice": 10,
+        "referencia_R23_mm": [
+          2030.0,
+          -798.0,
+          0.0
+        ],
+        "origen_esmalte_R34_mm": [
+          2030.0,
+          -706.28,
+          -0.0
+        ],
+        "proyeccion_esmalte_px": [
+          1642.13,
+          911.82
+        ],
+        "residuo_si_fuera_el_mismo_punto_px": 45.06
+      }
+    },
+    "fijaciones_ventana_13_14_15": {
+      "cociente_P07_marcado": 1.236,
+      "cociente_P07_proyectado": 1.172,
+      "P11_manual_px": [
+        [
+          797,
+          338
+        ],
+        [
+          793,
+          263
+        ],
+        [
+          1024,
+          315
+        ]
+      ],
+      "cociente_P11_manual": 3.055,
+      "cociente_modelo_3D": 2.649
+    },
+    "columnas": [
+      "indice",
+      "x_marcado",
+      "y_marcado",
+      "x_ajuste",
+      "y_ajuste",
+      "error_px"
+    ],
+    "puntos": [
+      [
+        1,
+        1175,
+        550,
+        1160.342,
+        540.333,
+        17.559
+      ],
+      [
+        2,
+        673,
+        522,
+        695.485,
+        497.629,
+        33.159
+      ],
+      [
+        3,
+        915,
+        572,
+        922.209,
+        566.436,
+        9.107
+      ],
+      [
+        4,
+        1111,
+        591,
+        1093.946,
+        587.401,
+        17.429
+      ],
+      [
+        5,
+        1262,
+        337,
+        1261.686,
+        335.252,
+        1.776
+      ],
+      [
+        6,
+        801,
+        335,
+        803.669,
+        344.111,
+        9.493
+      ],
+      [
+        7,
+        1674,
+        354,
+        1694.195,
+        348.335,
+        20.974
+      ],
+      [
+        8,
+        1338,
+        572,
+        1303.29,
+        568.428,
+        34.894
+      ],
+      [
+        9,
+        1004,
+        1273,
+        1044.013,
+        1237.893,
+        53.231
+      ],
+      [
+        10,
+        1651,
+        956,
+        1681.92,
+        921.119,
+        46.613
+      ],
+      [
+        11,
+        1222,
+        698,
+        1209.389,
+        692.034,
+        13.951
+      ],
+      [
+        12,
+        1228,
+        900,
+        1210.737,
+        892.093,
+        18.988
+      ],
+      [
+        13,
+        1572,
+        542,
+        1547.551,
+        530.168,
+        27.162
+      ],
+      [
+        14,
+        1551,
+        431,
+        1543.078,
+        423.351,
+        11.012
+      ],
+      [
+        15,
+        1701,
+        480,
+        1670.18,
+        466.221,
+        33.76
+      ],
+      [
+        16,
+        1266,
+        350,
+        1282.828,
+        347.94,
+        16.953
+      ],
+      [
+        17,
+        1484,
+        350,
+        1496.833,
+        353.995,
+        13.441
+      ],
+      [
+        18,
+        1546,
+        380,
+        1532.999,
+        383.044,
+        13.353
+      ],
+      [
+        19,
+        820,
+        355,
+        821.002,
+        355.729,
+        1.239
+      ],
+      [
+        20,
+        1515,
+        589,
+        1504.715,
+        600.494,
+        15.424
+      ],
+      [
+        21,
+        845,
+        358,
+        827.183,
+        364.147,
+        18.847
+      ],
+      [
+        22,
+        1218,
+        358,
+        1207.716,
+        362.009,
+        11.038
+      ],
+      [
+        23,
+        748,
+        540,
+        745.339,
+        535.765,
+        5.002
+      ],
+      [
+        24,
+        1168,
+        568,
+        1145.901,
+        582.087,
+        26.208
+      ],
+      [
+        25,
+        1302,
+        375,
+        1326.983,
+        379.664,
+        25.415
+      ],
+      [
+        26,
+        1456,
+        375,
+        1466.146,
+        380.39,
+        11.489
+      ],
+      [
+        27,
+        1480,
+        592,
+        1477.474,
+        603.511,
+        11.785
+      ],
+      [
+        28,
+        1236,
+        622,
+        1245.923,
+        642.499,
+        22.774
+      ]
+    ]
+  },
+  "muestras": {
+    "R06 / Front live axle": {
+      "coleccion": "26   MOTION    /    Suspension and props",
+      "origen_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dimensiones_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "R06 / Rear live axle": {
+      "coleccion": "26   MOTION    /    Suspension and props",
+      "origen_mm": [
+        2030.0,
+        0.0,
+        0.0
+      ],
+      "dimensiones_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "R19 / FL / Tyre carcass": {
+      "coleccion": "20.1   Front LH",
+      "origen_mm": [
+        -0.4,
+        -604.98,
+        -2.34
+      ],
+      "dimensiones_mm": [
+        688.38,
+        688.38,
+        215.0
+      ]
+    },
+    "R19 / FR / Tyre carcass": {
+      "coleccion": "20.1   Front RH",
+      "origen_mm": [
+        -0.4,
+        604.98,
+        -2.34
+      ],
+      "dimensiones_mm": [
+        688.38,
+        688.38,
+        215.0
+      ]
+    },
+    "R19 / RL / Tyre carcass": {
+      "coleccion": "20.2   Rear LH",
+      "origen_mm": [
+        2030.0,
+        -610.0,
+        -0.0
+      ],
+      "dimensiones_mm": [
+        688.38,
+        688.38,
+        215.0
+      ]
+    },
+    "R19 / RR / Tyre carcass": {
+      "coleccion": "20.2   Rear RH",
+      "origen_mm": [
+        2030.0,
+        610.0,
+        -0.0
+      ],
+      "dimensiones_mm": [
+        688.38,
+        688.38,
+        215.0
+      ]
+    },
+    "R19 / Spare / Tyre carcass": {
+      "coleccion": "23.2   Rear spare",
+      "origen_mm": [
+        2720.0,
+        158.0,
+        685.0
+      ],
+      "dimensiones_mm": [
+        688.38,
+        688.38,
+        215.0
+      ]
+    },
+    "R19 / FL / Tread 68 pitches": {
+      "coleccion": "20.1   Front LH",
+      "origen_mm": [
+        -0.4,
+        -604.98,
+        -2.34
+      ],
+      "dimensiones_mm": [
+        707.41,
+        707.41,
+        180.55
+      ]
+    },
+    "R20 / FL / Six paired spokes and drop centre": {
+      "coleccion": "20.1   Front LH",
+      "origen_mm": [
+        -0.4,
+        -604.98,
+        -2.34
+      ],
+      "dimensiones_mm": [
+        437.6,
+        437.6,
+        169.7
+      ]
+    },
+    "Brake disc  /  289 x 10": {
+      "coleccion": "02.2   LH   /   wheel end",
+      "origen_mm": [
+        -0.31,
+        -573.98,
+        -1.8
+      ],
+      "dimensiones_mm": [
+        289.0,
+        10.0,
+        289.0
+      ]
+    },
+    "Caliper piston": {
+      "coleccion": "02.2   LH   /   wheel end",
+      "origen_mm": [
+        107.75,
+        -554.18,
+        48.56
+      ],
+      "dimensiones_mm": [
+        51.0,
+        20.0,
+        51.0
+      ]
+    },
+    "Front friction pad": {
+      "coleccion": "02.2   LH   /   wheel end",
+      "origen_mm": [
+        103.29,
+        -564.14,
+        46.68
+      ],
+      "dimensiones_mm": [
+        76.91,
+        11.5,
+        110.02
+      ]
+    },
+    "Rear drum  /  220 ID": {
+      "coleccion": "18.1  Drum LH",
+      "origen_mm": [
+        2030.0,
+        -581.69,
+        -0.0
+      ],
+      "dimensiones_mm": [
+        240.0,
+        86.0,
+        240.0
+      ]
+    },
+    "R25 / GRP / continuous moulded top": {
+      "coleccion": "R21   /   01    Moulded hardtop",
+      "origen_mm": [
+        1565.0,
+        0.0,
+        1322.61
+      ],
+      "dimensiones_mm": [
+        1859.0,
+        1370.0,
+        69.5
+      ]
+    },
+    "R23 / LH / B post • four rib finisher": {
+      "coleccion": "R23 | 02   •   Pillars and rebates",
+      "origen_mm": [
+        1599.1,
+        -692.57,
+        723.84
+      ],
+      "dimensiones_mm": [
+        96.35,
+        7.85,
+        68.81
+      ]
+    },
+    "R22 / L1  /  Recess": {
+      "coleccion": "R22 | 01  •  Fixed glazing and quarter fasteners",
+      "origen_mm": [
+        1696.0,
+        -677.39,
+        870.0
+      ],
+      "dimensiones_mm": [
+        3.34,
+        0.06,
+        3.34
+      ]
+    },
+    "R22 / L2  /  Recess": {
+      "coleccion": "R22 | 01  •  Fixed glazing and quarter fasteners",
+      "origen_mm": [
+        1688.0,
+        -677.39,
+        1102.0
+      ],
+      "dimensiones_mm": [
+        3.34,
+        0.06,
+        3.34
+      ]
+    },
+    "R22 / L3  /  Recess": {
+      "coleccion": "R22 | 01  •  Fixed glazing and quarter fasteners",
+      "origen_mm": [
+        2307.0,
+        -677.39,
+        989.0
+      ],
+      "dimensiones_mm": [
+        3.34,
+        0.06,
+        3.34
+      ]
+    },
+    "R34 / LH outside / Drawn surround": {
+      "coleccion": "R34 | LH outside",
+      "origen_mm": [
+        1300.0,
+        -696.67,
+        651.48
+      ],
+      "dimensiones_mm": [
+        176.0,
+        9.75,
+        70.3
+      ]
+    },
+    "R34 / LH outside / Pull • moulded shell": {
+      "coleccion": "R34 | LH outside",
+      "origen_mm": [
+        1300.0,
+        -717.76,
+        656.57
+      ],
+      "dimensiones_mm": [
+        140.0,
+        10.45,
+        30.0
+      ]
+    },
+    "R34 / LH cylinder / Crown • rolled chrome": {
+      "coleccion": "R34 | LH cylinder",
+      "origen_mm": [
+        1343.0,
+        -698.55,
+        586.0
+      ],
+      "dimensiones_mm": [
+        27.1,
+        4.82,
+        27.1
+      ]
+    },
+    "R26 / Door / switch": {
+      "coleccion": "R26 | 06  Door cards and latch surrounds",
+      "origen_mm": [
+        770.0,
+        -614.4,
+        480.2
+      ],
+      "dimensiones_mm": [
+        54.0,
+        9.0,
+        22.0
+      ]
+    },
+    "Window crank bush": {
+      "coleccion": "22   CABIN    /    floor, seats and controls",
+      "origen_mm": [
+        777.64,
+        -629.0,
+        373.82
+      ],
+      "dimensiones_mm": [
+        38.0,
+        13.0,
+        38.0
+      ]
+    },
+    "Rear bench": {
+      "coleccion": "22   CABIN    /    floor, seats and controls",
+      "origen_mm": [
+        2020.0,
+        0.0,
+        533.0
+      ],
+      "dimensiones_mm": [
+        423.0,
+        836.0,
+        153.0
+      ]
+    },
+    "Inertia reel": {
+      "coleccion": "22   CABIN    /    floor, seats and controls",
+      "origen_mm": [
+        1504.0,
+        -587.0,
+        393.0
+      ],
+      "dimensiones_mm": [
+        93.0,
+        72.0,
+        126.0
+      ]
+    },
+    "Inertia reel.001": {
+      "coleccion": "22   CABIN    /    floor, seats and controls",
+      "origen_mm": [
+        1504.0,
+        587.0,
+        393.0
+      ],
+      "dimensiones_mm": [
+        93.0,
+        72.0,
+        126.0
+      ]
+    },
+    "Seat belt socket": {
+      "coleccion": "25   FLOOR    /    pans and transmission tunnel",
+      "origen_mm": [
+        1180.0,
+        -192.0,
+        454.0
+      ],
+      "dimensiones_mm": [
+        41.0,
+        36.0,
+        77.0
+      ]
+    },
+    "Seat belt socket.001": {
+      "coleccion": "25   FLOOR    /    pans and transmission tunnel",
+      "origen_mm": [
+        1180.0,
+        192.0,
+        454.0
+      ],
+      "dimensiones_mm": [
+        41.0,
+        36.0,
+        77.0
+      ]
+    }
+  }
+}
