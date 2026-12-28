@@ -1,5 +1,9 @@
 # Suzuki SJ413Q · 1984
 
+En el visor, abre **Corte 3D → Transversal** y mueve el deslizador desde el frente hasta el portón. Activa **Franja** para ver una sección delgada o **Rayado** para distinguir las superficies cortadas. En **Motor** puedes hacer el [mismo corte con los pistones en movimiento](docs/visor-motor.png).
+
+![Corte longitudinal del SJ413Q con rayado de las superficies](docs/visor-corte.png)
+
 La [revisión R44](docs/opticas/README.md) reconstruye las exploradoras de la defensa y añade los conectores y las guías de luz de los faros según las fotos del carro. En **Vehículo → Luces**, elige **Frente**, **Faro** o **Exploradora** para acercarte. En Blender, la escena 15 permite comparar las ópticas apagadas y encendidas.
 
 La [revisión R43](docs/electricidad/README.md) añade la caja de fusibles y completa conexiones de masa, carga y encendido. En **Electricidad** puedes seguir 54 recorridos, cambiar la posición de la llave y simular averías. La escena 14 de Blender separa las rutas ilustrativas del cableado instalado en el modelo. La referencia principal es el Samurai 1986–87. Falta confirmar el mazo de este Q de 1984.
@@ -22,8 +26,12 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 
 ## Inspección
 
-- **Vehículo** permite girar, acercar, elegir cámara y abrir el capó, las puertas o el portón trasero. Haz clic sobre una pieza para ver su conjunto. El botón de encuadre centra lo que esté visible.
-- **Sistemas** muestra 20 conjuntos. Pulsa un nombre para aislarlo o el ojo para ocultarlo. Elige **Mostrar todo** para recuperar el carro.
+- **Vehículo** permite girar, acercar, elegir cámara y abrir el capó, las puertas o el portón trasero. Toca una pieza para identificarla. Pulsa **Ocultar** o H para mirar debajo. La flecha de deshacer recupera la última pieza oculta.
+- **Corte 3D** se activa y desactiva con C. El corte transversal avanza del frente hacia atrás, el longitudinal de izquierda a derecha y el horizontal de arriba abajo. Arrastra la barra, usa Mayús mientras arrastras sobre el modelo o inicia un barrido automático. **Invertir** cambia la mitad visible. **De frente** orienta la cámara perpendicular al corte. El botón de minimizar mantiene el corte y la X lo retira.
+- **Franja** conserva el material entre dos planos paralelos. El ancho se indica en milímetros del modelo. El naranja marca las intersecciones. El rayado es una ayuda visual para volúmenes cerrados y puede ser irregular en mallas abiertas o superpuestas.
+- **Sistemas** muestra 20 conjuntos. Pulsa un nombre para aislarlo o el ojo para ocultarlo. **Ver solo mecánica** retira la carrocería y el interior. Elige **Mostrar todo** para recuperar también las piezas ocultas individualmente.
+- **Motor** reúne cigüeñal y pistones, válvulas y balancines y distribución. Las cuatro barras siguen las posiciones animadas de Blender entre F31 y F151, dos vueltas del cigüeñal. El ciclo se repite en el mismo sentido y comienza en pausa si se ha configurado movimiento reducido. La velocidad es ilustrativa.
+- **Reproducción** permite pausar, avanzar y retroceder por pasos, repetir y cambiar la velocidad entre 0,25× y 2×. Los demás bancos vuelven por la misma trayectoria al repetir.
 - **Despiece** separa los conjuntos respecto al chasis. Puedes arrastrar el control o reproducir el movimiento en ambos sentidos.
 - **Internos** abre el tren motriz con 1.232 piezas en ocho conjuntos. Usa el selector para cambiar a **Arranque**, **Tuerca de rueda**, **Guardabarros**, **Refrigeración**, **Filtro de aire**, **Filtro de aceite** o **Limpiaparabrisas**. En este último, el indicador muestra el ángulo de barrido. Aísla **Motor y varillaje** para mirar desde la cabina. Pulsa **Encuadrar** para ver el volante completo.
 - **Luces** controla los aros, las bajas y altas, tres grupos de auxiliares y los intermitentes delanteros. Pulsa **Apagar todas** para comparar las lentes.
@@ -79,6 +87,12 @@ pnpm check:viewer
 ```
 
 Las pruebas comprueban los originales, la geometría, las trayectorias, el reparto de giro, las aperturas y la liberación del embrague en el GLB. La prueba del visor usa Chrome instalado y Playwright sin peticiones HTTP. Las capturas quedan en `.work/screens/`.
+
+### Selección de piezas
+
+El GLB del vehículo agrupa la geometría por sistema y material. El [índice de selección](web/src/pieces.json) asocia los tramos de triángulos a 8.707 objetos identificables de R44. Las caras sin procedencia inequívoca siguen disponibles por sistema. El visor conserva el nombre de origen de Blender y oculta los tramos sin desarmar las mallas.
+
+Al publicar otra exportación del vehículo, usa `node model/pack.mjs --trace` en la carpeta de empaquetado con sus datos de entrada. Una vez copiado el GLB al visor, ejecuta desde la raíz `node scripts/piece-index.mjs ruta/a/trace.json` antes de compilar. Si omites la ruta se usa `.work/raw/trace.json`. El generador comprueba que la huella del GLB coincide con la de la traza.
 
 ## Regenerar desde los originales
 

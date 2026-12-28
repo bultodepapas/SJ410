@@ -4,10 +4,11 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Suzuki SJ413Q · 1984 | Visor 3D</title>
-    <meta name="description" content="Explora el Suzuki SJ413Q de 1984 en 3D, separa sus sistemas y examina las manijas y cerraduras de las puertas.">
+    <meta name="description" content="Explora el Suzuki SJ413Q de 1984 en 3D. Haz cortes móviles, oculta piezas y observa el motor en movimiento.">
     <meta name="theme-color" content="#eef1f2">
     <link rel="icon" href="./suzuki.svg">
     <link rel="stylesheet" href="./src/style.css">
+    <link rel="stylesheet" href="./src/inspection.css">
   </head>
   <body>
     <header>
@@ -15,6 +16,7 @@
       <nav aria-label="Modo de inspección">
         <button data-mode="car" aria-pressed="true"><i data-lucide="box"></i>Vehículo</button>
         <button data-mode="exploded" aria-pressed="false"><i data-lucide="layers"></i>Despiece</button>
+        <button data-mode="engine" aria-pressed="false"><i data-lucide="gauge"></i>Motor</button>
         <button data-mode="internals" aria-pressed="false"><i data-lucide="cog"></i>Internos</button>
         <button data-mode="parts" aria-pressed="false"><i data-lucide="bolt"></i>Herrajes</button>
       </nav>
@@ -85,8 +87,50 @@
           <button id="lamp-off">Apagar todas</button>
         </section>
         <p id="travel" hidden></p>
+        <div id="inspectionTools">
+          <button id="section" class="floating" aria-controls="sectionPanel" aria-pressed="false" aria-expanded="false" title="Corte 3D (C)">
+            <i data-lucide="slice"></i><span>Corte 3D</span>
+          </button>
+          <button id="undoHidden" class="floating" title="Recuperar última pieza" hidden><i data-lucide="undo-2"></i><span></span></button>
+        </div>
+        <section class="floating" id="sectionPanel" aria-label="Corte 3D" hidden>
+          <div class="row">
+            <h2>Corte 3D</h2>
+            <button id="hatch" title="Rayar superficies de corte" aria-pressed="false">Rayado</button>
+            <button id="collapseSection" aria-label="Minimizar controles de corte" title="Minimizar"><i data-lucide="minus"></i></button>
+            <button id="endSection" aria-label="Quitar corte" title="Quitar corte"><i data-lucide="x"></i></button>
+          </div>
+          <div id="axes" role="group" aria-label="Plano de corte">
+            <button data-axis="x">Transversal</button>
+            <button data-axis="z">Longitudinal</button>
+            <button data-axis="y">Horizontal</button>
+          </div>
+          <div class="scale"><span id="sectionFrom"></span><strong id="sectionValue"></strong><span id="sectionTo"></span></div>
+          <div class="cut-slider">
+            <button id="sweep" aria-label="Recorrer el corte" title="Recorrer el corte"><i data-lucide="play"></i></button>
+            <input id="sectionPosition" type="range" aria-label="Posición del corte" min="0" max="1000" value="500">
+            <button id="centerSection" aria-label="Centrar corte" title="Centrar corte"><i data-lucide="crosshair"></i></button>
+          </div>
+          <div id="widthRow" hidden>
+            <label for="sectionWidth">Espesor</label>
+            <input id="sectionWidth" type="range" min="1" max="80" value="15">
+            <span id="widthValue"></span>
+          </div>
+          <div class="section-actions">
+            <button id="flipSection" title="Invertir lado" aria-pressed="false"><i data-lucide="arrow-left-right"></i>Invertir</button>
+            <button id="slice" title="Conservar solo una franja" aria-pressed="false"><i data-lucide="between-vertical-start"></i>Franja</button>
+            <button id="faceSection" title="Mirar perpendicular al corte"><i data-lucide="scan"></i>De frente</button>
+          </div>
+        </section>
+        <div id="engineGauge" class="floating" hidden>
+          <div><span>Cigüeñal</span><strong id="degrees">0°</strong></div>
+          <div id="pistons" aria-label="Altura relativa de los pistones">
+            <span>1</span><span>2</span><span>3</span><span>4</span>
+          </div>
+        </div>
         <section id="panel" class="floating" aria-label="Inspección por sistemas" hidden>
           <div class="row"><h2>Sistemas</h2><button aria-label="Cerrar sistemas" id="closePanel"><i data-lucide="x"></i></button></div>
+          <button id="mechanics"><i data-lucide="cog"></i>Ver solo mecánica</button>
           <div id="items"></div>
           <button id="showAll"><i data-lucide="rotate-ccw"></i>Mostrar todo</button>
         </section>
@@ -106,18 +150,26 @@
       </div>
       <div id="selection" hidden class="floating">
         <div><small></small><strong></strong></div>
+        <button id="hidePiece" title="Ocultar pieza" aria-label="Ocultar pieza"><i data-lucide="eye-off"></i>Ocultar</button>
         <button id="isolate">Aislar</button>
         <button id="clear" aria-label="Quitar selección"><i data-lucide="x"></i></button>
       </div>
       <footer>
-        <div id="guide"><i data-lucide="mouse"></i><span>Arrastra para girar<br>Desplaza para acercar</span></div>
+        <div id="guide"><i data-lucide="mouse"></i><span>Arrastra para girar<br>Desplaza para acercar</span><span>Mayús + arrastrar<br>para mover el corte</span></div>
         <div id="cameras" role="group" aria-label="Cámaras"></div>
         <button id="restore" class="floating" hidden><i data-lucide="rotate-ccw"></i>Volver al despiece</button>
         <div id="motion" class="floating" hidden>
           <button id="play" aria-label="Reproducir despiece" title="Reproducir despiece"><i data-lucide="play"></i></button>
+          <button id="previousFrame" title="Paso anterior" aria-label="Paso anterior"><i data-lucide="step-back"></i></button>
+          <button id="nextFrame" title="Paso siguiente" aria-label="Paso siguiente"><i data-lucide="step-forward"></i></button>
           <label for="distance">Separación</label>
           <input id="distance" type="range" step="1" min="0" max="100" value="0">
           <output for="distance">0 %</output>
+          <select id="speed" aria-label="Velocidad de reproducción" title="Velocidad">
+            <option value="0.25">0,25×</option><option value="0.5">0,5×</option>
+            <option value="1" selected>1×</option><option value="2">2×</option>
+          </select>
+          <button id="repeat" title="Repetir animación" aria-label="Repetir animación" aria-pressed="false"><i data-lucide="repeat"></i></button>
         </div>
         <div id="openings" class="floating" role="group" aria-label="Aperturas">
           <button id="hood" aria-label="Abrir capó" aria-pressed="false" title="Abrir capó"><i data-lucide="car-front"></i><span>Capó</span></button>
@@ -134,6 +186,12 @@
       <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
       <h3>Luces delanteras</h3>
       <p>En <b>Vehículo → Luces</b>, prueba los aros, bajas, altas, exploradoras y los intermitentes delanteros. El encendido es ilustrativo e independiente de la prueba de fallos eléctricos.</p>
+      <h3>Corte 3D y piezas</h3>
+      <p>Activa <b>Corte 3D</b> con el botón o la tecla C. Elige el plano y mueve el control, arrastra sobre el modelo con Mayús o pulsa reproducir para hacer un barrido. El signo menos minimiza el panel y la X quita el corte.</p>
+      <p>La línea naranja marca la intersección. <b>Rayado</b> resalta los volúmenes cortados y puede mostrar huecos en mallas abiertas. Usa <b>Franja</b> para aislar una sección con espesor ajustable en milímetros del modelo.</p>
+      <p>Toca una pieza y pulsa <b>Ocultar</b> o H. Recupera la última con la flecha de deshacer. Usa <b>Sistemas → Mostrar todo</b> para restablecer la visibilidad. Las piezas conservan los nombres del archivo de Blender. Algunas caras simplificadas solo identifican el conjunto.</p>
+      <h3>Motor</h3>
+      <p>Observa los cuatro pistones, las válvulas y la distribución durante dos vueltas del cigüeñal. Las barras siguen la altura de cada pistón. Puedes pausar, avanzar paso a paso, cambiar la velocidad o repetir el movimiento. La velocidad es ilustrativa.</p>
       <h3>Electricidad</h3>
       <p>Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
       <h3>Despiece y herrajes</h3>

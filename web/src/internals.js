@@ -19,7 +19,7 @@ export function internalSystems(scene) {
       const meshes = []
       byId.set(id, {
         userData: { id, label }, meshes,
-        get visible() { return meshes[0]?.visible },
+        get visible() { return meshes.some(m => m.visible) },
         set visible(value) { meshes.forEach(m => { m.visible = value }) },
       })
     }

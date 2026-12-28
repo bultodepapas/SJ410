@@ -1,0 +1,162 @@
+/* Controles de inspección sobre el estudio. */
+.loading :is(#inspectionTools, #sectionPanel, #engineGauge, #testRig, #travel) { visibility: hidden }
+#inspectionTools { display: flex; gap: 8px; margin-top: 10px }
+#inspectionTools button, #sectionPanel { pointer-events: auto }
+#inspectionTools button { font-size: 14px; padding: 0 16px; height: 44px }
+#section[aria-pressed=true], #axes button[aria-pressed=true], .section-actions button[aria-pressed=true],
+#repeat[aria-pressed=true] { color: white; background: var(--ink) }
+#undoHidden span, #sectionPanel, #engineGauge { font-variant-numeric: tabular-nums }
+#undoHidden svg { color: var(--red) }
+#sectionPanel {
+  position: absolute; left: 0; top: 100%; margin-top: 10px;
+  width: min(304px, 100vw - 2 * var(--edge)); padding: 9px 12px 12px;
+  font-size: 12px; font-weight: 700;
+}
+#heading:has(#sectionPanel:not([hidden])) #inspectionTools,
+#heading:has(#sectionPanel:not([hidden])) #engineGauge { display: none }
+#sectionPanel .row { gap: 0; margin: -3px -5px 6px 3px }
+#sectionPanel h2 { font-size: 16px; margin-right: auto }
+#sectionPanel .row button, .cut-slider button { width: 36px; height: 36px }
+#sectionPanel .row #hatch { width: auto; padding-inline: 12px; height: 31px; margin-right: 8px; background: var(--fog) }
+#sectionPanel .row #hatch[aria-pressed=true] { background: var(--ink); color: white }
+#heading:has(#lamp-panel:not([hidden])) #inspectionTools { visibility: hidden }
+#lamp-off:hover { color: #b20a18 }
+#heading:has(#panel:not([hidden])) > :not(#panel) { visibility: hidden }
+#axes { display: flex; gap: 2px; border-radius: 10px; background: var(--fog); padding: 3px }
+#axes button { flex: 1; height: 34px; padding-inline: 4px; font-size: 12px }
+.scale, .cut-slider, #widthRow, .section-actions { display: flex; align-items: center; gap: 8px }
+.scale { margin: 13px 4px 2px; color: var(--muted); font-size: 11px }
+.scale span { flex: 1 }
+.scale span:last-child, #widthValue { text-align: right }
+.scale strong { color: var(--ink); font-size: 14px }
+.cut-slider { margin-bottom: 6px }
+#sectionPanel input { width: 0; flex: 1; height: 34px }
+#sweep { background: var(--ink); color: white; border-radius: 50% }
+#sweep svg { fill: currentColor; width: 15px }
+#widthRow { margin: 0 4px 6px }
+#widthValue { min-width: 66px }
+.section-actions { padding-top: 8px; gap: 2px; border-top: 1px solid var(--line) }
+.section-actions button { flex: 1; gap: 5px; height: 35px }
+.section-actions svg { width: 16px }
+#mechanics { font-size: 13px; flex: none; height: 40px; background: var(--fog); margin-bottom: 5px }
+#mechanics:hover { background: var(--line) }
+#hidePiece { font-size: 13px; gap: 6px; padding: 10px }
+#hidePiece svg { width: 17px }
+#selection { width: max-content; max-width: min(560px, 100vw - 2 * var(--edge)) }
+#selection div { min-width: 0; line-height: 1.35 }
+#selection strong { white-space: normal; overflow-wrap: anywhere }
+#selection small { text-overflow: ellipsis; overflow: hidden; margin-bottom: 2px }
+#selection > button { flex-shrink: 0 }
+#engineGauge {
+  display: flex; align-items: center; gap: 20px; width: max-content;
+  padding: 11px 15px; margin-top: 10px; font-weight: 700; font-size: 12px;
+}
+#engineGauge strong { display: block; font-size: 22px; line-height: 1.2 }
+#pistons { display: flex; gap: 5px; font-size: 10px; color: var(--muted) }
+#pistons span { position: relative; width: 12px; text-align: center }
+#pistons span::before {
+  content: ''; display: block; height: 30px; border-radius: 3px;
+  background: var(--fog); margin-bottom: 2px;
+}
+#pistons span::after {
+  content: ''; position: absolute; inset: 0 0 auto; height: 9px; border-radius: 2px;
+  background: var(--red); transform: translateY(calc(21px - 21px * var(--height, 0)));
+}
+#motion { gap: 6px; padding-right: 10px }
+#motion label { margin-inline: 5px }
+#motion output { margin-right: 6px }
+#motion button:not(#play) { width: 36px; height: 38px }
+#motion button:not(#play) svg { width: 18px }
+#speed {
+  color: inherit; background: var(--fog); font: inherit; font-size: 13px;
+  height: 38px; border: 0; border-radius: 8px; padding-inline: 6px; cursor: pointer;
+}
+@media (max-width: 1230px) {
+  nav button { padding-inline: 12px }
+  #guide { visibility: hidden }
+}
+@media (min-width: 761px) and (max-width: 1000px) {
+  nav button { padding-inline: 9px; font-size: 13px }
+  .tools { gap: 0 }
+  #selection { max-width: 48vw; left: 55% }
+}
+@media (min-width: 761px) and (max-width: 1150px), (max-height: 695px) {
+  #sectionPanel { top: 0; margin-top: 0; max-height: calc(100dvh - var(--top) - 34px); overflow: auto }
+}
+@media (max-width: 760px) {
+  nav { width: min(100%, 525px); gap: 1px }
+  nav button { padding: 0; font-size: clamp(10px, 3vw, 13px) }
+  nav svg { display: none }
+  #inspectionTools { margin-top: 8px; gap: 5px }
+  #inspectionTools button { padding: 0 10px; height: 37px; font-size: 12px; gap: 6px }
+  #inspectionTools svg { width: 17px }
+  #sectionPanel { left: 50%; transform: translateX(-50%); margin: 0; top: -6px; width: min(100%, 400px); padding: 7px 10px }
+  #sectionPanel .row { margin-bottom: 1px }
+  #heading:has(#sectionPanel:not([hidden])) > :not(#sectionPanel) { visibility: hidden }
+  #sectionPanel .scale { margin-top: 6px }
+  #sectionPanel .section-actions { padding-top: 6px }
+  #sectionPanel .cut-slider { margin-bottom: 3px }
+  #engineGauge { position: absolute; top: 45px; right: 0; gap: 10px; padding: 6px 10px; font-size: 11px }
+  #engineGauge strong { font-size: 18px }
+  #pistons { gap: 3px }
+  #pistons span { width: 9px }
+  #motion { flex-wrap: wrap; justify-content: center; padding: 6px 8px; gap: 4px }
+  #motion label { display: none }
+  #motion output { min-width: 37px }
+  #speed { padding-inline: 3px; font-size: 12px }
+  #selection { top: 150px; z-index: 2 }
+  #viewer:has(#travel:not([hidden])) #selection { top: 180px }
+  #hidePiece { font-size: 0; gap: 0; padding: 0; height: 36px; width: 36px }
+  #selection div { margin-right: 2px }
+  #isolate { padding: 8px }
+  #axes button { font-size: min(3.6vw,12px) }
+}
+@media (max-width: 440px) and (min-height: 551px) {
+  #motion { display: grid; grid-template-columns: auto 1fr auto auto auto auto }
+  #motion #distance { grid-area: 1 / 2 / 2 / 6; width: 100% }
+  #motion output { grid-area: 1 / 6; margin-right: 2px }
+  #motion #previousFrame { grid-area: 2 / 1 }
+  #motion #nextFrame { grid-area: 2 / 2 }
+  #motion #speed { grid-area: 2 / 5 }
+  #motion #repeat { grid-area: 2 / 6 }
+  #motion button:not(#play), #speed { height: 32px }
+  #viewer:not([data-mode=car]) #rail { bottom: calc(119px + env(safe-area-inset-bottom)) }
+}
+@media (max-width: 360px) {
+  #engineGauge { gap: 6px }
+  #undoHidden span { display: none }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  nav { width: auto }
+  nav button { padding: 0 8px; font-size: 12px }
+  nav svg { display: none }
+  #inspectionTools { margin-top: 6px }
+  #inspectionTools button { height: 35px; padding-inline: 10px; font-size: 12px }
+  #heading { width: auto }
+  #lamps { display: flex; margin: 6px 0 0 }
+  #sectionPanel { left: 0; top: 0; width: 286px; transform: none; margin: 0; padding: 6px 10px; max-height: calc(100dvh - 120px) }
+  #sectionPanel .row { margin-bottom: 2px }
+  #sectionPanel .scale { margin-top: 4px }
+  #sectionPanel .section-actions { padding-top: 6px }
+  #motion { width: min(600px, 86vw); flex-wrap: nowrap; padding: 3px 5px }
+  #motion label { display: none }
+  #motion #distance { width: 0; flex: 1 }
+  #engineGauge { position: static; margin-top: 6px; padding: 6px 10px }
+  #viewer #selection { top: 4px; max-width: 56vw; left: 55% }
+}
+#guide span:last-child,
+#viewer:has(#section[aria-pressed=true]) #guide span:first-of-type { display: none }
+#viewer:has(#section[aria-pressed=true]) #guide span:last-child { display: inline }
+@media (min-width: 1151px) and (min-height: 700px) {
+  #heading:has(#sectionPanel:not([hidden])) #engineGauge:not([hidden]) {
+    display: flex; position: fixed; right: var(--edge); top: calc(var(--top) + 28px);
+  }
+}
+@media (min-width: 761px) and (max-width: 800px) {
+  .tools #electric span { display: none }
+  #openings button { padding-inline: 6px; font-size: 13px }
+}
+@media (max-width: 760px) and (max-height: 720px) and (orientation: portrait) {
+  #viewer:has(#sectionPanel:not([hidden])) :is(#cameras, #openings) { display: none }
+  #viewer[data-mode=car]:has(#sectionPanel:not([hidden])) #rail { bottom: 16px }
+}

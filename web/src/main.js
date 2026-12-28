@@ -5,7 +5,11 @@ import {
   createIcons, createElement, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, Minimize,
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
+  Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2, Gauge, StepBack, StepForward, Repeat,
 } from 'lucide'
+import { indexVehicle, inspection } from './pieces.js'
+import { sectionControls } from './section.js'
+import { advance, engineLabel, pistonGauge } from './engine.js'
 import { offsetAt, relativeOffsetAt } from './explosion.js'
 import { rearOpening } from './tailgate.js'
 import { setupWipers } from './wipers.js'
@@ -29,15 +33,18 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
+createIcons({ icons: { Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
+  Gauge, StepBack, StepForward, Repeat, EyeOff, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
-let view, active, mode, request = 0, selected, restore = [], pointerDown
+let view, active, mode, request = 0, selected, pieces, section, pointerDown
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
 let tail = 0, tailTarget = 0
 let needsFrame = false
 const parts = () => mode === 'parts'
+const rigBars = $$('#pistons span')
 const rigs = {
+  engine: { start: 31, span: 120, seconds: 5, eye: [-.48,.27,1] },
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
   starter: { probe: 'pinion', axis: 'x', travel: 'Avance', start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
   fender: { probe: 'lens', axis: 'z', travel: 'Tulipa', start: 1, span: 160, seconds: 160/24, eye: [.74,.42,1] },
@@ -49,7 +56,7 @@ const rigs = {
 }
 const inside = () => Object.hasOwn(rigs, mode)
 const millimeters = new Intl.NumberFormat('es-CO',{ minimumFractionDigits: 2, maximumFractionDigits: 2 })
-const groups = () => inside() ? active.systems : active.scene.children
+const groups = () => mode === 'engine' ? active.engine : inside() ? active.systems : active.scene.children
 const visible = () => groups().filter(group => group.visible)
 const setPressed = (el, value) => el.setAttribute('aria-pressed', String(value))
 
@@ -87,23 +94,30 @@ cameras.forEach(([label], index) => {
 
 function openPanel(show) {
   lamps?.close()
+  if (show) section.collapse()
   $('#systems').setAttribute('aria-expanded', String(show))
   $('#panel').hidden = !show
   if (show) $('#closePanel').focus({ preventScroll: true })
 }
 
 function syncPanel() {
-  const count = visible().length
-  $('#showAll').disabled = count === groups().length
+  const shown = visible()
+  const count = shown.length
+  const hidden = pieces.hidden.size
+  $('#showAll').disabled = count === groups().length && !hidden
+  $('#mechanics').hidden = inside() || parts()
+  $('#undoHidden').hidden = !hidden
+  $('#undoHidden span').textContent = hidden
+  controlName($('#undoHidden'), 'Recuperar última pieza (' + hidden + ')')
   const singleSystem = count === 1 && mode === 'exploded'
   if (singleSystem) pause()
   $('#motion').hidden = mode === 'car' || singleSystem
   $('#restore').hidden = !singleSystem
-  $('#hood').hidden = mode !== 'car' || !visible().some(group => group.userData.id === 'hood')
-  $('#doors').hidden = mode !== 'car' || !visible().some(group => group.userData.pivot)
-  $('#tailgate').hidden = mode !== 'car' || !visible().some(group => group.userData.opening)
+  $('#hood').hidden = mode !== 'car' || !shown.some(group => group.userData.id === 'hood')
+  $('#doors').hidden = mode !== 'car' || !shown.some(group => group.userData.pivot)
+  $('#tailgate').hidden = mode !== 'car' || !shown.some(group => group.userData.opening)
   $('#openings').hidden = $('#hood').hidden && $('#doors').hidden && $('#tailgate').hidden
-  $('#systems span').textContent = count === 1 ? visible()[0].userData.label : parts() ? 'Conjuntos' : 'Sistemas'
+  $('#systems span').textContent = count === 1 ? shown[0].userData.label : parts() ? 'Conjuntos' : 'Sistemas'
   $$('#items .item').forEach((row, i) => {
     const group = groups()[i]
     const solo = group.visible && count === 1
@@ -132,6 +146,7 @@ function buildPanel() {
     eye.onclick = () => {
       clearSelection()
       group.visible = !group.visible
+      if (group.visible) pieces.refresh(group)
       visibilityChanged(true)
     }
     row.append(focus, eye)
@@ -143,12 +158,15 @@ function buildPanel() {
 function visibilityChanged(refit = true) {
   syncPanel()
   view.ground(visible().length !== groups().length || mode === 'exploded' || inside())
+  section.reframe()
   if (refit) view.fit()
 }
 
 function isolate(group) {
   clearSelection()
+  if (!group) pieces.reset()
   groups().forEach(g => { g.visible = !group || group === g })
+  if (group) pieces.refresh(group)
   if (mode === 'wipers') {
     visibilityChanged(false)
     view.fit(group?.userData.id === 'linkage' ? [1,.14,.12] : rigs.wipers.eye)
@@ -156,42 +174,49 @@ function isolate(group) {
 }
 
 function clearSelection() {
-  new Set(restore.map(([mesh]) => mesh.material)).forEach(mat => mat.dispose())
-  restore.forEach(([mesh, original]) => {
-    mesh.material = original
-  })
-  restore = []
+  pieces?.clear()
   selected = null
   $('#selection').hidden = true
   view.invalidate()
 }
 
-function inspect(mesh) {
+function inspect(hit) {
   clearSelection()
-  if (!mesh) return
+  if (!hit) return
+  const mesh = hit.object
   let group = inside() ? groups().find(g => g.userData.id === mesh.userData.system) : mesh
   if (!inside()) while (group.parent !== active.scene) group = group.parent
+  const piece = pieces.select(hit, group, parts() || inside())
   selected = group
   const { label, parts: total } = group.userData
-  $('#selection small').textContent = parts() || inside() ? label : total.toLocaleString('es-CO') + ' objetos en Blender'
-  $('#selection strong').textContent = parts() || inside() ? mesh.userData.part : label
+  $('#selection small').textContent = piece ? label : total.toLocaleString('es-CO') + ' objetos en Blender'
+  const name = piece?.label ?? piece?.userData.part ?? label
+  $('#selection strong').textContent = mode === 'engine' ? engineLabel(name) : name
+  $('#selection strong').title = name
   $('#selection').hidden = false
-  $('#isolate').textContent = visible().length === 1 ? 'Ver todo' : parts() ? 'Aislar conjunto' : 'Aislar'
-  const target = parts() || inside() ? mesh : group
-  const copies = new Map()
-  target.traverse(child => {
-    if (!child.isMesh) return
-    const original = child.material
-    if (!copies.has(original)) {
-      const highlight = original.clone()
-      highlight.emissive.setHex(0xd83223)
-      highlight.emissiveIntensity = .47
-      copies.set(original, highlight)
-    }
-    restore.push([child, original])
-    child.material = copies.get(original)
-  })
+  const solo = visible().length === 1
+  $('#isolate').textContent = solo ? 'Ver todo' : 'Aislar grupo'
+  controlName($('#isolate'), solo ? 'Ver todo' : 'Aislar grupo ' + label)
+  $('#hidePiece').hidden = !piece || !pieces.canHide(group)
+  if (innerWidth <= 1150) section.collapse()
   view.invalidate()
+}
+
+function hidePiece() {
+  if (!selected || $('#hidePiece').hidden) return
+  pieces.hide()
+  clearSelection()
+  visibilityChanged(false)
+}
+
+// Ocultar chapa y cabina permite estudiar la mecánica en su posición de montaje.
+$('#mechanics').onclick = () => {
+  const exterior = ['body','roof','rack','hood','front','tail','left','right','cabin']
+  clearSelection()
+  pieces.reset()
+  for (const g of groups()) g.visible = !exterior.includes(g.userData.id)
+  visibilityChanged()
+  openPanel(false)
 }
 
 // Eje transversal R13 / Bonnet hinges, en metros. La guía R30 indica 58°.
@@ -242,10 +267,14 @@ function pause() {
 function separate(t) {
   distance = t
   $('#distance').value = Math.round(t*(inside() ? rigs[mode].span : 100))
-  $('output').value = inside() ? 'F' + (rigs[mode].start + Math.round(t*rigs[mode].span)) : Math.round(t*100) + ' %'
+  $('#motion output').value = inside() ? 'F' + (rigs[mode].start + Math.round(t*rigs[mode].span)) : Math.round(t*100) + ' %'
   if (inside()) {
     active.action.time = t * active.animations[0].duration
     active.mixer.update(0)
+    if (mode === 'engine') {
+      $('#degrees').textContent = Math.round(t * 720) + '°'
+      active.gauge.forEach((read, i) => rigBars[i].style.setProperty('--height', read()))
+    }
     if (mode === 'cooling') {
       $('#travel').textContent = 'Giro del ventilador  ' + Math.round(720*t) + '°'
     }
@@ -277,8 +306,9 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender'].includes(mode), ['air','cooling','fender'].includes(mode))
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
+  if (mode === 'wipers' && !active.arm) setupWipers(active)
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender'].includes(mode), mode)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
     active.mixer = new AnimationMixer(active.scene)
@@ -298,9 +328,18 @@ function display(gltf) {
     active.axis = rigs[mode].axis
     active.zero = root.position[active.axis]
   }
-  if (mode === 'wipers' && !active.arm) setupWipers(active)
   $('#travel').hidden = !active.probe && !active.arm && mode !== 'cooling'
-  groups().forEach(g => { g.visible = true })
+  if (mode === 'engine') {
+    active.engine ??= active.systems.filter(g => ['pistons','valves','timing'].includes(g.userData.id))
+    active.gauge ??= pistonGauge(active.engine[0], active.animations[0])
+    for (const group of active.systems) group.visible = active.engine.includes(group)
+  } else groups().forEach(g => { g.visible = true })
+  if (car || mode === 'exploded') active.index ??= indexVehicle(active.scene)
+  pieces = inspection(groups(), active.index)
+  $('#engineGauge').hidden = mode !== 'engine'
+  $('#speed').value = '1'
+  setPressed($('#repeat'), mode === 'engine')
+  direction = 1
   spin(false)
   pause()
   toggleDoors(false)
@@ -316,11 +355,12 @@ function display(gltf) {
     animateHood(0)
   }
   $('#panel h2').textContent = hardware ? 'Herrajes de puerta' : 'Sistemas'
-  $('#subtitle').hidden = inside()
+  $('#subtitle').hidden = inside() && mode !== 'engine'
   $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : initialSubtitle
-  $('#testRig').hidden = !inside()
-  if (inside()) $('#testRig').value = mode
-  $('#motion label').textContent = mode === 'starter' ? 'Cámara lenta' : inside() ? 'Movimiento' : 'Separación'
+  if (mode === 'engine') $('#subtitle').textContent = 'Motor · 4 cilindros'
+  $('#testRig').hidden = !inside() || mode === 'engine'
+  if (inside() && mode !== 'engine') $('#testRig').value = mode
+  $('#motion label').textContent = mode === 'engine' ? 'Ciclo' : mode === 'starter' ? 'Cámara lenta' : inside() ? 'Movimiento' : 'Separación'
   $('#distance').max = inside() ? rigs[mode].span : 100
   $('#motion').hidden = car
   $('#cameras').hidden = !car
@@ -331,6 +371,7 @@ function display(gltf) {
   setView(0)
   buildPanel()
   separate(0)
+  if (mode === 'engine' && !reduced.matches) startPlayback(1)
   if (mode === 'exploded') {
     if (reduced.matches) separate(.78)
     else startPlayback(1)
@@ -348,13 +389,17 @@ function display(gltf) {
 
 async function load(next) {
   const token = ++request
-  if (active) clearSelection()
+  if (active) {
+    clearSelection()
+    pieces.reset()
+    section.close()
+  }
   active = null
   mode = next
   openPanel(false)
   needsFrame = false
-  const file = parts() || inside() ? mode : 'sj413q'
-  $$('nav button').forEach(el => setPressed(el, el.dataset.mode === (inside() ? 'internals' : mode)))
+  const file = mode === 'engine' ? 'internals' : parts() || inside() ? mode : 'sj413q'
+  $$('nav button').forEach(el => setPressed(el, el.dataset.mode === (inside() && mode !== 'engine' ? 'internals' : mode)))
   $('#viewer').classList.add('loading')
   $('#loader').hidden = false
   $('#loader span').textContent = parts() ? 'Cargando herrajes…' : inside() ? 'Cargando mecanismos…' : 'Cargando el SJ413Q…'
@@ -414,8 +459,12 @@ function loop(now) {
       needsFrame = true
     }
     if (playing) {
-      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 52/24 : inside() ? rigs[mode].seconds : 3.5))))
-      if (distance === 0 || distance === 1) {
+      const duration = parts() ? 52/24 : inside() ? rigs[mode].seconds : 3.5
+      const next = advance(distance, direction, dt * Number($('#speed').value) / duration,
+        $('#repeat').getAttribute('aria-pressed') === 'true', mode === 'engine')
+      direction = next.direction
+      separate(next.t)
+      if (next.stop) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
@@ -423,9 +472,11 @@ function loop(now) {
     }
     if (needsFrame) {
       view.fit(null, false)
+      section.reframe()
       needsFrame = false
     }
     if (mode === 'car' || mode === 'exploded') lamps?.tick(now)
+    section.tick(dt)
     view.draw(dt)
   }
   requestAnimationFrame(loop)
@@ -483,13 +534,31 @@ $('#systems').onclick = () => openPanel($('#panel').hidden)
 $('#closePanel').onclick = () => { openPanel(false); $('#systems').focus() }
 $('#isolate').onclick = () => isolate(visible().length === 1 ? null : selected)
 $('#clear').onclick = clearSelection
-$('#distance').oninput = event => {
-  pause()
-  separate(Number(event.target.value)/Number(event.target.max))
-  needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
+$('#hidePiece').onclick = hidePiece
+$('#undoHidden').onclick = () => {
+  clearSelection()
+  pieces.undo()
+  visibilityChanged(false)
 }
+$('#lamps').addEventListener('click', () => section.collapse())
+$('#repeat').onclick = e => setPressed(e.currentTarget, e.currentTarget.getAttribute('aria-pressed') !== 'true')
+function scrub(by = 0) {
+  const slider = $('#distance')
+  if (by) slider.value = slider.valueAsNumber + by
+  pause()
+  separate(slider.valueAsNumber / Number(slider.max))
+  needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
+  if (by && parts()) view.ground(visible().length !== groups().length)
+}
+$('#previousFrame').onclick = () => scrub(-1)
+$('#nextFrame').onclick = () => scrub(1)
+$('#distance').oninput = () => scrub()
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
-$('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)
+$('#play').onclick = () => {
+  if (playing) return pause()
+  if (mode === 'engine' && distance === 1) separate(0)
+  startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)
+}
 $('#help').onclick = () => $('#info').showModal()
 if (!document.fullscreenEnabled) $('#fullscreen').hidden = true
 $('#fullscreen').onclick = async () => {
@@ -511,10 +580,16 @@ canvas.addEventListener('pointerup', e => {
   pointerDown = null
 })
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && !$('#info').open && !$('#wiring').open && active) {
+  if (!active || $('#info').open || $('#wiring').open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (!e.repeat && !e.target.matches('select, input:not([type=range])')) {
+    if (e.key.toLowerCase() === 'h') hidePiece()
+    if (e.key.toLowerCase() === 'c') section.enabled ? section.close() : $('#section').click()
+  }
+  if (e.key === 'Escape') {
     if (!$('#lamp-panel').hidden) lamps.close()
     else if (!$('#panel').hidden) openPanel(false)
     else if (selected) clearSelection()
+    else if (section.enabled) section.close()
     else isolate(null)
   }
 })
@@ -537,7 +612,15 @@ canvas.addEventListener('keydown', e => {
 
 let lastFrame = performance.now()
 try {
-  view = studio(canvas, () => { spin(false); setView(-1) })
+  view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'))
+  section = sectionControls(view, () => {
+    openPanel(false)
+    clearSelection()
+  }, direction => {
+    spin(false)
+    setView(-1)
+    view.fit(direction)
+  })
   load('car')
   requestAnimationFrame(loop)
 } catch (error) {

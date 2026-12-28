@@ -1,6 +1,8 @@
 import * as THREE from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
+import { sectionEdges } from './section.js'
+import { hatching } from './hatching.js'
 
 const vec = (...args) => new THREE.Vector3(...args)
 const up = vec(0, 1, 0)
@@ -84,8 +86,8 @@ function floorGrid() {
   return grid
 }
 
-export function studio(canvas, onNavigate) {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' })
+export function studio(canvas, onNavigate, sectionPanel) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' })
   renderer.setClearColor(0x000000, 0)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.toneMappingExposure = 1.04
@@ -104,6 +106,8 @@ export function studio(canvas, onNavigate) {
   const shadow = shadowMap(renderer, scene)
   scene.add(key, rim, grid)
   const camera = new THREE.PerspectiveCamera(30, 1, .004, 100)
+  const hatch = hatching(renderer, scene, camera, grid)
+  let hatched = false
   const controls = new OrbitControls(camera, canvas)
   controls.enableDamping = true
   controls.dampingFactor = .12
@@ -112,9 +116,10 @@ export function studio(canvas, onNavigate) {
   controls.autoRotateSpeed = 1.25
   const pointer = new THREE.Vector2()
   const ray = new THREE.Raycaster()
-  const small = matchMedia('(max-width:760px) and (orientation:portrait)')
+  const small = matchMedia('(max-width:760px) and (min-height:551px), (max-width:760px) and (orientation:portrait)')
   const short = matchMedia('(max-height:550px) and (orientation:landscape)')
-  let dirty = true, flight, active, isBench, isSolo, mobileTop = 79, shadowDirty = false
+  let dirty = true, flight, active, isBench, isSolo, mobileTop, mode, shadowDirty = false
+  let panelWidth = 0, panelHeight = 0
   const invalidate = () => { dirty = true }
   controls.addEventListener('change', invalidate)
   controls.addEventListener('start', () => {
@@ -124,14 +129,17 @@ export function studio(canvas, onNavigate) {
 
   function measure() {
     const w = canvas.clientWidth, h = canvas.clientHeight
-    const top = small.matches ? mobileTop : short.matches ? 8 : 20
-    const bottom = small.matches ? 159 : short.matches ? 55 : Math.min(138, h*.18)
+    const top = small.matches ? panelHeight || mobileTop : short.matches ? 8 : 20
+    const compactCut = mode === 'car' && panelHeight && innerHeight <= 720 && innerHeight >= w
+    const bottom = small.matches ? compactCut ? 70 : 165 : short.matches ? 55 : Math.min(138, h*.18)
+    const left = small.matches ? 0 : panelWidth || (mode === 'engine' && w < 1100 ? 208 : 0)
+    const right = left ? Math.min(w * .1, 110) : 0
     camera.aspect = w/h
-    camera.setViewOffset(w, h, 0, (bottom-top)/2, w, h)
+    camera.setViewOffset(w, h, (right-left)/2, (bottom-top)/2, w, h)
     camera.updateProjectionMatrix()
     return {
-      width: small.matches ? .94 : short.matches ? .74 : .79,
-      height: Math.max(.32, (h-top-bottom)/h * (small.matches ? .94 : .91)),
+      width: left ? Math.max(.25, (w-left-right)/w) : small.matches ? .94 : short.matches ? .74 : .79,
+      height: Math.max(.16, (h-top-bottom)/h * (small.matches ? .94 : .91)),
     }
   }
 
@@ -200,13 +208,42 @@ export function studio(canvas, onNavigate) {
     move(dir, center, distance, smooth)
   }
 
+  function measurePanel() {
+    const rect = sectionPanel.getBoundingClientRect()
+    panelWidth = rect.width ? rect.right + 12 : 0
+    panelHeight = rect.height ? rect.bottom - canvas.getBoundingClientRect().top + 8 : 0
+  }
+
+  // Conservar el zoom relativo y el punto elegido con el ratón al abrir o
+  // minimizar el panel. La orientación no cambia al alternar los planos.
+  function layout() {
+    if (!active) return
+    const dir = direction()
+    const before = framing(dir).distance
+    measurePanel()
+    const after = framing(dir).distance
+    if (before && after) {
+      controls.maxDistance = Math.max(controls.maxDistance, after * 1.02)
+      const ratio = after / before
+      if (flight) {
+        flight.radius *= ratio
+        flight.distance *= ratio
+      }
+      const distance = controls.getDistance() * ratio
+      camera.position.copy(controls.target).addScaledVector(dir, distance)
+    }
+    invalidate()
+  }
+
   function resize() {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8))
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
+    measurePanel()
     fit(null, false)
     invalidate()
   }
   new ResizeObserver(resize).observe(canvas)
+  new ResizeObserver(layout).observe(sectionPanel)
   resize()
 
   function refreshGround() {
@@ -216,7 +253,7 @@ export function studio(canvas, onNavigate) {
     center.y = box.min.y - (isBench ? .0003 : .003)
     grid.position.copy(center)
     grid.scale.setScalar(isBench ? .08 : 1)
-    if (isSolo) {
+    if (isSolo || renderer.clippingPlanes.length) {
       shadow.plane.visible = false
       return
     }
@@ -242,20 +279,31 @@ export function studio(canvas, onNavigate) {
     controls.update(delta)
     if (!dirty) return
     if (shadowDirty) refreshGround()
-    shadow.plane.visible = !isSolo && camera.position.y > shadow.plane.position.y
+    shadow.plane.visible = !isSolo && !renderer.clippingPlanes.length && camera.position.y > shadow.plane.position.y
     renderer.render(scene, camera)
+    if (hatched && renderer.clippingPlanes.length) hatch(active)
     dirty = false
   }
   return {
     fit, draw, grid, controls, invalidate,
+    bounds: () => bounds().box,
+    clip(planes, fill = false) {
+      if (renderer.clippingPlanes.length && !planes.length) shadowDirty = true
+      hatched = fill
+      renderer.clippingPlanes = planes
+      invalidate()
+    },
     detail(eye, center, distance) {
       measure()
       move(vec(...eye).normalize(), center, distance, false)
     },
-    setup(model, parts, reserveForGauge = false) {
-      mobileTop = reserveForGauge ? 132 : 79
+    setup(model, parts, nextMode) {
+      mode = nextMode
+      mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : 137
+      measurePanel()
       if (active) scene.remove(active)
       active = model
+      active.traverse(o => { if (o.isMesh) sectionEdges(o.material) })
       scene.add(active)
       isBench = parts
       camera.near = parts ? .0005 : .004
@@ -284,7 +332,8 @@ export function studio(canvas, onNavigate) {
       ray.setFromCamera(pointer, camera)
       const meshes = []
       active.traverseVisible(o => { if (o.isMesh) meshes.push(o) })
-      return ray.intersectObjects(meshes, false)[0]?.object
+      return ray.intersectObjects(meshes, false).find(hit =>
+        renderer.clippingPlanes.every(plane => plane.distanceToPoint(hit.point) >= 0))
     },
   }
 }

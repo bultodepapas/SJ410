@@ -2,10 +2,22 @@
 
 ## Reconstruir una pieza desde referencias
 
+Si está disponible el archivo local, abre `privado/index.html` y filtra «Mi carro». En `privado/unidad/indice.json` busca el nombre original y las dimensiones de cada toma. La carpeta también incluye referencias externas. Para el frente usa `R34-00.png`, para el perfil 71/P11 y para el techo 74. Las versiones 72 y 73/P07 provienen de una misma toma. Una foto del tablero desmontado documenta componentes visibles, pero un cable colgando durante la reparación no confirma su sujeción final.
+
 1. Ubica lado, versión, anclaje y pieza vecina. En `references/R34/SJ413Q_R34_Inspection.html`, P11 ayuda con el perfil y la manija exterior. El recorte 03 solo cubre parte del interior. Consulta `docs/referencias.md` antes de trasladar piezas de un SJ410, JA51, Samurai u otro año. Por ejemplo, los códigos de las manijas interiores y del cilindro izquierdo varían entre catálogos.
 2. Elige una cota con procedencia. Si solo la conoces por la malla, registra «medida del modelo» y la pose. Una medida de catálogo requiere confirmar versión. Si falta la profundidad, hazla ajustable y señala qué vista o medida la resolvería.
-3. Alinea las vistas por centros de rueda, marco de puerta y fijaciones reconocibles. En una foto en perspectiva ajusta primero posición y orientación de la cámara, luego focal y encuadre. Compara la proyección en píxeles. Reserva otros hitos o una segunda foto para verificar. Una vista generada sirve para explorar el aspecto y carece de valor métrico.
+3. Alinea las vistas por centros de rueda, marco de puerta y fijaciones reconocibles. En una foto en perspectiva ajusta primero posición y orientación de la cámara, luego focal y encuadre. Compara la proyección en píxeles. Conserva resolución y encuadre originales o transforma las coordenadas de los puntos. Reserva otros hitos o una segunda foto para verificar. En `model/optics/projection.py` diez puntos ajustan la cámara y dos exploradoras quedan fuera del ajuste. Los errores de 5,94 y 7,46 px de R44 miden el encaje en esa toma. La profundidad sigue abierta. Una vista generada sirve para explorar el aspecto y carece de valor métrico.
 4. Revisa de lejos silueta, batalla, voladizos, postura de ruedas y techo. Luego revisa de cerca las juntas, el apoyo y la profundidad. Si falta una pieza en la web, comprueba si existe oculta en Blender antes de reconstruirla. En R34 hay internos del tren motriz en las colecciones 16 y 17.
+
+## Circuitos, montaje y luz
+
+| Pregunta | Cómo comprobarla |
+|---|---|
+| ¿Hay un conductor instalado en el modelo? | Sigue ambos extremos en la escena principal. Identifica terminal, retorno, pasamuros, fijaciones y holgura con piezas móviles. Registra las contrafichas desconocidas. Dos hilos que se cruzan o comparten funda pueden estar aislados. |
+| ¿El circuito se cierra? | Contrasta variante, año y distribución de fusibles en `docs/electricidad/README.md` y, si está disponible, `privado/fuentes/electricoSJ.pdf` (páginas 62–74). Sigue alimentación, protección cuando corresponda, mando, carga y masa en `model/electrical/network.py`, `web/src/red.json` y `web/src/continuity.js`. Distingue la línea de potencia B+ de la orden ST. Las curvas `Red /` representan también contactos internos y retornos por chasis. No sirven para medir cable de corte. |
+| ¿Cómo probarlo? | En Electricidad compara el testigo L con llave ON y motor parado, en marcha y sin correa. Debe encenderse, apagarse y volver a encenderse. En Luces prueba por separado reposo, aros, bajas, altas y retorno. El mando visual es independiente de la prueba de continuidad. |
+
+Para un accesorio distingue lo visible de la identificación comercial. En R44 se aprecian aros y dos exploradoras en la defensa. Las tres filas de LED, el reparto del haz y la ficha H4 son reconstrucciones. Conserva el enlace a la fuente, la variante, la decisión y la foto o medida que permitiría confirmarla.
 
 ## Construcción en Blender
 
@@ -39,6 +51,8 @@ Para una bisagra, transforma un testigo del eje y otro del borde libre. El prime
 - Para el banco, `t = (F − 14) / 52` en el tramo del visor. Prueba el grupo `05` en F1, F34 (≈ 38,5 %) y F66. Compara los orígenes de `Core • rotor` y `Housing • cast barrel` con `medir.mjs`. Una trayectoria relativa revela movimiento. Para afirmar que hay un cruce, examina las superficies.
 
 Para investigar interferencias, compara primero la pose inicial con cada paso y registra los pares de piezas. Usa cajas o envolventes simples para descartar candidatos. Confirma los demás con triángulos evaluados en el mismo espacio. Distingue contacto, cruce de superficies y volumen común en sólidos cerrados. La longitud de una línea de cruce difiere de la profundidad de penetración. Declara los intervalos muestreados y los límites de precisión. Si están disponibles, consulta `docs/auditoria/despiece.md` y `docs/auditoria/herrajes.md` y contrasta sus huellas con el archivo actual. Hay antecedentes de cruces aun cuando el ciclo vuelve exactamente al inicio. El despiece es ilustrativo.
+
+Para cableado y ópticas contrasta cada pieza nueva con las vecinas **y con las demás nuevas**. En R43 los cables del regulador podían tocarse entre sí incluso después de librar las mangueras. `model/electrical/check.py` usa las cajas del exportado para elegir pares y genera una prueba BVH en Blender sobre triángulos evaluados a F31. Requiere `raw/scene.json`, `raw/triangles.bin` y un informe con `physical` y el campo `object` de cada pieza. Sigue el ejemplo de `docs/opticas/README.md`. Revisa visualmente cada par de `contactos.json` para distinguir apoyos previstos, como un sello, de interferencias. Comprueba aparte piezas ocultas, tramos móviles y holguras.
 
 ## Pintura, luz y cámara
 
