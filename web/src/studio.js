@@ -253,7 +253,7 @@ export function studio(canvas, onNavigate) {
       isBench = parts
       camera.near = parts ? .0005 : .004
       controls.minDistance = parts ? .025 : .25
-      controls.maxDistance = parts ? 3 : 28
+      controls.maxDistance = parts ? 3 : 60
       controls.autoRotate = false
       dirty = shadowDirty = true
     },

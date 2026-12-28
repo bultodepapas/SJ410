@@ -16,12 +16,17 @@ SYSTEMS = {
     'Chasis y suspensión': ('frame', 'steer', 'axles', 'brakes'),
     'Ruedas': ('fl', 'fr', 'rl', 'rr'),
 }
+LINES = {
+    'brakes_service': 'Frenos · conductos delanteros',
+    'brakes_parking': 'Frenos · fundas del freno de mano',
+    'brakes_rearpipe': 'Frenos · tuberías del eje trasero',
+}
 MARKERS = {
     1: 'Ensamblado', 24: 'Abrir puertas', 60: 'Puertas abiertas', 84: 'Cerrar puertas',
     120: 'Puertas cerradas', 144: 'Separar sistemas', 228: 'Despiece',
     276: 'Ensamblar', 360: 'Ensamblado final',
 }
-EXPLOSION = ((144, 0), (228, 1), (276, 1), (360, 0))
+STROKE = 84
 DOORS = ((24, 0), (60, 1), (84, 1), (120, 0))
 ASPECT = 1.6
 
@@ -38,34 +43,69 @@ def collection(scene, index, title):
     return group
 
 
-def arrange(scene):
+def keyframes(i):
+    return 144 + i, 360 - i
+
+
+def linear(owner, channel):
+    # El visor interpola linealmente la misma tabla entre dos posiciones muestreadas.
+    data = owner.animation_data
+    for layer in data.action.layers:
+        for strip in layer.strips:
+            for bag in strip.channelbags:
+                if bag.slot_handle == data.action_slot_handle:
+                    for curve in bag.fcurves:
+                        if curve.data_path == channel:
+                            for point in curve.keyframe_points:
+                                point.interpolation = 'LINEAR'
+                            curve.update()
+
+
+def animate_location(obj, pivot, path):
+    for i, delta in enumerate(path):
+        if 0 < i < STROKE and path[i-1] == delta == path[i+1]:
+            continue
+        obj.location = pivot + delta
+        for frame in keyframes(i):
+            obj.keyframe_insert('location', frame=frame)
+    linear(obj, 'location')
+    obj.animation_data.action.name = obj.name + ' · Despiece'
+
+
+def arrange(scene, routes):
     for index, (title, ids) in enumerate(SYSTEMS.items(), 1):
         group = collection(scene, index, title)
         for system in ids:
             root = bpy.data.objects[system]
-            obj, = root.children
-            matrix = obj.matrix_world.copy()
+            main, = [child for child in root.children if child.name not in LINES]
+            matrix = main.matrix_world.copy()
             # Las bisagras de R34 son el origen de las puertas. El resto gira sobre su centro.
             pivot = (blender_xyz(root['pivot']) if 'pivot' in root else
-                     matrix @ (sum(map(Vector, obj.bound_box), Vector()) / 8))
-            obj.parent = None
-            obj.data.transform(Matrix.Translation(-pivot) @ matrix)
-            obj.rotation_mode = 'XYZ'
-            obj.matrix_world = Matrix.Translation(pivot)
-            obj.name = obj.data.name = root['label']
-            obj['Sistema'] = system
-            obj['Piezas en R34'] = root['parts']
-            for old in list(obj.users_collection):
-                old.objects.unlink(obj)
-            group.objects.link(obj)
-            if 'angle' in root:
-                for frame, factor in DOORS:
-                    obj.rotation_euler.z = root['angle'] * factor
-                    obj.keyframe_insert('rotation_euler', index=2, frame=frame)
-            for frame, factor in EXPLOSION:
-                obj.location = pivot + factor * blender_xyz(root['offset'])
-                obj.keyframe_insert('location', frame=frame)
-            obj.animation_data.action.name = obj.name + ' · Despiece'
+                     matrix @ (sum(map(Vector, main.bound_box), Vector()) / 8))
+            # La malla principal recibe la trayectoria absoluta y sus hijos solo el
+            # movimiento relativo respecto al soporte. En reposo comparten origen.
+            children = [(child, child.matrix_world.copy()) for child in root.children]
+            for obj, transform in children:
+                key = system if obj == main else obj.name
+                obj.parent = None if obj == main else main
+                obj.matrix_parent_inverse = Matrix.Identity(4)
+                obj.data.transform(Matrix.Translation(-pivot) @ transform)
+                obj.rotation_mode = 'XYZ'
+                obj.matrix_basis = Matrix.Translation(pivot) if obj == main else Matrix.Identity(4)
+                obj.name = obj.data.name = root['label'] if obj == main else LINES[key]
+                obj['Sistema'] = key
+                if obj == main:
+                    obj['Piezas en R34'] = root['parts']
+                else:
+                    obj['Conjunto'] = system
+                for old in list(obj.users_collection):
+                    old.objects.unlink(obj)
+                group.objects.link(obj)
+                if 'angle' in root:
+                    for frame, factor in DOORS:
+                        obj.rotation_euler.z = root['angle'] * factor
+                        obj.keyframe_insert('rotation_euler', index=2, frame=frame)
+                animate_location(obj, obj.location.copy(), routes[key][0])
             bpy.data.objects.remove(root, do_unlink=True)
     bpy.ops.object.select_all(action='DESELECT')
     for old in list(bpy.data.collections):
@@ -73,21 +113,50 @@ def arrange(scene):
             bpy.data.collections.remove(old)
 
 
-def limits(scene, camera, frames):
-    """Extremos de los vértices reales en los ejes de la cámara ortográfica."""
-    rotation = camera.rotation_euler.to_matrix().transposed()
+def limits(scene, cache):
+    """Proyectar los vértices una vez por orientación y aplicar luego cada traslación."""
+    rotation = scene.camera.rotation_euler.to_matrix().transposed()
     bounds = []
-    for frame in frames:
-        scene.frame_set(frame)
-        for obj in scene.objects:
-            if obj.type != 'MESH':
-                continue
+    for obj in scene.objects:
+        if obj.type != 'MESH':
+            continue
+        matrix = rotation.to_4x4() @ obj.matrix_world
+        axes = np.asarray(matrix.to_3x3())
+        key = (obj.name, axes.tobytes())
+        if key not in cache:
             verts = np.empty((len(obj.data.vertices), 3), dtype='f')
             obj.data.vertices.foreach_get('co', verts.ravel())
-            matrix = rotation.to_4x4() @ obj.matrix_world
-            points = verts @ np.asarray(matrix.to_3x3()).T + np.asarray(matrix.translation)
-            bounds.extend((points.min(0), points.max(0)))
-    return np.min(bounds, 0), np.max(bounds, 0)
+            points = verts @ axes.T
+            cache[key] = np.array((points.min(0), points.max(0)))
+        bounds.extend(cache[key] + np.asarray(matrix.translation))
+    return np.array((np.min(bounds, 0), np.max(bounds, 0)))
+
+
+def frame_camera(scene):
+    # La vista se mantiene fija al abrir las puertas y acompaña las demás etapas.
+    cache, bounds = {}, []
+    for frame in range(24, 61):
+        scene.frame_set(frame)
+        bounds.append(limits(scene, cache))
+    poses = [np.array((np.min(bounds, axis=(0, 1)), np.max(bounds, axis=(0, 1))))]
+    for i in range(1, STROKE+1):
+        scene.frame_set(144+i)
+        poses.append(limits(scene, cache))
+    camera = scene.camera
+    for i, (lo, hi) in enumerate(poses):
+        # Suavizar los cambios de encuadre sin sacrificar el margen de la pose actual.
+        nearby = poses[max(0, i-4):i+5]
+        center = np.mean(nearby, axis=(0, 1))
+        extent = np.maximum(hi-center, center-lo)
+        scale = 2.34 * max(extent[0], extent[1] * ASPECT)
+        center[2] += 12
+        camera.location = camera.rotation_euler.to_matrix() @ Vector(center)
+        camera.data.ortho_scale = scale
+        for frame in keyframes(i):
+            camera.keyframe_insert('location', frame=frame)
+            camera.data.keyframe_insert('ortho_scale', frame=frame)
+    linear(camera, 'location')
+    linear(camera.data, 'ortho_scale')
 
 
 def studio(scene):
@@ -96,18 +165,8 @@ def studio(scene):
     group.objects.link(camera)
     scene.camera = camera
     camera.data.type = 'ORTHO'
-    camera.rotation_euler = Vector((.85, 1, -.47)).to_track_quat('-Z', 'Y').to_euler()
-    for full, frames in ((0, [1, 42, 60]), (1, [228])):
-        low, high = limits(scene, camera, frames)
-        size = high - low
-        center = Vector((high + low) / 2)
-        center.z += 12
-        for frame, factor in EXPLOSION:
-            if factor == full:
-                camera.location = camera.rotation_euler.to_matrix() @ center
-                camera.data.ortho_scale = 1.15 * max(size[0], size[1] * ASPECT)
-                camera.keyframe_insert('location', frame=frame)
-                camera.data.keyframe_insert('ortho_scale', frame=frame)
+    camera.rotation_euler = Vector((.6, 1, -.5)).to_track_quat('-Z', 'Y').to_euler()
+    frame_camera(scene)
     scene.world = bpy.data.worlds.new('Fondo claro')
     scene.world.node_tree.nodes.get('Background').inputs[0].default_value = (.82, .88, .95, 1)
     for name, pos, radius, power, tint in (
@@ -138,25 +197,33 @@ def verify(path, data):
     bpy.ops.wm.open_mainfile(filepath=str(path), load_ui=False)
     scene = bpy.context.scene
     systems = {o['Sistema']: o for o in scene.objects if o.type == 'MESH'}
-    assert systems.keys() == data.keys() and len(systems) == 20
+    assert systems.keys() == data.keys()
+    assert sum(o.parent is None for o in systems.values()) == 20
+    assert all(systems[key].parent == systems['brakes'] for key in LINES if key in systems)
     assert not bpy.data.texts and not bpy.data.libraries and not any(i.packed_file for i in bpy.data.images)
     scene.frame_set(1)
-    base = {k: o.location.copy() for k, o in systems.items()}
-    for frame, angle, displacement in [(1, 0, 0), (60, 1, 0), (120, 0, 0), (228, 0, 1), (360, 0, 0)]:
+    base = {k: o.matrix_world.translation.copy() for k, o in systems.items()}
+    cache, worst_error, min_margin = {}, 0, 1
+    for frame in range(1, 361):
         scene.frame_set(frame)
+        i = max(0, min(frame - 144, STROKE, 360 - frame))
         for key, obj in systems.items():
-            offset, turn = data[key]
-            assert (obj.matrix_world.translation - base[key] - displacement * offset).length < 1e-5
-            assert abs(obj.matrix_world.to_euler().z - angle * turn) < 1e-5
-    for frame in (1, 42, 60, 120, 186, 228, 318, 360):
-        low, high = limits(scene, scene.camera, [frame])
+            path_steps, turn = data[key]
+            expected = path_steps[i] + (data['brakes'][0][i] if key in LINES else Vector())
+            error = (obj.matrix_world.translation - base[key] - expected).length
+            worst_error = max(worst_error, error)
+            if frame <= 24 or frame >= 120 or 60 <= frame <= 84:
+                angle = turn if 60 <= frame <= 84 else 0
+                assert abs(obj.matrix_world.to_euler().z - angle) < 1e-5
+        low, high = limits(scene, cache)
         center = scene.camera.rotation_euler.to_matrix().transposed() @ scene.camera.location
         extent = np.maximum(high[:2] - center[:2], center[:2] - low[:2])
-        fill = max(extent[0], extent[1] * ASPECT) * 2 / scene.camera.data.ortho_scale
-        print('Encuadre', frame, round(fill, 4))
-        assert .65 < fill < .99
+        margin = .5 - max(extent[0], extent[1] * ASPECT) / scene.camera.data.ortho_scale
+        min_margin = min(min_margin, margin)
+    print('360 poses. Margen mínimo', round(min_margin*100, 4), '%, error de posición', worst_error*1000, 'mm')
+    assert worst_error < 1e-5 and min_margin > .05
     print('Escena verificada', path.name, path.stat().st_size, 'bytes',
-          len(systems), 'sistemas', sum(len(o.data.polygons) for o in systems.values()), 'caras')
+          len(systems), 'mallas', sum(len(o.data.polygons) for o in systems.values()), 'caras')
 
 
 def build(source, out):
@@ -176,8 +243,14 @@ def build(source, out):
     scene.cycles.use_denoising = True
     scene.render.resolution_x, scene.render.resolution_y = 1600, 1000
     scene.render.resolution_percentage = 100
-    data = {o.name: (blender_xyz(o['offset']), o.get('angle', 0)) for o in scene.objects if 'offset' in o}
-    arrange(scene)
+    data = {}
+    for obj in scene.objects:
+        if 'offset' in obj:
+            steps = np.array(obj['path']).reshape(STROKE+1, 3)
+            path = [blender_xyz(v) for v in steps]
+            assert (path[-1] - blender_xyz(obj['offset'])).length < 1e-6
+            data[obj.name] = (path, obj.get('angle', 0))
+    arrange(scene, data)
     studio(scene)
     scene.frame_set(1)
     path = out / 'SJ413Q_1984_Despiece.blend'

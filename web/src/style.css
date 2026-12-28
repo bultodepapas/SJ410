@@ -220,3 +220,12 @@ dialog::backdrop { background: #16263570 }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important } }
 .loading :is(#stage, #systems, #rail, #selection, footer) { visibility: hidden }
+
+@media (min-width: 761px) and (max-width: 1140px) {
+  nav button { padding-inline: 10px }
+  nav svg { display: none }
+}
+@media (max-width: 540px) {
+  nav button { font-size: clamp(11px, 3.2vw, 13px) }
+  nav svg { display: none }
+}

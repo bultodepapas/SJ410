@@ -1,0 +1,119 @@
+{
+  "sha256": "b8878dfae84f58664ecf6404f7581c18d6e043c20298a1eafaf8530420282dd8",
+  "samples": 131,
+  "origins": 17947,
+  "finishes": {
+    "R34 / Nylon 6": [
+      5400,
+      0.000024,
+      0.165
+    ],
+    "R34 / Yellow passivation": [
+      1740,
+      0.00001,
+      0.11
+    ],
+    "R34 / Cast zinc": [
+      1770,
+      0.000019,
+      0.155
+    ],
+    "R34 / Rubber band": [
+      3300,
+      0.000055,
+      0.24
+    ],
+    "R34 / Charcoal ABS": [
+      3650,
+      0.000044,
+      0.285
+    ],
+    "R35 / Rotor y láminas": [
+      1760,
+      0.000017,
+      0.14
+    ]
+  },
+  "max_origin_error_mm": 0.000021176282012562078,
+  "old_pairs_checked": 67,
+  "old_pairs_still_crossing": 0,
+  "probes": [
+    {
+      "a": "01 / Pivot • pin",
+      "b": "01 / Pull • crank",
+      "frame": 25,
+      "max_abs_winding": 1.1824409155126275e-16,
+      "peak_relative_mm": 0.00001668601563868012,
+      "components": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": "01 / Bowl • stud support",
+      "b": "01 / Bridge • flange nut",
+      "frame": 32,
+      "max_abs_winding": 1.3778607384703874e-15,
+      "peak_relative_mm": 82.58329645183207,
+      "components": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": "02 / Pivot • pin",
+      "b": "02 / Return • torsion coil",
+      "frame": 30,
+      "max_abs_winding": 1.0129045128141734e-16,
+      "peak_relative_mm": 0.000007450580624679404,
+      "components": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": "03 / Fulcrum • rivet",
+      "b": "03 / Lever • boss",
+      "frame": 31,
+      "max_abs_winding": 7.0962675207453474e-15,
+      "peak_relative_mm": 96.0416690575296,
+      "components": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": "04 / Fulcrum • rivet",
+      "b": "04 / Tub • floor",
+      "frame": 34,
+      "max_abs_winding": 2.4553012457977635e-16,
+      "peak_relative_mm": 58.00000089611355,
+      "components": [
+        1,
+        1
+      ]
+    },
+    {
+      "a": "05 / Core • rotor",
+      "b": "05 / Housing • cast barrel",
+      "frame": 34,
+      "max_abs_winding": 2.5621134934011662e-15,
+      "peak_relative_mm": 42.059475073932695,
+      "components": [
+        8,
+        1
+      ]
+    },
+    {
+      "a": "05 / Housing • cast barrel",
+      "b": "05 / Retainer • U spring",
+      "frame": 40,
+      "max_abs_winding": 8.094090627355099e-16,
+      "peak_relative_mm": 33.000009282290065,
+      "components": [
+        1,
+        1
+      ]
+    }
+  ]
+}

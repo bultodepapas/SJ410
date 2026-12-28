@@ -1,0 +1,514 @@
+{
+  "source": "SJ413Q_1984_Herrajes.blend",
+  "sha256": "574b0cbc08c650108e8e5d5222280a4f77e748b46d449c1472a3f7f5a99ea942",
+  "blender": "5.3.0",
+  "objects": 137,
+  "triangles": 319836,
+  "samples": 299,
+  "range": [
+    1,
+    150
+  ],
+  "step": 0.5,
+  "moving_pairs": 8297,
+  "moving_crossings": {},
+  "static_intersections_in_F1": 119,
+  "topology": {},
+  "rest_seat_upper_mm": {
+    "07 / Rod • stub / 07 / Knob • mushroom": 7.62939453125e-06,
+    "05 / Cam • peened hub / 05 / Cam • pierced tail": 5.7220458984375e-06,
+    "06 / Cam • peened hub / 06 / Cam • pierced tail": 5.7220458984375e-06
+  },
+  "floor_min_mm": 0.29995524289555214,
+  "return_F137_mm": 0.0,
+  "peak_travel_mm": 105.53054493478442,
+  "moving": 137,
+  "camera_bounds": [
+    [
+      0.17144102044764978,
+      0.07376330044188542
+    ],
+    [
+      0.8185525991229287,
+      0.9346119684810914
+    ]
+  ],
+  "static_pairs_F1": [
+    [
+      "01 / Bowl • inner wall",
+      "01 / Bowl • scooped return"
+    ],
+    [
+      "01 / Bowl • inner wall",
+      "01 / Bowl • stud support"
+    ],
+    [
+      "01 / Bowl • inner wall",
+      "01 / Bowl • stud support.001"
+    ],
+    [
+      "01 / Bowl • scooped return",
+      "01 / Cushion • panel seal"
+    ],
+    [
+      "01 / Bowl • scooped return",
+      "01 / Drawn surround"
+    ],
+    [
+      "01 / Bridge • clinch stud",
+      "01 / Bridge • folded steel"
+    ],
+    [
+      "01 / Bridge • clinch stud",
+      "01 / Bridge • rolled thread"
+    ],
+    [
+      "01 / Bridge • clinch stud.001",
+      "01 / Bridge • folded steel"
+    ],
+    [
+      "01 / Bridge • clinch stud.001",
+      "01 / Bridge • rolled thread.001"
+    ],
+    [
+      "01 / Bridge • ear",
+      "01 / Bridge • folded steel"
+    ],
+    [
+      "01 / Bridge • ear.001",
+      "01 / Bridge • folded steel"
+    ],
+    [
+      "01 / Bridge • folded steel",
+      "01 / Bridge • standoff"
+    ],
+    [
+      "01 / Bridge • folded steel",
+      "01 / Bridge • standoff.001"
+    ],
+    [
+      "01 / Cushion • panel seal",
+      "01 / Drawn surround"
+    ],
+    [
+      "01 / Pull • crank",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • crank",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • crank.001",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • crank.001",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • cross rib",
+      "01 / Pull • diagonal rib"
+    ],
+    [
+      "01 / Pull • cross rib",
+      "01 / Pull • diagonal rib.001"
+    ],
+    [
+      "01 / Pull • cross rib",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • cross rib",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • cross rib.001",
+      "01 / Pull • diagonal rib"
+    ],
+    [
+      "01 / Pull • cross rib.001",
+      "01 / Pull • diagonal rib.001"
+    ],
+    [
+      "01 / Pull • cross rib.001",
+      "01 / Pull • diagonal rib.002"
+    ],
+    [
+      "01 / Pull • cross rib.001",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • cross rib.001",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • cross rib.002",
+      "01 / Pull • diagonal rib.003"
+    ],
+    [
+      "01 / Pull • cross rib.002",
+      "01 / Pull • diagonal rib.004"
+    ],
+    [
+      "01 / Pull • cross rib.002",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • cross rib.002",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • cross rib.003",
+      "01 / Pull • diagonal rib.003"
+    ],
+    [
+      "01 / Pull • cross rib.003",
+      "01 / Pull • diagonal rib.004"
+    ],
+    [
+      "01 / Pull • cross rib.003",
+      "01 / Pull • diagonal rib.005"
+    ],
+    [
+      "01 / Pull • cross rib.003",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • cross rib.003",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib.001",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib.001",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib.002",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib.002",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib.003",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib.003",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib.004",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib.004",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • diagonal rib.005",
+      "01 / Pull • grained crown"
+    ],
+    [
+      "01 / Pull • diagonal rib.005",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "01 / Pull • grained crown",
+      "01 / Pull • moulded shell"
+    ],
+    [
+      "02 / Bridge • clinch stud",
+      "02 / Bridge • folded steel"
+    ],
+    [
+      "02 / Bridge • clinch stud",
+      "02 / Bridge • rolled thread"
+    ],
+    [
+      "02 / Bridge • clinch stud.001",
+      "02 / Bridge • folded steel"
+    ],
+    [
+      "02 / Bridge • clinch stud.001",
+      "02 / Bridge • rolled thread.001"
+    ],
+    [
+      "02 / Bridge • ear",
+      "02 / Bridge • folded steel"
+    ],
+    [
+      "02 / Bridge • ear.001",
+      "02 / Bridge • folded steel"
+    ],
+    [
+      "02 / Bridge • folded steel",
+      "02 / Bridge • standoff"
+    ],
+    [
+      "02 / Bridge • folded steel",
+      "02 / Bridge • standoff.001"
+    ],
+    [
+      "02 / Pull • crank",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • crank",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • crank.001",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • crank.001",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • cross rib",
+      "02 / Pull • diagonal rib"
+    ],
+    [
+      "02 / Pull • cross rib",
+      "02 / Pull • diagonal rib.001"
+    ],
+    [
+      "02 / Pull • cross rib",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • cross rib",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • cross rib.001",
+      "02 / Pull • diagonal rib"
+    ],
+    [
+      "02 / Pull • cross rib.001",
+      "02 / Pull • diagonal rib.001"
+    ],
+    [
+      "02 / Pull • cross rib.001",
+      "02 / Pull • diagonal rib.002"
+    ],
+    [
+      "02 / Pull • cross rib.001",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • cross rib.001",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • cross rib.002",
+      "02 / Pull • diagonal rib.003"
+    ],
+    [
+      "02 / Pull • cross rib.002",
+      "02 / Pull • diagonal rib.004"
+    ],
+    [
+      "02 / Pull • cross rib.002",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • cross rib.002",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • cross rib.003",
+      "02 / Pull • diagonal rib.003"
+    ],
+    [
+      "02 / Pull • cross rib.003",
+      "02 / Pull • diagonal rib.004"
+    ],
+    [
+      "02 / Pull • cross rib.003",
+      "02 / Pull • diagonal rib.005"
+    ],
+    [
+      "02 / Pull • cross rib.003",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • cross rib.003",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib.001",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib.001",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib.002",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib.002",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib.003",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib.003",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib.004",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib.004",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • diagonal rib.005",
+      "02 / Pull • grained crown"
+    ],
+    [
+      "02 / Pull • diagonal rib.005",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "02 / Pull • grained crown",
+      "02 / Pull • moulded shell"
+    ],
+    [
+      "03 / Carrier • journal",
+      "03 / Carrier • wings"
+    ],
+    [
+      "03 / Carrier • journal.001",
+      "03 / Carrier • wings"
+    ],
+    [
+      "03 / Fixing • cross recess",
+      "03 / Fixing • drive shadow"
+    ],
+    [
+      "03 / Fixing • cross recess",
+      "03 / Fixing • seat"
+    ],
+    [
+      "03 / Fixing • drive shadow",
+      "03 / Fixing • seat"
+    ],
+    [
+      "03 / Lever • boss",
+      "03 / Lever • swept grip"
+    ],
+    [
+      "04 / Carrier • journal",
+      "04 / Carrier • wings"
+    ],
+    [
+      "04 / Carrier • journal.001",
+      "04 / Carrier • wings"
+    ],
+    [
+      "04 / Fixing • cross recess",
+      "04 / Fixing • drive shadow"
+    ],
+    [
+      "04 / Fixing • cross recess",
+      "04 / Fixing • seat"
+    ],
+    [
+      "04 / Fixing • drive shadow",
+      "04 / Fixing • seat"
+    ],
+    [
+      "04 / Lever • boss",
+      "04 / Lever • swept grip"
+    ],
+    [
+      "05 / Core • coin face",
+      "05 / Core • throat"
+    ],
+    [
+      "05 / Crown • black reveal",
+      "05 / Crown • rolled chrome"
+    ],
+    [
+      "05 / Housing • cast barrel",
+      "05 / Seal • dust lip"
+    ],
+    [
+      "05 / Retainer • U spring",
+      "05 / Retainer • return flange"
+    ],
+    [
+      "05 / Retainer • U spring",
+      "05 / Retainer • turned foot"
+    ],
+    [
+      "05 / Retainer • U spring",
+      "05 / Retainer • turned foot.001"
+    ],
+    [
+      "06 / Core • coin face",
+      "06 / Core • throat"
+    ],
+    [
+      "06 / Crown • black reveal",
+      "06 / Crown • rolled chrome"
+    ],
+    [
+      "06 / Housing • cast barrel",
+      "06 / Seal • dust lip"
+    ],
+    [
+      "06 / Retainer • U spring",
+      "06 / Retainer • return flange"
+    ],
+    [
+      "06 / Retainer • U spring",
+      "06 / Retainer • turned foot"
+    ],
+    [
+      "06 / Retainer • U spring",
+      "06 / Retainer • turned foot.001"
+    ],
+    [
+      "07 / Guide • barb",
+      "07 / Guide • liner"
+    ],
+    [
+      "07 / Guide • barb.001",
+      "07 / Guide • liner"
+    ],
+    [
+      "07 / Guide • barb.002",
+      "07 / Guide • liner"
+    ]
+  ]
+}

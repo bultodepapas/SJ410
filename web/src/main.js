@@ -2,10 +2,13 @@ import { AnimationMixer, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import {
-  createIcons, createElement, Box, Layers, Bolt, CircleHelp, Maximize, Minimize,
+  createIcons, createElement, Box, Layers, Cog, Bolt, CircleHelp, Maximize, Minimize,
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
 } from 'lucide'
+import { offsetAt, relativeOffsetAt } from './explosion.js'
+import { internalSystems } from './internals.js'
+import { hardwareFinish } from './parts-materials.js'
 import { studio, cameras, bench } from './studio.js'
 
 const $ = selector => document.querySelector(selector)
@@ -21,14 +24,15 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { Box, Layers, Bolt, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
+createIcons({ icons: { Box, Layers, Cog, Bolt, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, restore = [], pointerDown
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
 let needsFrame = false
 const parts = () => mode === 'parts'
-const groups = () => active.scene.children
+const inside = () => mode === 'internals'
+const groups = () => inside() ? active.systems : active.scene.children
 const visible = () => groups().filter(group => group.visible)
 const setPressed = (el, value) => el.setAttribute('aria-pressed', String(value))
 
@@ -118,7 +122,7 @@ function buildPanel() {
 
 function visibilityChanged(refit = true) {
   syncPanel()
-  view.ground(visible().length !== groups().length || mode === 'exploded')
+  view.ground(visible().length !== groups().length || mode === 'exploded' || inside())
   if (refit) view.fit()
 }
 
@@ -142,15 +146,15 @@ function clearSelection() {
 function inspect(mesh) {
   clearSelection()
   if (!mesh) return
-  let group = mesh
-  while (group.parent !== active.scene) group = group.parent
+  let group = inside() ? groups().find(g => g.userData.id === mesh.userData.system) : mesh
+  if (!inside()) while (group.parent !== active.scene) group = group.parent
   selected = group
   const { label, parts: total } = group.userData
-  $('#selection small').textContent = parts() ? label : total.toLocaleString('es-CO') + ' objetos en Blender'
-  $('#selection strong').textContent = parts() ? mesh.userData.part : label
+  $('#selection small').textContent = parts() || inside() ? label : total.toLocaleString('es-CO') + ' objetos en Blender'
+  $('#selection strong').textContent = parts() || inside() ? mesh.userData.part : label
   $('#selection').hidden = false
   $('#isolate').textContent = visible().length === 1 ? 'Ver todo' : parts() ? 'Aislar conjunto' : 'Aislar'
-  const target = parts() ? mesh : group
+  const target = parts() || inside() ? mesh : group
   const copies = new Map()
   target.traverse(child => {
     if (!child.isMesh) return
@@ -203,20 +207,28 @@ function toggleDoors(open) {
 function pause() {
   playing = false
   $('#play').replaceChildren(icon(Play))
-  controlName($('#play'), 'Reproducir despiece')
+  controlName($('#play'), inside() ? 'Reproducir mecanismos' : 'Reproducir despiece')
 }
 
 function separate(t) {
   distance = t
-  $('#distance').value = Math.round(t*100)
-  $('output').value = Math.round(t*100) + ' %'
-  if (parts()) {
+  $('#distance').value = Math.round(t*(inside() ? 120 : 100))
+  $('output').value = inside() ? 'F' + (31 + Math.round(t*120)) : Math.round(t*100) + ' %'
+  if (inside()) {
+    active.action.time = t * active.animations[0].duration
+    active.mixer.update(0)
+  } else if (parts()) {
     // La animación del banco original mantiene la primera pose hasta el cuadro 14.
     active.action.time = Math.min(active.animations[0].duration, (13 + 52*t)/24)
     active.mixer.update(0)
   } else {
     for (const group of groups()) {
-      group.position.fromArray(group.userData.offset).multiplyScalar(t)
+      group.position.fromArray(offsetAt(group.userData.id, t))
+      if (group.userData.id === 'brakes') {
+        for (const branch of group.children) {
+          if (branch.name.startsWith('brakes_')) branch.position.fromArray(relativeOffsetAt(branch.name, t))
+        }
+      }
     }
   }
   view.invalidate()
@@ -226,8 +238,11 @@ function display(gltf) {
   active = gltf
   const car = mode === 'car'
   const hardware = parts()
+  if (hardware) hardwareFinish(active.scene)
   view.setup(active.scene, hardware)
-  if (hardware && !active.action) {
+  if (inside() && !active.systems) active.systems = internalSystems(active.scene)
+  if (inside()) view.controls.minDistance = .025
+  if ((hardware || inside()) && !active.action) {
     active.mixer = new AnimationMixer(active.scene)
     active.action = active.mixer.clipAction(active.animations[0])
     active.action.setLoop(LoopOnce, 1)
@@ -242,12 +257,14 @@ function display(gltf) {
   doors = 0
   toggleHood(false)
   hood = 0
-  if (!hardware) {
+  if (!hardware && !inside()) {
     animateDoors(0)
     animateHood(0)
   }
   $('#panel h2').textContent = hardware ? 'Herrajes de puerta' : 'Sistemas'
-  $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : initialSubtitle
+  $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : inside() ? 'Tren motriz · Banco de marchas' : initialSubtitle
+  $('#motion label').textContent = inside() ? 'Movimiento' : 'Separación'
+  $('#distance').max = inside() ? 120 : 100
   $('#motion').hidden = car
   $('#cameras').hidden = !car
   $('#guide').hidden = hardware
@@ -261,8 +278,8 @@ function display(gltf) {
     if (reduced.matches) separate(.78)
     else startPlayback(1)
   }
-  view.ground(mode === 'exploded')
-  view.fit(hardware ? bench : mode === 'exploded' ? [-.88,.56,1] : cameras[0][1], false)
+  view.ground(mode === 'exploded' || inside())
+  view.fit(hardware ? bench : mode === 'exploded' ? [-.6,.5,1] : inside() ? [-.35,.55,1] : cameras[0][1], false)
 }
 
 async function load(next) {
@@ -272,11 +289,11 @@ async function load(next) {
   mode = next
   openPanel(false)
   needsFrame = false
-  const file = parts() ? 'parts' : 'sj413q'
+  const file = parts() || inside() ? mode : 'sj413q'
   $$('nav button').forEach(el => setPressed(el, el.dataset.mode === mode))
   $('#viewer').classList.add('loading')
   $('#loader').hidden = false
-  $('#loader span').textContent = parts() ? 'Cargando herrajes…' : 'Cargando el SJ413Q…'
+  $('#loader span').textContent = parts() ? 'Cargando herrajes…' : inside() ? 'Cargando mecanismos…' : 'Cargando el SJ413Q…'
   $('#loader button').hidden = true
   $('progress').hidden = false
   $('progress').removeAttribute('value')
@@ -300,7 +317,7 @@ function startPlayback(sign) {
   direction = sign
   playing = true
   $('#play').replaceChildren(icon(Pause))
-  controlName($('#play'), 'Pausar despiece')
+  controlName($('#play'), inside() ? 'Pausar mecanismos' : 'Pausar despiece')
 }
 
 function loop(now) {
@@ -319,12 +336,12 @@ function loop(now) {
       needsFrame = true
     }
     if (playing) {
-      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 2.17 : 1.65))))
+      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 52/24 : inside() ? 5 : 3.5))))
       if (distance === 0 || distance === 1) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
-      needsFrame = true
+      needsFrame = !inside()
     }
     if (needsFrame) {
       view.fit(null, false)
@@ -357,8 +374,8 @@ $('#isolate').onclick = () => isolate(visible().length === 1 ? null : selected)
 $('#clear').onclick = clearSelection
 $('#distance').oninput = event => {
   pause()
-  separate(Number(event.target.value)/100)
-  needsFrame = true
+  separate(Number(event.target.value)/Number(event.target.max))
+  needsFrame = !inside()
 }
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)

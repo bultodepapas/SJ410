@@ -1,0 +1,24 @@
+// Agrupar por función sin mover nodos fuera de sus ejes animados de Blender.
+export function internalSystems(scene) {
+  const byId = new Map()
+  scene.traverse(mesh => {
+    if (!mesh.isMesh) return
+    let part = mesh
+    while (part && !part.userData.system) part = part.parent
+    if (!part) throw new Error('Pieza sin sistema ' + mesh.name)
+    const { system: id, label } = part.userData
+    if (!byId.has(id)) {
+      const meshes = []
+      byId.set(id, {
+        userData: { id, label }, meshes,
+        get visible() { return meshes[0]?.visible },
+        set visible(value) { meshes.forEach(m => { m.visible = value }) },
+      })
+    }
+    mesh.userData.part = part.userData.part
+    mesh.userData.system = id
+    byId.get(id).meshes.push(mesh)
+  })
+  const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff']
+  return order.map(id => byId.get(id))
+}

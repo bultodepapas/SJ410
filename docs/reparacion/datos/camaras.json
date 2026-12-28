@@ -1,0 +1,37 @@
+{
+  "02": {
+    "frame": 514,
+    "margin": 0.4030994772911072,
+    "camera": "R35 | Engrane de arranque",
+    "objects": 1784,
+    "light_count": 3
+  },
+  "03": {
+    "frame": 525,
+    "margin": 0.21230879426002502,
+    "camera": "R35 | Eje direccional",
+    "objects": 1723,
+    "light_count": 3
+  },
+  "04": {
+    "frame": 781,
+    "margin": 0.1230207085609436,
+    "camera": "R35 | 04 · 2H en curva",
+    "objects": 1986,
+    "light_count": 3
+  },
+  "05": {
+    "frame": 902,
+    "margin": 0.16479887068271637,
+    "camera": "R35 | 05 · 4H compresión",
+    "objects": 3077,
+    "light_count": 3
+  },
+  "06": {
+    "frame": 993,
+    "margin": 0.16506507992744446,
+    "camera": "R35 | 06 · 4L articulación",
+    "objects": 3077,
+    "light_count": 3
+  }
+}

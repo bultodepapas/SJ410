@@ -34,6 +34,16 @@ SYSTEMS = {
 GROUPS = {key: dict(id=key, label=label, offset=offset, parts=0, batches=[])
           for key, (label, offset) in SYSTEMS.items()}
 
+def branch(obj, key):
+    if key == 'brakes':
+        if obj.name.startswith(('Front hard line', 'Far front brake feed', 'Master primary')):
+            return 'brakes_service'
+        if obj.name.startswith('Bowden housing'):
+            return 'brakes_parking'
+        if obj.name.startswith(('Axle brake pipe', 'Pipe clip')):
+            return 'brakes_rearpipe'
+    return ''
+
 
 def system(obj, col):
     parent = obj.parent
@@ -48,6 +58,22 @@ def system(obj, col):
             return 'tail'
         parent = parent.parent
     code = col[:2]
+    if col.startswith('02.2'):
+        # La colección cubre el extremo del eje completo, incluidos cubo y
+        # rodamientos. Mantener estos últimos con la mangueta.
+        if obj.name.startswith(('Brake disc', 'Disc bell', 'Front friction pad', 'Caliper ',
+                                'Carrier boss', 'Dust shield', 'Machining witness', 'Steel backing plate',
+                                'Cylinder casting  /  front brake', 'Bridge arm', 'Reaction finger',
+                                'Guide ear', 'Sliding sleeve', 'Glide pin', 'Slider bellows',
+                                'Pad abutment', 'Carrier arch', 'Outer guide lug', 'Anti rattle clip',
+                                'Bridge crown', 'Cast pad', 'Foundry mark')):
+            return 'brakes'
+        if obj.name.startswith(('Washer.', 'Hex fastener.')) and obj.parent and obj.parent.name.startswith('Kingpin'):
+            p = obj.matrix_world.translation
+            if p.x > .03 and abs(p.y) > .52:
+                return 'brakes'
+    if col.startswith('R21') and 'Moulded hardtop' in col:
+        return 'roof'
     if code == '20':
         return ('f' if 'Front' in col else 'r') + ('l' if 'LH' in col else 'r')
     if code in ('01', '08'):
@@ -155,13 +181,15 @@ def export(out):
             obj.data.bevel_resolution = min(obj.data.bevel_resolution, 1)
     scene.frame_set(31)
     graph = bpy.context.evaluated_depsgraph_get()
-    materials, lookup = [], {}
+    materials, lookup, index = [], {}, {}
     batches = defaultdict(bytearray)
     conversion = np.array([[1,0,0,0],[0,0,1,0],[0,-1,0,0],[0,0,0,1]], dtype=np.float32)
     for obj in objects:
         if obj.type not in {'MESH', 'CURVE', 'FONT'} or obj.hide_render or not obj.visible_get():
             continue
         key = system(obj, obj.users_collection[0].name)
+        subset = branch(obj, key)
+        index[obj.name] = subset or key
         evaluated = obj.evaluated_get(graph)
         mesh = evaluated.data if obj.type == 'MESH' else evaluated.to_mesh()
         transform = conversion @ np.array(evaluated.matrix_world, dtype=np.float32)
@@ -170,7 +198,7 @@ def export(out):
             if mat not in lookup:
                 lookup[mat] = len(materials)
                 materials.append(pbr(mat))
-            batches[key,lookup[mat]].extend(data)
+            batches[key,subset,lookup[mat]].extend(data)
         GROUPS[key]['parts'] += 1
         if obj.type != 'MESH':
             evaluated.to_mesh_clear()
@@ -183,11 +211,12 @@ def export(out):
     for key, name in [('left','Door swing -1'), ('right','Door swing 1')]:
         GROUPS[key]['angle'] += scene.objects[name].rotation_euler.z
     with (out/'triangles.bin').open('wb') as file:
-        for (key,mat), data in batches.items():
+        for (key,subset,mat), data in batches.items():
             if data:
-                GROUPS[key]['batches'].append(dict(material=mat,start=file.tell()//12,count=len(data)//12))
+                GROUPS[key]['batches'].append(dict(material=mat,subset=subset,start=file.tell()//12,count=len(data)//12))
                 file.write(data)
-    print('R34', [(k,v['parts']) for k,v in GROUPS.items()])
+    (out/'systems.json').write_text(json.dumps(index,ensure_ascii=False,sort_keys=True,indent=1),encoding='utf8',newline='\n')
+    print('SJ413Q', [(k,v['parts']) for k,v in GROUPS.items()])
     (out/'scene.json').write_text(json.dumps(dict(groups=list(GROUPS.values()), materials=materials),
                                              ensure_ascii=False),encoding='utf-8')
 

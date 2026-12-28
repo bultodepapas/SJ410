@@ -2,11 +2,21 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { MeshoptDecoder } from 'meshoptimizer'
+import { offsetAt, relativeOffsetAt, stroke } from '../web/src/explosion.js'
 
 await MeshoptDecoder.ready
 const source = await readFile('web/public/model/sj413q.glb')
 const end = 20 + source.readUInt32LE(12)
 const doc = JSON.parse(source.toString('utf8', 20, end))
+for (const node of doc.nodes) {
+  const line = node.name?.startsWith('brakes_')
+  const id = line ? node.name : node.extras?.id
+  if (!id) continue
+  const sample = line ? relativeOffsetAt : offsetAt
+  node.extras ??= {}
+  node.extras.offset = sample(id, 1)
+  node.extras.path = Array.from({ length: stroke + 1 }, (_, i) => sample(id, i / stroke)).flat()
+}
 const bytes = Buffer.alloc(doc.buffers[1].byteLength)
 const extension = 'EXT_meshopt_compression'
 for (const view of doc.bufferViews) {

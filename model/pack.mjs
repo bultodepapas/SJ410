@@ -1,6 +1,7 @@
 // Empaqueta la geometría evaluada en Blender. Ejecutar desde la raíz del repo.
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer'
+import { offsetAt } from '../web/src/explosion.js'
 
 await Promise.all([MeshoptEncoder.ready, MeshoptSimplifier.ready])
 const { groups, materials } = JSON.parse(await readFile('.work/raw/scene.json', 'utf8'))
@@ -152,13 +153,17 @@ function primitive(batch) {
 }
 
 for (const { batches, ...extras } of groups) {
+  extras.offset = offsetAt(extras.id, 1)
   const before = triangles
-  const primitives = batches.map(primitive).filter(Boolean)
-  if (!primitives.length) throw new Error(`Grupo sin geometría: ${extras.id}`)
-  // Mantener el nodo que se anima en metros. Solo su hijo lleva la escala.
-  const mesh = gltf.meshes.push({ name: extras.label, primitives }) - 1
-  const child = gltf.nodes.push({ mesh, scale: [unit, unit, unit] }) - 1
-  const root = gltf.nodes.push({ name: extras.id, extras, children: [child] }) - 1
+  const children = []
+  const subsets = Map.groupBy(batches, batch => batch.subset || '')
+  for (const key of ['', ...Array.from(subsets.keys()).filter(Boolean)]) {
+    const primitives = subsets.get(key).map(primitive).filter(Boolean)
+    if (!primitives.length) throw new Error(`Grupo sin geometría: ${extras.id}`)
+    const mesh = gltf.meshes.push({ name: key || extras.label, primitives }) - 1
+    children.push(gltf.nodes.push({ name: key || undefined, mesh, scale: [unit, unit, unit] }) - 1)
+  }
+  const root = gltf.nodes.push({ name: extras.id, extras, children }) - 1
   gltf.scenes[0].nodes.push(root)
   console.log(`${extras.id}   ${batches.reduce((n, b) => n + b.count / 3, 0)} → ${triangles - before} triángulos`)
 }
