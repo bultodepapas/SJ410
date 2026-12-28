@@ -1,5 +1,7 @@
 # Suzuki SJ413Q · 1984
 
+La [revisión R43](docs/electricidad/README.md) añade la caja de fusibles y completa conexiones de masa, carga y encendido. En **Electricidad** puedes seguir 54 recorridos, cambiar la posición de la llave y simular averías. La escena 14 de Blender separa las rutas ilustrativas del cableado instalado en el modelo. La referencia principal es el Samurai 1986–87. Falta confirmar el mazo de este Q de 1984.
+
 La [revisión R42](docs/porton/README.md) reconstruye el portón inferior y su soporte del repuesto. En **Vehículo → Portón** puedes abrirlo y levantar la luneta. En Blender, la escena 13 deja el portón sin la rueda para inspeccionar la chapa y el cierre.
 
 La [revisión R41](docs/carroceria/README.md) corrige las fijaciones de los cuatro ensanches y los dos repetidores delanteros. En **Internos → Guardabarros** puedes separar los tornillos, las arandelas y la tulipa izquierda. Usa F81 para ver el conjunto abierto.
@@ -22,12 +24,13 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 - **Sistemas** muestra 20 conjuntos. Pulsa un nombre para aislarlo o el ojo para ocultarlo. Elige **Mostrar todo** para recuperar el carro.
 - **Despiece** separa los conjuntos respecto al chasis. Puedes arrastrar el control o reproducir el movimiento en ambos sentidos.
 - **Internos** abre el tren motriz con 1.232 piezas en ocho conjuntos. Usa el selector para cambiar a **Arranque**, **Tuerca de rueda**, **Guardabarros**, **Refrigeración**, **Filtro de aire**, **Filtro de aceite** o **Limpiaparabrisas**. En este último, el indicador muestra el ángulo de barrido. Aísla **Motor y varillaje** para mirar desde la cabina. Pulsa **Encuadrar** para ver el volante completo.
+- **Electricidad** abre el banco de 54 recorridos. Con la llave en **START**, elige **Arranque · mando** y simula **Embrague abierto**. El interruptor pertenece a la variante estadounidense de referencia. En móvil se accede con el icono del rayo.
 - **Herrajes** muestra 137 mallas distribuidas en siete conjuntos de la puerta delantera izquierda. Puedes seleccionar piezas como el resorte, el cilindro o el retenedor.
 - **Cámara** se controla con el ratón o el tacto. Arrastra para girar, acerca con la rueda o un pellizco y desplaza con el botón derecho o dos dedos. Con el visor enfocado funcionan las flechas, +, − e Inicio.
 
 ## Blender
 
-Para editar el carro completo, abre [SJ413Q_1984_R42.blend](model/SJ413Q_1984_R42.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
+Para editar el carro completo, abre [SJ413Q_1984_R43.blend](model/SJ413Q_1984_R43.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
 
 Para revisar los mecanismos de la puerta izquierda, abre [SJ413Q_1984_Herrajes.blend](model/SJ413Q_1984_Herrajes.blend). Compara F1, F34, F66 y F137.
 
@@ -41,7 +44,7 @@ Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despie
 | 144–228 | Separación de los sistemas |
 | 276–360 | Ensamblaje |
 
-El despiece utiliza mallas simplificadas del visor. En R42 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
+El despiece utiliza mallas simplificadas del visor. En R43 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
 
 ### Trabajar con Codex
 
@@ -51,7 +54,7 @@ La skill local [`$blender-sj413q`](.agents/skills/blender-sj413q/SKILL.md) reún
 
 El [archivo de referencias](references/README.md) conserva los originales, las fotos de repuestos y los planos fuera de la rama pública actual. Consulta [las fuentes y medidas](docs/porton/README.md) y el [manifiesto de Drive](references/SHA256SUMS).
 
-El visor agrupa los 9.215 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 17,18 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
+El visor agrupa los 9.298 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 17,22 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
 
 Las distancias del despiece son ilustrativas. Los recorridos y las medidas de piezas ocultas requieren contraste físico. Las [referencias de SJ410, SJ413, Jimny y Samurai](docs/referencias.md) identifican las diferencias de versión que conviene revisar antes de modelar o comprar piezas.
 
@@ -76,6 +79,6 @@ Las pruebas comprueban los originales, la geometría, las trayectorias, el repar
 
 ## Regenerar desde los originales
 
-El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. Para conservar ediciones manuales, trabaja sobre copias independientes.
+El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. El [procedimiento de R43](docs/electricidad/README.md#reproducción) genera las conexiones físicas y la red del visor a partir de R42. Para conservar ediciones manuales, trabaja sobre copias independientes.
 
 El símbolo de Suzuki procede de Simple Icons 14.15.0. Las fuentes locales son Barlow Condensed y Manrope. Los iconos de los controles son de Lucide.

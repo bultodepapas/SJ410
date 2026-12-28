@@ -1,0 +1,376 @@
+{
+  "frame": 31,
+  "neighbors": 76,
+  "contacts": {
+    "R43 / Caja de 14 vías": [
+      "R43 / Conector del mazo",
+      "R43 / Lámina ACCF-1",
+      "R43 / Lámina ACCF1",
+      "R43 / Lámina DEF-1",
+      "R43 / Lámina DEF1",
+      "R43 / Lámina FAN-1",
+      "R43 / Lámina FAN1",
+      "R43 / Lámina HAZ-1",
+      "R43 / Lámina HAZ1",
+      "R43 / Lámina HL-1",
+      "R43 / Lámina HL1",
+      "R43 / Lámina HORN-1",
+      "R43 / Lámina HORN1",
+      "R43 / Lámina HR-1",
+      "R43 / Lámina HR1",
+      "R43 / Lámina IGF-1",
+      "R43 / Lámina IGF1",
+      "R43 / Lámina ILL-1",
+      "R43 / Lámina ILL1",
+      "R43 / Lámina PL-1",
+      "R43 / Lámina PL1",
+      "R43 / Lámina PR-1",
+      "R43 / Lámina PR1",
+      "R43 / Lámina STOP-1",
+      "R43 / Lámina STOP1",
+      "R43 / Lámina TURN-1",
+      "R43 / Lámina TURN1",
+      "R43 / Lámina WIP-1",
+      "R43 / Lámina WIP1",
+      "R43 / Oreja superior"
+    ],
+    "R43 / Oreja superior": [
+      "R26 / Driver / relay bearer",
+      "R43 / Caja de 14 vías"
+    ],
+    "R43 / Conector del mazo": [
+      "R43 / Caja de 14 vías",
+      "R43 / Entrada de caja"
+    ],
+    "R43 / Entrada de caja": [
+      "R26 / Driver / terminal block",
+      "R43 / Conector del mazo"
+    ],
+    "R43 / Lámina HR-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HR"
+    ],
+    "R43 / Lámina HR1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HR"
+    ],
+    "R43 / Fusible HR": [
+      "R43 / Lámina HR-1",
+      "R43 / Lámina HR1",
+      "R43 / Ventana HR"
+    ],
+    "R43 / Ventana HR": [
+      "R43 / Fusible HR"
+    ],
+    "R43 / Lámina HL-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HL"
+    ],
+    "R43 / Lámina HL1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HL"
+    ],
+    "R43 / Fusible HL": [
+      "R43 / Lámina HL-1",
+      "R43 / Lámina HL1",
+      "R43 / Ventana HL"
+    ],
+    "R43 / Ventana HL": [
+      "R43 / Fusible HL"
+    ],
+    "R43 / Lámina HORN-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HORN"
+    ],
+    "R43 / Lámina HORN1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HORN"
+    ],
+    "R43 / Fusible HORN": [
+      "R43 / Lámina HORN-1",
+      "R43 / Lámina HORN1",
+      "R43 / Ventana HORN"
+    ],
+    "R43 / Ventana HORN": [
+      "R43 / Fusible HORN"
+    ],
+    "R43 / Lámina STOP-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible STOP"
+    ],
+    "R43 / Lámina STOP1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible STOP"
+    ],
+    "R43 / Fusible STOP": [
+      "R43 / Lámina STOP-1",
+      "R43 / Lámina STOP1",
+      "R43 / Ventana STOP"
+    ],
+    "R43 / Ventana STOP": [
+      "R43 / Fusible STOP"
+    ],
+    "R43 / Lámina HAZ-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HAZ"
+    ],
+    "R43 / Lámina HAZ1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible HAZ"
+    ],
+    "R43 / Fusible HAZ": [
+      "R43 / Lámina HAZ-1",
+      "R43 / Lámina HAZ1",
+      "R43 / Ventana HAZ"
+    ],
+    "R43 / Ventana HAZ": [
+      "R43 / Fusible HAZ"
+    ],
+    "R43 / Lámina ACCF-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible ACCF"
+    ],
+    "R43 / Lámina ACCF1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible ACCF"
+    ],
+    "R43 / Fusible ACCF": [
+      "R43 / Lámina ACCF-1",
+      "R43 / Lámina ACCF1",
+      "R43 / Ventana ACCF"
+    ],
+    "R43 / Ventana ACCF": [
+      "R43 / Fusible ACCF"
+    ],
+    "R43 / Lámina IGF-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible IGF"
+    ],
+    "R43 / Lámina IGF1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible IGF"
+    ],
+    "R43 / Fusible IGF": [
+      "R43 / Lámina IGF-1",
+      "R43 / Lámina IGF1",
+      "R43 / Ventana IGF"
+    ],
+    "R43 / Ventana IGF": [
+      "R43 / Fusible IGF"
+    ],
+    "R43 / Lámina FAN-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible FAN"
+    ],
+    "R43 / Lámina FAN1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible FAN"
+    ],
+    "R43 / Fusible FAN": [
+      "R43 / Lámina FAN-1",
+      "R43 / Lámina FAN1",
+      "R43 / Ventana FAN"
+    ],
+    "R43 / Ventana FAN": [
+      "R43 / Fusible FAN"
+    ],
+    "R43 / Lámina DEF-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible DEF"
+    ],
+    "R43 / Lámina DEF1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible DEF"
+    ],
+    "R43 / Fusible DEF": [
+      "R43 / Lámina DEF-1",
+      "R43 / Lámina DEF1",
+      "R43 / Ventana DEF"
+    ],
+    "R43 / Ventana DEF": [
+      "R43 / Fusible DEF"
+    ],
+    "R43 / Lámina WIP-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible WIP"
+    ],
+    "R43 / Lámina WIP1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible WIP"
+    ],
+    "R43 / Fusible WIP": [
+      "R43 / Lámina WIP-1",
+      "R43 / Lámina WIP1",
+      "R43 / Ventana WIP"
+    ],
+    "R43 / Ventana WIP": [
+      "R43 / Fusible WIP"
+    ],
+    "R43 / Lámina TURN-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible TURN"
+    ],
+    "R43 / Lámina TURN1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible TURN"
+    ],
+    "R43 / Fusible TURN": [
+      "R43 / Lámina TURN-1",
+      "R43 / Lámina TURN1",
+      "R43 / Ventana TURN"
+    ],
+    "R43 / Ventana TURN": [
+      "R43 / Fusible TURN"
+    ],
+    "R43 / Lámina ILL-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible ILL"
+    ],
+    "R43 / Lámina ILL1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible ILL"
+    ],
+    "R43 / Fusible ILL": [
+      "R43 / Lámina ILL-1",
+      "R43 / Lámina ILL1",
+      "R43 / Ventana ILL"
+    ],
+    "R43 / Ventana ILL": [
+      "R43 / Fusible ILL"
+    ],
+    "R43 / Lámina PR-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible PR"
+    ],
+    "R43 / Lámina PR1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible PR"
+    ],
+    "R43 / Fusible PR": [
+      "R43 / Lámina PR-1",
+      "R43 / Lámina PR1",
+      "R43 / Ventana PR"
+    ],
+    "R43 / Ventana PR": [
+      "R43 / Fusible PR"
+    ],
+    "R43 / Lámina PL-1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible PL"
+    ],
+    "R43 / Lámina PL1": [
+      "R43 / Caja de 14 vías",
+      "R43 / Fusible PL"
+    ],
+    "R43 / Fusible PL": [
+      "R43 / Lámina PL-1",
+      "R43 / Lámina PL1",
+      "R43 / Ventana PL"
+    ],
+    "R43 / Ventana PL": [
+      "R43 / Fusible PL"
+    ],
+    "R43 / Salida W-Y": [
+      "Ignition loom plug",
+      "Main link socket",
+      "R43 / Derivación protegida"
+    ],
+    "R43 / Derivación protegida": [
+      "Main link socket",
+      "R43 / Salida W-Y"
+    ],
+    "R43 / Negativo a mamparo": [
+      "Battery clamp",
+      "Insulating sleeve",
+      "R43 / Anillo de masa",
+      "R43 / Espárrago de masa",
+      "R43 / Tuerca de masa",
+      "Terminal tail"
+    ],
+    "R43 / Anillo de masa": [
+      "R16 / Firewall stud.002",
+      "R43 / Negativo a mamparo",
+      "R43 / Tuerca de masa"
+    ],
+    "R43 / Espárrago de masa": [
+      "R16 / Firewall stud.002",
+      "R43 / Negativo a mamparo"
+    ],
+    "R43 / Tuerca de masa": [
+      "R43 / Anillo de masa",
+      "R43 / Negativo a mamparo"
+    ],
+    "R43 / Conector IG-L": [
+      "Alternator housing",
+      "R43 / Retén IG alternador",
+      "R43 / Retén L alternador"
+    ],
+    "R43 / Retén IG alternador": [
+      "R43 / Conector IG-L",
+      "R43 / IG alternador"
+    ],
+    "R43 / IG alternador": [
+      "Ignition loom plug",
+      "R43 / Retén IG alternador"
+    ],
+    "R43 / Retén L alternador": [
+      "R43 / Conector IG-L",
+      "R43 / L alternador"
+    ],
+    "R43 / L alternador": [
+      "Ignition loom plug",
+      "R43 / Retén L alternador"
+    ],
+    "R43 / Borne 15": [
+      "Ignition coil"
+    ],
+    "R43 / Tuerca 15": [
+      "R43 / Ojal 15",
+      "R43 / Positivo del módulo",
+      "R43 / Primario 15"
+    ],
+    "R43 / Ojal 15": [
+      "R43 / Positivo del módulo",
+      "R43 / Primario 15",
+      "R43 / Tuerca 15"
+    ],
+    "R43 / Borne 1": [
+      "Ignition coil"
+    ],
+    "R43 / Tuerca 1": [
+      "R43 / Ojal 1",
+      "R43 / Primario 1"
+    ],
+    "R43 / Ojal 1": [
+      "R43 / Primario 1",
+      "R43 / Tuerca 1"
+    ],
+    "R43 / Ficha del distribuidor": [
+      "Distributor tower",
+      "R43 / Positivo del módulo",
+      "R43 / Primario 1"
+    ],
+    "R43 / Primario 1": [
+      "R43 / Ficha del distribuidor",
+      "R43 / Ojal 1",
+      "R43 / Tuerca 1"
+    ],
+    "R43 / Primario 15": [
+      "R16 / Red corrugated loom",
+      "R43 / Ojal 15",
+      "R43 / Tuerca 15"
+    ],
+    "R43 / Positivo del módulo": [
+      "R43 / Ficha del distribuidor",
+      "R43 / Ojal 15",
+      "R43 / Tuerca 15"
+    ],
+    "R43 / Conector frontal izquierdo": [
+      "R16 / Red corrugated loom",
+      "R43 / Retén de faros"
+    ],
+    "R43 / Retén de faros": [
+      "R43 / Conector frontal izquierdo"
+    ]
+  }
+}

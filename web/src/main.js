@@ -2,7 +2,7 @@ import { AnimationMixer, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import {
-  createIcons, createElement, Box, Layers, Cog, Bolt, CircleHelp, Maximize, Minimize,
+  createIcons, createElement, Box, Layers, Cog, Bolt, Zap, CircleHelp, Maximize, Minimize,
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
 } from 'lucide'
@@ -11,6 +11,7 @@ import { rearOpening } from './tailgate.js'
 import { setupWipers } from './wipers.js'
 import { internalSystems } from './internals.js'
 import { hardwareFinish } from './parts-materials.js'
+import { wireViewer } from './electrical.js'
 import { studio, cameras, bench } from './studio.js'
 
 const $ = selector => document.querySelector(selector)
@@ -18,6 +19,7 @@ const $$ = selector => [...document.querySelectorAll(selector)]
 const canvas = $('#stage')
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
 const cache = new Map()
+let circuitViewer
 // El HTML portátil incluye los recursos. La versión web los descarga a demanda.
 const embedded = JSON.parse($('#embedded')?.textContent || '{}')
 $('#embedded')?.remove()
@@ -26,7 +28,7 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { Box, Layers, Cog, Bolt, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
+createIcons({ icons: { Box, Layers, Cog, Bolt, Zap, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, restore = [], pointerDown
@@ -361,6 +363,12 @@ async function load(next) {
       if (mode === next && event.total) $('progress').value = event.loaded / event.total
     }))
     const gltf = await cache.get(file)
+    if (file === 'sj413q' && !circuitViewer) {
+      // Instantánea armada antes de aplicar las aperturas o el despiece.
+      circuitViewer = wireViewer(gltf.scene.clone())
+      $('#electric').disabled = false
+      $('#electric').onclick = circuitViewer
+    }
     if (token === request) display(gltf)
   } catch (error) {
     cache.delete(file)
@@ -477,7 +485,7 @@ canvas.addEventListener('pointerup', e => {
   pointerDown = null
 })
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && !$('#info').open && active) {
+  if (e.key === 'Escape' && !$('#info').open && !$('#wiring').open && active) {
     if (!$('#panel').hidden) openPanel(false)
     else if (selected) clearSelection()
     else isolate(null)

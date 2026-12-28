@@ -1,0 +1,1386 @@
+{
+  "physical": {
+    "Caja de 14 vías": {
+      "object": "R43 / Caja de 14 vías",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 197640.002,
+      "euler": 2
+    },
+    "Oreja superior": {
+      "object": "R43 / Oreja superior",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 2940.001,
+      "euler": 2
+    },
+    "Conector del mazo": {
+      "object": "R43 / Conector del mazo",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 3599.992,
+      "euler": 2
+    },
+    "Entrada de caja": {
+      "object": "R43 / Entrada de caja",
+      "system": "cabin"
+    },
+    "Lámina HR-1": {
+      "object": "R43 / Lámina HR-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Lámina HR1": {
+      "object": "R43 / Lámina HR1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Fusible HR": {
+      "object": "R43 / Fusible HR",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.99,
+      "euler": 2
+    },
+    "Ventana HR": {
+      "object": "R43 / Ventana HR",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina HL-1": {
+      "object": "R43 / Lámina HL-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Lámina HL1": {
+      "object": "R43 / Lámina HL1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Fusible HL": {
+      "object": "R43 / Fusible HL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.99,
+      "euler": 2
+    },
+    "Ventana HL": {
+      "object": "R43 / Ventana HL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina HORN-1": {
+      "object": "R43 / Lámina HORN-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina HORN1": {
+      "object": "R43 / Lámina HORN1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible HORN": {
+      "object": "R43 / Fusible HORN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.99,
+      "euler": 2
+    },
+    "Ventana HORN": {
+      "object": "R43 / Ventana HORN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina STOP-1": {
+      "object": "R43 / Lámina STOP-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina STOP1": {
+      "object": "R43 / Lámina STOP1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible STOP": {
+      "object": "R43 / Fusible STOP",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1710.0,
+      "euler": 2
+    },
+    "Ventana STOP": {
+      "object": "R43 / Ventana STOP",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina HAZ-1": {
+      "object": "R43 / Lámina HAZ-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina HAZ1": {
+      "object": "R43 / Lámina HAZ1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible HAZ": {
+      "object": "R43 / Fusible HAZ",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1710.0,
+      "euler": 2
+    },
+    "Ventana HAZ": {
+      "object": "R43 / Ventana HAZ",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina ACCF-1": {
+      "object": "R43 / Lámina ACCF-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina ACCF1": {
+      "object": "R43 / Lámina ACCF1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible ACCF": {
+      "object": "R43 / Fusible ACCF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.99,
+      "euler": 2
+    },
+    "Ventana ACCF": {
+      "object": "R43 / Ventana ACCF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina IGF-1": {
+      "object": "R43 / Lámina IGF-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina IGF1": {
+      "object": "R43 / Lámina IGF1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible IGF": {
+      "object": "R43 / Fusible IGF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.995,
+      "euler": 2
+    },
+    "Ventana IGF": {
+      "object": "R43 / Ventana IGF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 50.0,
+      "euler": 2
+    },
+    "Lámina FAN-1": {
+      "object": "R43 / Lámina FAN-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Lámina FAN1": {
+      "object": "R43 / Lámina FAN1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 47.999,
+      "euler": 2
+    },
+    "Fusible FAN": {
+      "object": "R43 / Fusible FAN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.987,
+      "euler": 2
+    },
+    "Ventana FAN": {
+      "object": "R43 / Ventana FAN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina DEF-1": {
+      "object": "R43 / Lámina DEF-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Lámina DEF1": {
+      "object": "R43 / Lámina DEF1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 47.999,
+      "euler": 2
+    },
+    "Fusible DEF": {
+      "object": "R43 / Fusible DEF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.987,
+      "euler": 2
+    },
+    "Ventana DEF": {
+      "object": "R43 / Ventana DEF",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina WIP-1": {
+      "object": "R43 / Lámina WIP-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina WIP1": {
+      "object": "R43 / Lámina WIP1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible WIP": {
+      "object": "R43 / Fusible WIP",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.987,
+      "euler": 2
+    },
+    "Ventana WIP": {
+      "object": "R43 / Ventana WIP",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina TURN-1": {
+      "object": "R43 / Lámina TURN-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina TURN1": {
+      "object": "R43 / Lámina TURN1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible TURN": {
+      "object": "R43 / Fusible TURN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.997,
+      "euler": 2
+    },
+    "Ventana TURN": {
+      "object": "R43 / Ventana TURN",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina ILL-1": {
+      "object": "R43 / Lámina ILL-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina ILL1": {
+      "object": "R43 / Lámina ILL1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible ILL": {
+      "object": "R43 / Fusible ILL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.997,
+      "euler": 2
+    },
+    "Ventana ILL": {
+      "object": "R43 / Ventana ILL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina PR-1": {
+      "object": "R43 / Lámina PR-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina PR1": {
+      "object": "R43 / Lámina PR1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Fusible PR": {
+      "object": "R43 / Fusible PR",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.987,
+      "euler": 2
+    },
+    "Ventana PR": {
+      "object": "R43 / Ventana PR",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 49.999,
+      "euler": 2
+    },
+    "Lámina PL-1": {
+      "object": "R43 / Lámina PL-1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.001,
+      "euler": 2
+    },
+    "Lámina PL1": {
+      "object": "R43 / Lámina PL1",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 48.0,
+      "euler": 2
+    },
+    "Fusible PL": {
+      "object": "R43 / Fusible PL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 1709.992,
+      "euler": 2
+    },
+    "Ventana PL": {
+      "object": "R43 / Ventana PL",
+      "system": "cabin",
+      "bad": 0,
+      "volume_mm3": 50.0,
+      "euler": 2
+    },
+    "Salida W-Y": {
+      "object": "R43 / Salida W-Y",
+      "system": "engine"
+    },
+    "Derivación protegida": {
+      "object": "R43 / Derivación protegida",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 1188.001,
+      "euler": 2
+    },
+    "Negativo a mamparo": {
+      "object": "R43 / Negativo a mamparo",
+      "system": "engine"
+    },
+    "Anillo de masa": {
+      "object": "R43 / Anillo de masa",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 663.515,
+      "euler": 0
+    },
+    "Espárrago de masa": {
+      "object": "R43 / Espárrago de masa",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 365.702,
+      "euler": 2
+    },
+    "Tuerca de masa": {
+      "object": "R43 / Tuerca de masa",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 426.665,
+      "euler": 0
+    },
+    "Conector IG-L": {
+      "object": "R43 / Conector IG-L",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 4641.003,
+      "euler": 2
+    },
+    "Retén IG alternador": {
+      "object": "R43 / Retén IG alternador",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 179.999,
+      "euler": 2
+    },
+    "IG alternador": {
+      "object": "R43 / IG alternador",
+      "system": "engine"
+    },
+    "Retén L alternador": {
+      "object": "R43 / Retén L alternador",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 179.999,
+      "euler": 2
+    },
+    "L alternador": {
+      "object": "R43 / L alternador",
+      "system": "engine"
+    },
+    "Borne 15": {
+      "object": "R43 / Borne 15",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 448.097,
+      "euler": 2
+    },
+    "Tuerca 15": {
+      "object": "R43 / Tuerca 15",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 237.185,
+      "euler": 0
+    },
+    "Ojal 15": {
+      "object": "R43 / Ojal 15",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 196.214,
+      "euler": 0
+    },
+    "Borne 1": {
+      "object": "R43 / Borne 1",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 448.096,
+      "euler": 2
+    },
+    "Tuerca 1": {
+      "object": "R43 / Tuerca 1",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 237.185,
+      "euler": 0
+    },
+    "Ojal 1": {
+      "object": "R43 / Ojal 1",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 196.214,
+      "euler": 0
+    },
+    "Ficha del distribuidor": {
+      "object": "R43 / Ficha del distribuidor",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 3989.999,
+      "euler": 2
+    },
+    "Primario 1": {
+      "object": "R43 / Primario 1",
+      "system": "engine"
+    },
+    "Primario 15": {
+      "object": "R43 / Primario 15",
+      "system": "engine"
+    },
+    "Positivo del módulo": {
+      "object": "R43 / Positivo del módulo",
+      "system": "engine"
+    },
+    "Conector frontal izquierdo": {
+      "object": "R43 / Conector frontal izquierdo",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 16250.004,
+      "euler": 2
+    },
+    "Retén de faros": {
+      "object": "R43 / Retén de faros",
+      "system": "engine",
+      "bad": 0,
+      "volume_mm3": 4914.015,
+      "euler": 2
+    }
+  },
+  "connections": {
+    "+>FL": "feed",
+    "FL>WY": "internal",
+    "WY>BUS": "feed",
+    "M>-": "earth",
+    "C>-": "earth",
+    "T>C": "earth",
+    "F>C": "earth",
+    "BUS>BAT": "feed",
+    "BUS>P": "feed",
+    "BAT>IG": "internal",
+    "BAT>ST": "internal",
+    "BAT>ACC": "internal",
+    "BUS>HR": "internal",
+    "BUS>HL": "internal",
+    "BUS>HORN": "internal",
+    "BUS>STOP": "internal",
+    "BUS>HAZ": "internal",
+    "ACC>ACCF": "ig",
+    "IG>IGF": "ig",
+    "IG>FAN": "ig",
+    "IG>DEF": "ig",
+    "IG>WIP": "ig",
+    "IG>TURN": "ig",
+    "P>ILL": "feed",
+    "P>PR": "feed",
+    "P>PL": "feed",
+    "+>B": "feed",
+    "CL>S": "signal",
+    "ST>CL": "signal",
+    "S>M": "signal",
+    "B>ARM": "internal",
+    "ARM>M": "internal",
+    "IGF>METER": "ig",
+    "ALT>WY": "feed",
+    "WY>FL": "internal",
+    "FL>+": "feed",
+    "->M": "earth",
+    "M>CASE": "earth",
+    "CASE>M": "earth",
+    "+>-": "internal",
+    "IGF>REG": "ig",
+    "L>CASE": "internal",
+    "REG>CASE": "internal",
+    "CHG>L": "signal",
+    "METER>CHG": "signal",
+    "IGF>15": "ig",
+    "15>1": "internal",
+    "1>MOD": "signal",
+    "15>MOD": "ig",
+    "MOD>M": "earth",
+    "HT>D": "ht",
+    "D>D1": "internal",
+    "D1>SP1": "ht",
+    "SP1>M": "internal",
+    "D>D3": "internal",
+    "D3>SP3": "ht",
+    "SP3>M": "internal",
+    "D>D4": "internal",
+    "D4>SP4": "ht",
+    "SP4>M": "internal",
+    "D>D2": "internal",
+    "D2>SP2": "ht",
+    "SP2>M": "internal",
+    "STOP>PED": "signal",
+    "HAZ>HZ": "feed",
+    "TURN>HZ": "ig",
+    "HZ>INT": "signal",
+    "INT>TURNSEL": "signal",
+    "HIGH>C": "earth",
+    "DIP>C": "earth",
+    "HL>DIPL": "feed",
+    "DIPL>DIP": "signal",
+    "HL>HIGHL": "feed",
+    "HIGHL>HIGH": "signal",
+    "PED>STOPL": "feed",
+    "STOPL>T": "earth",
+    "PL>TAILL": "feed",
+    "TAILL>T": "earth",
+    "PL>MARKL": "feed",
+    "MARKL>F": "earth",
+    "TURNSEL>INDLF": "signal",
+    "INT>INDLF": "signal",
+    "INDLF>F": "earth",
+    "TURNSEL>INDLT": "signal",
+    "INT>INDLT": "signal",
+    "INDLT>T": "earth",
+    "HR>DIPR": "feed",
+    "DIPR>DIP": "signal",
+    "HR>HIGHR": "feed",
+    "HIGHR>HIGH": "signal",
+    "PED>STOPR": "feed",
+    "STOPR>T": "earth",
+    "PR>TAILR": "feed",
+    "TAILR>T": "earth",
+    "PR>MARKR": "feed",
+    "MARKR>F": "earth",
+    "TURNSEL>INDRF": "signal",
+    "INT>INDRF": "signal",
+    "INDRF>F": "earth",
+    "TURNSEL>INDRT": "signal",
+    "INT>INDRT": "signal",
+    "INDRT>T": "earth",
+    "METER>OIL": "signal",
+    "OIL>M": "earth",
+    "METER>TEMP": "signal",
+    "TEMP>M": "earth",
+    "METER>FUEL": "signal",
+    "FUEL>T": "earth",
+    "METER>4WD": "signal",
+    "4WD>C": "earth",
+    "METER>BRAKE": "signal",
+    "BRAKE>C": "earth",
+    "METER>LEVEL": "signal",
+    "LEVEL>C": "earth",
+    "TURN>REV": "ig",
+    "REV>REVL": "signal",
+    "REVL>T": "earth",
+    "REV>REVR": "signal",
+    "REVR>T": "earth",
+    "HORN>HCOIL": "feed",
+    "HORN>HCOM": "feed",
+    "HCOM>HNO": "internal",
+    "HNO>H": "feed",
+    "H>F": "earth",
+    "HCOIL>PAD": "signal",
+    "PAD>C": "earth",
+    "HORN>DOME": "feed",
+    "DOME>DOOR": "signal",
+    "DOOR>C": "earth",
+    "WIP>WSEL": "ig",
+    "WSEL>WM": "signal",
+    "WM>C": "earth",
+    "WIP>CAM": "ig",
+    "CAM>WSEL": "signal",
+    "WIP>PUMP": "ig",
+    "PUMP>WASH": "signal",
+    "WASH>C": "earth",
+    "ACCF>RAD": "ig",
+    "RAD>C": "earth",
+    "ACCF>SOCK": "ig",
+    "SOCK>C": "earth",
+    "FAN>BLOW": "ig",
+    "BLOW>C": "earth",
+    "DEF>GRID": "ig",
+    "GRID>T": "earth",
+    "ILL>PANEL": "feed",
+    "PANEL>C": "earth",
+    "ILL>PLATE": "feed",
+    "PLATE>T": "earth",
+    "IGF>CUT": "ig",
+    "CUT>ECM": "signal",
+    "ECM>M": "earth",
+    "+>AUX": "feed",
+    "AUX>30": "feed",
+    "30>87": "internal",
+    "AUX>SW": "feed",
+    "SW>86": "signal",
+    "86>85": "internal",
+    "85>C": "earth",
+    "87>ROOF": "feed",
+    "ROOF>C": "earth",
+    "87>XL": "feed",
+    "XL>C": "earth",
+    "87>XR": "feed",
+    "XR>C": "earth"
+  },
+  "routes": {
+    "st": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "ST",
+      "CL",
+      "S",
+      "M",
+      "-"
+    ],
+    "starter": [
+      "+",
+      "B",
+      "ARM",
+      "M",
+      "-"
+    ],
+    "charge": [
+      "ALT",
+      "WY",
+      "FL",
+      "+",
+      "-",
+      "M",
+      "CASE"
+    ],
+    "reg": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "REG",
+      "CASE",
+      "M",
+      "-"
+    ],
+    "lamp": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "CHG",
+      "L",
+      "CASE",
+      "M",
+      "-"
+    ],
+    "module": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "15",
+      "MOD",
+      "M",
+      "-"
+    ],
+    "primary": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "15",
+      "1",
+      "MOD",
+      "M",
+      "-"
+    ],
+    "spark1": [
+      "HT",
+      "D",
+      "D1",
+      "SP1",
+      "M"
+    ],
+    "spark3": [
+      "HT",
+      "D",
+      "D3",
+      "SP3",
+      "M"
+    ],
+    "spark4": [
+      "HT",
+      "D",
+      "D4",
+      "SP4",
+      "M"
+    ],
+    "spark2": [
+      "HT",
+      "D",
+      "D2",
+      "SP2",
+      "M"
+    ],
+    "DIPL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HL",
+      "DIPL",
+      "DIP",
+      "C",
+      "-"
+    ],
+    "HIGHL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HL",
+      "HIGHL",
+      "HIGH",
+      "C",
+      "-"
+    ],
+    "STOPL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "STOP",
+      "PED",
+      "STOPL",
+      "T",
+      "C",
+      "-"
+    ],
+    "TAILL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "PL",
+      "TAILL",
+      "T",
+      "C",
+      "-"
+    ],
+    "MARKL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "PL",
+      "MARKL",
+      "F",
+      "C",
+      "-"
+    ],
+    "hzINDLF": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HAZ",
+      "HZ",
+      "INT",
+      "INDLF",
+      "F",
+      "C",
+      "-"
+    ],
+    "turnINDLF": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "HZ",
+      "INT",
+      "TURNSEL",
+      "INDLF",
+      "F",
+      "C",
+      "-"
+    ],
+    "hzINDLT": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HAZ",
+      "HZ",
+      "INT",
+      "INDLT",
+      "T",
+      "C",
+      "-"
+    ],
+    "turnINDLT": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "HZ",
+      "INT",
+      "TURNSEL",
+      "INDLT",
+      "T",
+      "C",
+      "-"
+    ],
+    "DIPR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HR",
+      "DIPR",
+      "DIP",
+      "C",
+      "-"
+    ],
+    "HIGHR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HR",
+      "HIGHR",
+      "HIGH",
+      "C",
+      "-"
+    ],
+    "STOPR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "STOP",
+      "PED",
+      "STOPR",
+      "T",
+      "C",
+      "-"
+    ],
+    "TAILR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "PR",
+      "TAILR",
+      "T",
+      "C",
+      "-"
+    ],
+    "MARKR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "PR",
+      "MARKR",
+      "F",
+      "C",
+      "-"
+    ],
+    "hzINDRF": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HAZ",
+      "HZ",
+      "INT",
+      "INDRF",
+      "F",
+      "C",
+      "-"
+    ],
+    "turnINDRF": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "HZ",
+      "INT",
+      "TURNSEL",
+      "INDRF",
+      "F",
+      "C",
+      "-"
+    ],
+    "hzINDRT": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HAZ",
+      "HZ",
+      "INT",
+      "INDRT",
+      "T",
+      "C",
+      "-"
+    ],
+    "turnINDRT": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "HZ",
+      "INT",
+      "TURNSEL",
+      "INDRT",
+      "T",
+      "C",
+      "-"
+    ],
+    "OIL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "OIL",
+      "M",
+      "-"
+    ],
+    "TEMP": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "TEMP",
+      "M",
+      "-"
+    ],
+    "FUEL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "FUEL",
+      "T",
+      "C",
+      "-"
+    ],
+    "4WD": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "4WD",
+      "C",
+      "-"
+    ],
+    "BRAKE": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "BRAKE",
+      "C",
+      "-"
+    ],
+    "LEVEL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "METER",
+      "LEVEL",
+      "C",
+      "-"
+    ],
+    "REVL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "REV",
+      "REVL",
+      "T",
+      "C",
+      "-"
+    ],
+    "REVR": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "TURN",
+      "REV",
+      "REVR",
+      "T",
+      "C",
+      "-"
+    ],
+    "hornCtl": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HORN",
+      "HCOIL",
+      "PAD",
+      "C",
+      "-"
+    ],
+    "horn": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HORN",
+      "HCOM",
+      "HNO",
+      "H",
+      "F",
+      "C",
+      "-"
+    ],
+    "dome": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "HORN",
+      "DOME",
+      "DOOR",
+      "C",
+      "-"
+    ],
+    "wipe": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "WIP",
+      "WSEL",
+      "WM",
+      "C",
+      "-"
+    ],
+    "park": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "WIP",
+      "CAM",
+      "WSEL",
+      "WM",
+      "C",
+      "-"
+    ],
+    "washer": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "WIP",
+      "PUMP",
+      "WASH",
+      "C",
+      "-"
+    ],
+    "RAD": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "ACC",
+      "ACCF",
+      "RAD",
+      "C",
+      "-"
+    ],
+    "SOCK": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "ACC",
+      "ACCF",
+      "SOCK",
+      "C",
+      "-"
+    ],
+    "BLOW": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "FAN",
+      "BLOW",
+      "C",
+      "-"
+    ],
+    "GRID": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "DEF",
+      "GRID",
+      "T",
+      "C",
+      "-"
+    ],
+    "PANEL": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "ILL",
+      "PANEL",
+      "C",
+      "-"
+    ],
+    "PLATE": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "P",
+      "ILL",
+      "PLATE",
+      "T",
+      "C",
+      "-"
+    ],
+    "cut": [
+      "+",
+      "FL",
+      "WY",
+      "BUS",
+      "BAT",
+      "IG",
+      "IGF",
+      "CUT",
+      "ECM",
+      "M",
+      "-"
+    ],
+    "auxcoil": [
+      "+",
+      "AUX",
+      "SW",
+      "86",
+      "85",
+      "C",
+      "-"
+    ],
+    "ROOF": [
+      "+",
+      "AUX",
+      "30",
+      "87",
+      "ROOF",
+      "C",
+      "-"
+    ],
+    "XL": [
+      "+",
+      "AUX",
+      "30",
+      "87",
+      "XL",
+      "C",
+      "-"
+    ],
+    "XR": [
+      "+",
+      "AUX",
+      "30",
+      "87",
+      "XR",
+      "C",
+      "-"
+    ]
+  },
+  "tests": {
+    "nodes": 109,
+    "segments": 165,
+    "routes": 54,
+    "installed": 83,
+    "frame": 31,
+    "bench": "R43 / 14 · Red eléctrica",
+    "shared_schematic_curves": 0,
+    "max_endpoint_error_limit_mm": 0.002
+  }
+}

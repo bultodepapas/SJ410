@@ -19,10 +19,42 @@
         <button data-mode="parts" aria-pressed="false"><i data-lucide="bolt"></i>Herrajes</button>
       </nav>
       <div class="tools">
+        <button id="electric" disabled title="Circuitos eléctricos" aria-label="Electricidad"><i data-lucide="zap"></i><span>Electricidad</span></button>
         <button id="help" aria-label="Información y controles" title="Información y controles"><i data-lucide="circle-help"></i></button>
         <button id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa"><i data-lucide="maximize"></i></button>
       </div>
     </header>
+    <dialog id="wiring" aria-label="Sistema eléctrico">
+      <div class="wire-head"><strong>SJ413Q <span>/</span> Electricidad</strong><button id="wire-close" aria-label="Cerrar electricidad"><i data-lucide="x"></i></button></div>
+      <div class="wire-view">
+        <canvas aria-label="Trazado del circuito en 3D. Arrastra para girar y usa la rueda para acercar."></canvas>
+        <div class="wire-tags"></div><i class="wire-pulse"></i>
+        <div class="wire-tools"><button id="wire-fit">Encuadrar</button><button id="wire-car" aria-pressed="true">Carrocería</button></div>
+        <div class="wire-key"><span>Positivo</span><span>Contacto</span><span>Señal</span><span>Masa</span><span>Alta tensión</span></div>
+      </div>
+      <section class="wire-panel">
+        <label>Circuito<select id="wire-route"></select></label>
+        <div class="wire-options">
+          <label>Llave<select id="wire-key">
+            <option value="off">OFF</option><option value="acc">ACC</option>
+            <option value="on">ON · parado</option><option value="start" selected>START</option>
+            <option value="run">En marcha</option>
+          </select></label>
+          <label>Fallo simulado<select id="wire-fault">
+            <option value="">Sin fallo</option><option value="FL">Enlace abierto</option>
+            <option value="CL">Embrague abierto</option><option value="M">Masa de motor</option>
+            <option value="C">Masa de carrocería</option><option value="belt">Sin correa</option>
+            <option value="pressure">Sin presión</option><option value="relay">Relé bocina</option>
+            <option value="relayAux">Relé auxiliar</option><option value="AUX">Protección auxiliar</option>
+          </select></label>
+        </div>
+        <div role="status" aria-live="polite" id="wire-state"></div>
+        <p id="wire-note"></p>
+        <ol id="wire-path" aria-label="Recorrido eléctrico"></ol>
+        <p class="wire-source"></p>
+        <p>Esquema funcional con el mando accionado. La animación sigue el recorrido y no mide corriente. Confirmar la instalación del Q de 1984.</p>
+      </section>
+    </dialog>
     <main id="viewer" aria-label="Visor del SJ413Q">
       <canvas id="stage" tabindex="0" aria-label="Modelo 3D. Gira con las flechas, acerca o aleja con más y menos, pulsa Inicio para encuadrar."></canvas>
       <div id="heading">
@@ -85,10 +117,12 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p>Modelo de Blender de la revisión R42. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p>Modelo de Blender de la revisión R43. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
       <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
+      <h3>Electricidad</h3>
+      <p>Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
       <h3>Despiece y herrajes</h3>
       <p><b>Internos</b> permite elegir entre tren motriz, arranque, tuerca de rueda, limpiaparabrisas, refrigeración, filtro de aire y filtro de aceite. En refrigeración se muestran dos vueltas lentas del ventilador. Aísla el núcleo para ver los tubos y las aletas. En el filtro de aire puedes ver cómo se sueltan las grapas y se extrae el cartucho. El indicador muestra el avance en milímetros o el ángulo de barrido de los limpiaparabrisas. Aísla un sistema y recorre los fotogramas de Blender. El arranque se reproduce a cámara lenta.</p>
       <p>Mueve el control de separación o reproduce la animación. <b>Herrajes</b> muestra siete conjuntos de la puerta delantera izquierda, con vistas de ambos lados de la manija.</p>
