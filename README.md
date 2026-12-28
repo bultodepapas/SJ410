@@ -28,6 +28,10 @@ Abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despiece.blend) en Blender 5
 
 La escena animada deriva de las mallas simplificadas del visor. Para editar tornillería, piezas individuales, modificadores, materiales procedurales o mecanismos internos, trabaja sobre una copia del [modelo original R34](references/R34/SJ413Q_R34.blend). La [escena de herrajes](references/R34/SJ413Q_R34_Parts.blend) conserva la animación de taller original.
 
+### Trabajar con Codex
+
+La skill local [`$blender-sj413q`](.agents/skills/blender-sj413q/SKILL.md) reúne las técnicas de [42 skills de Blender](.agents/skills/blender-sj413q/references/fuentes.md) adaptadas al carro. Permite buscar piezas en el inventario R34 y medir los GLB sin abrir Blender. Prueba con «`$blender-sj413q`, compara el rotor y el cuerpo del cilindro del grupo 05 en los fotogramas 1, 34 y 66».
+
 ## Fuentes y alcance
 
 Se copiaron los cuatro archivos de la [carpeta R34 de Drive](https://drive.google.com/drive/folders/1Knqx0e4wzF54O-F10u-ksrtM0o85ho2o), incluidos el [informe con fotografías](references/R34/SJ413Q_R34_Inspection.html) y la [lámina de inspección](references/R34/SJ413Q_R34_Preview.png). El [manifiesto SHA-256](references/SHA256SUMS) contiene las huellas recibidas de Drive.
