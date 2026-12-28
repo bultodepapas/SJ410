@@ -34,12 +34,13 @@ let needsFrame = false
 const parts = () => mode === 'parts'
 const rigs = {
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
-  starter: { start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  starter: { probe: 'pinion', axis: 'x', travel: 'Avance', start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  fender: { probe: 'lens', axis: 'z', travel: 'Tulipa', start: 1, span: 160, seconds: 160/24, eye: [.74,.42,1] },
   cooling: { start: 1, span: 120, seconds: 5, eye: [1,.35,.53] },
-  air: { start: 1, span: 240, seconds: 10, eye: [-.75,.38,1] },
-  oil: { start: 1, span: 264, seconds: 11, eye: [.55,-.44,1] },
+  air: { probe: 'element', axis: 'y', travel: 'Cartucho', start: 1, span: 240, seconds: 10, eye: [-.75,.38,1] },
+  oil: { probe: 'can', axis: 'y', travel: 'Avance', start: 1, span: 264, seconds: 11, eye: [.55,-.44,1] },
   wipers: { start: 333, span: 72, seconds: 3, eye: [-1,.28,.16] },
-  thread: { start: 1, span: 520, seconds: 520/24, eye: [.45,.3,1] },
+  thread: { probe: 'nut', axis: 'y', travel: 'Avance', start: 1, span: 520, seconds: 520/24, eye: [.45,.3,1] },
 }
 const inside = () => Object.hasOwn(rigs, mode)
 const millimeters = new Intl.NumberFormat('es-CO',{ minimumFractionDigits: 2, maximumFractionDigits: 2 })
@@ -240,7 +241,7 @@ function separate(t) {
     }
     if (active.probe) {
       const mm = (active.probe.position[active.axis] - active.zero)*1000
-      $('#travel').textContent = (mode === 'air' ? 'Cartucho  ' : 'Avance  ') + millimeters.format(Math.max(0,mm)) + ' mm'
+      $('#travel').textContent = rigs[mode].travel + '  ' + millimeters.format(Math.max(0,mm)) + ' mm'
     }
   } else if (parts()) {
     // La animación del banco original mantiene la primera pose hasta el cuadro 14.
@@ -262,7 +263,7 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware || ['thread','oil','air','cooling'].includes(mode), ['air','cooling'].includes(mode))
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender'].includes(mode), ['air','cooling','fender'].includes(mode))
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
@@ -273,14 +274,14 @@ function display(gltf) {
     active.action.play()
     active.action.paused = true
   }
-  if (['thread','starter','oil','air'].includes(mode) && !active.probe) {
-    const id = { thread: 'nut', starter: 'pinion', oil: 'can', air: 'element' }[mode]
+  if (rigs[mode]?.probe && !active.probe) {
+    const id = rigs[mode].probe
     const group = active.systems.find(g => g.userData.id === id)
     let root = group.meshes[0]
     if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
     while (root.parent !== active.scene) root = root.parent
     active.probe = root
-    active.axis = mode === 'starter' ? 'x' : 'y'
+    active.axis = rigs[mode].axis
     active.zero = root.position[active.axis]
   }
   if (mode === 'wipers' && !active.arm) setupWipers(active)
@@ -386,7 +387,7 @@ function loop(now) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
-      needsFrame = !inside() || ['thread','oil','air'].includes(mode)
+      needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
     }
     if (needsFrame) {
       view.fit(null, false)
@@ -421,7 +422,7 @@ $('#clear').onclick = clearSelection
 $('#distance').oninput = event => {
   pause()
   separate(Number(event.target.value)/Number(event.target.max))
-  needsFrame = !inside() || ['thread','oil','air'].includes(mode)
+  needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
 }
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)

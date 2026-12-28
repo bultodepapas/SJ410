@@ -76,8 +76,17 @@ try {
     await page.waitForSelector('#viewer[data-mode=' + id + ']:not(.loading)')
     assert.equal(await page.locator('output').textContent(), 'F' + start)
     assert.equal(await page.locator('nav [data-mode=internals]').getAttribute('aria-pressed'),'true')
-    assert.equal(await page.locator('#items .item').count(),({cooling:7,air:5,wipers:4})[id] ?? 3)
+    assert.equal(await page.locator('#items .item').count(),({fender:8,cooling:7,air:5,wipers:4})[id] ?? 3)
   }
+  async function inspectFender() {
+    await chooseRig('fender',1)
+    await page.locator('#distance').fill('80')
+    assert.match(await page.locator('#travel').textContent(),/77[,.]00 mm/)
+    await shot(page.viewportSize().width < 800 ? 'mobile-fender' : 'fender')
+    await page.locator('#distance').press('End')
+    assert.match(await page.locator('#travel').textContent(),/0[,.]00 mm/)
+  }
+  await inspectFender()
   await chooseRig('cooling',1)
   await page.locator('#distance').fill('15')
   assert.match(await page.locator('#travel').textContent(),/90°/)
@@ -165,6 +174,7 @@ try {
   await chooseRig('air',1)
   await page.locator('#distance').fill('120')
   await shot('mobile-air')
+  await inspectFender()
   await chooseRig('cooling',1)
   await page.locator('#distance').fill('30')
   await shot('mobile-cooling')

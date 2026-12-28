@@ -72,8 +72,8 @@ test('el SJ413Q agrupa 9.252 objetos y ambas puertas giran hacia afuera', async 
     total += parts
     assert.equal(vector(offset, id).length() === 0, id === 'frame', id)
   }
-  // R40 sustituye 164 objetos de refrigeración de R39 por 145 piezas.
-  assert.equal(total, 9271 - 164 + 145)
+  // R41 sustituye 216 objetos de carrocería de R40 por 132 piezas.
+  assert.equal(total, 9252 - 216 + 132)
 
   // Eje Y vertical, lado izquierdo en +Z. El eje de giro atraviesa la puerta.
   for (const [id, side] of [['left', 1], ['right', -1]]) {

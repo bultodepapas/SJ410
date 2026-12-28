@@ -173,7 +173,9 @@ def pbr(mat):
         color, alpha = [.53, .62, .67], .29
     elif 'Onyx body' in name:
         color, metal, rough = [.008, .011, .016], .48, .245
-    if alpha < 1:
+    if name.startswith("R41 / Policarbonato"):
+        alpha = mat.diffuse_color[3]
+    elif alpha < 1:
         rough, metal = .115, .38
     return dict(name=name, doubleSided=alpha == 1, alphaMode='BLEND' if alpha < 1 else 'OPAQUE',
                 pbrMetallicRoughness=dict(baseColorFactor=[*color, alpha],

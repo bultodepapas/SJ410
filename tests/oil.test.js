@@ -56,7 +56,7 @@ test('el filtro gira nueve vueltas, sale y vuelve al asiento en Blender y Three.
 test('las copias públicas de Blender y los GLB no empaquetan imágenes',async()=>{
   const copies=await Promise.all(['R35','R36','R37','R38','Herrajes'].map(k=>json('SJ413Q_1984_'+k)))
   for(const copy of copies) assert.deepEqual(copy.owner_photos,{})
-  for(const file of ['cooling','air','oil','sj413q','parts','thread','wipers','starter','internals']){
+  for(const file of ['fender','cooling','air','oil','sj413q','parts','thread','wipers','starter','internals']){
     const data=await read('web/public/model/'+file+'.glb')
     const info=JSON.parse(data.toString('utf8',20,20+data.readUInt32LE(12)))
     assert.equal(info.images?.length??0,0,file)

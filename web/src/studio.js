@@ -195,6 +195,8 @@ export function studio(canvas, onNavigate) {
     if (!active) return
     const dir = view ? vec(...view).normalize() : direction()
     const { center, distance } = framing(dir)
+    // En pantallas estrechas el banco de la aleta puede necesitar más de tres metros.
+    controls.maxDistance = Math.max(controls.maxDistance, distance * 1.02)
     move(dir, center, distance, smooth)
   }
 
