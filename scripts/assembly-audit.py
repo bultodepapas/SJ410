@@ -1,4 +1,4 @@
-"""Repite la prueba histórica con las tres líneas de freno independientes de R35."""
+"""Repite la prueba histórica con los seis subconjuntos independientes de R36."""
 import csv
 import json
 from pathlib import Path
@@ -10,7 +10,7 @@ def adapt():
     # Usar una copia temporal para conservar el algoritmo y la evidencia de R34.
     source = Path('audit/assembly.py').read_text(encoding='utf8')
     substitutions = {
-        'len(objects) == 20': 'len(objects) == 23',
+        'len(objects) == 20': 'len(objects) == 26',
         # Entre F172 y F332 la prueba continua por cajas cubre el recorrido.
         'frames = [1, *range(25, 61), *range(85, 121), *range(145, 229), *range(283, 361, 7), 360]':
             'frames = [1, *range(25,61), *range(85,121), *range(145,173),186,228,276,318,*range(332,361)]',
@@ -30,7 +30,7 @@ def adapt():
 def inspect(folder):
     report = json.loads((folder / 'despiece.json').read_text(encoding='utf8'))
     print(report['sha256'], len(report['fotogramas']), 'fotogramas de cruces')
-    assert report['grupos'] == 23
+    assert report['grupos'] == 26
     for test in ('vuelta_puertas_max_mm', 'vuelta_despiece_max_mm', 'ciclo_max_mm'):
         print(test, report[test])
         assert report[test] < .01
@@ -55,7 +55,7 @@ def inspect(folder):
 
 
 if __name__ == '__main__':
-    out = Path('.work/auditoria-r35/despiece')
+    out = Path('.work/auditoria-r36/despiece')
     with tempfile.TemporaryDirectory() as tmp:
         script = Path(tmp) / 'assembly.py'
         script.write_text(adapt(), encoding='utf8')

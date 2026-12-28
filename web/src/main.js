@@ -31,7 +31,13 @@ let view, active, mode, request = 0, selected, restore = [], pointerDown
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
 let needsFrame = false
 const parts = () => mode === 'parts'
-const inside = () => mode === 'internals'
+const rigs = {
+  internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
+  starter: { start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  thread: { start: 1, span: 520, seconds: 520/24, eye: [.45,.3,1] },
+}
+const inside = () => Object.hasOwn(rigs, mode)
+const millimeters = new Intl.NumberFormat('es-CO',{ minimumFractionDigits: 2, maximumFractionDigits: 2 })
 const groups = () => inside() ? active.systems : active.scene.children
 const visible = () => groups().filter(group => group.visible)
 const setPressed = (el, value) => el.setAttribute('aria-pressed', String(value))
@@ -212,11 +218,15 @@ function pause() {
 
 function separate(t) {
   distance = t
-  $('#distance').value = Math.round(t*(inside() ? 120 : 100))
-  $('output').value = inside() ? 'F' + (31 + Math.round(t*120)) : Math.round(t*100) + ' %'
+  $('#distance').value = Math.round(t*(inside() ? rigs[mode].span : 100))
+  $('output').value = inside() ? 'F' + (rigs[mode].start + Math.round(t*rigs[mode].span)) : Math.round(t*100) + ' %'
   if (inside()) {
     active.action.time = t * active.animations[0].duration
     active.mixer.update(0)
+    if (active.probe) {
+      const mm = (active.probe.position[active.axis] - active.zero)*1000
+      $('#travel').textContent = 'Avance  ' + millimeters.format(Math.max(0,mm)) + ' mm'
+    }
   } else if (parts()) {
     // La animación del banco original mantiene la primera pose hasta el cuadro 14.
     active.action.time = Math.min(active.animations[0].duration, (13 + 52*t)/24)
@@ -224,10 +234,8 @@ function separate(t) {
   } else {
     for (const group of groups()) {
       group.position.fromArray(offsetAt(group.userData.id, t))
-      if (group.userData.id === 'brakes') {
-        for (const branch of group.children) {
-          if (branch.name.startsWith('brakes_')) branch.position.fromArray(relativeOffsetAt(branch.name, t))
-        }
+      for (const branch of group.children) {
+        if (branch.name.startsWith(group.userData.id + '_')) branch.position.fromArray(relativeOffsetAt(branch.name, t))
       }
     }
   }
@@ -239,7 +247,7 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware)
+  view.setup(active.scene, hardware || mode === 'thread')
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
@@ -250,6 +258,18 @@ function display(gltf) {
     active.action.play()
     active.action.paused = true
   }
+  if ((mode === 'thread' || mode === 'starter') && !active.probe) {
+    // Ambos bancos mantienen el control animado en la raíz de la escena.
+    const id = mode === 'thread' ? 'nut' : 'pinion'
+    const group = active.systems.find(g => g.userData.id === id)
+    let root = group.meshes[0]
+    if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
+    while (root.parent !== active.scene) root = root.parent
+    active.probe = root
+    active.axis = mode === 'thread' ? 'y' : 'x'
+    active.zero = root.position[active.axis]
+  }
+  $('#travel').hidden = !active.probe
   groups().forEach(g => { g.visible = true })
   spin(false)
   pause()
@@ -262,12 +282,15 @@ function display(gltf) {
     animateHood(0)
   }
   $('#panel h2').textContent = hardware ? 'Herrajes de puerta' : 'Sistemas'
-  $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : inside() ? 'Tren motriz · Banco de marchas' : initialSubtitle
-  $('#motion label').textContent = inside() ? 'Movimiento' : 'Separación'
-  $('#distance').max = inside() ? 120 : 100
+  $('#subtitle').hidden = inside()
+  $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : initialSubtitle
+  $('#testRig').hidden = !inside()
+  if (inside()) $('#testRig').value = mode
+  $('#motion label').textContent = mode === 'starter' ? 'Cámara lenta' : inside() ? 'Movimiento' : 'Separación'
+  $('#distance').max = inside() ? rigs[mode].span : 100
   $('#motion').hidden = car
   $('#cameras').hidden = !car
-  $('#guide').hidden = hardware
+  $('#guide').hidden = hardware || mode === 'starter'
   $('#loader').hidden = true
   $('#viewer').classList.remove('loading')
   $('#viewer').dataset.mode = mode
@@ -279,7 +302,14 @@ function display(gltf) {
     else startPlayback(1)
   }
   view.ground(mode === 'exploded' || inside())
-  view.fit(hardware ? bench : mode === 'exploded' ? [-.6,.5,1] : inside() ? [-.35,.55,1] : cameras[0][1], false)
+  if (mode === 'starter') {
+    // Centrar la toma en el engrane. Encuadrar recupera el volante entero.
+    const center = active.probe.getWorldPosition(new Vector3())
+    center.add(new Vector3(.012,-.005,.011))
+    view.detail(rigs.starter.eye, center, small.matches ? .245 : .145)
+    return
+  }
+  view.fit(hardware ? bench : mode === 'exploded' ? [-.6,.5,1] : inside() ? rigs[mode].eye : cameras[0][1], false)
 }
 
 async function load(next) {
@@ -290,7 +320,7 @@ async function load(next) {
   openPanel(false)
   needsFrame = false
   const file = parts() || inside() ? mode : 'sj413q'
-  $$('nav button').forEach(el => setPressed(el, el.dataset.mode === mode))
+  $$('nav button').forEach(el => setPressed(el, el.dataset.mode === (inside() ? 'internals' : mode)))
   $('#viewer').classList.add('loading')
   $('#loader').hidden = false
   $('#loader span').textContent = parts() ? 'Cargando herrajes…' : inside() ? 'Cargando mecanismos…' : 'Cargando el SJ413Q…'
@@ -336,12 +366,12 @@ function loop(now) {
       needsFrame = true
     }
     if (playing) {
-      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 52/24 : inside() ? 5 : 3.5))))
+      separate(Math.max(0, Math.min(1, distance + direction * dt / (parts() ? 52/24 : inside() ? rigs[mode].seconds : 3.5))))
       if (distance === 0 || distance === 1) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
-      needsFrame = !inside()
+      needsFrame = !inside() || mode === 'thread'
     }
     if (needsFrame) {
       view.fit(null, false)
@@ -353,6 +383,7 @@ function loop(now) {
 }
 
 $$('nav button').forEach(el => { el.onclick = () => load(el.dataset.mode) })
+$('#testRig').onchange = event => load(event.target.value)
 $('#loader button').onclick = () => load(mode)
 $('#hood').onclick = () => toggleHood(!hoodTarget)
 $('#doors').onclick = () => toggleDoors(!doorTarget)
@@ -375,7 +406,7 @@ $('#clear').onclick = clearSelection
 $('#distance').oninput = event => {
   pause()
   separate(Number(event.target.value)/Number(event.target.max))
-  needsFrame = !inside()
+  needsFrame = !inside() || mode === 'thread'
 }
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)

@@ -9,10 +9,10 @@ const source = await readFile('web/public/model/sj413q.glb')
 const end = 20 + source.readUInt32LE(12)
 const doc = JSON.parse(source.toString('utf8', 20, end))
 for (const node of doc.nodes) {
-  const line = node.name?.startsWith('brakes_')
-  const id = line ? node.name : node.extras?.id
+  const branch = node.name?.includes('_')
+  const id = branch ? node.name : node.extras?.id
   if (!id) continue
-  const sample = line ? relativeOffsetAt : offsetAt
+  const sample = branch ? relativeOffsetAt : offsetAt
   node.extras ??= {}
   node.extras.offset = sample(id, 1)
   node.extras.path = Array.from({ length: stroke + 1 }, (_, i) => sample(id, i / stroke)).flat()

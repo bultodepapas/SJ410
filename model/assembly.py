@@ -16,7 +16,10 @@ SYSTEMS = {
     'Chasis y suspensión': ('frame', 'steer', 'axles', 'brakes'),
     'Ruedas': ('fl', 'fr', 'rl', 'rr'),
 }
-LINES = {
+BRANCHES = {
+    'body_screen': 'Carrocería · parabrisas y limpiaparabrisas',
+    'cabin_rear': 'Interior · asiento trasero',
+    'cabin_mats': 'Interior · alfombrillas delanteras',
     'brakes_service': 'Frenos · conductos delanteros',
     'brakes_parking': 'Frenos · fundas del freno de mano',
     'brakes_rearpipe': 'Frenos · tuberías del eje trasero',
@@ -77,7 +80,7 @@ def arrange(scene, routes):
         group = collection(scene, index, title)
         for system in ids:
             root = bpy.data.objects[system]
-            main, = [child for child in root.children if child.name not in LINES]
+            main, = [child for child in root.children if child.name not in BRANCHES]
             matrix = main.matrix_world.copy()
             # Las bisagras de R34 son el origen de las puertas. El resto gira sobre su centro.
             pivot = (blender_xyz(root['pivot']) if 'pivot' in root else
@@ -92,7 +95,7 @@ def arrange(scene, routes):
                 obj.data.transform(Matrix.Translation(-pivot) @ transform)
                 obj.rotation_mode = 'XYZ'
                 obj.matrix_basis = Matrix.Translation(pivot) if obj == main else Matrix.Identity(4)
-                obj.name = obj.data.name = root['label'] if obj == main else LINES[key]
+                obj.name = obj.data.name = root['label'] if obj == main else BRANCHES[key]
                 obj['Sistema'] = key
                 if obj == main:
                     obj['Piezas en R34'] = root['parts']
@@ -199,7 +202,7 @@ def verify(path, data):
     systems = {o['Sistema']: o for o in scene.objects if o.type == 'MESH'}
     assert systems.keys() == data.keys()
     assert sum(o.parent is None for o in systems.values()) == 20
-    assert all(systems[key].parent == systems['brakes'] for key in LINES if key in systems)
+    assert all(systems[key].parent == systems[key.split('_')[0]] for key in BRANCHES)
     assert not bpy.data.texts and not bpy.data.libraries and not any(i.packed_file for i in bpy.data.images)
     scene.frame_set(1)
     base = {k: o.matrix_world.translation.copy() for k, o in systems.items()}
@@ -209,7 +212,7 @@ def verify(path, data):
         i = max(0, min(frame - 144, STROKE, 360 - frame))
         for key, obj in systems.items():
             path_steps, turn = data[key]
-            expected = path_steps[i] + (data['brakes'][0][i] if key in LINES else Vector())
+            expected = path_steps[i] + (data[obj['Conjunto']][0][i] if key in BRANCHES else Vector())
             error = (obj.matrix_world.translation - base[key] - expected).length
             worst_error = max(worst_error, error)
             if frame <= 24 or frame >= 120 or 60 <= frame <= 84:

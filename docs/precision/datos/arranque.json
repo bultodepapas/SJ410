@@ -1,0 +1,244 @@
+{
+  "blender": "5.3.0",
+  "source": "SJ413Q R36 | Complete vehicle",
+  "teeth": [
+    100,
+    8
+  ],
+  "samples": 241,
+  "step_frames": 0.0625,
+  "geometry": {
+    "R15 / Eight tooth pinion": {
+      "triangles": 6912,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 3040.8303
+    },
+    "Ring gear": {
+      "triangles": 38400,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 31384.3701
+    },
+    "R15 / Bendix shaft": {
+      "triangles": 2492,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 3900.2019
+    },
+    "R15 / Bendix bush": {
+      "triangles": 1280,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 4979.5886
+    },
+    "Flywheel": {
+      "triangles": 1148,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 852735.5447
+    },
+    "Keyed hub.002": {
+      "triangles": 508,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 169378.7149
+    },
+    "Gear face.004": {
+      "triangles": 2000,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 589.0312
+    },
+    "Gear face.005": {
+      "triangles": 2000,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 589.0312
+    },
+    "Starter barrel": {
+      "triangles": 894,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 425924.5082
+    },
+    "Starter cap.001": {
+      "triangles": 1122,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 91291.2016
+    },
+    "Starter pinion housing": {
+      "triangles": 776,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 40273.4452
+    },
+    "Bellhousing": {
+      "triangles": 7354,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 1077832.703
+    },
+    "Bellhousing lip": {
+      "triangles": 3208,
+      "broken_edges": 0,
+      "area_below_1e_8_mm2": 0,
+      "volume_mm3": 35755.4692
+    }
+  },
+  "crossed_pairs": {},
+  "contact": {
+    "samples": 129,
+    "step_deg": 0.03,
+    "forward_hits": 129,
+    "reverse_hits": 0,
+    "nearest_vertex_mm": [
+      0.0009660452487878501,
+      0.0025361282750964165
+    ]
+  },
+  "poses": {
+    "505": {
+      "x_mm": 368.4999942779541,
+      "overlap_mm": -3.000064752995968,
+      "crank_deg": 2844.0000654811315,
+      "pinion_deg": 0.0,
+      "shaft_deg": 0.0,
+      "nearest_vertex_mm": null
+    },
+    "506": {
+      "x_mm": 370.6093728542328,
+      "overlap_mm": -0.8906861767172813,
+      "crank_deg": 2844.0000654811315,
+      "pinion_deg": 0.0,
+      "shaft_deg": 0.0,
+      "nearest_vertex_mm": null
+    },
+    "507": {
+      "x_mm": 375.2500116825104,
+      "overlap_mm": 3.7499526515603065,
+      "crank_deg": 2844.0000654811315,
+      "pinion_deg": 0.0,
+      "shaft_deg": 0.0,
+      "nearest_vertex_mm": null
+    },
+    "508": {
+      "x_mm": 379.8906207084656,
+      "overlap_mm": 8.390561677515507,
+      "crank_deg": 2844.0000654811315,
+      "pinion_deg": 0.0,
+      "shaft_deg": 0.0,
+      "nearest_vertex_mm": null
+    },
+    "509": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2844.0000654811315,
+      "pinion_deg": -0.2990950242914897,
+      "shaft_deg": 0.0,
+      "nearest_vertex_mm": 0.0016132696764543653
+    },
+    "510": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2850.000140780178,
+      "pinion_deg": -75.30003522183087,
+      "shaft_deg": -75.00094123807601,
+      "nearest_vertex_mm": 0.0012462097220122814
+    },
+    "511": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2856.0002160792237,
+      "pinion_deg": -150.30097645990688,
+      "shaft_deg": -150.00188247615202,
+      "nearest_vertex_mm": 0.001791202463209629
+    },
+    "512": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2862.00029137827,
+      "pinion_deg": -225.3019176979829,
+      "shaft_deg": -225.00282371422804,
+      "nearest_vertex_mm": 0.0016889935359358788
+    },
+    "513": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2868.000366677316,
+      "pinion_deg": -300.3028725964373,
+      "shaft_deg": -300.00376495230404,
+      "nearest_vertex_mm": 0.0012786692241206765
+    },
+    "514": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2874.0004419763623,
+      "pinion_deg": -375.3038138345133,
+      "shaft_deg": -375.0047061903801,
+      "nearest_vertex_mm": 0.0018290349980816245
+    },
+    "515": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2880.000517275408,
+      "pinion_deg": -450.3047550725893,
+      "shaft_deg": -450.0056474284561,
+      "nearest_vertex_mm": 0.0016889935359358788
+    },
+    "516": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2886.0005925744545,
+      "pinion_deg": -525.3056963106653,
+      "shaft_deg": -525.0065886665321,
+      "nearest_vertex_mm": 0.0013112130109220743
+    },
+    "517": {
+      "x_mm": 381.99999928474426,
+      "overlap_mm": 9.999999776482582,
+      "crank_deg": 2892.0006678735003,
+      "pinion_deg": -600.3066375487414,
+      "shaft_deg": -600.0075299046081,
+      "nearest_vertex_mm": 0.0018615878652781248
+    },
+    "518": {
+      "x_mm": 378.5000145435333,
+      "overlap_mm": 6.999955512583256,
+      "crank_deg": 2892.0006678735003,
+      "pinion_deg": -600.0075299046081,
+      "shaft_deg": -600.0075299046081,
+      "nearest_vertex_mm": null
+    },
+    "519": {
+      "x_mm": 372.0000088214874,
+      "overlap_mm": 0.49994979053735733,
+      "crank_deg": 2892.0006678735003,
+      "pinion_deg": -600.0075299046081,
+      "shaft_deg": -600.0075299046081,
+      "nearest_vertex_mm": null
+    },
+    "520": {
+      "x_mm": 368.4999942779541,
+      "overlap_mm": -3.000064752995968,
+      "crank_deg": 2892.0006678735003,
+      "pinion_deg": -600.0075299046081,
+      "shaft_deg": -600.0075299046081,
+      "nearest_vertex_mm": null
+    }
+  },
+  "crank_deg": 48.00060239236882,
+  "pinion_deg": -600.0075425244498,
+  "max_error_deg_12_5": 0.0013786576756160684,
+  "return_mm": 0.0,
+  "release_mm": [
+    3.000064752995968,
+    3.000064752995968
+  ],
+  "stroke_mm": 13.500005006790161,
+  "flywheel_x_mm": [
+    375.5000066012144,
+    396.5000081807375
+  ]
+}

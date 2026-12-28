@@ -1,0 +1,165 @@
+{
+  "blender": "5.3.0",
+  "scene": "SJ413Q R36 | Complete vehicle",
+  "layers": 63,
+  "takes": {
+    "R36 / 01 · Marchas y accesos": {
+      "start": 1,
+      "end": 504,
+      "initial": 31,
+      "geometries": 9349,
+      "animated": 245,
+      "camera": "R35 | Vehículo completo"
+    },
+    "R36 / 02 · Arranque": {
+      "start": 505,
+      "end": 520,
+      "initial": 505,
+      "geometries": 1618,
+      "animated": 173,
+      "camera": "R35 | Engrane de arranque"
+    },
+    "R36 / 03 · Dirección y suspensión": {
+      "start": 521,
+      "end": 709,
+      "initial": 521,
+      "geometries": 1551,
+      "animated": 128,
+      "camera": "R35 | Eje direccional"
+    },
+    "R36 / 04 · 2H en curva": {
+      "start": 721,
+      "end": 841,
+      "initial": 721,
+      "geometries": 1821,
+      "animated": 171,
+      "camera": "R35 | 04 · 2H en curva"
+    },
+    "R36 / 05 · 4H compresión": {
+      "start": 842,
+      "end": 962,
+      "initial": 842,
+      "geometries": 2912,
+      "animated": 171,
+      "camera": "R35 | 05 · 4H compresión"
+    },
+    "R36 / 06 · 4L articulación": {
+      "start": 963,
+      "end": 1083,
+      "initial": 963,
+      "geometries": 2912,
+      "animated": 171,
+      "camera": "R35 | 06 · 4L articulación"
+    },
+    "R36 / 07 · Tuerca de rueda": {
+      "start": 1,
+      "end": 521,
+      "initial": 1,
+      "geometries": 6,
+      "animated": 1,
+      "camera": "R36 / 07 / Perfil"
+    }
+  },
+  "matrix_samples": 205770,
+  "frames": 1083,
+  "controls": 190,
+  "cam_error_deg": [
+    0.0,
+    0.0
+  ],
+  "indicator_error_deg": [
+    -0.000121,
+    0.0001216
+  ],
+  "release_error": [
+    -0.0,
+    0.0
+  ],
+  "rod_mm": {
+    "1": [
+      108.9999597,
+      109.0000116
+    ],
+    "2": [
+      108.9999598,
+      109.0000141
+    ],
+    "3": [
+      108.9999598,
+      109.0000141
+    ],
+    "4": [
+      108.9999597,
+      109.0000116
+    ]
+  },
+  "stroke_mm": {
+    "1": 76.99111104011536,
+    "2": 76.99111104011536,
+    "3": 76.99111104011536,
+    "4": 76.99111104011536
+  },
+  "axes_mm": {
+    "Front": [
+      0.0,
+      32.0000015
+    ],
+    "Rear": [
+      0.0,
+      34.0000018
+    ]
+  },
+  "drive_roll": {
+    "Front": {
+      "mean_diff_error_deg": [
+        -3.15e-05,
+        2.5e-05
+      ],
+      "per_frame_deg_775_785": [
+        [
+          1.0438927,
+          1.0439146
+        ],
+        [
+          1.2134642,
+          1.2135014
+        ]
+      ],
+      "turn_sum_deg": [
+        138.59187267842623,
+        150.139670256805
+      ]
+    },
+    "Rear": {
+      "mean_diff_error_deg": [
+        -2.46e-05,
+        3.21e-05
+      ],
+      "per_frame_deg_775_785": [
+        [
+          1.0006676,
+          1.0007156
+        ],
+        [
+          1.1778444,
+          1.177871
+        ]
+      ],
+      "turn_sum_deg": [
+        123.958002449241,
+        137.46734406362444
+      ]
+    }
+  },
+  "clutch_centers_mm": {
+    "plate": [
+      418.5000062,
+      420.1000035
+    ],
+    "disc": [
+      402.00001,
+      402.6499987
+    ]
+  },
+  "invalid_drivers": []
+}

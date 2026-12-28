@@ -28,9 +28,15 @@
       <div id="heading">
         <h1>SJ413Q</h1>
         <p id="subtitle">1984 <b></b> 4×4 <b></b> Serie SJ</p>
+        <select id="testRig" class="floating" aria-label="Ensayo mecánico" hidden>
+          <option value="internals">Tren motriz</option>
+          <option value="starter">Arranque</option>
+          <option value="thread">Tuerca de rueda</option>
+        </select>
         <button class="floating" id="systems" aria-controls="panel" aria-expanded="false">
           <i data-lucide="list-tree"></i><span>Sistemas</span><i data-lucide="chevron-down"></i>
         </button>
+        <p id="travel" hidden></p>
         <section id="panel" class="floating" aria-label="Inspección por sistemas" hidden>
           <div class="row"><h2>Sistemas</h2><button aria-label="Cerrar sistemas" id="closePanel"><i data-lucide="x"></i></button></div>
           <div id="items"></div>
@@ -73,12 +79,12 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p>Modelo de Blender de la revisión R35. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p>Modelo de Blender de la revisión R36. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
       <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó y las puertas.</p>
       <h3>Despiece y herrajes</h3>
-      <p><b>Internos</b> permite inspeccionar el tren motriz. Aísla un sistema y recorre los fotogramas 31–151 del banco de marchas de Blender.</p>
+      <p><b>Internos</b> permite elegir entre tren motriz, arranque y tuerca de rueda. Aísla un sistema y recorre los fotogramas de Blender. El arranque se reproduce a cámara lenta.</p>
       <p>Mueve el control de separación o reproduce la animación. <b>Herrajes</b> muestra siete conjuntos de la puerta delantera izquierda, con vistas de ambos lados de la manija.</p>
       <p>Las separaciones son ilustrativas. Las dimensiones internas y algunos recorridos son aproximados. Para reparar el carro, consulta el manual de su versión.</p>
     </dialog>

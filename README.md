@@ -1,6 +1,6 @@
 # Suzuki SJ413Q · 1984
 
-La [revisión R35](docs/reparacion/README.md) corrige mecanismos, animaciones y rutas del despiece. El [informe de R34](docs/auditoria/README.md) y el [plan original](docs/auditoria/plan.md) conservan la comparación anterior a las reparaciones.
+La [revisión R36](docs/precision/README.md) incorpora fijaciones roscadas, un nuevo mecanismo de arranque y trayectorias de extracción por pieza. Conserva las [reparaciones de R35](docs/reparacion/README.md). El [informe de R34](docs/auditoria/README.md) y el [plan original](docs/auditoria/plan.md) conservan la comparación anterior a las reparaciones.
 
 El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.html` se puede abrir con doble clic en un navegador con WebGL 2, incluso sin conexión. Para crear esa copia después de clonar el repositorio, ejecuta `pnpm install --frozen-lockfile` y `pnpm offline` con Node.js 24 y pnpm 11. El HTML generado se guarda fuera del control de versiones.
 
@@ -11,17 +11,17 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 - **Vehículo** permite girar, acercar, elegir cámara y abrir el capó o las puertas. Haz clic sobre una pieza para ver su conjunto. El botón de encuadre centra lo que esté visible.
 - **Sistemas** muestra 20 conjuntos. Pulsa un nombre para aislarlo o el ojo para ocultarlo. Elige **Mostrar todo** para recuperar el carro.
 - **Despiece** separa los conjuntos respecto al chasis. Puedes arrastrar el control o reproducir el movimiento en ambos sentidos.
-- **Internos** abre ocho conjuntos con 1.232 piezas del tren motriz. Selecciona un sistema y mueve el control entre los fotogramas 31 y 151 para ver el ciclo de trabajo.
+- **Internos** abre el tren motriz con 1.232 piezas en ocho conjuntos. Usa el selector para cambiar a **Arranque** o **Tuerca de rueda**. El indicador de avance muestra el desplazamiento en milímetros. Pulsa **Encuadrar** para ver el volante completo.
 - **Herrajes** muestra 137 mallas distribuidas en siete conjuntos de la puerta delantera izquierda. Puedes seleccionar piezas como el resorte, el cilindro o el retenedor.
 - **Cámara** se controla con el ratón o el tacto. Arrastra para girar, acerca con la rueda o un pellizco y desplaza con el botón derecho o dos dedos. Con el visor enfocado funcionan las flechas, +, − e Inicio.
 
 ## Blender
 
-Para editar el carro completo, abre [SJ413Q_1984_R35.blend](model/SJ413Q_1984_R35.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H o articulación en 4L. La [guía de inspección](docs/reparacion/README.md) incluye los controles y las posiciones de prueba.
+Para editar el carro completo, abre [SJ413Q_1984_R36.blend](model/SJ413Q_1984_R36.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L o extracción de la tuerca de rueda. La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
 
 Para revisar los mecanismos de la puerta izquierda, abre [SJ413Q_1984_Herrajes.blend](model/SJ413Q_1984_Herrajes.blend). Compara F1, F34, F66 y F137.
 
-Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despiece.blend) en Blender 5.3. Pulsa la barra espaciadora para reproducir 15 segundos a 24 fps. Hay 20 sistemas con trayectorias adicionales para las líneas de freno y un estudio con tres luces y cámara animada.
+Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despiece.blend) en Blender 5.3. Pulsa la barra espaciadora para reproducir 15 segundos a 24 fps. Hay 20 sistemas con trayectorias adicionales para el parabrisas, la banca, las alfombrillas y las líneas de freno y un estudio con tres luces y cámara animada.
 
 | Fotogramas | Acción |
 | --- | --- |
@@ -31,7 +31,7 @@ Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despie
 | 144–228 | Separación de los sistemas |
 | 276–360 | Ensamblaje |
 
-El despiece utiliza mallas simplificadas del visor. En R35 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/R34/) se mantienen como referencia.
+El despiece utiliza mallas simplificadas del visor. En R36 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/R34/) se mantienen como referencia.
 
 ### Trabajar con Codex
 
@@ -41,7 +41,7 @@ La skill local [`$blender-sj413q`](.agents/skills/blender-sj413q/SKILL.md) reún
 
 Se copiaron los cuatro archivos de la [carpeta R34 de Drive](https://drive.google.com/drive/folders/1Knqx0e4wzF54O-F10u-ksrtM0o85ho2o), incluidos el [informe con fotografías](references/R34/SJ413Q_R34_Inspection.html) y la [lámina de inspección](references/R34/SJ413Q_R34_Preview.png). El [manifiesto SHA-256](references/SHA256SUMS) contiene las huellas recibidas de Drive.
 
-El visor agrupa los 9.273 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 9,64 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
+El visor agrupa los 9.273 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 15,23 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
 
 Las distancias del despiece son ilustrativas. Los recorridos y las medidas de piezas ocultas requieren contraste físico. Las [referencias de SJ410, SJ413, Jimny y Samurai](docs/referencias.md) identifican las diferencias de versión que conviene revisar antes de modelar o comprar piezas.
 
@@ -66,6 +66,6 @@ Las pruebas comprueban los originales, la geometría, las trayectorias, el repar
 
 ## Regenerar desde los originales
 
-El [procedimiento de reconstrucción](docs/reparacion/reproducir.md) genera una copia R35, tres GLB, el banco de herrajes y la escena del despiece. El [registro de pruebas](docs/reparacion/datos/) conserva las mediciones. Para conservar ediciones manuales, trabaja sobre copias independientes.
+El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. El [registro de pruebas](docs/precision/datos/) conserva las mediciones. Para conservar ediciones manuales, trabaja sobre copias independientes.
 
 El símbolo de Suzuki procede de Simple Icons 14.15.0. Las fuentes locales son Barlow Condensed y Manrope. Los iconos de los controles son de Lucide.

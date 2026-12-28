@@ -1,0 +1,309 @@
+{
+  "blender": "5.3.0",
+  "frames": [
+    31,
+    205
+  ],
+  "fixed_glass_mm": {
+    "LH": {
+      "31": 997.063,
+      "52": 837.063,
+      "75": 677.063
+    },
+    "RH": {
+      "31": 997.063,
+      "58": 837.063,
+      "75": 677.063
+    }
+  },
+  "poses": {
+    "31": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      }
+    },
+    "38": {
+      "LH": {
+        "button_mm": 691.4,
+        "key_deg": 25.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 990.029
+      },
+      "RH": {
+        "button_mm": 691.4,
+        "key_deg": 25.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      }
+    },
+    "46": {
+      "LH": {
+        "button_mm": 691.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 918.252
+      },
+      "RH": {
+        "button_mm": 691.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 978.337
+      }
+    },
+    "53": {
+      "LH": {
+        "button_mm": 699.283,
+        "key_deg": -15.16,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 822.962
+      },
+      "RH": {
+        "button_mm": 699.283,
+        "key_deg": -15.16,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 905.616
+      }
+    },
+    "56": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": -25.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 781.634
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": -25.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 865.168
+      }
+    },
+    "64": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 695.789
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 755.874
+      }
+    },
+    "75": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 677.063
+      }
+    },
+    "96": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 10.0,
+        "outside_deg": -11.5,
+        "catch_deg": -10.625,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": -10.0,
+        "outside_deg": 11.5,
+        "catch_deg": 10.625,
+        "glass_z_mm": 677.063
+      }
+    },
+    "99": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 20.0,
+        "outside_deg": -23.0,
+        "catch_deg": -68.0,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": -20.0,
+        "outside_deg": 23.0,
+        "catch_deg": 68.0,
+        "glass_z_mm": 677.063
+      }
+    },
+    "110": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": -68.0,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 68.0,
+        "glass_z_mm": 677.063
+      }
+    },
+    "119": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": -68.0,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 68.0,
+        "glass_z_mm": 677.063
+      }
+    },
+    "145": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": -57.375,
+        "glass_z_mm": 677.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 57.375,
+        "glass_z_mm": 677.063
+      }
+    },
+    "148": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 677.981
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 677.063
+      }
+    },
+    "185": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      }
+    },
+    "205": {
+      "LH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      },
+      "RH": {
+        "button_mm": 704.4,
+        "key_deg": 0.0,
+        "inside_deg": 0.0,
+        "outside_deg": -0.0,
+        "catch_deg": 0.0,
+        "glass_z_mm": 997.063
+      }
+    }
+  },
+  "overlaps": {},
+  "driver_errors": [],
+  "tracking_error_mm": {
+    "LH exterior": 0.00066,
+    "LH leva": 0.00287,
+    "LH casquillo interior": 0.00037,
+    "LH casquillo exterior": 0.00035,
+    "RH exterior": 0.00074,
+    "RH leva": 0.00287,
+    "RH casquillo interior": 0.00039,
+    "RH casquillo exterior": 0.00027
+  },
+  "guards": 262,
+  "glass": 22,
+  "looms": 8,
+  "new_and_rotors": 36,
+  "tracking_consistent": true,
+  "returned": true
+}

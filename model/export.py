@@ -1,4 +1,4 @@
-"""Recoge la geometría evaluada de R34, por sistema y material, en ejes de glTF."""
+"""Recoge la geometría evaluada del SJ413Q, por sistema y material, en ejes de glTF."""
 from collections import defaultdict
 from pathlib import Path
 import sys
@@ -34,7 +34,30 @@ SYSTEMS = {
 GROUPS = {key: dict(id=key, label=label, offset=offset, parts=0, batches=[])
           for key, (label, offset) in SYSTEMS.items()}
 
+
+def screen(name, col):
+    # Marco delantero completo, con espejo, ópticas, bisagras, motor y varillaje.
+    if col.startswith('R26 | 02'):
+        return not name.startswith('R26 / Motor / harness')
+    if col.startswith('R26 | R35'):
+        return 'encendido' not in name.lower()
+    if col.startswith('R23 | 02'):
+        return any(part in name for part in ('A post', 'Door stop hem', 'Header gusset',
+                                           'Primary jamb seal', 'Seal blade', 'Inner A trim'))
+    return (col.startswith(('R23 | 01', 'R27', 'R31', 'R32 | LH screen', 'R32 | RH screen')) or
+            name.startswith(('R16 / Aerial', 'R16 / Whip plate', 'R16 / Flexible whip',
+                             'R18 / Cowl apron', 'Interior mirror', 'Mirror / support',
+                             'Mirror / reflective face', 'Windshield')))
+
+
 def branch(obj, key):
+    if key == 'body' and screen(obj.name, obj.users_collection[0].name):
+        return 'body_screen'
+    if key == 'cabin':
+        if obj.name.startswith(('Rear bench', 'Rear backrest', 'Rear / cushion pleat', 'Rear / backrest pleat')):
+            return 'cabin_rear'
+        if obj.name.startswith(('Footwell mat', 'Mat flute')):
+            return 'cabin_mats'
     if key == 'brakes':
         if obj.name.startswith(('Front hard line', 'Far front brake feed', 'Master primary')):
             return 'brakes_service'
@@ -45,7 +68,7 @@ def branch(obj, key):
     return ''
 
 
-def system(obj, col):
+def system(obj, col, position):
     parent = obj.parent
     while parent:
         if parent.name == 'Door swing -1':
@@ -58,6 +81,30 @@ def system(obj, col):
             return 'tail'
         parent = parent.parent
     code = col[:2]
+    # Los resaltes roscados y la fijación superior acompañan al bloque.
+    # El pedestal inferior y el terminal de masa derecho quedan en el larguero.
+    if col.startswith('01.5') and (
+        obj.name.startswith(('Block fastener shank', 'Block threaded boss', 'Pedestal stud')) or
+        obj.name.partition('.')[0] in ('Hex fastener', 'Washer') and
+        obj.name.partition('.')[2] in ('262', '267', '478', '595')
+    ):
+        return 'engine'
+    if col.startswith('11.7') and obj.name in ('Washer.606', 'Hex fastener.606'):
+        return 'frame'
+    if code == '23' and obj.name.startswith('Map light'):
+        return 'roof'
+    if code == '25' and obj.name.startswith(('Footwell mat', 'Mat flute', 'Seat belt socket',
+                                             'Belt stalk', 'Buckle catch')):
+        return 'cabin'
+    # Guarnecidos fijados al paso de rueda, estribos, anclajes y carretes de los
+    # pilares, aislante del mamparo y cables que nacen en la carrocería.
+    if code == '22' and obj.name.startswith(('Rear / quarter trim', 'Rear / wheel arch trim',
+                                            'Rear / arm rest', 'Panel stud', 'Belt /', 'Inertia reel',
+                                            'Shoulder bolt', 'Shoulder guide', 'Sill tread')):
+        return 'body'
+    if col.startswith('R26') and (screen(obj.name, col) or
+                                   obj.name.startswith(('R26 / Toe board / sound insulation', 'R35 / Mazo /'))):
+        return 'body'
     if col.startswith('02.2'):
         # La colección cubre el extremo del eje completo, incluidos cubo y
         # rodamientos. Mantener estos últimos con la mangueta.
@@ -69,8 +116,7 @@ def system(obj, col):
                                 'Bridge crown', 'Cast pad', 'Foundry mark')):
             return 'brakes'
         if obj.name.startswith(('Washer.', 'Hex fastener.')) and obj.parent and obj.parent.name.startswith('Kingpin'):
-            p = obj.matrix_world.translation
-            if p.x > .03 and abs(p.y) > .52:
+            if position.x > .03 and abs(position.y) > .52:
                 return 'brakes'
     if col.startswith('R21') and 'Moulded hardtop' in col:
         return 'roof'
@@ -101,7 +147,7 @@ def system(obj, col):
         return 'roof'
     if col.startswith(('R30 | 02', 'R30 | 03', 'R30 | 05', 'R25 | 04', 'R25 | 06')):
         return 'front'
-    if col.startswith(('21.2', '24')) and obj.matrix_world.translation.x < -.39:
+    if col.startswith(('21.2', '24')) and position.x < -.39:
         return 'front'
     return 'body'
 
@@ -148,7 +194,7 @@ def triangles(mesh, transform):
     coords = read(mesh.vertices, 'co', 3, np.float32) @ rot.T + transform[:3,3]
     normals = read(mesh.corner_normals, 'vector', 3, np.float32) @ np.linalg.inv(rot)
     normals /= np.maximum(1e-8, np.linalg.norm(normals, axis=1, keepdims=True))
-    assert np.max(np.abs(coords)) < 3.2767, 'Coordenadas fuera del dominio de R34'
+    assert np.max(np.abs(coords)) < 3.2767, f'Coordenadas fuera de la retícula en {mesh.name}'
     corners = np.zeros((len(mesh.loops), 12), dtype=np.int8)
     corners.view('<i2')[:,:3] = np.rint(10000 * coords[read(mesh.loops, 'vertex_index', 1, np.int32)])
     corners[:,8:11] = np.rint(127 * normals)
@@ -166,6 +212,9 @@ def triangles(mesh, transform):
 
 def export(out):
     scene = bpy.context.scene
+    # Al reabrir una escena sin interfaz Blender puede activar «Rolling chassis».
+    # La capa 57 contiene el vehículo, con la cabina y sin los reflectores de estudio.
+    bpy.context.window.view_layer = next(layer for layer in scene.view_layers if layer.name.startswith('57'))
     # Se conserva el modelado base de la tornillería, sin los biseles microscópicos.
     objects = list(scene.objects)
     for obj in objects:
@@ -183,14 +232,15 @@ def export(out):
     graph = bpy.context.evaluated_depsgraph_get()
     materials, lookup, index = [], {}, {}
     batches = defaultdict(bytearray)
+    sources = defaultdict(list)
     conversion = np.array([[1,0,0,0],[0,0,1,0],[0,-1,0,0],[0,0,0,1]], dtype=np.float32)
     for obj in objects:
         if obj.type not in {'MESH', 'CURVE', 'FONT'} or obj.hide_render or not obj.visible_get():
             continue
-        key = system(obj, obj.users_collection[0].name)
+        evaluated = obj.evaluated_get(graph)
+        key = system(obj, obj.users_collection[0].name, evaluated.matrix_world.translation)
         subset = branch(obj, key)
         index[obj.name] = subset or key
-        evaluated = obj.evaluated_get(graph)
         mesh = evaluated.data if obj.type == 'MESH' else evaluated.to_mesh()
         transform = conversion @ np.array(evaluated.matrix_world, dtype=np.float32)
         for slot, data in triangles(mesh, transform):
@@ -198,22 +248,25 @@ def export(out):
             if mat not in lookup:
                 lookup[mat] = len(materials)
                 materials.append(pbr(mat))
-            batches[key,subset,lookup[mat]].extend(data)
+            batch = key, subset, lookup[mat]
+            batches[batch].extend(data)
+            sources[batch].append((obj.name, len(data) // 12))
         GROUPS[key]['parts'] += 1
         if obj.type != 'MESH':
             evaluated.to_mesh_clear()
     for key, name in [('left','Door swing -1'), ('right','Door swing 1')]:
-        obj = scene.objects[name]
+        obj = scene.objects[name].evaluated_get(graph)
         x, y, z = obj.matrix_world.translation
         GROUPS[key]['pivot'] = [x,z,-y]
         GROUPS[key]['angle'] = -obj.rotation_euler.z
     scene.frame_set(119)
     for key, name in [('left','Door swing -1'), ('right','Door swing 1')]:
-        GROUPS[key]['angle'] += scene.objects[name].rotation_euler.z
+        GROUPS[key]['angle'] += scene.objects[name].evaluated_get(graph).rotation_euler.z
     with (out/'triangles.bin').open('wb') as file:
         for (key,subset,mat), data in batches.items():
             if data:
-                GROUPS[key]['batches'].append(dict(material=mat,subset=subset,start=file.tell()//12,count=len(data)//12))
+                GROUPS[key]['batches'].append(dict(material=mat, subset=subset, start=file.tell()//12,
+                                                   count=len(data)//12, sources=sources[key,subset,mat]))
                 file.write(data)
     (out/'systems.json').write_text(json.dumps(index,ensure_ascii=False,sort_keys=True,indent=1),encoding='utf8',newline='\n')
     print('SJ413Q', [(k,v['parts']) for k,v in GROUPS.items()])

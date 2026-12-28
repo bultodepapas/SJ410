@@ -229,3 +229,23 @@ dialog::backdrop { background: #16263570 }
   nav button { font-size: clamp(11px, 3.2vw, 13px) }
   nav svg { display: none }
 }
+
+#testRig {
+  display: block; pointer-events: auto; font: 700 14px Manrope, sans-serif; color: var(--ink);
+  border: 0; border-left: 3px solid var(--red); cursor: pointer;
+  padding: 0 12px; height: 43px; margin: 14px 0 10px; min-width: 175px;
+}
+@media (max-width: 760px), (max-height: 550px) {
+  #testRig { height: 34px; margin: 5px 0 8px; font-size: 12px; min-width: 145px }
+}
+
+#travel { font-size: 13px; font-weight: 700; margin-top: 12px; font-variant-numeric: tabular-nums }
+#viewer[data-mode="starter"] { overflow: clip }
+#viewer[data-mode="starter"] #heading::before {
+  content: ''; position: absolute; z-index: -1; pointer-events: none; inset: -220px -185px -220px -205px;
+  background: radial-gradient(ellipse closest-side, #f1f4f6ed 10%, #f1f4f6b8 48%, transparent 100%);
+}
+@media (max-width: 760px) {
+  #travel { margin-top: 4px; font-size: 11px }
+  #viewer[data-mode="starter"] #heading::before { right: 0; bottom: -155px }
+}

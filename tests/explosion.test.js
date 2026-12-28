@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { Box3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -11,7 +12,7 @@ const { scene } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parse
   data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), '')
 scene.updateMatrixWorld(true)
 const parts = obj => {
-  const relative = obj.name.startsWith('brakes_') ? obj.name : null
+  const relative = obj.name.startsWith(obj.parent.name + '_') ? obj.name : null
   const { min, max } = new Box3().setFromObject(obj, true)
   return { relative, lo: min.toArray(), hi: max.toArray() }
 }
@@ -19,15 +20,52 @@ const systems = scene.children.map(obj => ({
   id: obj.userData.id, end: obj.userData.offset, parts: obj.children.map(parts),
 }))
 
-test('las tres conducciones se apartan y vuelven con el grupo de frenos', () => {
+test('R36 conserva la clasificación y el barrido del GLB entregado', async () => {
+  const report = async name => JSON.parse(await readFile(
+    new URL('../docs/precision/datos/' + name + '.json', import.meta.url)))
+  const index = await report('sistemas')
+  assert.equal(Object.keys(index).length, 9273)
+  assert.equal(index['Block threaded boss'], 'engine')
+  assert.equal(index['Pedestal stud.003'], 'engine')
+  assert.equal(index['Washer.606'], 'frame')
+  assert.equal(index.Windshield, 'body_screen')
+  assert.equal(index['Rear bench'], 'cabin_rear')
+  assert.equal(index['Footwell mat'], 'cabin_mats')
+  assert.equal(index['Map light'], 'roof')
+  const trace = await report('despiece-objetos')
+  assert.equal(createHash('sha256').update(data).digest('hex'), trace.sha256)
+  assert.deepEqual(trace.systems.added, [])
+  assert.equal(Object.keys(trace.components).length, 11)
+  for (const check of Object.values(trace.components)) {
+    assert.deepEqual(check.added, [])
+    assert.equal(check.unassigned, 0)
+  }
+})
+
+test('los seis subconjuntos se apartan y vuelven a su sistema', () => {
   const lines = systems.flatMap(o => o.parts.map(p => p.relative)).filter(Boolean)
-  assert.deepEqual(lines.sort(), ['brakes_parking', 'brakes_rearpipe', 'brakes_service'])
+  assert.deepEqual(lines.sort(), ['body_screen', 'brakes_parking', 'brakes_rearpipe', 'brakes_service', 'cabin_mats', 'cabin_rear'])
   for (const id of lines) {
     const values = Array.from({ length: stroke + 1 }, (_, i) => relativeOffsetAt(id, i / stroke))
     assert.deepEqual(values[0], [0, 0, 0])
     assert.ok(values.some(vector => vector.some(n => Math.abs(n) > .01)))
     for (const vector of values.slice(28)) assert.deepEqual(vector, [0, 0, 0])
   }
+})
+
+test('las piezas se liberan antes de pasar sobre el chasis y las aletas traseras', () => {
+  const group = (id, frame) => offsetAt(id, (frame - 144) / stroke)
+  const relative = (id, frame) => relativeOffsetAt(id, (frame - 144) / stroke)
+  const rear = frame => relative('cabin_rear', frame).map((x, i) =>
+    x + group('cabin', frame)[i] - group('body', frame)[i])
+  assert.equal(group('engine', 161)[0], 0)
+  assert.ok(group('engine', 161)[1] >= .18)
+  assert.ok(relative('body_screen', 158)[0] <= -.5)
+  assert.ok(group('cabin', 162)[1] - group('body', 162)[1] > .35)
+  assert.ok(rear(162).every(v => Math.abs(v) < 1e-6))
+  assert.ok(rear(165)[0] < -.7 && Math.abs(rear(165)[1]) < 1e-6)
+  assert.ok(rear(167)[1] > .4 && rear(167)[0] < -.7)
+  assert.ok(Math.abs(rear(169)[0]) < 1e-6)
 })
 
 test('el visor y las rutas para Blender conservan los extremos de los 20 sistemas', () => {

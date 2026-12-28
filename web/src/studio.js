@@ -246,6 +246,10 @@ export function studio(canvas, onNavigate) {
   }
   return {
     fit, draw, grid, controls, invalidate,
+    detail(eye, center, distance) {
+      measure()
+      move(vec(...eye).normalize(), center, distance, false)
+    },
     setup(model, parts) {
       if (active) scene.remove(active)
       active = model

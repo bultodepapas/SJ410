@@ -1,5 +1,7 @@
 # SJ413Q de 1984 · Revisión R35
 
+Esta revisión corresponde al commit `7e1075f`. El visor y el archivo de despiece actuales incorporan los cambios de [R36](../precision/README.md). Para reproducir los resultados y las huellas de R35, usar el commit indicado.
+
 **Abrir el [carro completo en Blender](../../model/SJ413Q_1984_R35.blend)** para trabajar por pieza. En el [visor local](http://127.0.0.1:5173/) se puede abrir **Internos**, aislar **Embrague y volante** y comparar F31 con F75. Los cuatro archivos [R34](../../references/R34/) permanecen intactos.
 
 [Despiece de sistemas](despiece.md) · [Banco de herrajes](herrajes.md) · [Cerraduras instaladas y cableado](accesorios.md) · [Reproducción](reproducir.md) · [Auditoría inicial](../auditoria/README.md)

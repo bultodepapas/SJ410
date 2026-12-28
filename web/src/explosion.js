@@ -16,6 +16,9 @@ const lift = [6, 19, 0, 1.12, 0]
 const release = [7, 10, .025, 0, 0]
 const align = [11, 14, -.025, 0, 0]
 const lower = [6, 16, 0, -1.01, 0]
+const seats = [
+  [14, 16, .05, .045, 0], [16, 22, 0, 1.335, 0], [18, 20, -.05, 0, 0],
+]
 const routes = {
   frame: [],
   fl: wheel(-3.18, 1, -.06), fr: wheel(-2.34, -1, -1.48),
@@ -29,9 +32,14 @@ const routes = {
   body: [lift, release, align],
   // Levantar el interior con la carrocería, extraerlo por el hueco del techo y
   // llevarlo al lado libre antes de acercar el techo para la vista final.
-  cabin: [lift, release, align, [13, 28, 0, 1.38, 0], [28, 47, 0, 0, 1.65],
+  cabin: [lift, release, align, ...seats, [28, 47, 0, 0, 1.65],
     [45, 68, 3.23, 0, 0], [64, 84, 0, -2.14, 0]],
-  engine: [[15, 28, -1.72, 0, 0]],
+  // Desacoplar el motor de sus apoyos, salvar el travesaño y luego avanzar.
+  engine: [[13, 17, 0, .19, 0], [17, 28, -1.72, 0, 0], [25, 28, 0, -.19, 0]],
+  body_screen: [
+    [5, 10, 0, .16, 0], [5, 8, 0, 0, .004], [8, 10, 0, 0, -.004], [10, 14, -.51, 0, 0],
+    [22, 26, .51, 0, 0], [26, 28, 0, -.16, 0],
+  ],
   steer: [[14, 26, 0, 0, 1.6], [19, 33, -1.74, 0, 0], [48, 69, 0, -.32, 0]],
   axles: [[1, 17, 0, -2.19, 0]],
   drive: [lower],
@@ -55,6 +63,26 @@ function positionAt(stages, frame) {
 // entre muestras conserva la misma posición incluso al arrastrar el control.
 const tracks = Object.fromEntries(Object.entries(routes).map(([id, stages]) =>
   [id, Array.from({length: stroke + 1}, (_, i) => positionAt(stages, i))]))
+
+// Apartar las alfombrillas y sacar el banco trasero por el hueco que dejan
+// los asientos delanteros. Las posiciones de los hijos son relativas al padre.
+const extras = {
+  cabin_rear: [
+    [18, 21, -.76, 0, 0], [21, 23, 0, .45, 0],
+    [23, 25, .76, 0, 0], [25, 28, 0, .93, 0],
+  ],
+  cabin_mats: [
+    [14, 16, 0, .045, 0], [15, 16, .10, 0, 0], [16, 22, 0, 1.335, 0],
+    [18, 20, -.10, 0, 0],
+  ],
+}
+for (const [id, stages] of Object.entries(extras)) {
+  tracks[id] = Array.from({length: stroke + 1}, (_, i) => {
+    if (i >= 28) return [0, 0, 0]
+    const reference = positionAt(seats, i)
+    return positionAt(stages, i).map((x, j) => x - reference[j])
+  })
+}
 
 export function offsetAt(id, t) {
   const frame = Math.max(0, Math.min(1, t)) * stroke

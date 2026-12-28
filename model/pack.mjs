@@ -1,5 +1,6 @@
 // Empaqueta la geometría evaluada en Blender. Ejecutar desde la raíz del repo.
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { createHash } from 'node:crypto'
 import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer'
 import { offsetAt } from '../web/src/explosion.js'
 
@@ -8,6 +9,11 @@ const { groups, materials } = JSON.parse(await readFile('.work/raw/scene.json', 
 const raw = await readFile('.work/raw/triangles.bin')
 const stride = 12
 const unit = 0.0001 // metros por unidad entera
+// Índice opcional y externo al GLB. Cada cara conserva la pieza de procedencia
+// solo si sus tres vértices remiten al mismo objeto tras la simplificación.
+const trace = process.argv.includes('--trace') ? { objects: [''], faces: {} } : null
+const objectIds = new Map()
+let faceIds
 // El simplificador se detiene antes cuando alcanza el error geométrico.
 const ratio = Math.min(1, 700_000 / (raw.length / stride / 3))
 const extensions = ['EXT_meshopt_compression', 'KHR_mesh_quantization']
@@ -21,24 +27,36 @@ const gltf = {
 
 // Los registros de entrada son [x,y,z,0] i16 y [nx,ny,nz,0] i8.
 // Comparar los 12 bytes conserva las discontinuidades de las normales.
-function indexBatch({ start, count }) {
+function indexBatch({ start, count, sources: spans }) {
   if (start < 0 || count % 3 || (start + count) * stride > raw.length) {
     throw new Error(`Lote fuera del archivo de triángulos: ${start} + ${count}`)
   }
   const vertices = new Map()
   const sources = []
   const indices = new Uint32Array(count)
+  const owners = trace ? [] : null
+  let span = 0, end = 0, owner
   for (let i = 0; i < count; i++) {
+    if (trace && i === end) {
+      const [name, length] = spans[span++]
+      if (!objectIds.has(name)) objectIds.set(name, trace.objects.push(name) - 1)
+      owner = objectIds.get(name)
+      end += length
+    }
     const offset = (start + i) * stride
     const key = raw.toString('latin1', offset, offset + stride)
     let index = vertices.get(key)
     if (index === undefined) {
       index = sources.push(offset) - 1
       vertices.set(key, index)
+      if (trace) owners[index] = owner
+    } else if (trace && owners[index] !== owner) {
+      owners[index] = 0
     }
     indices[i] = index
   }
-  return { indices, sources }
+  if (trace && end !== count) throw new Error('Rangos de procedencia incompletos')
+  return { indices, sources, owners }
 }
 
 // Algunas aristas menores de 0,1 mm colapsan al cuantizar. Eliminar caras
@@ -119,10 +137,20 @@ function accessor(data, byteStride, componentType, type, extra = {}) {
 let triangles = 0, vertices = 0
 function primitive(batch) {
   if (!materials[batch.material]) throw new Error(`Material desconocido: ${batch.material}`)
-  const { indices: original, sources } = indexBatch(batch)
+  const { indices: original, sources, owners } = indexBatch(batch)
   const indices = simplify(clean(original, sources), sources)
   if (!indices.length) return null
   const [remap, count] = MeshoptEncoder.reorderMesh(indices, true, true)
+  if (trace) {
+    const labels = new Uint32Array(count)
+    for (let i = 0; i < remap.length; i++) {
+      if (remap[i] !== 0xffffffff) labels[remap[i]] = owners[i]
+    }
+    for (let i = 0; i < indices.length; i += 3) {
+      const a = labels[indices[i]], b = labels[indices[i+1]], c = labels[indices[i+2]]
+      faceIds.push(a === b && b === c ? a : 0)
+    }
+  }
   const min = [Infinity, Infinity, Infinity], max = [-Infinity, -Infinity, -Infinity]
   const positions = Buffer.alloc(count * 8)
   const normals = Buffer.alloc(count * 4)
@@ -158,6 +186,7 @@ for (const { batches, ...extras } of groups) {
   const children = []
   const subsets = Map.groupBy(batches, batch => batch.subset || '')
   for (const key of ['', ...Array.from(subsets.keys()).filter(Boolean)]) {
+    if (trace) faceIds = trace.faces[key || extras.id] = []
     const primitives = subsets.get(key).map(primitive).filter(Boolean)
     if (!primitives.length) throw new Error(`Grupo sin geometría: ${extras.id}`)
     const mesh = gltf.meshes.push({ name: key || extras.label, primitives }) - 1
@@ -186,4 +215,8 @@ binary.write('BIN', 4)
 const file = Buffer.concat([header, json, Buffer.alloc(length - json.length, 32), binary, ...chunks])
 await mkdir('web/public/model', { recursive: true })
 await writeFile('web/public/model/sj413q.glb', file)
+if (trace) {
+  trace.sha256 = createHash('sha256').update(file).digest('hex')
+  await writeFile('.work/raw/trace.json', JSON.stringify(trace))
+}
 console.log(`${groups.length} grupos, ${vertices} vértices, ${triangles} triángulos, ${raw.length} → ${file.length} bytes`)

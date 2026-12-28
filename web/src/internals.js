@@ -19,6 +19,7 @@ export function internalSystems(scene) {
     mesh.userData.system = id
     byId.get(id).meshes.push(mesh)
   })
-  const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff']
-  return order.map(id => byId.get(id))
+  const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff',
+    'flywheel', 'ring', 'pinion', 'stud', 'seat', 'nut']
+  return order.filter(id => byId.has(id)).map(id => byId.get(id))
 }
