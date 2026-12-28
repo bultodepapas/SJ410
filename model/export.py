@@ -212,8 +212,36 @@ def triangles(mesh, transform):
             yield int(slot), corners[indices[materials == slot]].tobytes()
 
 
+def tail_part(obj):
+    if obj.name in ('R42 / Pulsador lateral', 'R42 / Lengüeta del pulsador'):
+        return 'release'
+    while obj.parent:
+        obj = obj.parent
+        if obj.name == 'R13 / Rear door':
+            return 'lower'
+        if obj.name == 'R16 / Rear lift glass':
+            return 'upper'
+    return 'fixed'
+
+
 def export(out):
     scene = bpy.context.scene
+    rig = scene.objects.get('R42 / Pulsador lateral')
+    if rig:
+        # En el eje vertical de glTF la luneta bascula alrededor de -Z.
+        def pivot(name):
+            x, y, z = scene.objects[name].matrix_world.translation
+            return [x, z, -y]
+        samples = []
+        for frame in range(80, 123):
+            scene.frame_set(frame)
+            if frame == 80:
+                origin = rig.location.y
+                lower = pivot('R13 / Rear door')
+                upper = pivot('R16 / Rear lift glass')
+            samples.append([origin - rig.location.y, scene.objects['R13 / Rear door'].rotation_euler.z,
+                            -scene.objects['R16 / Rear lift glass'].rotation_euler.y])
+        GROUPS['tail']['opening'] = dict(lower=lower, upper=upper, samples=samples)
     # Al reabrir una escena sin interfaz Blender puede activar «Rolling chassis».
     # La capa 57 contiene el vehículo, con la cabina y sin los reflectores de estudio.
     bpy.context.window.view_layer = next(layer for layer in scene.view_layers if layer.name.startswith('57'))
@@ -247,10 +275,16 @@ def export(out):
         transform = conversion @ np.array(evaluated.matrix_world, dtype=np.float32)
         for slot, data in triangles(mesh, transform):
             mat = obj.material_slots[slot].material if slot < len(obj.material_slots) else None
-            if mat not in lookup:
-                lookup[mat] = len(materials)
-                materials.append(pbr(mat))
-            batch = key, subset, lookup[mat]
+            # La geometría de una bisagra fija y una móvil puede compartir acabado.
+            motion = tail_part(obj) if rig and key == 'tail' else None
+            slot_id = mat, motion
+            if slot_id not in lookup:
+                lookup[slot_id] = len(materials)
+                desc = pbr(mat)
+                if motion:
+                    desc['extras'] = dict(tailMotion=motion)
+                materials.append(desc)
+            batch = key, subset, lookup[slot_id]
             batches[batch].extend(data)
             sources[batch].append((obj.name, len(data) // 12))
         GROUPS[key]['parts'] += 1

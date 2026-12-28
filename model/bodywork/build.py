@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 here=Path(__file__).resolve().parent
 parts=[(here.parent/'public_copy.py').read_text().split("if __name__==")[0]]
-for name in ('geometry.py','parts.py','bench.py','finish.py','../export.py'):
+for name in ('geometry.py','../sheet.py','drill.py','parts.py','bench.py','finish.py','../export.py'):
     parts.append((here/name).read_text())
 Path(sys.argv[1]).write_text('\n'.join(parts),encoding='utf8')
 with Path(sys.argv[1]).open('a',encoding='utf8') as f:

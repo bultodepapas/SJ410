@@ -137,6 +137,10 @@ dialog h2 { font-size: 24px }
 dialog h3 { font-size: 16px; margin: 22px 0 0 }
 dialog p { margin-top: 10px; font-size: 14px; line-height: 1.7; color: var(--muted) }
 dialog::backdrop { background: #16263570 }
+@media (min-width: 1001px) and (max-width: 1260px) {
+  #openings svg { display: none }
+  #openings button { padding-inline: 7px }
+}
 @media (max-width: 1000px) {
   :root { --top: 72px; --edge: 22px }
   #guide { display: none }
@@ -183,6 +187,11 @@ dialog::backdrop { background: #16263570 }
   #isolate { font-size: 12px; padding: 8px 12px }
   #loader { top: 44% }
 }
+@media (max-width: 420px) {
+  #openings span { display: none }
+  #openings svg { display: block; width: 18px }
+  #openings button { width: 38px }
+}
 @media (max-width: 390px) {
   #openings button { padding-inline: 6px }
   #rail button { width: 35px }
@@ -190,7 +199,7 @@ dialog::backdrop { background: #16263570 }
 }
 @media (max-width: 340px) {
   #rail button { width: 32px }
-  #openings button { padding-inline: 3px; font-size: 11px }
+  #openings button { padding-inline: 3px; width: 32px }
   #cameras button { font-size: 10px }
   nav button { gap: 4px; font-size: 11px }
 }

@@ -4,9 +4,10 @@ import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import {
   createIcons, createElement, Box, Layers, Cog, Bolt, CircleHelp, Maximize, Minimize,
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
-  DoorOpen, DoorClosed, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
+  DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
 } from 'lucide'
 import { offsetAt, relativeOffsetAt } from './explosion.js'
+import { rearOpening } from './tailgate.js'
 import { setupWipers } from './wipers.js'
 import { internalSystems } from './internals.js'
 import { hardwareFinish } from './parts-materials.js'
@@ -26,10 +27,11 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
 createIcons({ icons: { Box, Layers, Cog, Bolt, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
-  CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
+  CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, restore = [], pointerDown
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
+let tail = 0, tailTarget = 0
 let needsFrame = false
 const parts = () => mode === 'parts'
 const rigs = {
@@ -94,7 +96,8 @@ function syncPanel() {
   $('#restore').hidden = !singleSystem
   $('#hood').hidden = mode !== 'car' || !visible().some(group => group.userData.id === 'hood')
   $('#doors').hidden = mode !== 'car' || !visible().some(group => group.userData.pivot)
-  $('#openings').hidden = $('#hood').hidden && $('#doors').hidden
+  $('#tailgate').hidden = mode !== 'car' || !visible().some(group => group.userData.opening)
+  $('#openings').hidden = $('#hood').hidden && $('#doors').hidden && $('#tailgate').hidden
   $('#systems span').textContent = count === 1 ? visible()[0].userData.label : parts() ? 'Conjuntos' : 'Sistemas'
   $$('#items .item').forEach((row, i) => {
     const group = groups()[i]
@@ -201,6 +204,12 @@ function toggleHood(open) {
   setPressed($('#hood'), open)
 }
 
+function toggleTail(open) {
+  tailTarget = open ? 1 : 0
+  controlName($('#tailgate'), open ? 'Cerrar portón y luneta' : 'Abrir portón y luneta')
+  setPressed($('#tailgate'), open)
+}
+
 function animateDoors(value) {
   for (const group of groups()) {
     const { pivot, angle } = group.userData
@@ -293,7 +302,11 @@ function display(gltf) {
   doors = 0
   toggleHood(false)
   hood = 0
+  toggleTail(false)
+  tail = 0
   if (!hardware && !inside()) {
+    active.rear ??= rearOpening(groups().find(group => group.userData.id === 'tail'))
+    active.rear(0)
     animateDoors(0)
     animateHood(0)
   }
@@ -375,6 +388,13 @@ function loop(now) {
       animateHood(hood*hood*(3-2*hood))
       needsFrame = true
     }
+    if (mode === 'car' && tail !== tailTarget) {
+      const step = dt * 24/42
+      tail = reduced.matches ? tailTarget : Math.max(0, Math.min(1, tail + (tailTarget ? step : -step)))
+      active.rear(tail, tailTarget === 0)
+      view.invalidate()
+      needsFrame = true
+    }
     if (mode === 'car' && doors !== doorTarget) {
       doors = reduced.matches ? doorTarget : Math.max(0, Math.min(1, doors + (doorTarget ? dt : -dt)*1.1))
       animateDoors(doors*doors*(3-2*doors))
@@ -401,6 +421,16 @@ function loop(now) {
 $$('nav button').forEach(el => { el.onclick = () => load(el.dataset.mode) })
 $('#testRig').onchange = event => load(event.target.value)
 $('#loader button').onclick = () => load(mode)
+$('#tailgate').onclick = () => {
+  // Desde el frente la carrocería oculta el portón. Respetar las vistas laterales y traseras.
+  const { object, target } = view.controls
+  if (!tailTarget && object.position.x < target.x - .05) {
+    spin(false)
+    setView(-1)
+    view.fit([1,.34,.53], false)
+  }
+  toggleTail(!tailTarget)
+}
 $('#hood').onclick = () => toggleHood(!hoodTarget)
 $('#doors').onclick = () => toggleDoors(!doorTarget)
 $('#near').onclick = () => view.zoom(.8)
