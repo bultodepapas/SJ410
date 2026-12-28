@@ -1,0 +1,1760 @@
+{
+  "center_mm": [
+    -300.0,
+    0.0,
+    426.0
+  ],
+  "retired": [
+    "Bottom radiator hose",
+    "Clamp screw",
+    "Clamp screw.001",
+    "Clamp screw.002",
+    "Clamp screw.003",
+    "Coolant clamp",
+    "Coolant clamp.001",
+    "Coolant clamp.002",
+    "Coolant clamp.003",
+    "Cooling matrix",
+    "Fan shroud",
+    "Filler cap",
+    "Header crimp",
+    "Header crimp.001",
+    "Header tank",
+    "Header tank.001",
+    "Overflow hose",
+    "Pressure cap ears",
+    "Pressure cap label",
+    "Radiator channel",
+    "Radiator channel.001",
+    "Shroud bracket",
+    "Shroud bracket.001",
+    "Shroud bracket.002",
+    "Shroud bracket.003",
+    "Top radiator hose",
+    "Radiator fin",
+    "Radiator fin.001",
+    "Radiator fin.002",
+    "Radiator fin.003",
+    "Radiator fin.004",
+    "Radiator fin.005",
+    "Radiator fin.006",
+    "Radiator fin.007",
+    "Radiator fin.008",
+    "Radiator fin.009",
+    "Radiator fin.010",
+    "Radiator fin.011",
+    "Radiator fin.012",
+    "Radiator fin.013",
+    "Radiator fin.014",
+    "Radiator fin.015",
+    "Radiator fin.016",
+    "Radiator fin.017",
+    "Radiator fin.018",
+    "Radiator fin.019",
+    "Radiator fin.020",
+    "Radiator fin.021",
+    "Radiator fin.022",
+    "Radiator fin.023",
+    "Radiator fin.024",
+    "Radiator fin.025",
+    "Radiator fin.026",
+    "Radiator fin.027",
+    "Radiator fin.028",
+    "Radiator fin.029",
+    "Radiator fin.030",
+    "Radiator fin.031",
+    "Radiator fin.032",
+    "Radiator fin.033",
+    "Radiator fin.034",
+    "Radiator fin.035",
+    "Radiator fin.036",
+    "Radiator fin.037",
+    "Radiator fin.038",
+    "Radiator fin.039",
+    "Radiator fin.040",
+    "Radiator fin.041",
+    "Radiator fin.042",
+    "Radiator fin.043",
+    "Radiator fin.044",
+    "Radiator fin.045",
+    "Radiator fin.046",
+    "Radiator fin.047",
+    "Radiator fin.048",
+    "Radiator fin.049",
+    "Radiator fin.050",
+    "Radiator fin.051",
+    "Radiator fin.052",
+    "Radiator fin.053",
+    "Radiator fin.054",
+    "Radiator fin.055",
+    "Radiator fin.056",
+    "Radiator fin.057",
+    "Radiator fin.058",
+    "Radiator fin.059",
+    "Radiator fin.060",
+    "Radiator fin.061",
+    "Radiator fin.062",
+    "Radiator fin.063",
+    "Radiator fin.064",
+    "Radiator fin.065",
+    "Radiator fin.066",
+    "Radiator fin.067",
+    "Radiator fin.068",
+    "Radiator fin.069",
+    "Radiator fin.070",
+    "Radiator fin.071",
+    "Radiator fin.072",
+    "Radiator fin.073",
+    "Radiator fin.074",
+    "Radiator fin.075",
+    "Radiator fin.076",
+    "Radiator fin.077",
+    "Radiator fin.078",
+    "Radiator fin.079",
+    "Radiator fin.080",
+    "Radiator fin.081",
+    "Radiator fin.082",
+    "Radiator fin.083",
+    "Radiator fin.084",
+    "Radiator fin.085",
+    "Radiator fin.086",
+    "Radiator fin.087",
+    "Radiator fin.088",
+    "Radiator fin.089",
+    "Radiator fin.090",
+    "Radiator fin.091",
+    "Radiator fin.092",
+    "Radiator fin.093",
+    "Radiator fin.094",
+    "Radiator fin.095",
+    "Radiator fin.096",
+    "Radiator fin.097",
+    "Radiator fin.098",
+    "Radiator fin.099",
+    "Radiator fin.100",
+    "Radiator fin.101",
+    "Radiator fin.102",
+    "Radiator fin.103",
+    "Radiator fin.104",
+    "Radiator fin.105",
+    "Radiator fin.106",
+    "Radiator fin.107",
+    "Radiator fin.108",
+    "Radiator fin.109",
+    "Radiator fin.110",
+    "Radiator fin.111",
+    "Radiator fin.112",
+    "Radiator fin.113",
+    "Radiator fin.114",
+    "Radiator fin.115",
+    "Radiator fin.116",
+    "Radiator fin.117",
+    "Radiator fin.118",
+    "Radiator fin.119",
+    "Radiator fin.120",
+    "Radiator fin.121",
+    "Radiator fin.122",
+    "Radiator fin.123",
+    "Radiator fin.124",
+    "Radiator fin.125",
+    "Radiator fin.126",
+    "Radiator fin.127",
+    "Radiator fin.128",
+    "Radiator fin.129",
+    "Radiator fin.130",
+    "Radiator fin.131",
+    "Radiator fin.132",
+    "Radiator fin.133",
+    "Radiator fin.134",
+    "Radiator fin.135",
+    "Radiator fin.136",
+    "Radiator fin.137"
+  ],
+  "geometry": {
+    "Tubo 01": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 01": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 02": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 02": {
+      "bad": 0,
+      "volume_mm3": 4614.658
+    },
+    "Tubo 03": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 03": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 04": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 04": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 05": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 05": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 06": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 06": {
+      "bad": 0,
+      "volume_mm3": 4614.658
+    },
+    "Tubo 07": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 07": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 08": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 08": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 09": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 09": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 10": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 10": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 11": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 11": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 12": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 12": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 13": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 13": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 14": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 14": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 15": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 15": {
+      "bad": 0,
+      "volume_mm3": 4614.755
+    },
+    "Tubo 16": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 16": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 17": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 17": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 18": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 18": {
+      "bad": 0,
+      "volume_mm3": 4614.711
+    },
+    "Tubo 19": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 19": {
+      "bad": 0,
+      "volume_mm3": 4614.719
+    },
+    "Tubo 20": {
+      "bad": 0,
+      "volume_mm3": 22400.004
+    },
+    "Aleta 20": {
+      "bad": 0,
+      "volume_mm3": 4614.719
+    },
+    "Tubo 21": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 21": {
+      "bad": 0,
+      "volume_mm3": 4614.711
+    },
+    "Tubo 22": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 22": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 23": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 23": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 24": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 24": {
+      "bad": 0,
+      "volume_mm3": 4614.755
+    },
+    "Tubo 25": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 25": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 26": {
+      "bad": 0,
+      "volume_mm3": 22400.006
+    },
+    "Aleta 26": {
+      "bad": 0,
+      "volume_mm3": 4614.716
+    },
+    "Tubo 27": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 27": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 28": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 28": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 29": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 29": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 30": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 30": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 31": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 31": {
+      "bad": 0,
+      "volume_mm3": 4614.697
+    },
+    "Tubo 32": {
+      "bad": 0,
+      "volume_mm3": 22399.965
+    },
+    "Aleta 32": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 33": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 33": {
+      "bad": 0,
+      "volume_mm3": 4614.658
+    },
+    "Tubo 34": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 34": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 35": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 35": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 36": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 36": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 37": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 37": {
+      "bad": 0,
+      "volume_mm3": 4614.658
+    },
+    "Tubo 38": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Aleta 38": {
+      "bad": 0,
+      "volume_mm3": 4614.736
+    },
+    "Tubo 39": {
+      "bad": 0,
+      "volume_mm3": 22400.048
+    },
+    "Placa superior": {
+      "bad": 0,
+      "volume_mm3": 90369.929
+    },
+    "Depósito superior": {
+      "bad": 0,
+      "volume_mm3": 59357.806
+    },
+    "Lomo superior": {
+      "bad": 0,
+      "volume_mm3": 21179.923
+    },
+    "Estampación superior 1": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación superior 2": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación superior 3": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación superior 4": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación superior 5": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación superior 6": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación superior 7": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación superior 8": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Boca superior": {
+      "bad": 0,
+      "volume_mm3": 7057.511
+    },
+    "Placa inferior": {
+      "bad": 0,
+      "volume_mm3": 90369.929
+    },
+    "Depósito inferior": {
+      "bad": 0,
+      "volume_mm3": 59132.256
+    },
+    "Lomo inferior": {
+      "bad": 0,
+      "volume_mm3": 22407.916
+    },
+    "Estampación inferior 1": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación inferior 2": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación inferior 3": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación inferior 4": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación inferior 5": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación inferior 6": {
+      "bad": 0,
+      "volume_mm3": 260.0
+    },
+    "Estampación inferior 7": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Estampación inferior 8": {
+      "bad": 0,
+      "volume_mm3": 260.001
+    },
+    "Boca inferior": {
+      "bad": 0,
+      "volume_mm3": 7057.536
+    },
+    "Grifo de vaciado": {
+      "bad": 0,
+      "volume_mm3": 3371.161
+    },
+    "Pitorro de drenaje": {
+      "bad": 0,
+      "volume_mm3": 401.771
+    },
+    "Llave de purga": {
+      "bad": 0,
+      "volume_mm3": 288.001
+    },
+    "Cuello de llenado": {
+      "bad": 0,
+      "volume_mm3": 4481.411
+    },
+    "Racor de rebose": {
+      "bad": 0,
+      "volume_mm3": 741.309
+    },
+    "Tapón de presión": {
+      "bad": 0,
+      "volume_mm3": 14447.996
+    },
+    "Disco del tapón": {
+      "bad": 0,
+      "volume_mm3": 753.808
+    },
+    "Oreja de tapón -1": {
+      "bad": 0,
+      "volume_mm3": 882.0
+    },
+    "Oreja de tapón 1": {
+      "bad": 0,
+      "volume_mm3": 882.0
+    },
+    "Ala izq": {
+      "bad": 0,
+      "volume_mm3": 54710.053
+    },
+    "Canal izq": {
+      "bad": 0,
+      "volume_mm3": 33249.973
+    },
+    "Nervio izq 1": {
+      "bad": 0,
+      "volume_mm3": 323.999
+    },
+    "Nervio izq 2": {
+      "bad": 0,
+      "volume_mm3": 324.0
+    },
+    "Nervio izq 3": {
+      "bad": 0,
+      "volume_mm3": 323.999
+    },
+    "Ala der": {
+      "bad": 0,
+      "volume_mm3": 54710.053
+    },
+    "Canal der": {
+      "bad": 0,
+      "volume_mm3": 33249.973
+    },
+    "Nervio der 1": {
+      "bad": 0,
+      "volume_mm3": 323.999
+    },
+    "Nervio der 2": {
+      "bad": 0,
+      "volume_mm3": 324.0
+    },
+    "Nervio der 3": {
+      "bad": 0,
+      "volume_mm3": 323.999
+    },
+    "Deflector": {
+      "bad": 0,
+      "volume_mm3": 458437.806
+    },
+    "Soporte -1 300": {
+      "bad": 0,
+      "volume_mm3": 864.0
+    },
+    "Tornillo -1 300": {
+      "bad": 0,
+      "volume_mm3": 389.712
+    },
+    "Soporte -1 541": {
+      "bad": 0,
+      "volume_mm3": 864.0
+    },
+    "Tornillo -1 541": {
+      "bad": 0,
+      "volume_mm3": 389.712
+    },
+    "Soporte 1 300": {
+      "bad": 0,
+      "volume_mm3": 864.0
+    },
+    "Tornillo 1 300": {
+      "bad": 0,
+      "volume_mm3": 389.712
+    },
+    "Soporte 1 541": {
+      "bad": 0,
+      "volume_mm3": 864.0
+    },
+    "Tornillo 1 541": {
+      "bad": 0,
+      "volume_mm3": 389.712
+    },
+    "Manguito superior": {
+      "bad": 0,
+      "volume_mm3": 105114.533
+    },
+    "Manguito inferior": {
+      "bad": 0,
+      "volume_mm3": 176599.175
+    },
+    "Abrazadera 0": {
+      "bad": 0,
+      "volume_mm3": 877.138
+    },
+    "Sinfín 0": {
+      "bad": 0,
+      "volume_mm3": 447.001
+    },
+    "Abrazadera 1": {
+      "bad": 0,
+      "volume_mm3": 877.137
+    },
+    "Sinfín 1": {
+      "bad": 0,
+      "volume_mm3": 447.001
+    },
+    "Abrazadera 2": {
+      "bad": 0,
+      "volume_mm3": 877.135
+    },
+    "Sinfín 2": {
+      "bad": 0,
+      "volume_mm3": 447.002
+    },
+    "Abrazadera 3": {
+      "bad": 0,
+      "volume_mm3": 877.135
+    },
+    "Sinfín 3": {
+      "bad": 0,
+      "volume_mm3": 447.001
+    },
+    "Rebose": {
+      "bad": 0,
+      "volume_mm3": 20285.303
+    },
+    "Collar de rebose": {
+      "bad": 0,
+      "volume_mm3": 202.894
+    },
+    "Puente delantero del vaso": {
+      "bad": 0,
+      "volume_mm3": 2518.505
+    },
+    "Puente trasero del vaso": {
+      "bad": 0,
+      "volume_mm3": 3208.507
+    },
+    "Racor superior": {
+      "bad": 0,
+      "volume_mm3": 6108.62
+    },
+    "Racor inferior": {
+      "bad": 0,
+      "volume_mm3": 6108.633
+    }
+  },
+  "nearby": {
+    "R30 / Hood / crowned shell": {},
+    "Longeron  /  LH": {},
+    "Longeron  /  RH": {},
+    "Front channel": {},
+    "Pressed seam": {},
+    "Pressed seam.001": {},
+    "Channel foot": {},
+    "Channel foot.001": {},
+    "Washer.005": {},
+    "Washer.007": {},
+    "Hex fastener.005": {},
+    "Hex fastener.007": {},
+    "Radiator support": {
+      "Ala izq": 9
+    },
+    "Radiator support.001": {
+      "Ala der": 8
+    },
+    "Reservoir base": {},
+    "Reservoir bracket": {
+      "Puente delantero del vaso": 14
+    },
+    "Reservoir bracket.001": {
+      "Puente trasero del vaso": 14
+    },
+    "Retaining band": {},
+    "Reservoir cap": {
+      "Rebose": 128
+    },
+    "Recovery reservoir": {},
+    "Bottle neck": {},
+    "R16 / Red corrugated loom": {},
+    "Steering gear": {},
+    "Adjuster slot": {},
+    "Sector housing": {},
+    "Steering box seam": {},
+    "Steering box seam.001": {},
+    "Damper frame stay": {},
+    "Washer.231": {},
+    "Washer.232": {},
+    "Washer.233": {},
+    "Washer.234": {},
+    "Washer.465": {},
+    "Hex fastener.465": {},
+    "Washer.466": {},
+    "Hex fastener.466": {},
+    "Washer.467": {},
+    "Hex fastener.467": {},
+    "Washer.468": {},
+    "Hex fastener.468": {},
+    "Sector adjuster": {},
+    "Washer.237": {},
+    "Washer.238": {},
+    "Coupling pin": {},
+    "Coupling pin.001": {},
+    "Coupling pin.002": {},
+    "Coupling pin.003": {},
+    "Shaft clamp": {},
+    "Hex fastener.231": {},
+    "Hex fastener.232": {},
+    "Hex fastener.233": {},
+    "Hex fastener.234": {},
+    "Sector adjuster lock": {},
+    "Hex fastener.237": {},
+    "Hex fastener.238": {},
+    "Coupling hex": {},
+    "Coupling hex.001": {},
+    "Coupling hex.002": {},
+    "Coupling hex.003": {},
+    "Flexible coupling plate.001": {},
+    "Gear cover": {},
+    "Intermediate column": {},
+    "Flexible coupling plate": {},
+    "Flexible coupling plate.002": {},
+    "Column witness stripe": {},
+    "Pedestal wall.001": {},
+    "Washer.276": {},
+    "Hex fastener.276": {},
+    "Washer.277": {},
+    "Hex fastener.277": {},
+    "Washer.278": {},
+    "Hex fastener.278": {},
+    "Washer.286": {},
+    "Hex fastener.286": {},
+    "Washer.288": {},
+    "Hex fastener.288": {},
+    "Washer.316": {},
+    "Washer.317": {},
+    "Washer.320": {},
+    "Washer.330": {},
+    "Washer.331": {},
+    "Washer.342": {},
+    "Hex fastener.342": {},
+    "Washer.343": {},
+    "Hex fastener.343": {},
+    "Washer.344": {},
+    "Hex fastener.344": {},
+    "Washer.345": {},
+    "Hex fastener.345": {},
+    "Washer.471": {},
+    "Pulley hex.004": {},
+    "Pulley hex.007": {},
+    "Washer.339": {},
+    "Hex fastener.339": {},
+    "Washer.340": {},
+    "Hex fastener.340": {},
+    "Washer.341": {},
+    "Hex fastener.341": {},
+    "Pivot pin": {},
+    "Alternator adjustment slot": {},
+    "Alternator adjustment slot.001": {},
+    "Slot end": {},
+    "Slot end.001": {},
+    "Tension bracket": {},
+    "Adjuster through bolt": {},
+    "Washer.469": {},
+    "Adjuster through bolt.001": {},
+    "Washer.470": {},
+    "Washer.556": {},
+    "Hex fastener.556": {},
+    "Washer.557": {},
+    "Hex fastener.557": {},
+    "Washer.558": {},
+    "Hex fastener.558": {},
+    "Washer.559": {},
+    "Hex fastener.559": {},
+    "Washer.604": {},
+    "Hex fastener.316": {},
+    "Hex fastener.317": {},
+    "Hex fastener.320": {},
+    "Throttle spindle": {},
+    "Throttle quadrant": {},
+    "Bell crank": {},
+    "Hex fastener.471": {},
+    "Alternator belt marking 6": {},
+    "Pulley locknut.001": {},
+    "Hex fastener.469": {},
+    "Hex fastener.470": {},
+    "Hex fastener.604": {},
+    "Crankcase skirt": {},
+    "Float chamber": {},
+    "Hub register.001": {},
+    "Hub register.002": {},
+    "Adjuster standoff": {},
+    "Adjuster standoff.001": {},
+    "Oil gallery rib.003": {},
+    "Oil gallery rib.004": {},
+    "Oil gallery rib.005": {},
+    "Eight-valve cylinder head": {},
+    "Head web.001": {},
+    "Head web.003": {},
+    "Port flange.001": {},
+    "Intake runner": {},
+    "Port flange.003": {},
+    "Intake runner.001": {},
+    "Inlet plenum": {},
+    "Carb base": {},
+    "Carburettor barrel": {},
+    "Alternator housing": {},
+    "Alternator lug": {},
+    "Alternator lug.001": {},
+    "Alternator lug.002": {},
+    "Pump flange": {},
+    "Pump bearing nose": {},
+    "Pump casting": {},
+    "Alternator pivot": {},
+    "Pivot brace": {},
+    "Upper alternator ear": {},
+    "Water outlet flange": {
+      "Racor superior": 194
+    },
+    "Hose flange ear": {},
+    "Hose flange ear.001": {},
+    "Water outlet flange.001": {
+      "Racor inferior": 194
+    },
+    "Hose flange ear.002": {},
+    "Hose flange ear.003": {},
+    "Pump tie": {},
+    "Sheave rim.002": {},
+    "Sheave rim.003": {},
+    "Pulley snout.001": {},
+    "Sheave rim.004": {},
+    "Sheave rim.005": {},
+    "Pulley snout.002": {},
+    "Pump oil seal": {},
+    "Alternator fan disc": {},
+    "Sump gasket": {},
+    "Throttle cable": {},
+    "Alternator vent": {},
+    "Alternator vent.001": {},
+    "Alternator vent.002": {},
+    "Alternator vent.003": {},
+    "Alternator vent.004": {},
+    "Alternator vent.005": {},
+    "Alternator vent.006": {},
+    "Alternator vent.007": {},
+    "Alternator vent.008": {},
+    "Alternator vent.009": {},
+    "Alternator vent.010": {},
+    "Alternator vent.011": {},
+    "Alternator vent.012": {},
+    "Alternator vent.013": {},
+    "Alternator vent.014": {},
+    "Alternator vent.015": {},
+    "Alternator vent.016": {},
+    "Alternator vent.017": {},
+    "Alternator vent.018": {},
+    "Alternator vent.019": {},
+    "Alternator vent.020": {},
+    "Alternator vent.021": {},
+    "Alternator vent.022": {},
+    "Alternator vent.023": {},
+    "Alternator vent.024": {},
+    "Alternator vent.025": {},
+    "Alternator vent.026": {},
+    "Alternator vent.027": {},
+    "Accessory V belt": {},
+    "B+ alternator lead": {},
+    "Sump rolled flange": {},
+    "Carb hat": {},
+    "Drive sheave.001": {},
+    "Drive sheave.002": {},
+    "Head gasket": {},
+    "Carb base.001": {},
+    "Wheel mounting boss.004": {},
+    "Wheel mounting boss.007": {},
+    "Cylinder head flange": {},
+    "Cylinder head flange.001": {},
+    "Cylinder head flange.002": {},
+    "Carb base.002": {},
+    "Intake throat": {},
+    "Bowl flange": {},
+    "Bowl flange.001": {},
+    "Alternator fan vane": {},
+    "Alternator fan vane.001": {},
+    "Alternator fan vane.002": {},
+    "Alternator fan vane.003": {},
+    "Alternator fan vane.004": {},
+    "Alternator fan vane.005": {},
+    "Alternator fan vane.006": {},
+    "Alternator fan vane.007": {},
+    "Alternator fan vane.008": {},
+    "Alternator fan vane.009": {},
+    "Alternator fan vane.010": {},
+    "Alternator fan vane.011": {},
+    "Fan spacer register": {},
+    "Pump mounting ear": {},
+    "Pump mounting ear.001": {},
+    "Pump mounting ear.002": {},
+    "Throttle spring": {},
+    "Pulley shaft end.001": {},
+    "Water pump hub": {},
+    "Alternator shaft": {},
+    "R39 / Cuba": {},
+    "R39 / Tapa": {},
+    "R39 / Burlete de tapa": {},
+    "R39 / Eje 3": {},
+    "R39 / Grapa 3": {},
+    "R39 / Casquillo 3.1": {},
+    "Alternator belt marking 5": {},
+    "Pulley witness.002": {},
+    "Alternator winding": {},
+    "Alternator winding.001": {},
+    "Alternator winding.002": {},
+    "Alternator winding.003": {},
+    "Alternator winding.004": {},
+    "Alternator winding.005": {},
+    "Alternator winding.006": {},
+    "Alternator winding.007": {},
+    "Alternator winding.008": {},
+    "Alternator winding.009": {},
+    "Alternator winding.010": {},
+    "Alternator winding.011": {},
+    "Alternator winding.012": {},
+    "Alternator winding.013": {},
+    "Generator terminal crimp": {},
+    "Generator sleeve": {},
+    "Generator terminal insulator": {},
+    "Generator copper stud": {},
+    "Generator ring lug": {},
+    "Fan extension": {},
+    "Fan hub": {},
+    "Fan blade": {},
+    "Fan blade.001": {},
+    "Fan blade.002": {},
+    "Fan blade.003": {},
+    "Fan blade.004": {},
+    "Fan blade.005": {},
+    "Fan blade.006": {},
+    "Washer.346": {},
+    "Hex fastener.346": {},
+    "Washer.347": {},
+    "Hex fastener.347": {},
+    "Washer.348": {},
+    "Hex fastener.348": {},
+    "Washer.349": {},
+    "Hex fastener.349": {}
+  },
+  "catalogue": "Jayrad JR7003A",
+  "core_mm": [
+    375,
+    350,
+    32
+  ],
+  "shift_z_mm": {
+    "Water outlet flange": 23,
+    "Hose flange ear": 23,
+    "Hose flange ear.001": 23,
+    "Washer.556": 23,
+    "Washer.557": 23,
+    "Hex fastener.556": 23,
+    "Hex fastener.557": 23
+  },
+  "check": {
+    "Manguito superior": {},
+    "Manguito inferior": {},
+    "Rebose": {}
+  },
+  "flange": {
+    "Port flange.001": 0,
+    "Intake runner": 0,
+    "Hex fastener.286": 0,
+    "Washer.286": 0
+  },
+  "self": {
+    "Placa superior": 0,
+    "Depósito superior": 0,
+    "Lomo superior": 0,
+    "Estampación superior 1": 0,
+    "Estampación superior 2": 0,
+    "Estampación superior 3": 0,
+    "Estampación superior 4": 0,
+    "Estampación superior 5": 0,
+    "Estampación superior 6": 0,
+    "Estampación superior 7": 0,
+    "Estampación superior 8": 0,
+    "Boca superior": 0,
+    "Placa inferior": 0,
+    "Depósito inferior": 0,
+    "Lomo inferior": 0,
+    "Estampación inferior 1": 0,
+    "Estampación inferior 2": 0,
+    "Estampación inferior 3": 0,
+    "Estampación inferior 4": 0,
+    "Estampación inferior 5": 0,
+    "Estampación inferior 6": 0,
+    "Estampación inferior 7": 0,
+    "Estampación inferior 8": 0,
+    "Boca inferior": 0,
+    "Grifo de vaciado": 0,
+    "Pitorro de drenaje": 0,
+    "Llave de purga": 0,
+    "Cuello de llenado": 0,
+    "Racor de rebose": 0,
+    "Tapón de presión": 0,
+    "Disco del tapón": 0,
+    "Oreja de tapón -1": 0,
+    "Oreja de tapón 1": 0,
+    "Ala izq": 0,
+    "Canal izq": 0,
+    "Nervio izq 1": 0,
+    "Nervio izq 2": 0,
+    "Nervio izq 3": 0,
+    "Ala der": 0,
+    "Canal der": 0,
+    "Nervio der 1": 0,
+    "Nervio der 2": 0,
+    "Nervio der 3": 0,
+    "Deflector": 0,
+    "Soporte -1 300": 0,
+    "Tornillo -1 300": 0,
+    "Soporte -1 541": 0,
+    "Tornillo -1 541": 0,
+    "Soporte 1 300": 0,
+    "Tornillo 1 300": 0,
+    "Soporte 1 541": 0,
+    "Tornillo 1 541": 0,
+    "Manguito superior": 0,
+    "Manguito inferior": 0,
+    "Abrazadera 0": 0,
+    "Sinfín 0": 0,
+    "Abrazadera 1": 0,
+    "Sinfín 1": 0,
+    "Abrazadera 2": 0,
+    "Sinfín 2": 0,
+    "Abrazadera 3": 0,
+    "Sinfín 3": 0,
+    "Rebose": 0,
+    "Collar de rebose": 0,
+    "Puente delantero del vaso": 0,
+    "Puente trasero del vaso": 0,
+    "Racor superior": 0,
+    "Racor inferior": 0
+  },
+  "fan_radius_mm": 160.1485,
+  "clearance_mm": 6.7621,
+  "samples": [
+    [
+      1,
+      0.0,
+      0
+    ],
+    [
+      2,
+      6.0,
+      0
+    ],
+    [
+      3,
+      12.0,
+      0
+    ],
+    [
+      4,
+      18.0,
+      0
+    ],
+    [
+      5,
+      24.0,
+      0
+    ],
+    [
+      6,
+      30.0,
+      0
+    ],
+    [
+      7,
+      36.0,
+      0
+    ],
+    [
+      8,
+      42.0,
+      0
+    ],
+    [
+      9,
+      48.0,
+      0
+    ],
+    [
+      10,
+      54.0,
+      0
+    ],
+    [
+      11,
+      60.0,
+      0
+    ],
+    [
+      12,
+      66.0,
+      0
+    ],
+    [
+      13,
+      72.0,
+      0
+    ],
+    [
+      14,
+      78.0,
+      0
+    ],
+    [
+      15,
+      84.0,
+      0
+    ],
+    [
+      16,
+      90.0,
+      0
+    ],
+    [
+      17,
+      96.0,
+      0
+    ],
+    [
+      18,
+      102.0,
+      0
+    ],
+    [
+      19,
+      108.0,
+      0
+    ],
+    [
+      20,
+      114.0,
+      0
+    ],
+    [
+      21,
+      120.0,
+      0
+    ],
+    [
+      22,
+      126.0,
+      0
+    ],
+    [
+      23,
+      132.0,
+      0
+    ],
+    [
+      24,
+      138.0,
+      0
+    ],
+    [
+      25,
+      144.0,
+      0
+    ],
+    [
+      26,
+      150.0,
+      0
+    ],
+    [
+      27,
+      156.0,
+      0
+    ],
+    [
+      28,
+      162.0,
+      0
+    ],
+    [
+      29,
+      168.0,
+      0
+    ],
+    [
+      30,
+      174.0,
+      0
+    ],
+    [
+      31,
+      180.0,
+      0
+    ],
+    [
+      32,
+      186.0,
+      0
+    ],
+    [
+      33,
+      192.0,
+      0
+    ],
+    [
+      34,
+      198.0,
+      0
+    ],
+    [
+      35,
+      204.0,
+      0
+    ],
+    [
+      36,
+      210.0,
+      0
+    ],
+    [
+      37,
+      216.0,
+      0
+    ],
+    [
+      38,
+      222.0,
+      0
+    ],
+    [
+      39,
+      228.0,
+      0
+    ],
+    [
+      40,
+      234.0,
+      0
+    ],
+    [
+      41,
+      240.0,
+      0
+    ],
+    [
+      42,
+      246.0,
+      0
+    ],
+    [
+      43,
+      252.0,
+      0
+    ],
+    [
+      44,
+      258.0,
+      0
+    ],
+    [
+      45,
+      264.0,
+      0
+    ],
+    [
+      46,
+      270.0,
+      0
+    ],
+    [
+      47,
+      276.0,
+      0
+    ],
+    [
+      48,
+      282.0,
+      0
+    ],
+    [
+      49,
+      288.0,
+      0
+    ],
+    [
+      50,
+      294.0,
+      0
+    ],
+    [
+      51,
+      300.0,
+      0
+    ],
+    [
+      52,
+      306.0,
+      0
+    ],
+    [
+      53,
+      312.0,
+      0
+    ],
+    [
+      54,
+      318.0,
+      0
+    ],
+    [
+      55,
+      324.0,
+      0
+    ],
+    [
+      56,
+      330.0,
+      0
+    ],
+    [
+      57,
+      336.0,
+      0
+    ],
+    [
+      58,
+      342.0,
+      0
+    ],
+    [
+      59,
+      348.0,
+      0
+    ],
+    [
+      60,
+      354.0,
+      0
+    ],
+    [
+      61,
+      360.0,
+      0
+    ],
+    [
+      62,
+      366.0,
+      0
+    ],
+    [
+      63,
+      372.0,
+      0
+    ],
+    [
+      64,
+      378.0,
+      0
+    ],
+    [
+      65,
+      384.0,
+      0
+    ],
+    [
+      66,
+      390.0,
+      0
+    ],
+    [
+      67,
+      396.0,
+      0
+    ],
+    [
+      68,
+      402.0,
+      0
+    ],
+    [
+      69,
+      408.0,
+      0
+    ],
+    [
+      70,
+      414.0,
+      0
+    ],
+    [
+      71,
+      420.0,
+      0
+    ],
+    [
+      72,
+      426.0,
+      0
+    ],
+    [
+      73,
+      432.0,
+      0
+    ],
+    [
+      74,
+      438.0,
+      0
+    ],
+    [
+      75,
+      444.0,
+      0
+    ],
+    [
+      76,
+      450.0,
+      0
+    ],
+    [
+      77,
+      456.0,
+      0
+    ],
+    [
+      78,
+      462.0,
+      0
+    ],
+    [
+      79,
+      468.0,
+      0
+    ],
+    [
+      80,
+      474.0,
+      0
+    ],
+    [
+      81,
+      480.0,
+      0
+    ],
+    [
+      82,
+      486.0,
+      0
+    ],
+    [
+      83,
+      492.0,
+      0
+    ],
+    [
+      84,
+      498.0,
+      0
+    ],
+    [
+      85,
+      504.0,
+      0
+    ],
+    [
+      86,
+      510.0,
+      0
+    ],
+    [
+      87,
+      516.0,
+      0
+    ],
+    [
+      88,
+      522.0,
+      0
+    ],
+    [
+      89,
+      528.0,
+      0
+    ],
+    [
+      90,
+      534.0,
+      0
+    ],
+    [
+      91,
+      540.0,
+      0
+    ],
+    [
+      92,
+      546.0,
+      0
+    ],
+    [
+      93,
+      552.0,
+      0
+    ],
+    [
+      94,
+      558.0,
+      0
+    ],
+    [
+      95,
+      564.0,
+      0
+    ],
+    [
+      96,
+      570.0001,
+      0
+    ],
+    [
+      97,
+      576.0,
+      0
+    ],
+    [
+      98,
+      582.0,
+      0
+    ],
+    [
+      99,
+      588.0,
+      0
+    ],
+    [
+      100,
+      594.0,
+      0
+    ],
+    [
+      101,
+      600.0,
+      0
+    ],
+    [
+      102,
+      606.0,
+      0
+    ],
+    [
+      103,
+      612.0,
+      0
+    ],
+    [
+      104,
+      618.0,
+      0
+    ],
+    [
+      105,
+      624.0,
+      0
+    ],
+    [
+      106,
+      630.0,
+      0
+    ],
+    [
+      107,
+      636.0,
+      0
+    ],
+    [
+      108,
+      642.0,
+      0
+    ],
+    [
+      109,
+      648.0,
+      0
+    ],
+    [
+      110,
+      654.0,
+      0
+    ],
+    [
+      111,
+      660.0,
+      0
+    ],
+    [
+      112,
+      666.0001,
+      0
+    ],
+    [
+      113,
+      672.0,
+      0
+    ],
+    [
+      114,
+      678.0,
+      0
+    ],
+    [
+      115,
+      684.0001,
+      0
+    ],
+    [
+      116,
+      690.0,
+      0
+    ],
+    [
+      117,
+      696.0,
+      0
+    ],
+    [
+      118,
+      702.0,
+      0
+    ],
+    [
+      119,
+      708.0,
+      0
+    ],
+    [
+      120,
+      714.0,
+      0
+    ],
+    [
+      121,
+      720.0,
+      0
+    ]
+  ]
+}

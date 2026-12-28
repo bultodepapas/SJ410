@@ -35,6 +35,7 @@ const parts = () => mode === 'parts'
 const rigs = {
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
   starter: { start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  cooling: { start: 1, span: 120, seconds: 5, eye: [1,.35,.53] },
   air: { start: 1, span: 240, seconds: 10, eye: [-.75,.38,1] },
   oil: { start: 1, span: 264, seconds: 11, eye: [.55,-.44,1] },
   wipers: { start: 333, span: 72, seconds: 3, eye: [-1,.28,.16] },
@@ -230,6 +231,9 @@ function separate(t) {
   if (inside()) {
     active.action.time = t * active.animations[0].duration
     active.mixer.update(0)
+    if (mode === 'cooling') {
+      $('#travel').textContent = 'Giro del ventilador  ' + Math.round(720*t) + '°'
+    }
     if (active.arm) {
       const angle = active.arm.quaternion.angleTo(active.rest) * 180 / Math.PI
       $('#travel').textContent = 'Barrido  ' + angle.toLocaleString('es-CO', { maximumFractionDigits: 1 }) + '°'
@@ -258,7 +262,7 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware || ['thread','oil','air'].includes(mode), mode === 'air')
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling'].includes(mode), ['air','cooling'].includes(mode))
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
@@ -280,7 +284,7 @@ function display(gltf) {
     active.zero = root.position[active.axis]
   }
   if (mode === 'wipers' && !active.arm) setupWipers(active)
-  $('#travel').hidden = !active.probe && !active.arm
+  $('#travel').hidden = !active.probe && !active.arm && mode !== 'cooling'
   groups().forEach(g => { g.visible = true })
   spin(false)
   pause()

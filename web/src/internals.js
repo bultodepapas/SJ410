@@ -1,4 +1,12 @@
 // Agrupar por función sin mover nodos fuera de sus ejes animados de Blender.
+const coolingLabels = new Map([
+  ['Fan blade','Aspa'],['Fan extension','Prolongación del eje'],['Fan hub','Cubo del ventilador'],
+  ['Washer','Arandela'],['Hex fastener','Tornillo hexagonal'],['Radiator support','Apoyo del radiador'],
+  ['Reservoir base','Base del depósito'],['Reservoir bracket','Soporte del depósito'],
+  ['Retaining band','Banda de sujeción'],['Reservoir cap','Tapa del depósito'],
+  ['Recovery reservoir','Depósito de reserva'],['Bottle neck','Cuello del depósito'],
+])
+
 export function internalSystems(scene) {
   const byId = new Map()
   scene.traverse(mesh => {
@@ -15,12 +23,14 @@ export function internalSystems(scene) {
         set visible(value) { meshes.forEach(m => { m.visible = value }) },
       })
     }
-    mesh.userData.part = part.userData.part
+    const name = part.userData.part
+    const labelEs = ['recovery','mounts','fan'].includes(id) && coolingLabels.get(name.split('.')[0])
+    mesh.userData.part = labelEs || name
     mesh.userData.system = id
     byId.get(id).meshes.push(mesh)
   })
   const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff',
     'flywheel', 'ring', 'pinion', 'stud', 'seat', 'nut', 'wiperL', 'wiperR', 'linkage', 'glass', 'holder', 'base', 'can',
-    'case', 'clips', 'lid', 'element', 'hose']
+    'case', 'clips', 'lid', 'element', 'hose', 'core', 'tanks', 'mounts', 'shroud', 'fan', 'hoses', 'recovery']
   return order.filter(id => byId.has(id)).map(id => byId.get(id))
 }
