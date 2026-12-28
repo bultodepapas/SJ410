@@ -2,7 +2,7 @@
 
 [Abrir el carro completo](../../model/SJ413Q_1984_R36.blend) · [Abrir el visor local](http://127.0.0.1:5173/) · [Despiece en Blender](../../model/SJ413Q_1984_Despiece.blend) · [Banco de la puerta](../../model/SJ413Q_1984_Herrajes.blend)
 
-El carro abre en F31 en la capa 57. Las 63 capas del vehículo siguen disponibles. En el selector de escenas, las tomas 01–06 conservan los [rangos de R35](../reparacion/README.md#cómo-probar-el-carro). La escena 07 permite estudiar la tuerca de la rueda delantera izquierda. Las fotos de referencia permanecen en los originales de Blender y en la [inspección del propietario](../../references/R34/SJ413Q_R34_Inspection.html).
+El carro abre en F31 en la capa 57. Las 63 capas del vehículo siguen disponibles. En el selector de escenas, las tomas 01–06 conservan los [rangos de R35](../reparacion/README.md#cómo-probar-el-carro). La escena 07 permite estudiar la tuerca de la rueda delantera izquierda. Las fotos de referencia permanecen en los originales de Blender y en la [inspección del propietario](../../references/README.md).
 
 ## Qué probar primero
 
@@ -27,7 +27,7 @@ El carro abre en F31 en la capa 57. Las 63 capas del vehículo siguen disponible
 
 ## Reproducción
 
-Trabajar en una copia del repositorio con Python 3.12, Blender 5.3.0, Node 24 y pnpm 11. El [procedimiento anterior](../reparacion/reproducir.md) permite reconstruir R35 y los herrajes a partir de los [originales R34](../../references/R34/). Para reproducir exactamente el punto de partida histórico, usar el commit `7e1075f`. La entrega incluye la [copia R35](../../model/SJ413Q_1984_R35.blend) con la que se generó R36.
+Trabajar en una copia del repositorio con Python 3.12, Blender 5.3.0, Node 24 y pnpm 11. El [procedimiento anterior](../reparacion/reproducir.md) permite reconstruir R35 y los herrajes a partir de los [originales R34](../../references/README.md). Para reproducir exactamente el punto de partida histórico, usar el commit `7e1075f`. La entrega incluye la [copia R35](../../model/SJ413Q_1984_R35.blend) con la que se generó R36.
 
 El primer bloque genera candidatos en una carpeta nueva. El [constructor](../../model/precision/build.py) integra los módulos de rueda, bisagra y arranque. Con `--verify` reabre la copia guardada y ejecuta los bancos y las exportaciones de mecanismos. La opción `--check-vehicle` permite verificar independientemente la escena de apertura y las huellas del inventario y de la geometría.
 

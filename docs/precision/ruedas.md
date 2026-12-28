@@ -6,7 +6,7 @@ En [Blender R36](../../model/SJ413Q_1984_R36.blend), elegir **07 · Tuerca de ru
 
 ## Qué muestran las fotos
 
-La [foto lateral P11](../../references/R34/SJ413Q_R34_Inspection.html) del propietario confirma los seis pares de brazos del rin y la tapa con el emblema. Se revisaron además los cuatro recortes incorporados en Blender en las cámaras de los estudios R20. Los recortes 02 y 03 muestran la tapa oscura con emblema. El 04 tiene el cubo expuesto y permite distinguir las cinco fijaciones principales de los tornillos del cubo. Se conservó la configuración de P11 en el vehículo. La foto en perspectiva no determina ni el diámetro del círculo de espárragos ni las medidas de la rosca.
+La [foto lateral P11](../../references/README.md) del propietario confirma los seis pares de brazos del rin y la tapa con el emblema. Se revisaron además los cuatro recortes incorporados en Blender en las cámaras de los estudios R20. Los recortes 02 y 03 muestran la tapa oscura con emblema. El 04 tiene el cubo expuesto y permite distinguir las cinco fijaciones principales de los tornillos del cubo. Se conservó la configuración de P11 en el vehículo. La foto en perspectiva no determina ni el diámetro del círculo de espárragos ni las medidas de la rosca.
 
 | Parámetro en R36 | Procedencia y decisión |
 | --- | --- |

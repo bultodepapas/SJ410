@@ -59,7 +59,7 @@ blender -b -t 4 --factory-startup --offline-mode --disable-autoexec --disable-de
 | [controls.py](controls.py) | `r34-controles.json`, `curves.npz`, `r34-transiciones.json` | Canales locales de las acciones, sin componer restricciones. Ángulos en radianes, traslaciones en metros. Las cinco muestras de cada transición tienen separación de 0,25 fotogramas. |
 | [clearance.py](clearance.py) | `r34-cruces.json` | Grupos, poses y cruces transversales de piezas exteriores seleccionadas. |
 | [mechanisms.py](mechanisms.py) | `r34-mecanismos.json` | Pares internos, puntos interiores y distancias de las muestras. Las coincidencias de triángulos por sí solas son candidatos. |
-| [sections.py](sections.py) y [figures.py](figures.py) | `r34-cortes.json`, [cortes.svg](../docs/auditoria/cortes.svg) | Reevalúan puntos fijos de la base. Un cambio de geometría obliga a volver a buscar testigos con el banco de mecanismos. Que un punto antiguo quede libre no basta para demostrar ausencia de colisiones. |
+| [sections.py](sections.py) y [figures.py](figures.py) | `r34-cortes.json`, `cortes.svg` local | Reevalúan puntos fijos de la base. Un cambio de geometría obliga a volver a buscar testigos con el banco de mecanismos. Que un punto antiguo quede libre no basta para demostrar ausencia de colisiones. |
 | [kinematics.py](kinematics.py) | `r34-cinematica.json` | Ángulos de matrices sucesivas, ratios de canales, aperturas y reinicios. |
 | [assembly.py](assembly.py) | `despiece*` | Topología del derivado, cámara, interferencias entre grupos y reversibilidad. |
 | [parts.py](parts.py) y [parts-web.mjs](parts-web.mjs) | `herrajes-*` | Escena de la puerta izquierda y comparación con el GLB de Three.js. |

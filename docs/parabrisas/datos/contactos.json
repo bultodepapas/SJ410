@@ -1,0 +1,172 @@
+{
+  "before": {
+    "mamparo": 172,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / brass bush": 335,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / spindle bracket": 285,
+    "R26 / Sweep / bearing sleeve | R27 / Frame / hollow sill": 212,
+    "R27 / Drive / gland | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket | R27 / Frame / hollow sill": 233,
+    "R26 / Sweep / lever | R26 / Sweep / stud": 79,
+    "R26 / Sweep / lever | R27 / Drive / stepped spindle": 142,
+    "R26 / Sweep / hub | R26 / Sweep / lever": 66,
+    "R26 / Sweep / hub | R27 / Drive / stepped spindle": 228,
+    "R26 / Sweep / stub nut | R27 / Drive / stepped spindle": 118,
+    "R27 / Heel / locknut | R27 / Drive / stepped spindle": 458,
+    "R27 / Drive / gland | R27 / Drive / bulkhead nut": 360,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / brass bush.001": 342,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / spindle bracket.002": 287,
+    "R26 / Sweep / bearing sleeve.001 | R27 / Frame / hollow sill": 194,
+    "R27 / Drive / gland.001 | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket.002 | R27 / Frame / hollow sill": 240,
+    "R26 / Sweep / lever.001 | R26 / Sweep / stud.001": 79,
+    "R26 / Sweep / lever.001 | R27 / Drive / stepped spindle.001": 142,
+    "R26 / Sweep / hub.001 | R26 / Sweep / lever.001": 66,
+    "R26 / Sweep / hub.001 | R27 / Drive / stepped spindle.001": 228,
+    "R26 / Sweep / stub nut.001 | R27 / Drive / stepped spindle.001": 118,
+    "R27 / Heel / locknut.001 | R27 / Drive / stepped spindle.001": 459,
+    "R27 / Drive / gland.001 | R27 / Drive / bulkhead nut.001": 360
+  },
+  "after": {
+    "mamparo": 0,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / brass bush": 0,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / spindle bracket": 0,
+    "R26 / Sweep / bearing sleeve | R27 / Frame / hollow sill": 0,
+    "R27 / Drive / gland | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / lever | R26 / Sweep / stud": 0,
+    "R26 / Sweep / lever | R27 / Drive / stepped spindle": 0,
+    "R26 / Sweep / hub | R26 / Sweep / lever": 0,
+    "R26 / Sweep / hub | R27 / Drive / stepped spindle": 0,
+    "R26 / Sweep / stub nut | R27 / Drive / stepped spindle": 0,
+    "R27 / Heel / locknut | R27 / Drive / stepped spindle": 0,
+    "R27 / Drive / gland | R27 / Drive / bulkhead nut": 0,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / brass bush.001": 0,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / spindle bracket.002": 0,
+    "R26 / Sweep / bearing sleeve.001 | R27 / Frame / hollow sill": 0,
+    "R27 / Drive / gland.001 | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket.002 | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / lever.001 | R26 / Sweep / stud.001": 0,
+    "R26 / Sweep / lever.001 | R27 / Drive / stepped spindle.001": 0,
+    "R26 / Sweep / hub.001 | R26 / Sweep / lever.001": 0,
+    "R26 / Sweep / hub.001 | R27 / Drive / stepped spindle.001": 0,
+    "R26 / Sweep / stub nut.001 | R27 / Drive / stepped spindle.001": 0,
+    "R27 / Heel / locknut.001 | R27 / Drive / stepped spindle.001": 0,
+    "R27 / Drive / gland.001 | R27 / Drive / bulkhead nut.001": 0
+  },
+  "topology": {
+    "Firewall upper": [
+      0,
+      0,
+      6400924.9368
+    ],
+    "R26 / Sweep / bearing sleeve": [
+      0,
+      0,
+      8639.3134
+    ],
+    "R26 / Sweep / lever": [
+      0,
+      0,
+      1504.6815
+    ],
+    "R26 / Sweep / hub": [
+      0,
+      0,
+      1929.2377
+    ],
+    "R26 / Sweep / stub nut": [
+      0,
+      0,
+      678.3774
+    ],
+    "R26 / Sweep / bearing sleeve.001": [
+      0,
+      0,
+      8639.3118
+    ],
+    "R26 / Sweep / lever.001": [
+      0,
+      0,
+      1504.6717
+    ],
+    "R26 / Sweep / hub.001": [
+      0,
+      0,
+      1929.2377
+    ],
+    "R26 / Sweep / stub nut.001": [
+      0,
+      0,
+      678.3774
+    ],
+    "R27 / Drive / stepped spindle": [
+      0,
+      0,
+      8958.4076
+    ],
+    "R27 / Drive / bulkhead nut": [
+      0,
+      0,
+      1006.3488
+    ],
+    "R27 / Heel / locknut": [
+      0,
+      0,
+      496.4311
+    ],
+    "R27 / Drive / stepped spindle.001": [
+      0,
+      0,
+      8958.4095
+    ],
+    "R27 / Drive / bulkhead nut.001": [
+      0,
+      0,
+      1006.3485
+    ],
+    "R27 / Heel / locknut.001": [
+      0,
+      0,
+      496.431
+    ],
+    "R27 / Frame / hollow sill": [
+      0,
+      0,
+      575971.6675
+    ],
+    "R37 / Parabrisas / Apoyo de goma": [
+      0,
+      0,
+      55648.3098
+    ]
+  },
+  "sha256": "52146047f73067caf15df86bba50cf02e6c4200e531648cf3498f92eaf0071ec",
+  "layer": "57  |  SJ413Q  |  Cabin R26",
+  "reopened": {
+    "mamparo": 0,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / brass bush": 0,
+    "R26 / Sweep / bearing sleeve | R26 / Sweep / spindle bracket": 0,
+    "R26 / Sweep / bearing sleeve | R27 / Frame / hollow sill": 0,
+    "R27 / Drive / gland | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / lever | R26 / Sweep / stud": 0,
+    "R26 / Sweep / lever | R27 / Drive / stepped spindle": 0,
+    "R26 / Sweep / hub | R26 / Sweep / lever": 0,
+    "R26 / Sweep / hub | R27 / Drive / stepped spindle": 0,
+    "R26 / Sweep / stub nut | R27 / Drive / stepped spindle": 0,
+    "R27 / Heel / locknut | R27 / Drive / stepped spindle": 0,
+    "R27 / Drive / gland | R27 / Drive / bulkhead nut": 0,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / brass bush.001": 0,
+    "R26 / Sweep / bearing sleeve.001 | R26 / Sweep / spindle bracket.002": 0,
+    "R26 / Sweep / bearing sleeve.001 | R27 / Frame / hollow sill": 0,
+    "R27 / Drive / gland.001 | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / spindle bracket.002 | R27 / Frame / hollow sill": 0,
+    "R26 / Sweep / lever.001 | R26 / Sweep / stud.001": 0,
+    "R26 / Sweep / lever.001 | R27 / Drive / stepped spindle.001": 0,
+    "R26 / Sweep / hub.001 | R26 / Sweep / lever.001": 0,
+    "R26 / Sweep / hub.001 | R27 / Drive / stepped spindle.001": 0,
+    "R26 / Sweep / stub nut.001 | R27 / Drive / stepped spindle.001": 0,
+    "R27 / Heel / locknut.001 | R27 / Drive / stepped spindle.001": 0,
+    "R27 / Drive / gland.001 | R27 / Drive / bulkhead nut.001": 0
+  }
+}

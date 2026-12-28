@@ -8,3 +8,8 @@ __pycache__/
 .impeccable/config.local.json
 .pnpm-store/
 /SJ413Q.html
+
+# Archivo local con fotos del propietario y derivados de Blender
+/privado/
+/references/R34/
+/docs/auditoria/cortes.svg

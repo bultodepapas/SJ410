@@ -20,6 +20,6 @@ export function internalSystems(scene) {
     byId.get(id).meshes.push(mesh)
   })
   const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff',
-    'flywheel', 'ring', 'pinion', 'stud', 'seat', 'nut']
+    'flywheel', 'ring', 'pinion', 'stud', 'seat', 'nut', 'wiperL', 'wiperR', 'linkage', 'glass', 'holder', 'base', 'can']
   return order.filter(id => byId.has(id)).map(id => byId.get(id))
 }

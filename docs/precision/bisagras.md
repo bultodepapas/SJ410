@@ -4,7 +4,7 @@ En R35 los 16 tornillos de las cuatro bisagras terminaban dentro de los resaltes
 
 ## Qué se observa en el coche
 
-La imagen empaquetada `SJ413Q  |  P11 • window reference` y la [foto P11 de la inspección](../../references/R34/SJ413Q_R34_Inspection.html) muestran en la puerta izquierda dos bisagras brillantes. Cada una tiene dos fijaciones en vertical sobre el pilar y dos en horizontal sobre la puerta. La nota interna `R32 | Hinge inspection` cita también P09 para el otro lado. Se conservaron el acabado claro y la distribución de R35. La foto carece de detalle suficiente para identificar la herramienta, el material o la longitud.
+La imagen empaquetada `SJ413Q  |  P11 • window reference` y la [foto P11 de la inspección](../../references/README.md) muestran en la puerta izquierda dos bisagras brillantes. Cada una tiene dos fijaciones en vertical sobre el pilar y dos en horizontal sobre la puerta. La nota interna `R32 | Hinge inspection` cita también P09 para el otro lado. Se conservaron el acabado claro y la distribución de R35. La foto carece de detalle suficiente para identificar la herramienta, el material o la longitud.
 
 El [catálogo de puerta delantera SJ413 en xparts](https://xparts.kbsr.co.jp/chassis/SJ413/front-door-front-door) agrupa los tornillos de 8 × 20 mm `09125-08002-000` y `09125-08015-XC0` en la posición 7. La posición 8 incluye la arandela `09160-08086-000` de 8,5 × 18 × 0,5 mm. El [despiece del Samurai SJ413, figura 86](https://samurai.pereslegin.ru/sources/manuals/files/santana-catalogs/my2001_00000a01563-02i_1.3-petrol.pdf#page=127) indica 16 tornillos de bisagra. Estos catálogos sirven para elegir una variante de estudio. No identifican los recambios instalados en la unidad de 1984.
 

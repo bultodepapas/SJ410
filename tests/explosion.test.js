@@ -20,14 +20,15 @@ const systems = scene.children.map(obj => ({
   id: obj.userData.id, end: obj.userData.offset, parts: obj.children.map(parts),
 }))
 
-test('R36 conserva la clasificación y el barrido del GLB entregado', async () => {
+test('R38 conserva la clasificación y el barrido del GLB entregado', async () => {
   const report = async name => JSON.parse(await readFile(
-    new URL('../docs/precision/datos/' + name + '.json', import.meta.url)))
+    new URL('../docs/lubricacion/datos/' + name + '.json', import.meta.url)))
   const index = await report('sistemas')
-  assert.equal(Object.keys(index).length, 9273)
+  assert.equal(Object.keys(index).length, 9278)
   assert.equal(index['Block threaded boss'], 'engine')
   assert.equal(index['Pedestal stud.003'], 'engine')
   assert.equal(index['Washer.606'], 'frame')
+  assert.equal(index['R37 / Parabrisas / Apoyo de goma'], 'body')
   assert.equal(index.Windshield, 'body_screen')
   assert.equal(index['Rear bench'], 'cabin_rear')
   assert.equal(index['Footwell mat'], 'cabin_mats')
@@ -35,6 +36,7 @@ test('R36 conserva la clasificación y el barrido del GLB entregado', async () =
   const trace = await report('despiece-objetos')
   assert.equal(createHash('sha256').update(data).digest('hex'), trace.sha256)
   assert.deepEqual(trace.systems.added, [])
+  assert.deepEqual(trace.borderline, [])
   assert.equal(Object.keys(trace.components).length, 11)
   for (const check of Object.values(trace.components)) {
     assert.deepEqual(check.added, [])

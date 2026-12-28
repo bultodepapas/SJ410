@@ -1,6 +1,6 @@
 # Referencias del Suzuki SJ413Q de 1984
 
-El proyecto representa el carro negro del propietario. El año y la variante proceden de su identificación del vehículo. La escena [SJ413Q R34](../references/R34/SJ413Q_R34.blend) conserva el montaje de partida. Para revisar cómo se ve la puerta del conductor, la [inspección R34](../references/R34/SJ413Q_R34_Inspection.html) incluye las fotos P11 del exterior y 03 del interior, junto a los renders de Blender.
+El proyecto representa el carro negro del propietario. El año y la variante proceden de su identificación del vehículo. La escena [SJ413Q R34](../references/README.md) conserva el montaje de partida. Para revisar cómo se ve la puerta del conductor, la [inspección R34](../references/README.md) incluye las fotos P11 del exterior y 03 del interior, junto a los renders de Blender.
 
 ## Qué comparar en cada versión
 
@@ -13,7 +13,7 @@ El proyecto representa el carro negro del propietario. El año y la variante pro
 
 ## Puertas delanteras
 
-La [inspección R34](../references/R34/SJ413Q_R34_Inspection.html) usa la figura 82 de la edición 1988½. Al compararla con el [despiece SJ413Q-3 E01 de PartSouq](https://partsouq.com/catalogs/suzuki/diagram/vin/jsa0sj50000158216/ce4u/record/range/379/interior-trim-sjz3i/front-door-lock-dk0cu/plain/) coinciden los códigos de las manijas exteriores. Cambian los de las interiores y el cilindro izquierdo.
+La [inspección R34](../references/README.md) usa la figura 82 de la edición 1988½. Al compararla con el [despiece SJ413Q-3 E01 de PartSouq](https://partsouq.com/catalogs/suzuki/diagram/vin/jsa0sj50000158216/ce4u/record/range/379/interior-trim-sjz3i/front-door-lock-dk0cu/plain/) coinciden los códigos de las manijas exteriores. Cambian los de las interiores y el cilindro izquierdo.
 
 | Pieza | R34, referencia 1988½ | SJ413Q-3 E01 |
 | --- | --- | --- |
@@ -30,6 +30,6 @@ Mantener los códigos como referencias visuales hasta cotejarlos con las piezas 
 | Archivo | Fotogramas documentados en la inspección R34 |
 | --- | --- |
 | `SJ413Q_R34.blend` | El carro se presenta en el 31. La manija sube del 93 al 99 y regresa al 110. Las puertas están abiertas en el 119. |
-| [SJ413Q_R34_Parts.blend](../references/R34/SJ413Q_R34_Parts.blend) | La cámara 09 muestra el conjunto izquierdo armado en el 1, separado en el 66 y de nuevo armado en el 137. |
+| [SJ413Q_R34_Parts.blend](../references/README.md) | La cámara 09 muestra el conjunto izquierdo armado en el 1, separado en el 66 y de nuevo armado en el 137. |
 
 El despiece separa los componentes para verlos con claridad. El orden de desmontaje real y las tolerancias físicas quedan por verificar. R34 estima profundidades ocultas, dimensiones de los resortes, colores de bujes y recorridos manuales. También omite los elementos internos del cilindro.

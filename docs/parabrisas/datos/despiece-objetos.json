@@ -1,0 +1,677 @@
+{
+  "sha256": "e0eb093a58b22331445303065cc3c0c0129fc8d721ab59b71bc08c4735c8c0b4",
+  "systems": {
+    "cases": 411315,
+    "initial": [
+      "body / roof",
+      "body / hood",
+      "body / front",
+      "body / left",
+      "body / right",
+      "body / tail",
+      "body / cabin",
+      "body / frame",
+      "body / engine",
+      "body / drive",
+      "body / steer",
+      "body / brakes",
+      "body / fuel",
+      "rack / roof",
+      "frame / front",
+      "cabin / drive",
+      "cabin / steer",
+      "brakes / cabin",
+      "engine / frame",
+      "drive / frame",
+      "frame / steer",
+      "axles / frame",
+      "brakes / frame",
+      "frame / fuel",
+      "drive / engine",
+      "engine / steer",
+      "axles / engine",
+      "engine / fuel",
+      "drive / steer",
+      "axles / drive",
+      "axles / steer",
+      "axles / brakes",
+      "axles / fr",
+      "brakes / fr",
+      "brakes / rl",
+      "brakes / rr"
+    ],
+    "added": []
+  },
+  "components": {
+    "body / body_screen": {
+      "initial": [
+        [
+          "Cowl / corner cheek",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "Cowl / corner cheek.001",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "Cowl infill",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "Cowl infill",
+          "R23 / LH / A post  •  closed box"
+        ],
+        [
+          "Cowl infill",
+          "R23 / RH / A post  •  closed box"
+        ],
+        [
+          "Cowl infill",
+          "R32 / LH screen / Cowl foot"
+        ],
+        [
+          "Cowl infill",
+          "R32 / LH screen / Scuttle saddle"
+        ],
+        [
+          "Cowl infill",
+          "R32 / RH screen / Cowl foot"
+        ],
+        [
+          "Cowl infill",
+          "R32 / RH screen / Scuttle saddle"
+        ],
+        [
+          "Firewall upper",
+          "R35 / Mazo / Faro LH"
+        ],
+        [
+          "Firewall upper",
+          "R35 / Mazo / Faro RH"
+        ],
+        [
+          "Scuttle side",
+          "R35 / Mazo / Faro LH"
+        ],
+        [
+          "Scuttle side",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "Scuttle side",
+          "R23 / LH / A post  •  closed box"
+        ],
+        [
+          "Scuttle side",
+          "R27 / Frame / pillar closing sheet"
+        ],
+        [
+          "Scuttle side.001",
+          "R35 / Mazo / Faro RH"
+        ],
+        [
+          "Scuttle side.001",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "Scuttle side.001",
+          "R23 / RH / A post  •  closed box"
+        ],
+        [
+          "Scuttle side.001",
+          "R27 / Frame / pillar closing sheet.001"
+        ],
+        [
+          "R23 / LH / Post foot",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "R23 / LH / Post foot",
+          "R23 / LH / A post  •  closed box"
+        ],
+        [
+          "R23 / LH / Post foot",
+          "R23 / LH / Door stop hem"
+        ],
+        [
+          "R23 / LH / Post foot",
+          "R27 / Frame / pillar closing sheet"
+        ],
+        [
+          "R23 / RH / Post foot",
+          "R27 / Frame / hollow sill"
+        ],
+        [
+          "R23 / RH / Post foot",
+          "R23 / RH / A post  •  closed box"
+        ],
+        [
+          "R23 / RH / Post foot",
+          "R23 / RH / Door stop hem"
+        ],
+        [
+          "R23 / RH / Post foot",
+          "R27 / Frame / pillar closing sheet.001"
+        ],
+        [
+          "R23 / LH / Continuous aperture bulb",
+          "R23 / LH / Primary jamb seal"
+        ],
+        [
+          "R23 / LH / Continuous aperture bulb",
+          "R23 / LH / Seal blade"
+        ],
+        [
+          "R23 / RH / Continuous aperture bulb",
+          "R23 / RH / Primary jamb seal"
+        ],
+        [
+          "R23 / RH / Continuous aperture bulb",
+          "R23 / RH / Seal blade"
+        ],
+        [
+          "R37 / Parabrisas / Apoyo de goma",
+          "R35 / Mazo / Faro LH"
+        ],
+        [
+          "R37 / Parabrisas / Apoyo de goma",
+          "R35 / Mazo / Faro RH"
+        ],
+        [
+          "R37 / Parabrisas / Apoyo de goma",
+          "R23 / LH / A post  •  closed box"
+        ],
+        [
+          "R37 / Parabrisas / Apoyo de goma",
+          "R23 / RH / A post  •  closed box"
+        ]
+      ],
+      "samples": 361,
+      "unassigned": 0,
+      "added": []
+    },
+    "body / cabin": {
+      "initial": [
+        [
+          "Brake pivot",
+          "Parking brake grip"
+        ],
+        [
+          "Toe board",
+          "Pedal frame"
+        ],
+        [
+          "Toe board",
+          "Pedal frame.001"
+        ],
+        [
+          "Toe board",
+          "Pedal frame.002"
+        ],
+        [
+          "Toe board",
+          "Pedal header"
+        ],
+        [
+          "Firewall upper",
+          "Pedal frame"
+        ],
+        [
+          "Firewall upper",
+          "Pedal frame.001"
+        ],
+        [
+          "Firewall upper",
+          "Pedal frame.002"
+        ],
+        [
+          "Firewall upper",
+          "Pedal header"
+        ],
+        [
+          "Firewall upper",
+          "Pedal brace"
+        ],
+        [
+          "Firewall upper",
+          "Pedal brace.001"
+        ],
+        [
+          "Firewall upper",
+          "R26 / Demister / edge.002"
+        ],
+        [
+          "Firewall upper",
+          "R26 / Demister / edge.003"
+        ],
+        [
+          "Tunnel top",
+          "Gaiter sealing flange"
+        ],
+        [
+          "Tunnel top",
+          "Gaiter sealing flange.001"
+        ],
+        [
+          "Tunnel top",
+          "Belt stalk"
+        ],
+        [
+          "Tunnel top",
+          "Belt stalk.001"
+        ],
+        [
+          "Tunnel top",
+          "Recliner / pivot.001"
+        ],
+        [
+          "Tunnel top",
+          "Recliner / pivot.002"
+        ],
+        [
+          "Tunnel brow",
+          "R26 / Centre / vertical support"
+        ],
+        [
+          "Tunnel brow",
+          "R26 / Centre / lower tab"
+        ],
+        [
+          "Tunnel brow",
+          "R26 / Centre / vertical support.001"
+        ],
+        [
+          "Tunnel brow",
+          "R26 / Centre / lower tab.001"
+        ],
+        [
+          "Tunnel bend",
+          "R26 / Centre / vertical support"
+        ],
+        [
+          "Tunnel bend",
+          "R26 / Centre / vertical support.001"
+        ],
+        [
+          "Tunnel side",
+          "Belt stalk"
+        ],
+        [
+          "Tunnel side",
+          "Recliner / side plate.001"
+        ],
+        [
+          "Tunnel side.001",
+          "Belt stalk.001"
+        ],
+        [
+          "Tunnel side.001",
+          "Recliner / side plate.002"
+        ],
+        [
+          "Cabin pan",
+          "Belt stalk"
+        ],
+        [
+          "Cabin pan.001",
+          "Belt stalk.001"
+        ],
+        [
+          "R35 / Mazo / Encendido",
+          "R26 / Cabin / trunk conduit"
+        ],
+        [
+          "R35 / Mazo / Encendido",
+          "R26 / Cabin / wrapped harness"
+        ]
+      ],
+      "samples": 193,
+      "unassigned": 0,
+      "added": []
+    },
+    "body / cabin_mats": {
+      "initial": [
+        [
+          "Sill tread",
+          "Footwell mat"
+        ],
+        [
+          "Sill tread.001",
+          "Footwell mat.001"
+        ],
+        [
+          "Sill tread screw",
+          "Footwell mat"
+        ],
+        [
+          "Sill tread screw.003",
+          "Footwell mat.001"
+        ],
+        [
+          "Sill tread / bright edge",
+          "Footwell mat"
+        ],
+        [
+          "Sill tread / bright edge.001",
+          "Footwell mat"
+        ],
+        [
+          "Sill tread / bright edge.003",
+          "Footwell mat.001"
+        ],
+        [
+          "Sill tread / bright edge.004",
+          "Footwell mat.001"
+        ]
+      ],
+      "samples": 193,
+      "unassigned": 0,
+      "added": []
+    },
+    "body / cabin_rear": {
+      "initial": [
+        [
+          "Tail upper deck",
+          "Rear / backrest pleat"
+        ],
+        [
+          "Tail upper deck.001",
+          "Rear / backrest pleat.010"
+        ],
+        [
+          "Cargo / upper shelf return",
+          "Rear bench"
+        ],
+        [
+          "Cargo / upper shelf return",
+          "Rear / cushion pleat"
+        ],
+        [
+          "Cargo / upper shelf return",
+          "Rear / backrest pleat"
+        ],
+        [
+          "Cargo / upper shelf return.001",
+          "Rear bench"
+        ],
+        [
+          "Cargo / upper shelf return.001",
+          "Rear / cushion pleat.010"
+        ],
+        [
+          "Cargo / upper shelf return.001",
+          "Rear / backrest pleat.010"
+        ],
+        [
+          "Cargo / upper shelf liner",
+          "Rear / backrest pleat"
+        ],
+        [
+          "Cargo / upper shelf liner.001",
+          "Rear / backrest pleat.010"
+        ]
+      ],
+      "samples": 241,
+      "unassigned": 0,
+      "added": []
+    },
+    "body_screen / cabin": {
+      "initial": [
+        [
+          "R35 / Mazo / Faro LH",
+          "R26 / Scuttle / anchor plate"
+        ],
+        [
+          "R35 / Mazo / Faro LH",
+          "R26 / Carrier / upper post"
+        ],
+        [
+          "R35 / Mazo / Faro LH",
+          "R26 / Harness / red sleeve"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Carrier / pillar strut.001"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Cabin / wrapped harness.001"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Carrier / upper post.001"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Cabin / trunk conduit"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Cabin / wrapped harness.002"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Cabin / wrapped harness"
+        ],
+        [
+          "R35 / Mazo / Faro RH",
+          "R26 / Cabin / wrapped harness.003"
+        ],
+        [
+          "R26 / Drive / socket",
+          "R26 / Motor / harness.003"
+        ],
+        [
+          "R26 / Drive / socket",
+          "R26 / Motor / harness"
+        ],
+        [
+          "R26 / Drive / socket",
+          "R26 / Motor / harness.001"
+        ],
+        [
+          "R26 / Drive / socket",
+          "R26 / Motor / harness.002"
+        ]
+      ],
+      "samples": 553,
+      "unassigned": 0,
+      "added": []
+    },
+    "body_screen / cabin_mats": {
+      "initial": [],
+      "samples": 553,
+      "unassigned": 0,
+      "added": []
+    },
+    "body_screen / cabin_rear": {
+      "initial": [],
+      "samples": 457,
+      "unassigned": 0,
+      "added": []
+    },
+    "cabin / cabin_mats": {
+      "initial": [
+        [
+          "Slide / foot",
+          "Footwell mat"
+        ],
+        [
+          "Slide / foot.002",
+          "Footwell mat"
+        ],
+        [
+          "Slide / foot.004",
+          "Footwell mat.001"
+        ],
+        [
+          "Slide / foot.006",
+          "Footwell mat.001"
+        ],
+        [
+          "Hex fastener.031",
+          "Footwell mat"
+        ],
+        [
+          "Hex fastener.031",
+          "Mat flute"
+        ],
+        [
+          "Hex fastener.046",
+          "Footwell mat"
+        ],
+        [
+          "Hex fastener.608",
+          "Footwell mat.001"
+        ],
+        [
+          "Hex fastener.610",
+          "Footwell mat.001"
+        ],
+        [
+          "Hex fastener.610",
+          "Mat flute.017"
+        ],
+        [
+          "Seat slide",
+          "Footwell mat"
+        ],
+        [
+          "Seat slide",
+          "Mat flute"
+        ],
+        [
+          "Seat slide.001",
+          "Footwell mat"
+        ],
+        [
+          "Seat slide.001",
+          "Mat flute.008"
+        ],
+        [
+          "Seat slide.002",
+          "Footwell mat.001"
+        ],
+        [
+          "Seat slide.002",
+          "Mat flute.009"
+        ],
+        [
+          "Seat slide.003",
+          "Footwell mat.001"
+        ],
+        [
+          "Seat slide.003",
+          "Mat flute.017"
+        ]
+      ],
+      "samples": 97,
+      "unassigned": 0,
+      "added": []
+    },
+    "cabin / cabin_rear": {
+      "initial": [],
+      "samples": 337,
+      "unassigned": 0,
+      "added": []
+    },
+    "cabin_mats / cabin_rear": {
+      "initial": [],
+      "samples": 337,
+      "unassigned": 0,
+      "added": []
+    },
+    "frame / engine": {
+      "initial": [
+        [
+          "Longeron  /  LH",
+          "Washer.560"
+        ],
+        [
+          "Longeron  /  LH",
+          "Hex fastener.560"
+        ],
+        [
+          "Longeron  /  LH",
+          "Washer.561"
+        ],
+        [
+          "Longeron  /  LH",
+          "Coil mounting foot"
+        ],
+        [
+          "Longeron  /  LH",
+          "Radiator support"
+        ],
+        [
+          "Longeron  /  RH",
+          "Block earth braid"
+        ],
+        [
+          "Longeron  /  RH",
+          "Radiator support.001"
+        ],
+        [
+          "Longeron  /  RH",
+          "Battery frame foot.001"
+        ],
+        [
+          "Motor plate",
+          "Triangular engine stay"
+        ],
+        [
+          "Motor plate",
+          "Triangular engine stay.001"
+        ],
+        [
+          "Motor plate.001",
+          "Ground terminal insulator"
+        ],
+        [
+          "Motor plate.001",
+          "Triangular engine stay.002"
+        ],
+        [
+          "Motor plate.001",
+          "Triangular engine stay.003"
+        ],
+        [
+          "Washer.606",
+          "Block earth braid"
+        ],
+        [
+          "Hex fastener.606",
+          "Block earth braid"
+        ],
+        [
+          "Hex fastener.028",
+          "Engine foot"
+        ],
+        [
+          "Hex fastener.042",
+          "Engine foot.001"
+        ],
+        [
+          "Motor isolator",
+          "Pedestal stud"
+        ],
+        [
+          "Motor isolator",
+          "Pedestal stud.001"
+        ],
+        [
+          "Motor isolator.001",
+          "Pedestal stud.002"
+        ],
+        [
+          "Motor isolator.001",
+          "Pedestal stud.003"
+        ]
+      ],
+      "samples": 361,
+      "unassigned": 0,
+      "added": []
+    }
+  },
+  "borderline": []
+}

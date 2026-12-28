@@ -7,6 +7,7 @@ import {
   DoorOpen, DoorClosed, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
 } from 'lucide'
 import { offsetAt, relativeOffsetAt } from './explosion.js'
+import { setupWipers } from './wipers.js'
 import { internalSystems } from './internals.js'
 import { hardwareFinish } from './parts-materials.js'
 import { studio, cameras, bench } from './studio.js'
@@ -34,6 +35,8 @@ const parts = () => mode === 'parts'
 const rigs = {
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
   starter: { start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
+  oil: { start: 1, span: 264, seconds: 11, eye: [.55,-.44,1] },
+  wipers: { start: 333, span: 72, seconds: 3, eye: [-1,.28,.16] },
   thread: { start: 1, span: 520, seconds: 520/24, eye: [.45,.3,1] },
 }
 const inside = () => Object.hasOwn(rigs, mode)
@@ -135,7 +138,10 @@ function visibilityChanged(refit = true) {
 function isolate(group) {
   clearSelection()
   groups().forEach(g => { g.visible = !group || group === g })
-  visibilityChanged()
+  if (mode === 'wipers') {
+    visibilityChanged(false)
+    view.fit(group?.userData.id === 'linkage' ? [1,.14,.12] : rigs.wipers.eye)
+  } else visibilityChanged()
 }
 
 function clearSelection() {
@@ -223,6 +229,10 @@ function separate(t) {
   if (inside()) {
     active.action.time = t * active.animations[0].duration
     active.mixer.update(0)
+    if (active.arm) {
+      const angle = active.arm.quaternion.angleTo(active.rest) * 180 / Math.PI
+      $('#travel').textContent = 'Barrido  ' + angle.toLocaleString('es-CO', { maximumFractionDigits: 1 }) + '°'
+    }
     if (active.probe) {
       const mm = (active.probe.position[active.axis] - active.zero)*1000
       $('#travel').textContent = 'Avance  ' + millimeters.format(Math.max(0,mm)) + ' mm'
@@ -247,7 +257,7 @@ function display(gltf) {
   const car = mode === 'car'
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
-  view.setup(active.scene, hardware || mode === 'thread')
+  view.setup(active.scene, hardware || mode === 'thread' || mode === 'oil')
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
@@ -258,18 +268,18 @@ function display(gltf) {
     active.action.play()
     active.action.paused = true
   }
-  if ((mode === 'thread' || mode === 'starter') && !active.probe) {
-    // Ambos bancos mantienen el control animado en la raíz de la escena.
-    const id = mode === 'thread' ? 'nut' : 'pinion'
+  if (['thread','starter','oil'].includes(mode) && !active.probe) {
+    const id = { thread: 'nut', starter: 'pinion', oil: 'can' }[mode]
     const group = active.systems.find(g => g.userData.id === id)
     let root = group.meshes[0]
     if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
     while (root.parent !== active.scene) root = root.parent
     active.probe = root
-    active.axis = mode === 'thread' ? 'y' : 'x'
+    active.axis = mode === 'starter' ? 'x' : 'y'
     active.zero = root.position[active.axis]
   }
-  $('#travel').hidden = !active.probe
+  if (mode === 'wipers' && !active.arm) setupWipers(active)
+  $('#travel').hidden = !active.probe && !active.arm
   groups().forEach(g => { g.visible = true })
   spin(false)
   pause()
@@ -371,7 +381,7 @@ function loop(now) {
         pause()
         if (parts()) view.ground(visible().length !== groups().length)
       }
-      needsFrame = !inside() || mode === 'thread'
+      needsFrame = !inside() || mode === 'thread' || mode === 'oil'
     }
     if (needsFrame) {
       view.fit(null, false)
@@ -406,7 +416,7 @@ $('#clear').onclick = clearSelection
 $('#distance').oninput = event => {
   pause()
   separate(Number(event.target.value)/Number(event.target.max))
-  needsFrame = !inside() || mode === 'thread'
+  needsFrame = !inside() || mode === 'thread' || mode === 'oil'
 }
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => playing ? pause() : startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)

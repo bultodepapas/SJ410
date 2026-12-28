@@ -2,9 +2,9 @@
 
 [Dictamen](README.md) · [Animaciones](animaciones.md) · [Plan de reparación](plan.md)
 
-En la [escena original](../../references/R34/SJ413Q_R34.blend) hay dos interferencias reproducibles dentro del tren motriz y un accionamiento de freno de mano que se queda en la palanca y los actuadores. El vehículo exterior puede verse correcto en la misma pose. Para revisar los internos hay que activar las colecciones 16 y 17 o enlazar las piezas con sus padres en una escena de inspección.
+En la [escena original](../../references/README.md) hay dos interferencias reproducibles dentro del tren motriz y un accionamiento de freno de mano que se queda en la palanca y los actuadores. El vehículo exterior puede verse correcto en la misma pose. Para revisar los internos hay que activar las colecciones 16 y 17 o enlazar las piezas con sus padres en una escena de inspección.
 
-![Cortes de las superficies de Blender. En naranja se ve el espacio ocupado por ambos sólidos.](cortes.svg)
+Las secciones a escala se conservan en el archivo privado y se regeneran con [el script de cortes](../../audit/figures.py).
 
 ## M1 · Corona y piñón traseros
 

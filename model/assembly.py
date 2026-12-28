@@ -98,7 +98,7 @@ def arrange(scene, routes):
                 obj.name = obj.data.name = root['label'] if obj == main else BRANCHES[key]
                 obj['Sistema'] = key
                 if obj == main:
-                    obj['Piezas en R34'] = root['parts']
+                    obj['Piezas del sistema'] = root['parts']
                 else:
                     obj['Conjunto'] = system
                 for old in list(obj.users_collection):

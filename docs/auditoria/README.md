@@ -4,7 +4,7 @@
 
 [Plan de mejora y reparación por prioridades](plan.md) · [Cómo repetir las pruebas](../../audit/README.md) · [Mediciones](datos/)
 
-Se examinó la revisión local `af94743` en Blender 5.3.0. La base incluye el [R34 completo](../../references/R34/SJ413Q_R34.blend), el [banco de herrajes](../../references/R34/SJ413Q_R34_Parts.blend), el [despiece animado](../../model/SJ413Q_1984_Despiece.blend) y los derivados de Three.js. F indica el fotograma de **cada archivo**. Esta revisión conserva los modelos y documenta las reparaciones pendientes.
+Se examinó la revisión local `af94743` en Blender 5.3.0. La base incluye el [R34 completo](../../references/README.md), el [banco de herrajes](../../references/README.md), el [despiece animado](../../model/SJ413Q_1984_Despiece.blend) y los derivados de Three.js. F indica el fotograma de **cada archivo**. Esta revisión conserva los modelos y documenta las reparaciones pendientes.
 
 ## Qué corregir primero
 
@@ -19,7 +19,7 @@ Se examinó la revisión local `af94743` en Blender 5.3.0. La base incluye el [R
 | P1 | R34 · transiciones | [Cambios de fase y de pose](animaciones.md#c2--saltos-de-fase-y-falsos-movimientos-entre-tomas) al pasar entre ensayos independientes. | Al interpolar F841–842 y F962–963, el pistón 1 difiere en 61,6 mm de la posición registrada con igual ángulo de cigüeñal. |
 | P1 | Herrajes · F17–53 y retorno | [Siete penetraciones transitorias confirmadas](herrajes.md#penetraciones-confirmadas), entre ellas rotor y cilindro en F34. | Las trayectorias de presentación cruzan material. Three.js reproduce los siete casos. |
 
-![Secciones a escala de las mallas de la corona, piñón, plato y disco. La región naranja es común a ambas piezas.](cortes.svg)
+Las secciones a escala se conservan en el archivo privado y se regeneran con [el script de cortes](../../audit/figures.py).
 
 **Cómo interpretar el gráfico.** El punto negro está dentro de las dos piezas. El margen mide desde ese punto hasta la superficie más próxima en 3D. La extensión naranja muestra únicamente el corte elegido. Las dos vistas tienen escalas diferentes. Los [puntos mundiales y métodos](mecanismos.md#puntos-comprobables-en-blender) permiten comprobar los cortes.
 

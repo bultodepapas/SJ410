@@ -10,7 +10,7 @@ for (let n = 0; n < 5; n++) {
   const path = 'views/' + n + '.png'
   assets[path] = data(path, 'image/png')
 }
-for (const file of ['sj413q', 'parts', 'internals', 'starter', 'thread']) {
+for (const file of ['sj413q', 'parts', 'internals', 'starter', 'thread', 'wipers', 'oil']) {
   const path = 'model/' + file + '.glb'
   assets[path] = data(path, 'model/gltf-binary')
 }

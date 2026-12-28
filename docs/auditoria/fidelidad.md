@@ -4,7 +4,7 @@
 
 ## Qué se verificó
 
-Se consultaron los textos incluidos en el [Blender R34](../../references/R34/SJ413Q_R34.blend), el inventario de su escena principal en el fotograma 31, la [inspección original](../../references/R34/SJ413Q_R34_Inspection.html), la [vista lateral](../../web/public/views/2.png) y la [captura del visor](../visor.png). Las referencias R06 a R34 de este capítulo identifican revisiones o guías de ese archivo. Las fotografías inspeccionadas directamente son el perfil P11, su recorte y el recorte de cabina 03. Para P07 se analizaron los puntos de control guardados por el autor. No se volvió a marcar su fotografía.
+Se consultaron los textos incluidos en el [Blender R34](../../references/README.md), el inventario de su escena principal en el fotograma 31, la [inspección original](../../references/README.md), la [vista lateral](../../web/public/views/2.png) y la [captura del visor](../visor.png). Las referencias R06 a R34 de este capítulo identifican revisiones o guías de ese archivo. Las fotografías inspeccionadas directamente son el perfil P11, su recorte y el recorte de cabina 03. Para P07 se analizaron los puntos de control guardados por el autor. No se volvió a marcar su fotografía.
 
 ### Evidencia fotográfica
 

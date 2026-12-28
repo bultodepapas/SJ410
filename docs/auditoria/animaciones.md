@@ -2,7 +2,7 @@
 
 [Dictamen](README.md) · [Interferencias](mecanismos.md) · [Plan](plan.md)
 
-El [R34 completo](../../references/R34/SJ413Q_R34.blend) reúne demostraciones de mecanismos, ensayos de banco y una matriz de posiciones. La guía interna R15 identifica las tres últimas secuencias como tomas independientes en cuarta, con reinicio de fase. Reproducir F1–1083 como una única conducción mezcla esas pruebas y produce saltos.
+El [R34 completo](../../references/README.md) reúne demostraciones de mecanismos, ensayos de banco y una matriz de posiciones. La guía interna R15 identifica las tres últimas secuencias como tomas independientes en cuarta, con reinicio de fase. Reproducir F1–1083 como una única conducción mezcla esas pruebas y produce saltos.
 
 ## C1 · Velocidades izquierda y derecha invertidas en la curva 2H
 

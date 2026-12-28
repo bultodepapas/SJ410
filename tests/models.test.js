@@ -9,9 +9,14 @@ import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 
 const root = new URL('../', import.meta.url)
 
-test('los cuatro originales R34 coinciden con el manifiesto SHA-256 de Drive', async () => {
+test('los cuatro originales R34 coinciden con el manifiesto SHA-256 de Drive', async t => {
   const manifest = await readFile(new URL('references/SHA256SUMS', root), 'utf8')
-  const files = (await readdir(new URL('references/R34/', root)))
+  const originals = await readdir(new URL('references/R34/', root)).catch(error => {
+    if (error.code === 'ENOENT') return []
+    throw error
+  })
+  if (!originals.length) return t.skip('Los originales de Drive solo están en el archivo privado.')
+  const files = originals
     .filter(name => !name.startsWith('.')).map(name => 'references/R34/' + name)
   const entries = manifest.trim().split(/\r?\n/).map(line => line.split('  '))
   assert.equal(entries.length, 4)
@@ -67,8 +72,8 @@ test('el SJ413Q agrupa 9.273 objetos y ambas puertas giran hacia afuera', async 
     total += parts
     assert.equal(vector(offset, id).length() === 0, id === 'frame', id)
   }
-  // R35 conserva los 9.231 originales y añade 17 enlaces por puerta y 8 tramos del mazo.
-  assert.equal(total, 9231 + 2 * 17 + 8)
+  // 9.231 originales, 17 enlaces por puerta, 8 tramos del mazo el apoyo del parabrisas y 4 piezas del filtro.
+  assert.equal(total, 9231 + 2 * 17 + 8 + 1 + 4)
 
   // Eje Y vertical, lado izquierdo en +Z. El eje de giro atraviesa la puerta.
   for (const [id, side] of [['left', 1], ['right', -1]]) {

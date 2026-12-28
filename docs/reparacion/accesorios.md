@@ -1,6 +1,6 @@
 # Cerraduras instaladas y ramales de cabina
 
-La [inspección de R34](../../references/R34/SJ413Q_R34_Inspection.html) permite situar las manijas y la cerradura en las fotos P11 y 03 del SJ413Q del propietario. Los enlaces ocultos se reconstruyeron a partir de los puntos de unión en Blender. Las [referencias de puertas](../referencias.md#puertas-delanteras) identifican las funciones de las varillas y las diferencias de catálogo entre años y mercados. Las dimensiones añadidas son provisionales.
+La [inspección de R34](../../references/README.md) permite situar las manijas y la cerradura en las fotos P11 y 03 del SJ413Q del propietario. Los enlaces ocultos se reconstruyeron a partir de los puntos de unión en Blender. Las [referencias de puertas](../referencias.md#puertas-delanteras) identifican las funciones de las varillas y las diferencias de catálogo entre años y mercados. Las dimensiones añadidas son provisionales.
 
 ## Cómo inspeccionar las puertas
 
