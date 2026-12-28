@@ -32,6 +32,7 @@ export function internalSystems(scene) {
   const order = ['pistons', 'valves', 'timing', 'clutch', 'release', 'gears', 'transfer', 'diff',
     'flywheel', 'ring', 'pinion', 'stud', 'seat', 'nut', 'wiperL', 'wiperR', 'linkage', 'glass', 'holder', 'base', 'can',
     'barrel', 'segments', 'scraper', 'conrod',
+    'spark', 'barrels', 'valves47', 'bowl47', 'thermo',
     'case', 'clips', 'lid', 'element', 'hose', 'core', 'tanks', 'mounts', 'shroud', 'fan', 'hoses', 'recovery',
     'sheet', 'flare', 'cups', 'washers', 'bolts', 'socket', 'lens', 'screws']
   return order.filter(id => byId.has(id)).map(id => byId.get(id))

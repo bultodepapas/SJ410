@@ -4,6 +4,8 @@ En el visor, abre **Corte 3D → Transversal** y mueve el deslizador desde el fr
 
 ![Corte longitudinal del SJ413Q con rayado de las superficies](docs/visor-corte.png)
 
+La [revisión R47](docs/combustion/README.md) reconstruye las cuatro bujías, el carburador de doble cuerpo y la salida de agua al radiador. En **Internos → Bujía, carburador y agua** compara el arranque en frío en F1, el termostato abierto en F105 y los dos cuerpos en carga en F168. En Blender abre la escena 18. La variante de arranque automático es de comparación.
+
 La [revisión R46](docs/asientos/README.md) reconstruye las dos sillas delanteras y la banca trasera. Abre el [banco de asientos](model/SJ413Q_1984_Asientos.blend) para ver la tapicería, las correderas y las bisagras. La escena 17 comparte las piezas con el carro completo.
 
 La [revisión R45](docs/pistones/README.md) reconstruye los cuatro pistones, las bielas y los brazos del cigüeñal. En **Motor** puedes ver el ciclo de 720°. En **Internos → Pistón y biela**, detén el despiece en F112 para inspeccionar la corona, los aros y el bulón. En Blender abre la escena 16.
@@ -45,7 +47,7 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 
 ## Blender
 
-Para editar el carro completo, abre [SJ413Q_1984_R46.blend](model/SJ413Q_1984_R46.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
+Para editar el carro completo, abre [SJ413Q_1984_R47.blend](model/SJ413Q_1984_R47.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
 
 Para revisar los mecanismos de la puerta izquierda, abre [SJ413Q_1984_Herrajes.blend](model/SJ413Q_1984_Herrajes.blend). Compara F1, F34, F66 y F137.
 
@@ -59,7 +61,7 @@ Para ver el despiece, abre [SJ413Q_1984_Despiece.blend](model/SJ413Q_1984_Despie
 | 144–228 | Separación de los sistemas |
 | 276–360 | Ensamblaje |
 
-El despiece utiliza mallas simplificadas del visor. En R46 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
+El despiece utiliza mallas simplificadas del visor. En R47 se conservan tornillería, piezas individuales, modificadores y mecanismos internos. Los [originales de Drive](references/README.md) se conservan en el equipo de trabajo.
 
 ### Trabajar con Codex
 
@@ -69,7 +71,7 @@ La skill local [`$blender-sj413q`](.agents/skills/blender-sj413q/SKILL.md) reún
 
 El [archivo de referencias](references/README.md) conserva los originales, las fotos de repuestos y los planos fuera de la rama pública actual. Consulta [las fuentes y medidas](docs/porton/README.md) y el [manifiesto de Drive](references/SHA256SUMS).
 
-El visor agrupa los 9.500 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 17,57 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
+El visor agrupa los 9.600 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 17,82 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
 
 Las distancias del despiece son ilustrativas. Los recorridos y las medidas de piezas ocultas requieren contraste físico. Las [referencias de SJ410, SJ413, Jimny y Samurai](docs/referencias.md) identifican las diferencias de versión que conviene revisar antes de modelar o comprar piezas.
 
@@ -94,12 +96,12 @@ Las pruebas comprueban los originales, la geometría, las trayectorias, el repar
 
 ### Selección de piezas
 
-El GLB del vehículo agrupa la geometría por sistema y material. El [índice de selección](web/src/pieces.json) asocia los tramos de triángulos a 8.775 objetos identificables de R46. Las caras sin procedencia inequívoca siguen disponibles por sistema. El visor conserva el nombre de origen de Blender y oculta los tramos sin desarmar las mallas.
+El GLB del vehículo agrupa la geometría por sistema y material. El [índice de selección](web/src/pieces.json) asocia los tramos de triángulos a 8.869 objetos identificables de R47. Las caras sin procedencia inequívoca siguen disponibles por sistema. El visor conserva el nombre de origen de Blender y oculta los tramos sin desarmar las mallas.
 
 Al publicar otra exportación del vehículo, usa `node model/pack.mjs --trace` en la carpeta de empaquetado con sus datos de entrada. Una vez copiado el GLB al visor, ejecuta desde la raíz `node scripts/piece-index.mjs ruta/a/trace.json` antes de compilar. Si omites la ruta se usa `.work/raw/trace.json`. El generador comprueba que la huella del GLB coincide con la de la traza.
 
 ## Regenerar desde los originales
 
-El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. El [procedimiento de R43](docs/electricidad/README.md#reproducción) genera las conexiones físicas y la red del visor a partir de R42. El [procedimiento de R44](docs/opticas/README.md#reproducción) genera la óptica frontal y su banco a partir de R43. El [procedimiento de R45](docs/pistones/README.md#reproducción) parte de R44 y actualiza los internos del motor. El [procedimiento de R46](docs/asientos/README.md#reproducción) incorpora los asientos a R45. Para conservar ediciones manuales, trabaja sobre copias independientes.
+El [procedimiento de R35](docs/reparacion/reproducir.md) genera el carro de partida y el banco de herrajes. La [reconstrucción de R36](docs/precision/README.md#reproducción) actualiza el carro, las vistas animadas y el despiece. La [reconstrucción de R37](docs/parabrisas/README.md#reproducción) parte de R36 y sirve de base a la [reconstrucción de R38](docs/lubricacion/README.md#reproducción). La [reconstrucción de R39](docs/admision/README.md#reproducción) usa el carro de R38. El [procedimiento de R40](docs/refrigeracion/README.md#reproducción) incorpora la refrigeración a partir de R39. El [procedimiento de R41](docs/carroceria/README.md#reproducción) actualiza los guardabarros a partir de R40. El [procedimiento de R42](docs/porton/README.md#reproducción) reconstruye el portón a partir de R41. El [procedimiento de R43](docs/electricidad/README.md#reproducción) genera las conexiones físicas y la red del visor a partir de R42. El [procedimiento de R44](docs/opticas/README.md#reproducción) genera la óptica frontal y su banco a partir de R43. El [procedimiento de R45](docs/pistones/README.md#reproducción) parte de R44 y actualiza los internos del motor. El [procedimiento de R46](docs/asientos/README.md#reproducción) incorpora los asientos a R45. El [procedimiento de R47](docs/combustion/README.md#reproducción) añade las bujías, el carburador y el termostato a R46. Para conservar ediciones manuales, trabaja sobre copias independientes.
 
 El símbolo de Suzuki procede de Simple Icons 14.15.0. Las fuentes locales son Barlow Condensed y Manrope. Los iconos de los controles son de Lucide.

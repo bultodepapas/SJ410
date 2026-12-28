@@ -46,6 +46,7 @@ const rigBars = $$('#pistons span')
 const rigs = {
   engine: { start: 31, span: 120, seconds: 5, eye: [-.48,.27,1] },
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
+  combustion: { probe: 'thermo', axis: 'y', sign: -1, travel: 'Termostato', start: 1, span: 240, seconds: 10, eye: [-.16,.94,1] },
   piston: { start: 1, span: 240, seconds: 10, eye: [-1.15,.37,1] },
   starter: { probe: 'pinion', axis: 'x', travel: 'Avance', start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
   fender: { probe: 'lens', axis: 'z', travel: 'Tulipa', start: 1, span: 160, seconds: 160/24, eye: [.74,.42,1] },
@@ -284,7 +285,7 @@ function separate(t) {
       $('#travel').textContent = 'Barrido  ' + angle.toLocaleString('es-CO', { maximumFractionDigits: 1 }) + '°'
     }
     if (active.probe) {
-      const mm = (active.probe.position[active.axis] - active.zero)*1000
+      const mm = (active.probe.position[active.axis] - active.zero)*1000*(rigs[mode].sign ?? 1)
       $('#travel').textContent = rigs[mode].travel + '  ' + millimeters.format(Math.max(0,mm)) + ' mm'
     }
   } else if (parts()) {
@@ -309,7 +310,7 @@ function display(gltf) {
   if (hardware) hardwareFinish(active.scene)
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
   if (mode === 'wipers' && !active.arm) setupWipers(active)
-  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender','piston'].includes(mode), mode)
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender','piston','combustion'].includes(mode), mode)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
     active.mixer = new AnimationMixer(active.scene)
@@ -323,6 +324,7 @@ function display(gltf) {
     const id = rigs[mode].probe
     const group = active.systems.find(g => g.userData.id === id)
     let root = group.meshes[0]
+    if (mode === 'combustion') root = group.meshes.find(m=>m.userData.part==='Plato de cierre')
     if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
     while (root.parent !== active.scene) root = root.parent
     active.probe = root

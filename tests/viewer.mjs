@@ -223,7 +223,7 @@ try {
     await page.waitForSelector('#viewer[data-mode=' + id + ']:not(.loading)')
     assert.equal(await page.locator('output').textContent(), 'F' + start)
     assert.equal(await page.locator('nav [data-mode=internals]').getAttribute('aria-pressed'),'true')
-    assert.equal(await page.locator('#items .item').count(),({piston:4,fender:8,cooling:7,air:5,wipers:4})[id] ?? 3)
+    assert.equal(await page.locator('#items .item').count(),({combustion:5,piston:4,fender:8,cooling:7,air:5,wipers:4})[id] ?? 3)
   }
   async function inspectPiston() {
     await chooseRig('piston',1)
@@ -234,6 +234,16 @@ try {
     assert.equal(await page.locator('output').textContent(),'F241')
   }
   await inspectPiston()
+  await inspectCombustion()
+  async function inspectCombustion() {
+    await chooseRig('combustion',1)
+    await page.locator('#distance').fill('167')
+    assert.equal(await page.locator('output').textContent(),'F168')
+    assert.match(await page.locator('#travel').textContent(),/8[,.]50 mm/)
+    await shot(page.viewportSize().width < 800 ? 'mobile-combustion' : 'combustion')
+    await page.locator('#distance').press('End')
+    assert.match(await page.locator('#travel').textContent(),/0[,.]00 mm/)
+  }
   async function inspectFender() {
     await chooseRig('fender',1)
     await page.locator('#distance').fill('80')
@@ -354,6 +364,7 @@ try {
   await chooseRig('starter',505)
   await shot('mobile-starter')
   await inspectPiston()
+  await inspectCombustion()
   await chooseRig('wipers',333)
   await shot('mobile-wipers')
   await chooseRig('oil',1)

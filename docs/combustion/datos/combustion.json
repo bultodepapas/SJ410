@@ -1,0 +1,1269 @@
+{
+ "parts": {
+  "Rosca M14 × 1,25": {
+   "group": "spark",
+   "faces": 15680,
+   "driver": null
+  },
+  "Arandela de asiento": {
+   "group": "spark",
+   "faces": 576,
+   "driver": null
+  },
+  "Cuerpo niquelado": {
+   "group": "spark",
+   "faces": 768,
+   "driver": null
+  },
+  "Hexágono 20,8": {
+   "group": "spark",
+   "faces": 406,
+   "driver": null
+  },
+  "Engaste": {
+   "group": "spark",
+   "faces": 384,
+   "driver": null
+  },
+  "Aislador acanalado": {
+   "group": "spark",
+   "faces": 1984,
+   "driver": null
+  },
+  "Electrodo central": {
+   "group": "spark",
+   "faces": 34,
+   "driver": null
+  },
+  "Terminal SAE": {
+   "group": "spark",
+   "faces": 640,
+   "driver": null
+  },
+  "Núcleo de terminal": {
+   "group": "spark",
+   "faces": 34,
+   "driver": null
+  },
+  "Patilla de masa": {
+   "group": "spark",
+   "faces": 32,
+   "driver": null
+  },
+  "Clip de alta": {
+   "group": "leads",
+   "faces": 192,
+   "driver": null
+  },
+  "Contacto de cable": {
+   "group": "leads",
+   "faces": 26,
+   "driver": null
+  },
+  "Venturi primario": {
+   "group": "barrels",
+   "faces": 1016,
+   "driver": null
+  },
+  "Difusor primario": {
+   "group": "barrels",
+   "faces": 494,
+   "driver": null
+  },
+  "Surtidor primario": {
+   "group": "barrels",
+   "faces": 128,
+   "driver": null
+  },
+  "Labio primario": {
+   "group": "barrels",
+   "faces": 448,
+   "driver": null
+  },
+  "Fijación mariposa primaria 1": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "primary"
+  },
+  "Fijación mariposa primaria 2": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "primary"
+  },
+  "Mariposa primaria": {
+   "group": "valves47",
+   "faces": 118,
+   "driver": "primary"
+  },
+  "Eje de mariposa primaria": {
+   "group": "valves47",
+   "faces": 158,
+   "driver": "primary"
+  },
+  "Venturi secundario": {
+   "group": "barrels",
+   "faces": 938,
+   "driver": null
+  },
+  "Difusor secundario": {
+   "group": "barrels",
+   "faces": 494,
+   "driver": null
+  },
+  "Surtidor secundario": {
+   "group": "barrels",
+   "faces": 128,
+   "driver": null
+  },
+  "Labio secundario": {
+   "group": "barrels",
+   "faces": 448,
+   "driver": null
+  },
+  "Fijación mariposa secundaria 1": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "secondary"
+  },
+  "Fijación mariposa secundaria 2": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "secondary"
+  },
+  "Mariposa secundaria": {
+   "group": "valves47",
+   "faces": 118,
+   "driver": "secondary"
+  },
+  "Eje de mariposa secundaria": {
+   "group": "valves47",
+   "faces": 158,
+   "driver": "secondary"
+  },
+  "Fijación estrangulador 1": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "choke"
+  },
+  "Fijación estrangulador 2": {
+   "group": "valves47",
+   "faces": 228,
+   "driver": "choke"
+  },
+  "Estrangulador": {
+   "group": "valves47",
+   "faces": 118,
+   "driver": "choke"
+  },
+  "Eje de estrangulador": {
+   "group": "valves47",
+   "faces": 158,
+   "driver": "choke"
+  },
+  "Muelle de cierre": {
+   "group": "barrels",
+   "faces": 1602,
+   "driver": null
+  },
+  "Casquillo de mando": {
+   "group": "barrels",
+   "faces": 144,
+   "driver": null
+  },
+  "Puente de cuerpos": {
+   "group": "barrels",
+   "faces": 6,
+   "driver": null
+  },
+  "Cuba": {
+   "group": "bowl47",
+   "faces": 212,
+   "driver": null
+  },
+  "Marco de cuba": {
+   "group": "bowl47",
+   "faces": 12,
+   "driver": null
+  },
+  "Chiclé 1": {
+   "group": "bowl47",
+   "faces": 192,
+   "driver": null
+  },
+  "Chiclé 2": {
+   "group": "bowl47",
+   "faces": 192,
+   "driver": null
+  },
+  "Flotador": {
+   "group": "bowl47",
+   "faces": 54,
+   "driver": null
+  },
+  "Eje de flotador": {
+   "group": "bowl47",
+   "faces": 30,
+   "driver": null
+  },
+  "Lengüeta de flotador": {
+   "group": "bowl47",
+   "faces": 6,
+   "driver": null
+  },
+  "Brazo de flotador": {
+   "group": "bowl47",
+   "faces": 6,
+   "driver": null
+  },
+  "Asiento de aguja": {
+   "group": "bowl47",
+   "faces": 128,
+   "driver": null
+  },
+  "Aguja de entrada": {
+   "group": "bowl47",
+   "faces": 26,
+   "driver": null
+  },
+  "Tope de aguja": {
+   "group": "bowl47",
+   "faces": 34,
+   "driver": null
+  },
+  "Horquilla de aguja": {
+   "group": "bowl47",
+   "faces": 8,
+   "driver": null
+  },
+  "Cápsula de arranque": {
+   "group": "bowl47",
+   "faces": 442,
+   "driver": null
+  },
+  "Termocera del carburador": {
+   "group": "bowl47",
+   "faces": 38,
+   "driver": null
+  },
+  "Tapa de termocera": {
+   "group": "bowl47",
+   "faces": 50,
+   "driver": null
+  },
+  "Tornillo de cápsula 1": {
+   "group": "bowl47",
+   "faces": 8,
+   "driver": null
+  },
+  "Tornillo de cápsula 2": {
+   "group": "bowl47",
+   "faces": 8,
+   "driver": null
+  },
+  "Tornillo de cápsula 3": {
+   "group": "bowl47",
+   "faces": 8,
+   "driver": null
+  },
+  "Brida Ø52": {
+   "group": "thermo",
+   "faces": 412,
+   "driver": null
+  },
+  "Purgador": {
+   "group": "thermo",
+   "faces": 192,
+   "driver": null
+  },
+  "Vástago fijo": {
+   "group": "thermo",
+   "faces": 34,
+   "driver": null
+  },
+  "Plato de cierre": {
+   "group": "thermo",
+   "faces": 192,
+   "driver": "lift"
+  },
+  "Cápsula de cera": {
+   "group": "thermo",
+   "faces": 704,
+   "driver": "lift"
+  },
+  "Apoyo inferior": {
+   "group": "thermo",
+   "faces": 192,
+   "driver": null
+  },
+  "Pata -1": {
+   "group": "thermo",
+   "faces": 6,
+   "driver": null
+  },
+  "Puente -1": {
+   "group": "thermo",
+   "faces": 8,
+   "driver": null
+  },
+  "Pata 1": {
+   "group": "thermo",
+   "faces": 6,
+   "driver": null
+  },
+  "Puente 1": {
+   "group": "thermo",
+   "faces": 8,
+   "driver": null
+  },
+  "Resorte de retorno": {
+   "group": "thermo",
+   "faces": 1802,
+   "driver": "spring"
+  },
+  "Cazoleta": {
+   "group": "coolant",
+   "faces": 704,
+   "driver": null
+  },
+  "Junta de agua": {
+   "group": "coolant",
+   "faces": 192,
+   "driver": null
+  },
+  "Tapa de termostato": {
+   "group": "coolant",
+   "faces": 448,
+   "driver": null
+  },
+  "Base de tapa -1": {
+   "group": "coolant",
+   "faces": 160,
+   "driver": null
+  },
+  "Oreja de tapa -1": {
+   "group": "coolant",
+   "faces": 160,
+   "driver": null
+  },
+  "Espárrago de tapa -1": {
+   "group": "coolant",
+   "faces": 26,
+   "driver": null
+  },
+  "Cabeza de fijación -1": {
+   "group": "coolant",
+   "faces": 8,
+   "driver": null
+  },
+  "Base de tapa 1": {
+   "group": "coolant",
+   "faces": 160,
+   "driver": null
+  },
+  "Oreja de tapa 1": {
+   "group": "coolant",
+   "faces": 160,
+   "driver": null
+  },
+  "Espárrago de tapa 1": {
+   "group": "coolant",
+   "faces": 26,
+   "driver": null
+  },
+  "Cabeza de fijación 1": {
+   "group": "coolant",
+   "faces": 8,
+   "driver": null
+  },
+  "Capuchón de alta": {
+   "group": "leads",
+   "faces": 1792,
+   "driver": null
+  },
+  "Alimentación de termocera": {
+   "group": "plumbing",
+   "faces": 1480,
+   "driver": null
+  },
+  "Abrazadera alimentación de termocera 1": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Espiga alimentación de termocera 1": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Abrazadera alimentación de termocera 2": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Espiga alimentación de termocera 2": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Retorno de termocera": {
+   "group": "plumbing",
+   "faces": 2200,
+   "driver": null
+  },
+  "Abrazadera retorno de termocera 1": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Espiga retorno de termocera 1": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Abrazadera retorno de termocera 2": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  },
+  "Espiga retorno de termocera 2": {
+   "group": "plumbing",
+   "faces": 96,
+   "driver": null
+  }
+ },
+ "removed": [
+  "Spark plug",
+  "HT boot",
+  "Spark plug.001",
+  "HT boot.001",
+  "Spark plug.002",
+  "HT boot.002",
+  "Spark plug.003",
+  "HT boot.003",
+  "Carburettor barrel",
+  "Carburettor barrel.001",
+  "Intake throat",
+  "Intake throat.001",
+  "Choke body",
+  "Choke cover",
+  "Throttle spindle",
+  "Throttle spring",
+  "Float chamber",
+  "Jet holder",
+  "Water outlet flange",
+  "Hose flange ear",
+  "Hose flange ear.001",
+  "Washer.556",
+  "Washer.557",
+  "Hex fastener.556",
+  "Hex fastener.557"
+ ],
+ "physical": {
+  "R47 / Rosca M14 × 1,25 1": {
+   "object": "R47 / Rosca M14 × 1,25 1",
+   "group": "spark"
+  },
+  "R47 / Arandela de asiento 1": {
+   "object": "R47 / Arandela de asiento 1",
+   "group": "spark"
+  },
+  "R47 / Cuerpo niquelado 1": {
+   "object": "R47 / Cuerpo niquelado 1",
+   "group": "spark"
+  },
+  "R47 / Hexágono 20,8 1": {
+   "object": "R47 / Hexágono 20,8 1",
+   "group": "spark"
+  },
+  "R47 / Engaste 1": {
+   "object": "R47 / Engaste 1",
+   "group": "spark"
+  },
+  "R47 / Aislador acanalado 1": {
+   "object": "R47 / Aislador acanalado 1",
+   "group": "spark"
+  },
+  "R47 / Electrodo central 1": {
+   "object": "R47 / Electrodo central 1",
+   "group": "spark"
+  },
+  "R47 / Terminal SAE 1": {
+   "object": "R47 / Terminal SAE 1",
+   "group": "spark"
+  },
+  "R47 / Núcleo de terminal 1": {
+   "object": "R47 / Núcleo de terminal 1",
+   "group": "spark"
+  },
+  "R47 / Patilla de masa 1": {
+   "object": "R47 / Patilla de masa 1",
+   "group": "spark"
+  },
+  "R47 / Clip de alta 1": {
+   "object": "R47 / Clip de alta 1",
+   "group": "leads"
+  },
+  "R47 / Contacto de cable 1": {
+   "object": "R47 / Contacto de cable 1",
+   "group": "leads"
+  },
+  "R47 / Capuchón de alta 1": {
+   "object": "R47 / Capuchón de alta 1",
+   "group": "leads"
+  },
+  "R47 / Rosca M14 × 1,25 2": {
+   "object": "R47 / Rosca M14 × 1,25 2",
+   "group": "spark"
+  },
+  "R47 / Arandela de asiento 2": {
+   "object": "R47 / Arandela de asiento 2",
+   "group": "spark"
+  },
+  "R47 / Cuerpo niquelado 2": {
+   "object": "R47 / Cuerpo niquelado 2",
+   "group": "spark"
+  },
+  "R47 / Hexágono 20,8 2": {
+   "object": "R47 / Hexágono 20,8 2",
+   "group": "spark"
+  },
+  "R47 / Engaste 2": {
+   "object": "R47 / Engaste 2",
+   "group": "spark"
+  },
+  "R47 / Aislador acanalado 2": {
+   "object": "R47 / Aislador acanalado 2",
+   "group": "spark"
+  },
+  "R47 / Electrodo central 2": {
+   "object": "R47 / Electrodo central 2",
+   "group": "spark"
+  },
+  "R47 / Terminal SAE 2": {
+   "object": "R47 / Terminal SAE 2",
+   "group": "spark"
+  },
+  "R47 / Núcleo de terminal 2": {
+   "object": "R47 / Núcleo de terminal 2",
+   "group": "spark"
+  },
+  "R47 / Patilla de masa 2": {
+   "object": "R47 / Patilla de masa 2",
+   "group": "spark"
+  },
+  "R47 / Clip de alta 2": {
+   "object": "R47 / Clip de alta 2",
+   "group": "leads"
+  },
+  "R47 / Contacto de cable 2": {
+   "object": "R47 / Contacto de cable 2",
+   "group": "leads"
+  },
+  "R47 / Capuchón de alta 2": {
+   "object": "R47 / Capuchón de alta 2",
+   "group": "leads"
+  },
+  "R47 / Rosca M14 × 1,25 3": {
+   "object": "R47 / Rosca M14 × 1,25 3",
+   "group": "spark"
+  },
+  "R47 / Arandela de asiento 3": {
+   "object": "R47 / Arandela de asiento 3",
+   "group": "spark"
+  },
+  "R47 / Cuerpo niquelado 3": {
+   "object": "R47 / Cuerpo niquelado 3",
+   "group": "spark"
+  },
+  "R47 / Hexágono 20,8 3": {
+   "object": "R47 / Hexágono 20,8 3",
+   "group": "spark"
+  },
+  "R47 / Engaste 3": {
+   "object": "R47 / Engaste 3",
+   "group": "spark"
+  },
+  "R47 / Aislador acanalado 3": {
+   "object": "R47 / Aislador acanalado 3",
+   "group": "spark"
+  },
+  "R47 / Electrodo central 3": {
+   "object": "R47 / Electrodo central 3",
+   "group": "spark"
+  },
+  "R47 / Terminal SAE 3": {
+   "object": "R47 / Terminal SAE 3",
+   "group": "spark"
+  },
+  "R47 / Núcleo de terminal 3": {
+   "object": "R47 / Núcleo de terminal 3",
+   "group": "spark"
+  },
+  "R47 / Patilla de masa 3": {
+   "object": "R47 / Patilla de masa 3",
+   "group": "spark"
+  },
+  "R47 / Clip de alta 3": {
+   "object": "R47 / Clip de alta 3",
+   "group": "leads"
+  },
+  "R47 / Contacto de cable 3": {
+   "object": "R47 / Contacto de cable 3",
+   "group": "leads"
+  },
+  "R47 / Capuchón de alta 3": {
+   "object": "R47 / Capuchón de alta 3",
+   "group": "leads"
+  },
+  "R47 / Rosca M14 × 1,25 4": {
+   "object": "R47 / Rosca M14 × 1,25 4",
+   "group": "spark"
+  },
+  "R47 / Arandela de asiento 4": {
+   "object": "R47 / Arandela de asiento 4",
+   "group": "spark"
+  },
+  "R47 / Cuerpo niquelado 4": {
+   "object": "R47 / Cuerpo niquelado 4",
+   "group": "spark"
+  },
+  "R47 / Hexágono 20,8 4": {
+   "object": "R47 / Hexágono 20,8 4",
+   "group": "spark"
+  },
+  "R47 / Engaste 4": {
+   "object": "R47 / Engaste 4",
+   "group": "spark"
+  },
+  "R47 / Aislador acanalado 4": {
+   "object": "R47 / Aislador acanalado 4",
+   "group": "spark"
+  },
+  "R47 / Electrodo central 4": {
+   "object": "R47 / Electrodo central 4",
+   "group": "spark"
+  },
+  "R47 / Terminal SAE 4": {
+   "object": "R47 / Terminal SAE 4",
+   "group": "spark"
+  },
+  "R47 / Núcleo de terminal 4": {
+   "object": "R47 / Núcleo de terminal 4",
+   "group": "spark"
+  },
+  "R47 / Patilla de masa 4": {
+   "object": "R47 / Patilla de masa 4",
+   "group": "spark"
+  },
+  "R47 / Clip de alta 4": {
+   "object": "R47 / Clip de alta 4",
+   "group": "leads"
+  },
+  "R47 / Contacto de cable 4": {
+   "object": "R47 / Contacto de cable 4",
+   "group": "leads"
+  },
+  "R47 / Capuchón de alta 4": {
+   "object": "R47 / Capuchón de alta 4",
+   "group": "leads"
+  },
+  "R47 / Venturi primario": {
+   "object": "R47 / Venturi primario",
+   "group": "barrels"
+  },
+  "R47 / Difusor primario": {
+   "object": "R47 / Difusor primario",
+   "group": "barrels"
+  },
+  "R47 / Surtidor primario": {
+   "object": "R47 / Surtidor primario",
+   "group": "barrels"
+  },
+  "R47 / Labio primario": {
+   "object": "R47 / Labio primario",
+   "group": "barrels"
+  },
+  "R47 / Fijación mariposa primaria 1": {
+   "object": "R47 / Fijación mariposa primaria 1",
+   "group": "valves47"
+  },
+  "R47 / Fijación mariposa primaria 2": {
+   "object": "R47 / Fijación mariposa primaria 2",
+   "group": "valves47"
+  },
+  "R47 / Mariposa primaria": {
+   "object": "R47 / Mariposa primaria",
+   "group": "valves47"
+  },
+  "R47 / Eje de mariposa primaria": {
+   "object": "R47 / Eje de mariposa primaria",
+   "group": "valves47"
+  },
+  "R47 / Venturi secundario": {
+   "object": "R47 / Venturi secundario",
+   "group": "barrels"
+  },
+  "R47 / Difusor secundario": {
+   "object": "R47 / Difusor secundario",
+   "group": "barrels"
+  },
+  "R47 / Surtidor secundario": {
+   "object": "R47 / Surtidor secundario",
+   "group": "barrels"
+  },
+  "R47 / Labio secundario": {
+   "object": "R47 / Labio secundario",
+   "group": "barrels"
+  },
+  "R47 / Fijación mariposa secundaria 1": {
+   "object": "R47 / Fijación mariposa secundaria 1",
+   "group": "valves47"
+  },
+  "R47 / Fijación mariposa secundaria 2": {
+   "object": "R47 / Fijación mariposa secundaria 2",
+   "group": "valves47"
+  },
+  "R47 / Mariposa secundaria": {
+   "object": "R47 / Mariposa secundaria",
+   "group": "valves47"
+  },
+  "R47 / Eje de mariposa secundaria": {
+   "object": "R47 / Eje de mariposa secundaria",
+   "group": "valves47"
+  },
+  "R47 / Fijación estrangulador 1": {
+   "object": "R47 / Fijación estrangulador 1",
+   "group": "valves47"
+  },
+  "R47 / Fijación estrangulador 2": {
+   "object": "R47 / Fijación estrangulador 2",
+   "group": "valves47"
+  },
+  "R47 / Estrangulador": {
+   "object": "R47 / Estrangulador",
+   "group": "valves47"
+  },
+  "R47 / Eje de estrangulador": {
+   "object": "R47 / Eje de estrangulador",
+   "group": "valves47"
+  },
+  "R47 / Muelle de cierre": {
+   "object": "R47 / Muelle de cierre",
+   "group": "barrels"
+  },
+  "R47 / Casquillo de mando": {
+   "object": "R47 / Casquillo de mando",
+   "group": "barrels"
+  },
+  "R47 / Puente de cuerpos": {
+   "object": "R47 / Puente de cuerpos",
+   "group": "barrels"
+  },
+  "R47 / Cuba": {
+   "object": "R47 / Cuba",
+   "group": "bowl47"
+  },
+  "R47 / Marco de cuba": {
+   "object": "R47 / Marco de cuba",
+   "group": "bowl47"
+  },
+  "R47 / Chiclé 1": {
+   "object": "R47 / Chiclé 1",
+   "group": "bowl47"
+  },
+  "R47 / Chiclé 2": {
+   "object": "R47 / Chiclé 2",
+   "group": "bowl47"
+  },
+  "R47 / Flotador": {
+   "object": "R47 / Flotador",
+   "group": "bowl47"
+  },
+  "R47 / Eje de flotador": {
+   "object": "R47 / Eje de flotador",
+   "group": "bowl47"
+  },
+  "R47 / Lengüeta de flotador": {
+   "object": "R47 / Lengüeta de flotador",
+   "group": "bowl47"
+  },
+  "R47 / Brazo de flotador": {
+   "object": "R47 / Brazo de flotador",
+   "group": "bowl47"
+  },
+  "R47 / Asiento de aguja": {
+   "object": "R47 / Asiento de aguja",
+   "group": "bowl47"
+  },
+  "R47 / Aguja de entrada": {
+   "object": "R47 / Aguja de entrada",
+   "group": "bowl47"
+  },
+  "R47 / Tope de aguja": {
+   "object": "R47 / Tope de aguja",
+   "group": "bowl47"
+  },
+  "R47 / Horquilla de aguja": {
+   "object": "R47 / Horquilla de aguja",
+   "group": "bowl47"
+  },
+  "R47 / Cápsula de arranque": {
+   "object": "R47 / Cápsula de arranque",
+   "group": "bowl47"
+  },
+  "R47 / Termocera del carburador": {
+   "object": "R47 / Termocera del carburador",
+   "group": "bowl47"
+  },
+  "R47 / Tapa de termocera": {
+   "object": "R47 / Tapa de termocera",
+   "group": "bowl47"
+  },
+  "R47 / Tornillo de cápsula 1": {
+   "object": "R47 / Tornillo de cápsula 1",
+   "group": "bowl47"
+  },
+  "R47 / Tornillo de cápsula 2": {
+   "object": "R47 / Tornillo de cápsula 2",
+   "group": "bowl47"
+  },
+  "R47 / Tornillo de cápsula 3": {
+   "object": "R47 / Tornillo de cápsula 3",
+   "group": "bowl47"
+  },
+  "R47 / Brida Ø52": {
+   "object": "R47 / Brida Ø52",
+   "group": "thermo"
+  },
+  "R47 / Purgador": {
+   "object": "R47 / Purgador",
+   "group": "thermo"
+  },
+  "R47 / Vástago fijo": {
+   "object": "R47 / Vástago fijo",
+   "group": "thermo"
+  },
+  "R47 / Plato de cierre": {
+   "object": "R47 / Plato de cierre",
+   "group": "thermo"
+  },
+  "R47 / Cápsula de cera": {
+   "object": "R47 / Cápsula de cera",
+   "group": "thermo"
+  },
+  "R47 / Apoyo inferior": {
+   "object": "R47 / Apoyo inferior",
+   "group": "thermo"
+  },
+  "R47 / Pata -1": {
+   "object": "R47 / Pata -1",
+   "group": "thermo"
+  },
+  "R47 / Puente -1": {
+   "object": "R47 / Puente -1",
+   "group": "thermo"
+  },
+  "R47 / Pata 1": {
+   "object": "R47 / Pata 1",
+   "group": "thermo"
+  },
+  "R47 / Puente 1": {
+   "object": "R47 / Puente 1",
+   "group": "thermo"
+  },
+  "R47 / Resorte de retorno": {
+   "object": "R47 / Resorte de retorno",
+   "group": "thermo"
+  },
+  "R47 / Cazoleta": {
+   "object": "R47 / Cazoleta",
+   "group": "coolant"
+  },
+  "R47 / Junta de agua": {
+   "object": "R47 / Junta de agua",
+   "group": "coolant"
+  },
+  "R47 / Tapa de termostato": {
+   "object": "R47 / Tapa de termostato",
+   "group": "coolant"
+  },
+  "R47 / Base de tapa -1": {
+   "object": "R47 / Base de tapa -1",
+   "group": "coolant"
+  },
+  "R47 / Oreja de tapa -1": {
+   "object": "R47 / Oreja de tapa -1",
+   "group": "coolant"
+  },
+  "R47 / Espárrago de tapa -1": {
+   "object": "R47 / Espárrago de tapa -1",
+   "group": "coolant"
+  },
+  "R47 / Cabeza de fijación -1": {
+   "object": "R47 / Cabeza de fijación -1",
+   "group": "coolant"
+  },
+  "R47 / Base de tapa 1": {
+   "object": "R47 / Base de tapa 1",
+   "group": "coolant"
+  },
+  "R47 / Oreja de tapa 1": {
+   "object": "R47 / Oreja de tapa 1",
+   "group": "coolant"
+  },
+  "R47 / Espárrago de tapa 1": {
+   "object": "R47 / Espárrago de tapa 1",
+   "group": "coolant"
+  },
+  "R47 / Cabeza de fijación 1": {
+   "object": "R47 / Cabeza de fijación 1",
+   "group": "coolant"
+  },
+  "R47 / Alimentación de termocera": {
+   "object": "R47 / Alimentación de termocera",
+   "group": "plumbing"
+  },
+  "R47 / Abrazadera alimentación de termocera 1": {
+   "object": "R47 / Abrazadera alimentación de termocera 1",
+   "group": "plumbing"
+  },
+  "R47 / Espiga alimentación de termocera 1": {
+   "object": "R47 / Espiga alimentación de termocera 1",
+   "group": "plumbing"
+  },
+  "R47 / Abrazadera alimentación de termocera 2": {
+   "object": "R47 / Abrazadera alimentación de termocera 2",
+   "group": "plumbing"
+  },
+  "R47 / Espiga alimentación de termocera 2": {
+   "object": "R47 / Espiga alimentación de termocera 2",
+   "group": "plumbing"
+  },
+  "R47 / Retorno de termocera": {
+   "object": "R47 / Retorno de termocera",
+   "group": "plumbing"
+  },
+  "R47 / Abrazadera retorno de termocera 1": {
+   "object": "R47 / Abrazadera retorno de termocera 1",
+   "group": "plumbing"
+  },
+  "R47 / Espiga retorno de termocera 1": {
+   "object": "R47 / Espiga retorno de termocera 1",
+   "group": "plumbing"
+  },
+  "R47 / Abrazadera retorno de termocera 2": {
+   "object": "R47 / Abrazadera retorno de termocera 2",
+   "group": "plumbing"
+  },
+  "R47 / Espiga retorno de termocera 2": {
+   "object": "R47 / Espiga retorno de termocera 2",
+   "group": "plumbing"
+  }
+ },
+ "machined": [
+  "Eight-valve cylinder head",
+  "Cylinder head flange",
+  "Cylinder head flange.001",
+  "Cylinder head flange.002",
+  "Port flange",
+  "Port flange.002",
+  "Port flange.004",
+  "Port flange.006",
+  "Carb base",
+  "Carb base.001",
+  "Carb base.002",
+  "Inlet plenum",
+  "Carb hat",
+  "Bowl flange",
+  "Bowl flange.001",
+  "Carb base.002",
+  "Throttle quadrant",
+  "Eight-valve cylinder head",
+  "Cylinder head flange.001",
+  "Cylinder head flange.002",
+  "Rocker gasket",
+  "SOHC rocker cover",
+  "Valve cover lip"
+ ],
+ "tests": {
+  "sweep": {
+   "frames": 241,
+   "moving": [
+    "Fijación mariposa primaria 1",
+    "Fijación mariposa primaria 2",
+    "Mariposa primaria",
+    "Eje de mariposa primaria",
+    "Fijación mariposa secundaria 1",
+    "Fijación mariposa secundaria 2",
+    "Mariposa secundaria",
+    "Eje de mariposa secundaria",
+    "Fijación estrangulador 1",
+    "Fijación estrangulador 2",
+    "Estrangulador",
+    "Eje de estrangulador",
+    "Plato de cierre",
+    "Cápsula de cera",
+    "Resorte de retorno"
+   ],
+   "fixed": [
+    "Venturi primario",
+    "Difusor primario",
+    "Surtidor primario",
+    "Labio primario",
+    "Venturi secundario",
+    "Difusor secundario",
+    "Surtidor secundario",
+    "Labio secundario",
+    "Muelle de cierre",
+    "Casquillo de mando",
+    "Puente de cuerpos",
+    "Cuba",
+    "Marco de cuba",
+    "Chiclé 1",
+    "Chiclé 2",
+    "Flotador",
+    "Eje de flotador",
+    "Lengüeta de flotador",
+    "Brazo de flotador",
+    "Asiento de aguja",
+    "Aguja de entrada",
+    "Tope de aguja",
+    "Horquilla de aguja",
+    "Cápsula de arranque",
+    "Termocera del carburador",
+    "Tapa de termocera",
+    "Tornillo de cápsula 1",
+    "Tornillo de cápsula 2",
+    "Tornillo de cápsula 3",
+    "Brida Ø52",
+    "Purgador",
+    "Vástago fijo",
+    "Apoyo inferior",
+    "Pata -1",
+    "Puente -1",
+    "Pata 1",
+    "Puente 1"
+   ],
+   "contacts": {
+    "Plato de cierre / Brida Ø52": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     241
+    ]
+   }
+  }
+ },
+ "leads": [
+  {
+   "end": [
+    58.0,
+    -131.5,
+    556.4000244140625
+   ],
+   "seat": [
+    74.09830474853516,
+    -37.87565612792969,
+    479.80596923828125
+   ],
+   "axis": [
+    -0.13192087411880493,
+    -0.7672240138053894,
+    0.627665638923645
+   ]
+  },
+  {
+   "end": [
+    144.0,
+    -131.5,
+    556.4000244140625
+   ],
+   "seat": [
+    160.09829711914062,
+    -37.87565612792969,
+    479.80596923828125
+   ],
+   "axis": [
+    -0.13192087411880493,
+    -0.7672240138053894,
+    0.627665638923645
+   ]
+  },
+  {
+   "end": [
+    230.0,
+    -131.5,
+    556.4000244140625
+   ],
+   "seat": [
+    246.09829711914062,
+    -37.87565612792969,
+    479.80596923828125
+   ],
+   "axis": [
+    -0.13192087411880493,
+    -0.7672240138053894,
+    0.627665638923645
+   ]
+  },
+  {
+   "end": [
+    316.0,
+    -131.5,
+    556.4000244140625
+   ],
+   "seat": [
+    332.0982971191406,
+    -37.87565612792969,
+    479.80596923828125
+   ],
+   "axis": [
+    -0.13192087411880493,
+    -0.7672240138053894,
+    0.627665638923645
+   ]
+  }
+ ],
+ "profiles": [
+  "Cylinder head flange",
+  "Cylinder head flange.001",
+  "Cylinder head flange.002",
+  "Port flange",
+  "Port flange.002",
+  "Port flange.004",
+  "Port flange.006",
+  "Carb base",
+  "Carb base.001",
+  "Carb base.002",
+  "Inlet plenum",
+  "Carb hat",
+  "Bowl flange",
+  "Bowl flange.001",
+  "Throttle quadrant",
+  "Rocker gasket",
+  "SOHC rocker cover",
+  "Valve cover lip"
+ ],
+ "bench": {
+  "1": [
+   8,
+   10,
+   1,
+   0
+  ],
+  "33": [
+   26,
+   8,
+   1,
+   0
+  ],
+  "69": [
+   88,
+   4,
+   1,
+   0
+  ],
+  "105": [
+   88,
+   4,
+   1,
+   8.5
+  ],
+  "135": [
+   88,
+   48,
+   1,
+   8.5
+  ],
+  "168": [
+   88,
+   84,
+   81,
+   8.5
+  ],
+  "184": [
+   88,
+   84,
+   81,
+   8.5
+  ],
+  "210": [
+   88,
+   4,
+   1,
+   8.5
+  ],
+  "241": [
+   8,
+   10,
+   1,
+   0
+  ]
+ }
+}

@@ -294,8 +294,8 @@ export function studio(canvas, onNavigate, sectionPanel) {
     setup(model, parts, nextMode) {
       mode = nextMode
       // Conservar contraste entre los rieles cromados y el fondo del banco.
-      scene.environmentIntensity = mode === 'piston' ? .46 : .94
-      renderer.toneMappingExposure = mode === 'piston' ? .81 : 1.04
+      scene.environmentIntensity = ['piston','combustion'].includes(mode) ? .46 : .94
+      renderer.toneMappingExposure = ['piston','combustion'].includes(mode) ? .81 : 1.04
       mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : 137
       measurePanel()
       if (active) scene.remove(active)

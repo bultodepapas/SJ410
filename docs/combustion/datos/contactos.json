@@ -1,0 +1,488 @@
+{
+  "frame": 31,
+  "neighbors": 85,
+  "contacts": {
+    "R47 / Rosca M14 × 1,25 1": [
+      "R47 / Cuerpo niquelado 1",
+      "R47 / Patilla de masa 1"
+    ],
+    "R47 / Arandela de asiento 1": [
+      "Eight-valve cylinder head",
+      "R47 / Cuerpo niquelado 1"
+    ],
+    "R47 / Cuerpo niquelado 1": [
+      "R47 / Aislador acanalado 1",
+      "R47 / Arandela de asiento 1",
+      "R47 / Hexágono 20,8 1",
+      "R47 / Rosca M14 × 1,25 1"
+    ],
+    "R47 / Hexágono 20,8 1": [
+      "R47 / Cuerpo niquelado 1",
+      "R47 / Engaste 1"
+    ],
+    "R47 / Engaste 1": [
+      "R47 / Hexágono 20,8 1"
+    ],
+    "R47 / Aislador acanalado 1": [
+      "R47 / Cuerpo niquelado 1",
+      "R47 / Terminal SAE 1"
+    ],
+    "R47 / Electrodo central 1": [
+      "R47 / Núcleo de terminal 1"
+    ],
+    "R47 / Terminal SAE 1": [
+      "R47 / Aislador acanalado 1",
+      "R47 / Contacto de cable 1"
+    ],
+    "R47 / Núcleo de terminal 1": [
+      "R47 / Contacto de cable 1",
+      "R47 / Electrodo central 1"
+    ],
+    "R47 / Patilla de masa 1": [
+      "R47 / Rosca M14 × 1,25 1"
+    ],
+    "R47 / Clip de alta 1": [],
+    "R47 / Contacto de cable 1": [
+      "Plug lead 1",
+      "R47 / Núcleo de terminal 1",
+      "R47 / Terminal SAE 1"
+    ],
+    "R47 / Capuchón de alta 1": [
+      "Plug lead 1"
+    ],
+    "R47 / Rosca M14 × 1,25 2": [
+      "R47 / Cuerpo niquelado 2",
+      "R47 / Patilla de masa 2"
+    ],
+    "R47 / Arandela de asiento 2": [
+      "Eight-valve cylinder head",
+      "R47 / Cuerpo niquelado 2"
+    ],
+    "R47 / Cuerpo niquelado 2": [
+      "R47 / Aislador acanalado 2",
+      "R47 / Arandela de asiento 2",
+      "R47 / Hexágono 20,8 2",
+      "R47 / Rosca M14 × 1,25 2"
+    ],
+    "R47 / Hexágono 20,8 2": [
+      "R47 / Cuerpo niquelado 2",
+      "R47 / Engaste 2"
+    ],
+    "R47 / Engaste 2": [
+      "R47 / Hexágono 20,8 2"
+    ],
+    "R47 / Aislador acanalado 2": [
+      "R47 / Cuerpo niquelado 2",
+      "R47 / Terminal SAE 2"
+    ],
+    "R47 / Electrodo central 2": [
+      "R47 / Núcleo de terminal 2"
+    ],
+    "R47 / Terminal SAE 2": [
+      "R47 / Aislador acanalado 2",
+      "R47 / Contacto de cable 2"
+    ],
+    "R47 / Núcleo de terminal 2": [
+      "R47 / Contacto de cable 2",
+      "R47 / Electrodo central 2"
+    ],
+    "R47 / Patilla de masa 2": [
+      "R47 / Rosca M14 × 1,25 2"
+    ],
+    "R47 / Clip de alta 2": [],
+    "R47 / Contacto de cable 2": [
+      "Plug lead 2",
+      "R47 / Núcleo de terminal 2",
+      "R47 / Terminal SAE 2"
+    ],
+    "R47 / Capuchón de alta 2": [
+      "Plug lead 2"
+    ],
+    "R47 / Rosca M14 × 1,25 3": [
+      "R47 / Cuerpo niquelado 3",
+      "R47 / Patilla de masa 3"
+    ],
+    "R47 / Arandela de asiento 3": [
+      "Eight-valve cylinder head",
+      "R47 / Cuerpo niquelado 3"
+    ],
+    "R47 / Cuerpo niquelado 3": [
+      "R47 / Aislador acanalado 3",
+      "R47 / Arandela de asiento 3",
+      "R47 / Hexágono 20,8 3",
+      "R47 / Rosca M14 × 1,25 3"
+    ],
+    "R47 / Hexágono 20,8 3": [
+      "R47 / Cuerpo niquelado 3",
+      "R47 / Engaste 3"
+    ],
+    "R47 / Engaste 3": [
+      "R47 / Hexágono 20,8 3"
+    ],
+    "R47 / Aislador acanalado 3": [
+      "R47 / Cuerpo niquelado 3",
+      "R47 / Terminal SAE 3"
+    ],
+    "R47 / Electrodo central 3": [
+      "R47 / Núcleo de terminal 3"
+    ],
+    "R47 / Terminal SAE 3": [
+      "R47 / Aislador acanalado 3",
+      "R47 / Contacto de cable 3"
+    ],
+    "R47 / Núcleo de terminal 3": [
+      "R47 / Contacto de cable 3",
+      "R47 / Electrodo central 3"
+    ],
+    "R47 / Patilla de masa 3": [
+      "R47 / Rosca M14 × 1,25 3"
+    ],
+    "R47 / Clip de alta 3": [],
+    "R47 / Contacto de cable 3": [
+      "Plug lead 3",
+      "R47 / Núcleo de terminal 3",
+      "R47 / Terminal SAE 3"
+    ],
+    "R47 / Capuchón de alta 3": [
+      "Plug lead 3"
+    ],
+    "R47 / Rosca M14 × 1,25 4": [
+      "R47 / Cuerpo niquelado 4",
+      "R47 / Patilla de masa 4"
+    ],
+    "R47 / Arandela de asiento 4": [
+      "Eight-valve cylinder head",
+      "R47 / Cuerpo niquelado 4"
+    ],
+    "R47 / Cuerpo niquelado 4": [
+      "R47 / Aislador acanalado 4",
+      "R47 / Arandela de asiento 4",
+      "R47 / Hexágono 20,8 4",
+      "R47 / Rosca M14 × 1,25 4"
+    ],
+    "R47 / Hexágono 20,8 4": [
+      "R47 / Cuerpo niquelado 4",
+      "R47 / Engaste 4"
+    ],
+    "R47 / Engaste 4": [
+      "R47 / Hexágono 20,8 4"
+    ],
+    "R47 / Aislador acanalado 4": [
+      "R47 / Cuerpo niquelado 4",
+      "R47 / Terminal SAE 4"
+    ],
+    "R47 / Electrodo central 4": [
+      "R47 / Núcleo de terminal 4"
+    ],
+    "R47 / Terminal SAE 4": [
+      "R47 / Aislador acanalado 4",
+      "R47 / Contacto de cable 4"
+    ],
+    "R47 / Núcleo de terminal 4": [
+      "R47 / Contacto de cable 4",
+      "R47 / Electrodo central 4"
+    ],
+    "R47 / Patilla de masa 4": [
+      "R47 / Rosca M14 × 1,25 4"
+    ],
+    "R47 / Clip de alta 4": [],
+    "R47 / Contacto de cable 4": [
+      "Plug lead 4",
+      "R47 / Núcleo de terminal 4",
+      "R47 / Terminal SAE 4"
+    ],
+    "R47 / Capuchón de alta 4": [
+      "Plug lead 4"
+    ],
+    "R47 / Venturi primario": [
+      "Carb base.002",
+      "R47 / Labio primario",
+      "R47 / Puente de cuerpos"
+    ],
+    "R47 / Difusor primario": [
+      "R47 / Surtidor primario"
+    ],
+    "R47 / Surtidor primario": [
+      "R47 / Difusor primario"
+    ],
+    "R47 / Labio primario": [
+      "R47 / Venturi primario"
+    ],
+    "R47 / Fijación mariposa primaria 1": [
+      "R47 / Eje de mariposa primaria"
+    ],
+    "R47 / Fijación mariposa primaria 2": [
+      "R47 / Eje de mariposa primaria"
+    ],
+    "R47 / Mariposa primaria": [],
+    "R47 / Eje de mariposa primaria": [
+      "R47 / Fijación mariposa primaria 1",
+      "R47 / Fijación mariposa primaria 2"
+    ],
+    "R47 / Venturi secundario": [
+      "Carb base.002",
+      "R47 / Cápsula de arranque",
+      "R47 / Labio secundario",
+      "R47 / Puente de cuerpos"
+    ],
+    "R47 / Difusor secundario": [
+      "R47 / Surtidor secundario"
+    ],
+    "R47 / Surtidor secundario": [
+      "R47 / Difusor secundario"
+    ],
+    "R47 / Labio secundario": [
+      "R47 / Venturi secundario"
+    ],
+    "R47 / Fijación mariposa secundaria 1": [
+      "R47 / Eje de mariposa secundaria"
+    ],
+    "R47 / Fijación mariposa secundaria 2": [
+      "R47 / Eje de mariposa secundaria"
+    ],
+    "R47 / Mariposa secundaria": [],
+    "R47 / Eje de mariposa secundaria": [
+      "R47 / Fijación mariposa secundaria 1",
+      "R47 / Fijación mariposa secundaria 2"
+    ],
+    "R47 / Fijación estrangulador 1": [
+      "R47 / Eje de estrangulador"
+    ],
+    "R47 / Fijación estrangulador 2": [
+      "R47 / Eje de estrangulador"
+    ],
+    "R47 / Estrangulador": [],
+    "R47 / Eje de estrangulador": [
+      "R47 / Fijación estrangulador 1",
+      "R47 / Fijación estrangulador 2"
+    ],
+    "R47 / Muelle de cierre": [],
+    "R47 / Casquillo de mando": [
+      "Throttle quadrant"
+    ],
+    "R47 / Puente de cuerpos": [
+      "R47 / Venturi primario",
+      "R47 / Venturi secundario"
+    ],
+    "R47 / Cuba": [
+      "Bowl flange",
+      "Bowl flange.001",
+      "Bowl plug",
+      "Carb base.002",
+      "Float bowl rib",
+      "Float bowl rib.001",
+      "Fuel hose to carb",
+      "R47 / Chiclé 1",
+      "R47 / Chiclé 2",
+      "Washer.330",
+      "Washer.332",
+      "Washer.333"
+    ],
+    "R47 / Marco de cuba": [],
+    "R47 / Chiclé 1": [
+      "R47 / Cuba"
+    ],
+    "R47 / Chiclé 2": [
+      "R47 / Cuba"
+    ],
+    "R47 / Flotador": [
+      "R47 / Brazo de flotador"
+    ],
+    "R47 / Eje de flotador": [
+      "R47 / Lengüeta de flotador"
+    ],
+    "R47 / Lengüeta de flotador": [
+      "R47 / Brazo de flotador",
+      "R47 / Eje de flotador",
+      "R47 / Horquilla de aguja"
+    ],
+    "R47 / Brazo de flotador": [
+      "R47 / Flotador",
+      "R47 / Lengüeta de flotador"
+    ],
+    "R47 / Asiento de aguja": [
+      "Fuel hose to carb"
+    ],
+    "R47 / Aguja de entrada": [
+      "R47 / Tope de aguja"
+    ],
+    "R47 / Tope de aguja": [
+      "R47 / Aguja de entrada",
+      "R47 / Horquilla de aguja"
+    ],
+    "R47 / Horquilla de aguja": [
+      "R47 / Lengüeta de flotador",
+      "R47 / Tope de aguja"
+    ],
+    "R47 / Cápsula de arranque": [
+      "R47 / Alimentación de termocera",
+      "R47 / Espiga alimentación de termocera 1",
+      "R47 / Espiga retorno de termocera 1",
+      "R47 / Retorno de termocera",
+      "R47 / Tapa de termocera",
+      "R47 / Venturi secundario"
+    ],
+    "R47 / Termocera del carburador": [
+      "R47 / Tapa de termocera"
+    ],
+    "R47 / Tapa de termocera": [
+      "R47 / Cápsula de arranque",
+      "R47 / Termocera del carburador",
+      "R47 / Tornillo de cápsula 1",
+      "R47 / Tornillo de cápsula 2",
+      "R47 / Tornillo de cápsula 3"
+    ],
+    "R47 / Tornillo de cápsula 1": [
+      "R47 / Tapa de termocera"
+    ],
+    "R47 / Tornillo de cápsula 2": [
+      "R47 / Tapa de termocera"
+    ],
+    "R47 / Tornillo de cápsula 3": [
+      "R47 / Tapa de termocera"
+    ],
+    "R47 / Brida Ø52": [
+      "R47 / Cazoleta",
+      "R47 / Pata -1",
+      "R47 / Pata 1",
+      "R47 / Plato de cierre",
+      "R47 / Puente -1",
+      "R47 / Puente 1",
+      "R47 / Tapa de termostato"
+    ],
+    "R47 / Purgador": [],
+    "R47 / Vástago fijo": [
+      "R47 / Puente -1",
+      "R47 / Puente 1"
+    ],
+    "R47 / Plato de cierre": [
+      "R47 / Brida Ø52",
+      "R47 / Cápsula de cera"
+    ],
+    "R47 / Cápsula de cera": [
+      "R47 / Plato de cierre"
+    ],
+    "R47 / Apoyo inferior": [
+      "R47 / Pata -1",
+      "R47 / Pata 1"
+    ],
+    "R47 / Pata -1": [
+      "R47 / Apoyo inferior",
+      "R47 / Brida Ø52"
+    ],
+    "R47 / Puente -1": [
+      "R47 / Brida Ø52",
+      "R47 / Vástago fijo"
+    ],
+    "R47 / Pata 1": [
+      "R47 / Apoyo inferior",
+      "R47 / Brida Ø52"
+    ],
+    "R47 / Puente 1": [
+      "R47 / Brida Ø52",
+      "R47 / Vástago fijo"
+    ],
+    "R47 / Resorte de retorno": [],
+    "R47 / Cazoleta": [
+      "R47 / Base de tapa -1",
+      "R47 / Base de tapa 1",
+      "R47 / Brida Ø52",
+      "R47 / Junta de agua",
+      "R47 / Oreja de tapa -1",
+      "R47 / Oreja de tapa 1"
+    ],
+    "R47 / Junta de agua": [
+      "R47 / Base de tapa -1",
+      "R47 / Base de tapa 1",
+      "R47 / Cazoleta",
+      "R47 / Oreja de tapa -1",
+      "R47 / Oreja de tapa 1",
+      "R47 / Tapa de termostato"
+    ],
+    "R47 / Tapa de termostato": [
+      "R40 / Racor superior",
+      "R47 / Brida Ø52",
+      "R47 / Junta de agua",
+      "R47 / Oreja de tapa -1",
+      "R47 / Oreja de tapa 1"
+    ],
+    "R47 / Base de tapa -1": [
+      "R47 / Cazoleta",
+      "R47 / Junta de agua"
+    ],
+    "R47 / Oreja de tapa -1": [
+      "R47 / Cabeza de fijación -1",
+      "R47 / Cazoleta",
+      "R47 / Junta de agua",
+      "R47 / Tapa de termostato"
+    ],
+    "R47 / Espárrago de tapa -1": [
+      "R47 / Cabeza de fijación -1"
+    ],
+    "R47 / Cabeza de fijación -1": [
+      "R47 / Espárrago de tapa -1",
+      "R47 / Oreja de tapa -1"
+    ],
+    "R47 / Base de tapa 1": [
+      "R47 / Cazoleta",
+      "R47 / Junta de agua"
+    ],
+    "R47 / Oreja de tapa 1": [
+      "R47 / Cabeza de fijación 1",
+      "R47 / Cazoleta",
+      "R47 / Junta de agua",
+      "R47 / Tapa de termostato"
+    ],
+    "R47 / Espárrago de tapa 1": [
+      "R47 / Cabeza de fijación 1"
+    ],
+    "R47 / Cabeza de fijación 1": [
+      "R47 / Espárrago de tapa 1",
+      "R47 / Oreja de tapa 1"
+    ],
+    "R47 / Alimentación de termocera": [
+      "Eight-valve cylinder head",
+      "R47 / Abrazadera alimentación de termocera 1",
+      "R47 / Abrazadera alimentación de termocera 2",
+      "R47 / Cápsula de arranque",
+      "R47 / Espiga alimentación de termocera 1",
+      "R47 / Espiga alimentación de termocera 2"
+    ],
+    "R47 / Abrazadera alimentación de termocera 1": [
+      "R47 / Alimentación de termocera"
+    ],
+    "R47 / Espiga alimentación de termocera 1": [
+      "R47 / Alimentación de termocera",
+      "R47 / Cápsula de arranque"
+    ],
+    "R47 / Abrazadera alimentación de termocera 2": [
+      "R47 / Alimentación de termocera"
+    ],
+    "R47 / Espiga alimentación de termocera 2": [
+      "Eight-valve cylinder head",
+      "R47 / Alimentación de termocera"
+    ],
+    "R47 / Retorno de termocera": [
+      "R40 / Manguito inferior",
+      "R47 / Abrazadera retorno de termocera 1",
+      "R47 / Abrazadera retorno de termocera 2",
+      "R47 / Cápsula de arranque",
+      "R47 / Espiga retorno de termocera 1",
+      "R47 / Espiga retorno de termocera 2"
+    ],
+    "R47 / Abrazadera retorno de termocera 1": [
+      "R47 / Retorno de termocera"
+    ],
+    "R47 / Espiga retorno de termocera 1": [
+      "R47 / Cápsula de arranque",
+      "R47 / Retorno de termocera"
+    ],
+    "R47 / Abrazadera retorno de termocera 2": [
+      "R47 / Retorno de termocera"
+    ],
+    "R47 / Espiga retorno de termocera 2": [
+      "R40 / Manguito inferior",
+      "R47 / Retorno de termocera"
+    ]
+  }
+}
