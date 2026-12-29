@@ -12,7 +12,7 @@ try {
       contentType: 'text/html',
       body: '<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>',
     })
-    if (path === '/cameras.js') return route.fulfill({ path: 'web/src/cameras.js' })
+    if (path.startsWith('/src/')) return route.fulfill({ path: 'web' + path })
     if (path === '/sj413q.glb') return route.fulfill({ path: 'web/public/model/sj413q.glb' })
     if (path.startsWith('/three/')) return route.fulfill({ path: 'node_modules' + path })
     return route.abort()
@@ -23,8 +23,10 @@ try {
     const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js')
     const { MeshoptDecoder } = await import('three/addons/libs/meshopt_decoder.module.js')
     const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js')
-    const { cameras } = await import('/cameras.js')
+    const { cameras } = await import('/src/cameras.js')
+    const { vehicleFinish } = await import('/src/photography.js')
     const { scene: model } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('/sj413q.glb')
+    vehicleFinish(model)
     const scene = new THREE.Scene()
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true })
     renderer.setSize(640, 360)
@@ -34,7 +36,7 @@ try {
     const env = new RoomEnvironment()
     const pmrem = new THREE.PMREMGenerator(renderer)
     scene.environment = pmrem.fromScene(env, .035).texture
-    scene.environmentIntensity = .94
+    scene.environmentIntensity = .86
     env.dispose()
     pmrem.dispose()
     const key = new THREE.DirectionalLight(0xfff8ee, 2.4)

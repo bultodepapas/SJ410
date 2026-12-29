@@ -1,4 +1,4 @@
-// Empaquetar después de vite build. Solo se incluyen las mallas del visor.
+// Empaquetar después de vite build. Incluye las mallas y la luz de exterior.
 // Las fotos y los archivos de referencia de Drive quedan fuera del HTML.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -6,6 +6,8 @@ import { join } from 'node:path'
 const read = path => readFileSync(join('web/dist', path))
 const data = (path, mime) => 'data:' + mime + ';base64,' + read(path).toString('base64')
 const assets = {}
+assets['light/asphalt.png'] = data('light/asphalt.png', 'image/png')
+assets['light/red_hill_curve_1k.hdr'] = data('light/red_hill_curve_1k.hdr', 'application/octet-stream')
 for (let n = 0; n < 5; n++) {
   const path = 'views/' + n + '.png'
   assets[path] = data(path, 'image/png')

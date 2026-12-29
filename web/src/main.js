@@ -6,10 +6,11 @@ import {
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
   Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2, Gauge, StepBack, StepForward, Repeat,
-  SlidersHorizontal, Pipette, Link,
+  SlidersHorizontal, Pipette, Link, Mountain, Warehouse,
 } from 'lucide'
 import { configurator } from './configurator.js'
 import { bullbarPieces } from './bullbar.js'
+import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
 import { mountSuspension } from './suspension.js'
 import { indexVehicle, inspection } from './pieces.js'
@@ -44,7 +45,7 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { SlidersHorizontal, Pipette, Link, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
+createIcons({ icons: { SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
   Gauge, StepBack, StepForward, Repeat, EyeOff, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
@@ -135,6 +136,9 @@ const config = configurator({
   async prepare() {
     const vehicle = active
     const extra = await loader.loadAsync(asset('model/espirales.glb'))
+    extra.scene.traverse(o => {
+      if (o.isMesh) o.castShadow = o.receiveShadow = true
+    })
     vehicle.suspension = mountSuspension(vehicle, extra.scene)
   },
   apply(options) {
@@ -577,6 +581,7 @@ async function load(next) {
     if (file === 'sj413q' && !circuitViewer) {
       // Instantánea armada antes de aplicar las aperturas o el despiece.
       circuitViewer = wireViewer(gltf.scene.clone())
+      vehicleFinish(gltf.scene)
       lamps = lampControls(gltf.scene, () => view.invalidate(), clearSelection, reduced)
       $('#electric').disabled = false
       $('#electric').onclick = circuitViewer
@@ -637,6 +642,7 @@ function loop(now) {
       }
       needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
     }
+    const poseChanged = mode === 'car' && needsFrame
     if (needsFrame) {
       view.fit(null, false)
       section.reframe()
@@ -646,7 +652,7 @@ function loop(now) {
     if(mode==='pedals')pedals.tick(dt)
     if(mode==='axles' && axles.tick(dt,reduced.matches)) view.invalidate()
     section.tick(dt)
-    view.draw(dt)
+    view.draw(dt, poseChanged)
   }
   requestAnimationFrame(loop)
 }
@@ -983,7 +989,7 @@ canvas.addEventListener('keydown', e => {
 
 let lastFrame = performance.now()
 try {
-  view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'), $('#configPanel'))
+  view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'), $('#configPanel'), asset)
   section = sectionControls(view, () => {
     config.close()
     openPanel(false)

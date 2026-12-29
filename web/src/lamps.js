@@ -22,10 +22,10 @@ export function applyLamp(mat, on) {
     mat.metalness = .08
   }
   mat.emissive.setHex(group==='turn' ? 0xff6906 : group==='roof' ? 0xffecd1 : 0xe5f4ff)
-  mat.emissiveIntensity = !on ? 0 : group==='turn' ? 2.5 : group==='halo' ? 2.2 : surface ? 2.9 : 5
+  mat.emissiveIntensity = !on ? 0 : group==='turn' ? 2.8 : group==='halo' ? 5.5 : surface ? 8.5 : 13
   if (surface) {
     mat.userData.restOpacity ??= ['low','high'].includes(group) ? .72 : mat.opacity
-    mat.opacity = on ? (group==='pods' || group==='pillar' ? .38 : .8) : mat.userData.restOpacity
+    mat.opacity = on ? (group==='pods' || group==='pillar' ? .64 : .9) : mat.userData.restOpacity
     mat.depthWrite = false
   }
 }

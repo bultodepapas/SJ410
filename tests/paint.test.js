@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
+import { vehicleFinish } from '../web/src/photography.js'
 import { Color } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
@@ -13,6 +14,7 @@ async function car() {
   const data = await readFile(new URL('../web/public/model/sj413q.glb', import.meta.url))
   const { scene } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
     .parseAsync(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), '')
+  vehicleFinish(scene)
   return scene
 }
 
@@ -37,6 +39,7 @@ test('la pintura solo cambia la chapa y restaura el negro lineal exacto tras el 
         assert.equal(mesh.material, material)
         assert.equal(material.onBeforeCompile, compile)
         const panel = material.name === 'R15 / Onyx body'
+        if (panel) assert.ok(material.isMeshPhysicalMaterial && material.clearcoat > .8)
         if (panel && !custom) moved.push(mesh.parent.parent.userData.id)
         assert.ok(material.color.equals(panel && custom ? tinted : color), material.name)
       }

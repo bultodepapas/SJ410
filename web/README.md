@@ -11,6 +11,17 @@ En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el 
 
 El botón de enlace copia la combinación. La dirección conserva las opciones al recargar el sitio. No incluye la cámara, las luces encendidas ni las piezas ocultas manualmente. Los bancos mecánicos y eléctricos siguen siendo modelos de referencia independientes.
 
+## Iluminación y materiales
+
+El vehículo completo abre en **Exterior**. El sol proyecta sombras sobre el SJ y el asfalto. El cielo y la montaña se reflejan en el barniz, los vidrios y los espejos. **Estudio** ofrece luz neutra para comparar colores. El visor pasa al estudio al aislar sistemas o abrir un corte. Al recuperar el carro vuelve al entorno elegido. Si el entorno exterior no se puede cargar, el estudio sigue disponible.
+
+La rugosidad del techo, el relieve de la goma, las marcas de polvo, el polarizado y el acabado de la chapa son aproximaciones visuales. Los reflejos proceden del entorno y la oclusión de pantalla se calcula con las superficies visibles. Las luces son ilustrativas. El paisaje es un escenario virtual, sin relación con la ubicación de la unidad.
+
+Los dos recursos de iluminación están en `web/public/light/` y se incluyen en la copia portátil. Se distribuyen con la [licencia CC0 de Poly Haven](https://polyhaven.com/license).
+
+- [Red Hill Curve](https://polyhaven.com/a/red_hill_curve) de Greg Zaal aporta el mapa HDR de 1024 × 512 para iluminación, fondo y reflejos. El visor separa el disco solar de la iluminación ambiental.
+- [Asphalt 01](https://polyhaven.com/a/asphalt_01) de Charlotte Baglioni y Dario Barresi aporta la textura difusa de asfalto. El visor usa su luminosidad en escala de grises a 1024 × 1024 y repite la textura cada 2,1 m.
+
 ## Procedencia y alcance
 
 El modelo web principal es el R67 de 9.666 objetos. La conversión de suspensión es una visualización experimental en reposo. Sustituye la rama de ejes de 1.153 objetos por 478 elementos de los puentes y 435 piezas de la conversión, incluidos cuatro resortes y dos barras Panhard. También intercambia los dos pasos interiores de rueda y siete elementos de combustible y escape. El resto del carro conserva la geometría del visor. No simula el recorrido o las cargas ni valida un montaje físico.

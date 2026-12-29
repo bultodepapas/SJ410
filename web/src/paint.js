@@ -10,7 +10,7 @@ export const paints = [
 
 // R15 identifica la chapa, incluidos los dos paneles móviles del portón.
 // El esmalte R32 de las bisagras y la fibra del techo tienen acabado propio.
-const body = 'R15 / Onyx body'
+export const body = 'R15 / Onyx body'
 
 export function bodyPaint(scene) {
   const panels = []

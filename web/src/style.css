@@ -289,3 +289,34 @@ dialog::backdrop { background: #16263570 }
 @media(min-width:761px) {
   #viewer.optics-detail :is(h1,#subtitle) { display:none }
 }
+
+/* El paisaje se desactiva al aislar un sistema o practicar un corte. */
+#location {
+  position: absolute; top: clamp(24px, 4.5vh, 60px); right: var(--edge);
+  display: flex; padding: 4px; gap: 2px;
+}
+#location button { height: 38px; padding-inline: 13px; font-size: 14px }
+#location [aria-pressed=true] { background: var(--ink); color: white }
+#location svg { width: 18px }
+.loading #location { visibility: hidden }
+.outdoors::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 440px 300px at 0 0, #1122329c, transparent),
+    linear-gradient(0deg, #1018206b, transparent 23%);
+}
+.outdoors :is(h1,#subtitle,#guide) { color: white; text-shadow: 0 1px 7px #0b1b26ba }
+.outdoors #cameras button:not([aria-pressed=true]) { background: #fafbfdde; color: #243343 }
+@media (max-width: 760px), (max-height: 550px) {
+  #location span { display: none }
+  #location button { width: 36px; height: 34px; padding: 0 }
+  #location { top: 111px; padding: 3px }
+  #viewer:has(:is(#sectionPanel,#configPanel,#selection,#panel,#lamp-panel):not([hidden])) #location { display: none }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  #location { top: 10px; right: calc(var(--edge) + 51px) }
+}
+
+@media (max-width: 368px) and (orientation: portrait) {
+  #inspectionTools #configure, #inspectionTools #section { padding-inline: 7px; gap: 3px }
+  #location button { width: 32px }
+}

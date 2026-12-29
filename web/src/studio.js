@@ -2,6 +2,8 @@ import * as THREE from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { sectionEdges } from './section.js'
+import { daylight } from './photography.js'
+import { ambientContact } from './contact.js'
 import { hatching } from './hatching.js'
 
 const vec = (...args) => new THREE.Vector3(...args)
@@ -14,16 +16,18 @@ export const bench = [.0327, .92974, .36676]
 function shadowMap(renderer, scene) {
   const size = 512
   const map = new THREE.WebGLRenderTarget(size, size)
+  map.texture.generateMipmaps = true
+  map.texture.minFilter = THREE.LinearMipmapLinearFilter
   const camera = new THREE.OrthographicCamera(-3, 3, 3, -3, .01, 6)
   camera.up.set(0, 0, 1)
   const depth = new THREE.ShaderMaterial({
     side: THREE.DoubleSide,
     vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: 'void main(){float h=gl_FragCoord.z; gl_FragColor=vec4(vec3(exp(-h*10.)),1.);}',
+    fragmentShader: 'void main(){float h=gl_FragCoord.z; gl_FragColor=vec4(exp(-h*10.), exp(-h*39.), 0., 1.);}',
   })
   const material = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false,
-    uniforms: { tex: { value: map.texture } },
+    uniforms: { tex: { value: map.texture }, vehicle: { value: false } },
     vertexShader: `
       varying vec2 vUv;
       void main() {
@@ -32,8 +36,20 @@ function shadowMap(renderer, scene) {
       }`,
     fragmentShader: `
       uniform sampler2D tex;
+      uniform bool vehicle;
       varying vec2 vUv;
       void main() {
+        if (vehicle) {
+          float near = textureLod(tex,vUv,1.65).g;
+          float wide = 0.;
+          for (int i=0; i<12; i++) {
+            float t = float(i) * 2.399963;
+            vec2 offset = vec2(cos(t),sin(t)) * sqrt(float(i)/12.);
+            wide += textureLod(tex,vUv + offset*.074,3.75).r;
+          }
+          gl_FragColor = vec4(.023,.028,.039,min(.94,.73*near + wide/13.));
+          return;
+        }
         float alpha = 0.;
         for(int i=0;i<36;i++) {
           float t = float(i) * 2.399963;
@@ -45,6 +61,7 @@ function shadowMap(renderer, scene) {
       }`,
   })
   const plane = new THREE.Mesh(new THREE.PlaneGeometry(1,1), material)
+  plane.renderOrder = -1
   plane.rotation.x = -Math.PI/2
   plane.visible = false
   scene.add(plane)
@@ -80,7 +97,7 @@ function floorGrid() {
   return grid
 }
 
-export function studio(canvas, onNavigate, sectionPanel, configPanel) {
+export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' })
   renderer.setClearColor(0x000000, 0)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -115,6 +132,8 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
   let dirty = true, flight, active, isBench, isSolo, mobileTop, mode, shadowDirty = false
   let panelWidth = 0, panelHeight = 0, configuring = false
   const invalidate = () => { dirty = true }
+  const lighting = daylight(renderer, scene, key, rim, asset, invalidate)
+  const contact = ambientContact(renderer)
   controls.addEventListener('change', invalidate)
   controls.addEventListener('start', () => {
     flight = null
@@ -130,11 +149,11 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
     const left = small.matches ? 0 : panelWidth || (['transmission','axles','chain','freewheel','pedals'].includes(mode) ? (short.matches ? 190 : 290) : mode === 'engine' && w < 1100 ? 208 : 0)
     const right = short.matches && ['transmission','pedals'].includes(mode) && !panelWidth ? 214 : left ? Math.min(w * .1, 110) : 0
     camera.aspect = w/h
-    camera.setViewOffset(w, h, (right-left)/2, (bottom-top)/2, w, h)
+    camera.setViewOffset(w, h, (right-left)/2 - (mode === 'car' && !left && !small.matches ? w * .034 : 0), (bottom-top)/2, w, h)
     camera.updateProjectionMatrix()
     return {
       width: left ? Math.max(.25, (w-left-right)/w) : small.matches ? .94 : short.matches ? .74 : .79,
-      height: Math.max(.16, (h-top-bottom)/h * (small.matches ? .94 : .91)),
+      height: Math.max(.16, (h-top-bottom)/h * (small.matches ? .94 : mode === 'car' && !short.matches ? .98 : .91)),
     }
   }
 
@@ -232,8 +251,16 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
     invalidate()
   }
 
+  function resolution() {
+    // Contener el coste de MSAA y la oclusión en pantallas de alta densidad.
+    const pixels = canvas.clientWidth * canvas.clientHeight
+    const limit = Math.max(1, Math.sqrt(2600000 / pixels))
+    const ratio = Math.min(1.8, mode === 'car' ? Math.min(limit, Math.max(devicePixelRatio, 1.5)) : devicePixelRatio)
+    if (renderer.getPixelRatio() !== ratio) renderer.setPixelRatio(ratio)
+  }
+
   function resize() {
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8))
+    resolution()
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
     measurePanel()
     // Si cambia la orientación con la polea recogida, reservar espacio para F121.
@@ -258,11 +285,13 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
     }
     const visible = grid.visible
     grid.visible = false
+    shadow.plane.material.uniforms.vehicle.value = mode === 'car'
+    lighting.prepare()
     shadow.bake(center, isBench ? .55 : 5.7)
     grid.visible = visible
   }
 
-  function draw(delta) {
+  function draw(delta, poseChanged) {
     if (!active) return
     if (flight) {
       const { start, end, target, distance, origin, radius, time } = flight
@@ -277,9 +306,13 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
     }
     controls.update(delta)
     if (!dirty) return
+    const changed = shadowDirty || poseChanged
     if (shadowDirty) refreshGround()
     shadow.plane.visible = !isSolo && !renderer.clippingPlanes.length && camera.position.y > shadow.plane.position.y
-    renderer.render(scene, camera)
+    const full = mode === 'car' && !isSolo && !renderer.clippingPlanes.length
+    const outside = lighting.light(mode === 'car', full, shadow.plane.position, camera, changed)
+    if (full) contact.render(scene, camera, outside)
+    else renderer.render(scene, camera)
     if (hatched && renderer.clippingPlanes.length) hatch(active)
     dirty = false
   }
@@ -300,6 +333,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
     setup(model, parts, nextMode) {
       expanded = undefined
       mode = nextMode
+      resolution()
       // Conservar contraste entre los rieles cromados y el fondo del banco.
       scene.environmentIntensity = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .46 : .94
       renderer.toneMappingExposure = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .81 : 1.04
@@ -309,12 +343,16 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel) {
       active = model
       active.traverse(o => {
         if (!o.isMesh) return
+        if (mode === 'car') {
+          o.castShadow = !o.material.transparent
+          o.receiveShadow = true
+        }
         if (Array.isArray(o.material)) o.material.forEach(sectionEdges)
         else sectionEdges(o.material)
       })
       scene.add(active)
       isBench = parts
-      camera.near = parts ? .0005 : .004
+      camera.near = parts ? .0005 : mode === 'car' ? .025 : .004
       controls.minDistance = parts ? .025 : .25
       controls.maxDistance = parts ? 3 : 60
       controls.autoRotate = false

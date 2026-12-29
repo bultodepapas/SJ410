@@ -60,6 +60,13 @@ try {
   const expected = new URL(base)
   for (const [key, value] of Object.entries(custom)) expected.searchParams.set(key, value)
   await status(page, false)
+  await page.waitForSelector('#viewer.outdoors')
+  const outside = await frame(page, 'e2e-exterior')
+  await click('#location [value=room]')
+  await page.waitForSelector('#viewer:not(.outdoors)')
+  assert.ok(!outside.equals(await frame(page, 'e2e-estudio')), 'Debe cambiar la iluminación')
+  await click('#location [value=road]')
+  await page.waitForSelector('#viewer.outdoors')
   await click('#lamps')
   for (const id of ['pods','roof']) await click('[data-lamp=' + id + ']')
   assert.equal(await page.textContent('#lamps small'), '3')
@@ -86,6 +93,7 @@ try {
   assert.equal(await page.locator('#items .off').count(), 18)
   assert.match(await page.textContent('#items .on'), /ejes/i)
   const coils = await frame(page, 'e2e-espirales')
+  assert.ok(await page.isHidden('#location'))
   await click('#compare')
   await status(page, false)
   assert.equal(await page.getAttribute('#compare', 'aria-pressed'), 'true')
@@ -95,6 +103,7 @@ try {
   await status(page, true)
   await click('#focusAxles')
   assert.equal(await page.locator('#items .off').count(), 0)
+  await page.waitForSelector('#viewer.outdoors')
   await frame(page, 'e2e-personalizado')
 
   let link = expected.href
@@ -128,6 +137,11 @@ try {
 
   // Un contexto nuevo evita que la sesión anterior enmascare errores del enlace.
   const phone = await open(link, true)
+  await phone.waitForSelector('#viewer.outdoors')
+  await phone.tap('#location [value=room]')
+  await phone.waitForSelector('#viewer:not(.outdoors)')
+  await phone.tap('#location [value=road]')
+  await phone.waitForSelector('#viewer.outdoors')
   await phone.tap('#configure')
   await status(phone, true)
   assert.equal(await phone.textContent('#configure small'), '4')
