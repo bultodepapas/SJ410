@@ -6,8 +6,9 @@ import { join } from 'node:path'
 const read = path => readFileSync(join('web/dist', path))
 const data = (path, mime) => 'data:' + mime + ';base64,' + read(path).toString('base64')
 const assets = {}
-assets['light/asphalt.png'] = data('light/asphalt.png', 'image/png')
-assets['light/red_hill_curve_1k.hdr'] = data('light/red_hill_curve_1k.hdr', 'application/octet-stream')
+assets['light/sky.bin'] = data('light/sky.bin', 'application/octet-stream')
+assets['light/pavement.png'] = data('light/pavement.png', 'image/png')
+assets['light/red_hill_2k.png'] = data('light/red_hill_2k.png', 'image/png')
 for (let n = 0; n < 5; n++) {
   const path = 'views/' + n + '.png'
   assets[path] = data(path, 'image/png')

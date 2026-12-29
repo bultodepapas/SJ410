@@ -34,7 +34,7 @@ function pane(material, color, opacity, roughness, light) {
         if (reflectLand) {
           vec3 r = reflect(-geometryViewDir, normal);
           vec3 ray = envMapRotation * inverseTransformDirection(r, viewMatrix);
-          vec3 sky = min(textureLod(land, equirectUv(ray), 0.).rgb, vec3(1.));
+          vec3 sky = min(textureLod(land, equirectUv(ray), .3).rgb * 2., vec3(1.));
           vec3 image = sky * .23;
           outgoingLight += image;
           totalSpecular += image;

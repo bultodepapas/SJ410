@@ -6,7 +6,7 @@ const source = new URL(process.argv[2] ?? '../SJ413Q.html', import.meta.url)
 const offline = source.protocol === 'file:'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
 const errors = []
-const custom = { color: '386f54', mataburros: '0', parrilla: '0', suspension: 'r75' }
+const custom = { color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', suspension: 'r75' }
 const ready = mode => '#viewer[data-mode=' + mode + ']:not(.loading)'
 
 async function open(url, mobile = false) {
@@ -35,7 +35,8 @@ async function status(page, configured) {
   const stock = !configured
   await page.waitForFunction(() => !document.querySelector('#configStatus').textContent.startsWith('Cargando'))
   assert.equal(await page.inputValue('#customPaint'), stock ? '#161b22' : '#' + custom.color)
-  for (const id of ['bullbar', 'roofRack']) {
+  assert.equal(await page.getAttribute('#satinPaint', 'aria-checked'), String(configured))
+  for (const id of ['wheelDust', 'bullbar', 'roofRack']) {
     assert.equal(await page.getAttribute('#' + id, 'aria-checked'), String(stock), id)
   }
   assert.equal(await page.getAttribute('#springs [aria-pressed=true]', 'value'), stock ? 'stock' : 'r75')
@@ -74,9 +75,15 @@ try {
   await click('#configure')
   assert.ok(await page.isDisabled('#configReset'))
   const black = await frame(page, 'e2e-negro')
+  await click('#wheelDust')
+  const clean = await frame(page, 'e2e-sin-polvo')
+  assert.ok(!black.equals(clean), 'Quitar el polvo debe cambiar las ruedas')
+  await click('#satinPaint')
+  const satin = await frame(page, 'e2e-satinado')
+  assert.ok(!clean.equals(satin), 'El acabado debe cambiar el reflejo')
   await click('#paints [aria-label="Arena"]')
   assert.equal(await page.textContent('#paintName'), 'Arena')
-  assert.ok(!black.equals(await frame(page, 'e2e-arena')), 'La pintura debe cambiar el render')
+  assert.ok(!satin.equals(await frame(page, 'e2e-arena')), 'La pintura debe cambiar el render')
   await page.fill('#customPaint', '#' + custom.color)
   assert.equal(await page.textContent('#paintName'), '#' + custom.color.toUpperCase())
   await click('#bullbar')
@@ -88,7 +95,7 @@ try {
   assert.equal(await page.textContent('#lamps small'), '1')
   await click('#springs [value=r75]')
   await status(page, true)
-  assert.equal(await page.textContent('#configure small'), '4')
+  assert.equal(await page.textContent('#configure small'), '6')
   await click('#focusAxles')
   assert.equal(await page.locator('#items .off').count(), 18)
   assert.match(await page.textContent('#items .on'), /ejes/i)
@@ -144,7 +151,7 @@ try {
   await phone.waitForSelector('#viewer.outdoors')
   await phone.tap('#configure')
   await status(phone, true)
-  assert.equal(await phone.textContent('#configure small'), '4')
+  assert.equal(await phone.textContent('#configure small'), '6')
   assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
   await phone.screenshot({ path: '.work/configurador/e2e-movil.png' })
   await phone.tap('#focusAxles')

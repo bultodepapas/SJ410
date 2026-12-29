@@ -14,7 +14,6 @@ const depth = /* glsl */ `
 `
 
 const occlusion = depth + /* glsl */ `
-  uniform mat4 toWorld;
   uniform sampler2D colorBuffer;
   uniform bool exterior;
   vec3 positionAt(ivec2 p) {
@@ -61,13 +60,6 @@ const occlusion = depth + /* glsl */ `
     }
     gl_FragColor.r = occ / float(taps);
     if (exterior) {
-      // La luz del cielo apenas llega bajo la chapa, incluso si el larguero
-      // que la tapa queda fuera de la imagen o detrás de la superficie visible.
-      vec3 world = (toWorld * vec4(center, 1.)).xyz;
-      float chassis = (1. - smoothstep(.40, .69, abs(world.z))) *
-                      (1. - smoothstep(.14, .34, world.y)) *
-                      (1. - smoothstep(1.37, 1.69, abs(world.x - 1.02)));
-      gl_FragColor.r += .19 * chassis;
       vec3 color = texelFetch(colorBuffer, p, 0).rgb;
       gl_FragColor.g = smoothstep(.74, .94, dot(color, vec3(.21, .72, .07)));
     }
@@ -106,7 +98,7 @@ const composite = depth + /* glsl */ `
     }
     float light = max(gl_FragColor.r, max(gl_FragColor.g, gl_FragColor.b));
     float diffuse = 1. - .70 * smoothstep(.76, 1., light);
-    gl_FragColor.rgb *= 1. - min(.54, 1.78 * sum / weight) * diffuse * gl_FragColor.a;
+    gl_FragColor.rgb *= 1. - min(.46, 1.54 * sum / weight) * diffuse * gl_FragColor.a;
   }
 `
 
@@ -130,7 +122,6 @@ export function ambientContact(renderer) {
     zBuffer: { value: color.depthTexture },
     colorBuffer: { value: color.texture },
     exterior: { value: false },
-    toWorld: { value: null },
     inverseRange: { value: new THREE.Vector2() },
     lens: { value: new THREE.Vector4() },
   }
@@ -167,7 +158,6 @@ export function ambientContact(renderer) {
 
   function render(scene, camera, exterior = false) {
     uniforms.exterior.value = exterior
-    uniforms.toWorld.value = camera.matrixWorld
     const { x: w, y: h } = renderer.getDrawingBufferSize(size)
     renderer.getCurrentViewport(viewport)
     if (disabled || !camera.isPerspectiveCamera || renderer.getRenderTarget() ||

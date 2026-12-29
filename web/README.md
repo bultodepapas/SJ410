@@ -2,9 +2,11 @@
 
 [Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=r75)
 
-En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los cuatro ajustes.
+En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los seis ajustes.
 
 - **Pintura** incluye el negro del modelo y cinco propuestas. El cuentagotas abre el selector del navegador. Se conserva el acabado del techo de fibra, las molduras, las manijas y las bisagras.
+- **Pintura satinada** aumenta la rugosidad de la chapa y difumina los reflejos del barniz. El acabado inicial es brillante.
+- **Polvo en ruedas** aplica por defecto una capa ligera en las llantas y los rines. El repuesto recoge menos polvo. Desactívala para limpiar las cinco ruedas. [Comparar con pintura satinada y ruedas limpias](https://sj410.vercel.app/?satinado=1&polvo=0).
 - **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
 - **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
 - **Suspensión** alterna entre las ballestas de R67 y los espirales de Unificada R75. Pulsa **Ver ejes** para comparar ambos montajes sin carrocería ni ruedas. **Ver carro** recupera el vehículo.
@@ -15,12 +17,24 @@ El botón de enlace copia la combinación. La dirección conserva las opciones a
 
 El vehículo completo abre en **Exterior**. El sol proyecta sombras sobre el SJ y el asfalto. El cielo y la montaña se reflejan en el barniz, los vidrios y los espejos. **Estudio** ofrece luz neutra para comparar colores. El visor pasa al estudio al aislar sistemas o abrir un corte. Al recuperar el carro vuelve al entorno elegido. Si el entorno exterior no se puede cargar, el estudio sigue disponible.
 
-La rugosidad del techo, el relieve de la goma, las marcas de polvo, el polarizado y el acabado de la chapa son aproximaciones visuales. Los reflejos proceden del entorno y la oclusión de pantalla se calcula con las superficies visibles. Las luces son ilustrativas. El paisaje es un escenario virtual, sin relación con la ubicación de la unidad.
+El capó cerrado y brillante recibe además el reflejo de la cabina desde una segunda cámara. La penumbra de la sombra solar crece con la distancia al suelo. Una sombra de contacto separada sigue las huellas de las llantas y los bajos del vehículo. La rugosidad, el polvo, el polarizado y las luces son aproximaciones visuales. El paisaje es un escenario virtual, sin relación con la ubicación de la unidad.
 
-Los dos recursos de iluminación están en `web/public/light/` y se incluyen en la copia portátil. Se distribuyen con la [licencia CC0 de Poly Haven](https://polyhaven.com/license).
+Además de la oclusión de pantalla, `sky.bin` guarda la fracción de luz ambiental visible en cada vértice del SJ armado. El cálculo usa 80 direcciones y excluye el vidrio y los accesorios que se pueden retirar. Se atenúa al abrir paneles y se desactiva al aislar, cortar, ocultar piezas o separar el vehículo. La variante R75 conserva la estimación del R67 para las superficies comunes. Si el mapa falta o cambia la distribución de vértices, sigue disponible la oclusión de pantalla.
 
-- [Red Hill Curve](https://polyhaven.com/a/red_hill_curve) de Greg Zaal aporta el mapa HDR de 1024 × 512 para iluminación, fondo y reflejos. El visor separa el disco solar de la iluminación ambiental.
-- [Asphalt 01](https://polyhaven.com/a/asphalt_01) de Charlotte Baglioni y Dario Barresi aporta la textura difusa de asfalto. El visor usa su luminosidad en escala de grises a 1024 × 1024 y repite la textura cada 2,1 m.
+Los tres recursos están en `web/public/light/` y se incluyen en la copia portátil. Las dos texturas PNG se generan a partir de recursos de [Poly Haven con licencia CC0](https://polyhaven.com/license).
+
+- [Red Hill Curve](https://polyhaven.com/a/red_hill_curve) de Greg Zaal aporta la panorámica HDR de 2048 × 1024. Se limita su radiancia para almacenarla en RGB de 8 bits por canal y el sol se representa por separado con una luz direccional.
+- [Asphalt 01](https://polyhaven.com/a/asphalt_01) de Charlotte Baglioni y Dario Barresi aporta la luminosidad y las normales del asfalto a 1024 × 1024. La textura principal se repite cada 2,1 m.
+
+Para reproducir los mapas desde la raíz con Node 24, Playwright y Chrome, usa el GLB publicado y los tres archivos de Poly Haven. Al cambiar el modelo vuelve a generar `sky.bin` y las miniaturas.
+
+```sh
+node scripts/pack-light.mjs red_hill_curve_2k.hdr asphalt_01_diff_1k.jpg asphalt_01_nor_gl_1k.png
+node scripts/bake-sky.mjs
+pnpm views
+```
+
+La [guía de realismo](investigacion-realismo.md) reúne las referencias y las comprobaciones visuales para cada efecto.
 
 ## Procedencia y alcance
 

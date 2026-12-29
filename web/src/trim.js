@@ -4,22 +4,24 @@ import { Data3DTexture, LinearFilter, LinearMipmapLinearFilter, RepeatWrapping, 
 // El GLB conserva el color lineal. Ajustar su reflectancia sin perder el
 // contraste entre el metal del rin, el flanco y el polvo sobre los tacos.
 const finishes = new Map()
-function finish(names, metal, roughness, gain, grainMM, relief, contrast) {
-  const recipe = { surface: [metal, roughness, gain], grain: [grainMM, relief, contrast] }
+function finish(names, metal, roughness, gain, grainMM, relief, contrast, dust) {
+  const recipe = { surface: [metal, roughness, gain], grain: [grainMM, relief, contrast], dust }
   for (const name of names) finishes.set(name, recipe)
 }
 
+// Cobertura de polvo [base, incremento al hombro, incremento en los tacos].
+// Menos en las caras pulidas y más en los huecos de la fundición.
 const tread = 'R19 / Tread compound'
-finish([tread],                                0, .79, 1,    1.6, .36, .48)
-finish(['R19 / Sidewall compound'],            0, .62, .96,   .9, .18, .18)
-finish(['R19 / Raised mould lettering'],       0, .53, .96,   .8, .15, .17)
+finish([tread],                                0, .81, 1,    1.6, .36, .35, [.042, 0, .184])
+finish(['R19 / Sidewall compound'],            0, .73, .96,   .9, .18, .18, [.056, .084, 0])
+finish(['R19 / Raised mould lettering'],       0, .65, 1.13,  .8, .15, .17, [.068, .088, 0])
 finish(['R20 / Smoked graphite casting',
-        'R15 / Graphite wheel casting'],     .76, .33, .92,   .7, .08, .09)
+        'R15 / Graphite wheel casting'],     .76, .37, .92,   .7, .08, .09, [.12, 0, 0])
 finish(['R20 / Graphite recess',
-        'R20 / Cap scallops'],               .63, .43, .83,   .8, .09, .10)
-finish(['R20 / Turned aluminium'],           .89, .29, 1.07,  .4, .05, .06)
-finish(['R20 / Polished alloy edge'],        .95, .17, .93,   .3, .02, .04)
-finish(['R20 / Satin centre cap'],           .87, .26, 1.1,   .5, .06, .08)
+        'R20 / Cap scallops'],               .63, .46, .83,   .8, .09, .10, [.16, 0, 0])
+finish(['R20 / Turned aluminium'],           .89, .31, 1.07,  .4, .05, .06, [.075, 0, 0])
+finish(['R20 / Polished alloy edge'],        .95, .19, .93,   .3, .02, .04, [.035, 0, 0])
+finish(['R20 / Satin centre cap'],           .87, .28, 1.1,   .5, .06, .08, [.065, 0, 0])
 
 finish(['R41 / Grafito texturado'],            0, .54, .37,  1.8, .17, .18)
 finish(['R25 / Bumper / pebble grain',
@@ -90,7 +92,7 @@ const uniforms = /* glsl */ `
   uniform vec3 trimSurface;
   uniform vec3 trimGrain;
   uniform mat3 normalMatrix;
-  varying vec4 vTrim;
+  varying vec3 vTrim;
 
   // Girar 180° alrededor de (1,1,1) para que las dos retículas no coincidan.
   vec3 turnGrain(vec3 p) {
@@ -98,20 +100,47 @@ const uniforms = /* glsl */ `
   }
 `
 const shading = /* glsl */ `
-  vec3 pointMM = vTrim.xyz;
+  vec3 pointMM = vTrim;
   vec4 fine = texture(trimVolume, pointMM / (${size}.0 * trimGrain.x)) * 2.0 - 1.0;
   vec4 coarse = texture(trimVolume, turnGrain(pointMM) / (${size}.0 * 13.7)) * 2.0 - 1.0;
   float mottling = trimGrain.z * (coarse.a + 0.7 * fine.a);
   metalnessFactor = trimSurface.x;
   roughnessFactor = trimSurface.y + 0.32 * mottling;
   diffuseColor.rgb *= trimSurface.z * (1.0 + mottling);
-  diffuseColor.rgb *= 1.0 + vTrim.w * vec3(1.0, 0.91, 0.80);
   vec3 slope = normalMatrix * (fine.rgb + 0.20 * turnGrain(coarse.rgb)) / length(normalMatrix[0]);
   normal = normalize(normal + trimGrain.y * (slope - normal * dot(slope, normal)));
 `
 
-// La banda de la rueda de repuesto gira sobre X. Las demás, sobre Z.
-// En los últimos 9 mm del radio aumenta el polvo. Los surcos quedan negros.
+const wheelUniforms = /* glsl */ `
+  uniform bool wheelDust;
+  uniform vec4 trimProfile;
+  uniform vec3 trimDeposit;
+`
+const wheelShading = /* glsl */ `
+  if (wheelDust) {
+    // Coordenadas del GLB sin centrar para variar las manchas entre ruedas.
+    // Se conservan las mismas vetas al cruzar del caucho a las letras.
+    float dustPatch = texture(trimVolume, pointMM / (${size}.0 * 72.0)).a * 2.0 - 1.0;
+    float grit = texture(trimVolume, pointMM / (${size}.0 * 3.6)).a * 2.0 - 1.0;
+    float field = dustPatch + 0.74 * coarse.a + 0.56 * grit + 0.32 * fine.a;
+    float veil = 0.28 + 1.44 * smoothstep(-0.74, 0.74, field);
+
+    // El polvo de contacto marca los tacos. En el fondo del dibujo queda
+    // sólo una película fina. El repuesto recibe polvo en suspensión.
+    bool spare = trimProfile.w > 0.5;
+    vec2 radial = (spare ? pointMM.zy : pointMM.xy) - trimProfile.xy;
+    float depthMM = trimProfile.z - length(radial);
+    float shoulder = 1.0 - smoothstep(14.0, 110.0, depthMM + 16.0 * dustPatch);
+    float contact = 1.0 - smoothstep(1.5, 10.0, depthMM + 1.8 * grit);
+    float cover = dot(trimDeposit, vec3(1.0, shoulder, contact)) * veil * (spare ? 0.28 : 0.75);
+    diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.20, 0.16, 0.119), cover);
+    metalnessFactor *= 1.0 - cover;
+    roughnessFactor = mix(roughnessFactor, 0.94, min(1.0, 2.2 * cover));
+  }
+`
+
+// Tomar el centro y el radio de la banda para todos los materiales de
+// cada rueda. El repuesto gira sobre X y las demás ruedas sobre Z.
 function treadProfile(geometry) {
   if (!geometry.boundingBox) geometry.computeBoundingBox()
   const box = geometry.boundingBox
@@ -121,7 +150,16 @@ function treadProfile(geometry) {
 }
 
 const prepared = new WeakSet()
+const dustControls = new WeakMap()
 export function finishTrim(scene) {
+  const wheelDust = dustControls.get(scene) ?? { value: true }
+  dustControls.set(scene, wheelDust)
+  const profiles = new Map()
+  scene.traverse(mesh => {
+    if (mesh.isMesh && mesh.material.name === tread) {
+      profiles.set(mesh.parent, treadProfile(mesh.geometry))
+    }
+  })
   scene.traverse(mesh => {
     let m = mesh.material
     if (!mesh.isMesh || !m.isMeshStandardMaterial || prepared.has(m)) return
@@ -130,32 +168,30 @@ export function finishTrim(scene) {
     const compile = m.onBeforeCompile
     const key = m.customProgramCacheKey()
     // Las cuatro ruedas comparten material, pero tienen centros distintos.
-    let profile = [0, 0, 0, 0]
-    if (m.name === tread) {
-      profile = treadProfile(mesh.geometry)
-      m = mesh.material = m.clone()
-    }
+    const profile = recipe.dust && profiles.get(mesh.parent)
+    if (profile) m = mesh.material = m.clone()
     prepared.add(m)
-    m.customProgramCacheKey = () => key + '/trim'
+    m.customProgramCacheKey = () => key + (profile ? '/trim/wheel' : '/trim')
     m.onBeforeCompile = function (shader, renderer) {
       compile.call(this, shader, renderer)
       shader.uniforms.trimVolume = { value: surfaceGrain() }
       shader.uniforms.trimSurface = { value: recipe.surface }
       shader.uniforms.trimGrain = { value: recipe.grain }
-      shader.uniforms.trimProfile = { value: profile }
+      if (profile) {
+        shader.uniforms.wheelDust = wheelDust
+        shader.uniforms.trimProfile = { value: profile }
+        shader.uniforms.trimDeposit = { value: recipe.dust }
+      }
       // La retícula local del GLB es de 0,1 mm por unidad. Los movimientos
       // de puertas y el despiece se aplican después de esta proyección.
-      shader.vertexShader = 'uniform vec4 trimProfile; varying vec4 vTrim;\n' + shader.vertexShader.replace(
-        '#include <begin_vertex>', /* glsl */ `#include <begin_vertex>
-        vTrim = vec4(position * 0.1, 0.0);
-        if (trimProfile.z > 0.0) {
-          vec2 p = trimProfile.w > 0.5 ? vTrim.zy : vTrim.xy;
-          float depthMM = trimProfile.z - distance(p, trimProfile.xy);
-          vTrim.w = 1.7 * (1.0 - smoothstep(1.0, 10.0, depthMM)) - 0.45;
-        }`)
-      shader.fragmentShader = uniforms + shader.fragmentShader.replace(
-        '#include <normal_fragment_maps>', '#include <normal_fragment_maps>\n' + shading)
+      shader.vertexShader = 'varying vec3 vTrim;\n' + shader.vertexShader.replace(
+        '#include <begin_vertex>', '#include <begin_vertex>\n vTrim = position * 0.1;')
+      shader.fragmentShader = uniforms + (profile ? wheelUniforms : '') + shader.fragmentShader.replace(
+        '#include <normal_fragment_maps>', '#include <normal_fragment_maps>\n' + shading + (profile ? wheelShading : ''))
     }
     m.needsUpdate = true
   })
+  return function setWheelDust(enabled) {
+    wheelDust.value = enabled
+  }
 }

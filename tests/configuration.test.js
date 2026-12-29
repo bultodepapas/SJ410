@@ -18,7 +18,7 @@ test('las combinaciones se comparten sin perder la ruta ni los demás parámetro
   const links = new Set()
   for (const {hex: paint} of paints) for (const bullbar of [false,true]) {
     for (const rack of [false,true]) for (const springs of ['stock','r75']) {
-      const options = { paint, bullbar, rack, springs }
+      const options = { ...original, paint, bullbar, rack, springs }
       const url = configUrl(base, options)
       links.add(url)
       assert.deepEqual(readConfig(url), options)
@@ -29,6 +29,24 @@ test('las combinaciones se comparten sin perder la ruta ni los demás parámetro
   assert.equal(links.size, 48)
   assert.equal(readConfig('https://example.org/?color=AaFF8C').paint, '#aaff8c')
   assert.deepEqual(readConfig('https://example.org/?color=fff&mataburros=no&parrilla=2&suspension=xyz'), original)
+})
+
+test('el acabado y el polvo se comparten y restablecen de forma independiente', () => {
+  const base = 'https://example.org/sj/?lang=es&color=abba12&parrilla=0#visor'
+  const initial = readConfig(base)
+  assert.equal(initial.satin, false)
+  assert.equal(initial.dust, true)
+  for (const satin of [false, true]) for (const dust of [false, true]) {
+    const options = { ...initial, satin, dust }
+    const url = configUrl(base, options)
+    const params = new URL(url).searchParams
+    assert.equal(params.get('satinado'), satin ? '1' : null)
+    assert.equal(params.get('polvo'), dust ? null : '0')
+    assert.deepEqual(readConfig(url), options)
+    assert.equal(differences(options).length, 2 + satin + !dust)
+    assert.equal(configUrl(url, initial), base)
+  }
+  assert.deepEqual(readConfig('https://example.org/?polvo=no&satinado=2'), original)
 })
 
 async function model(name) {

@@ -1,30 +1,35 @@
 import * as THREE from 'three'
-import { HDRLoader } from 'three/addons/loaders/HDRLoader.js'
+import { sunShadow } from './sun.js'
 import { finishTrim, surfaceGrain } from './trim.js'
 import { finishGlass } from './glazing.js'
+import { prepareHood, hoodReflection } from './hood.js'
+import { skyVisibility } from './sky.js'
 import { body } from './paint.js'
 
 // Base pigmentada y barniz transparente. Las pequeñas ondulaciones de la
 // chapa se mueven con cada panel y sólo afectan al reflejo de la laca.
 const lacquer = { photo: { value: null }, outdoor: { value: false } }
 
-function enamel(source) {
+function enamel(source, satin, hood) {
   const paint = new THREE.MeshPhysicalMaterial()
   THREE.MeshStandardMaterial.prototype.copy.call(paint, source)
   paint.defines = { STANDARD: '', PHYSICAL: '' }
-  paint.metalness = .16
+  paint.metalness = .09
   paint.roughness = .32
   paint.clearcoat = .93
-  paint.clearcoatRoughness = .095
+  paint.clearcoatRoughness = .078
   paint.specularIntensity = .48
-  paint.customProgramCacheKey = () => 'enamel'
+  paint.customProgramCacheKey = () => hood ? 'enamel/hood' : 'enamel'
   paint.onBeforeCompile = shader => {
+    shader.uniforms.satinFinish = satin
+    if (hood) Object.assign(shader.uniforms, hood)
     shader.uniforms.land = lacquer.photo
     shader.uniforms.reflectLand = lacquer.outdoor
     shader.uniforms.peel = { value: surfaceGrain() }
     shader.vertexShader = 'varying vec3 enamelMM;\n' + shader.vertexShader.replace(
       '#include <begin_vertex>', '#include <begin_vertex>\nenamelMM = position * .1;')
-    shader.fragmentShader = 'varying vec3 enamelMM; uniform sampler3D peel; uniform bool reflectLand; uniform sampler2D land; uniform mat3 normalMatrix;\n' +
+    const mirror = hood ? 'uniform mat4 mirrorView; uniform sampler2D mirrorImage; uniform float mirrorWeight;\n' : ''
+    shader.fragmentShader = mirror + 'varying vec3 enamelMM; uniform sampler3D peel; uniform float satinFinish; uniform bool reflectLand; uniform sampler2D land; uniform mat3 normalMatrix;\n' +
       shader.fragmentShader.replace('#include <clearcoat_normal_fragment_maps>', `
         #include <clearcoat_normal_fragment_maps>
         vec3 surface = texture(peel, enamelMM / (64. * 1.15)).rgb - .5;
@@ -37,37 +42,57 @@ function enamel(source) {
         float spray = 1. - smoothstep(165., 470., enamelMM.y + 95. * dirt.x);
         float dust = spray * (.036 + .32 * pow(dirt.a, 3.) + .06 * surface.y);
         diffuseColor.rgb = mix(diffuseColor.rgb, vec3(.20, .146, .098), dust);
-        roughnessFactor = min(1., roughnessFactor + dust);
+        roughnessFactor = min(1., roughnessFactor + dust + .22 * satinFinish);
+        normal = normalize(normal + slope * satinFinish / length(normalMatrix[0]));
         #include <lights_physical_fragment>
-        material.clearcoat *= 1. - 2. * dust;
+        material.clearcoat *= (1. - 2. * dust) * (1. - .48 * satinFinish);
+        material.clearcoatRoughness = mix(material.clearcoatRoughness, .46 + .12 * dirt.g, satinFinish);
       `).replace('#include <opaque_fragment>', `
         // Recuperar en el reflejo del barniz el detalle que filtra el PMREM.
-        if (reflectLand) {
+        if (reflectLand && satinFinish < .5) {
           vec3 r = reflect(-geometryViewDir, geometryClearcoatNormal);
           vec3 ray = envMapRotation * inverseTransformDirection(r, viewMatrix);
-          vec3 detail = textureLod(land, equirectUv(ray), 0.).rgb;
-          vec3 soft = textureLod(land, equirectUv(ray), 2.7).rgb;
+          vec3 detail = textureLod(land, equirectUv(ray), .6).rgb * 2.;
+          vec3 soft = textureLod(land, equirectUv(ray), 3.7).rgb * 2.;
           vec3 ratio = clamp((detail + .01) / (soft + .01), .40, 2.);
           outgoingLight += (ratio - 1.) * clearcoatSpecularIndirect * material.clearcoat * .86;
         }
+        ${hood ? hoodReflection : ''}
         #include <opaque_fragment>
       `)
   }
   return paint
 }
 
-export function vehicleFinish(model) {
+export function vehicleFinish(model, skyData) {
+  const satin = { value: 0 }
+  const hood = prepareHood(model, satin)
   const paints = new Map()
   model.traverse(mesh => {
     if (!mesh.isMesh) return
     const m = mesh.material
     if (m.name === body && !m.isMeshPhysicalMaterial) {
-      if (!paints.has(m)) paints.set(m, enamel(m))
-      mesh.material = paints.get(m)
+      let root = mesh
+      while (root.parent !== model) root = root.parent
+      if (root.userData.id === 'hood') mesh.material = enamel(m, satin, hood)
+      else {
+        if (!paints.has(m)) paints.set(m, enamel(m, satin))
+        mesh.material = paints.get(m)
+      }
     }
   })
-  finishTrim(model)
+  const wheelDust = finishTrim(model)
   finishGlass(model, lacquer)
+  const visibility = skyVisibility(model, skyData)
+  return {
+    apply(options) {
+      satin.value = options.satin ? 1 : 0
+      wheelDust(options.dust !== false)
+    },
+    pose(assembled, opening) {
+      visibility.value = assembled ? .85 * (1 - .72 * opening) : 0
+    },
+  }
 }
 
 // Red Hill Curve, Greg Zaal / Poly Haven (CC0). El ecuador de la panorámica
@@ -79,7 +104,7 @@ const sun = new THREE.Vector3().setFromSphericalCoords(8, Math.PI * 158.5 / 512,
 // Proyectar el asfalto en el plano de apoyo de las ruedas. Así el contacto
 // se mantiene al orbitar, al hacer zoom y con el encuadre descentrado.
 function landscape(photo, road) {
-  road.colorSpace = THREE.SRGBColorSpace
+  photo.colorSpace = THREE.SRGBColorSpace
   road.wrapS = road.wrapT = THREE.RepeatWrapping
   road.anisotropy = 4
   photo.generateMipmaps = true
@@ -90,6 +115,7 @@ function landscape(photo, road) {
     depthWrite: false, toneMapped: false,
     uniforms: {
       panorama: { value: photo },
+      sunRay: { value: sun.clone().normalize() },
       asphalt: { value: road },
       origin: { value: new THREE.Vector3() },
       rotation: { value: new THREE.Matrix3().setFromMatrix4(new THREE.Matrix4().makeRotationY(-yaw)) },
@@ -104,6 +130,7 @@ function landscape(photo, road) {
     fragmentShader: `
       #include <common>
       uniform sampler2D panorama;
+      uniform vec3 sunRay;
       uniform sampler2D asphalt;
       uniform vec3 origin;
       uniform mat3 rotation;
@@ -121,15 +148,21 @@ function landscape(photo, road) {
           // Círculo de confusión sobre el fondo lejano.
           for (int i = 0; i < 12; i++) {
             float t = float(i) * 2.399963;
-            vec2 offset = vec2(cos(t), 2.*sin(t)) * sqrt(float(i)/12.) * .00082;
-            distant += textureLod(panorama, coord + offset, 0.).rgb / 12.;
+            vec2 offset = vec2(cos(t), 2.*sin(t)) * sqrt(float(i)/12.) * .00069;
+            distant += textureLod(panorama, coord + offset, .32).rgb / 6.;
           }
         }
         distant = 6. * distant / (1. + 4.85 * distant);
         distant = mix(vec3(dot(distant, vec3(.21,.72,.07))), distant, 1.35);
         vec3 gravel = texture2D(asphalt, hit.xz / 2.1).rgb;
         vec3 strata = texture2D(asphalt, vec2(hit.z, -hit.x) / 8.7).rgb;
-        vec3 pavement = mix(gravel, strata, .32) * vec3(2.78, 2.68, 2.56);
+        vec2 slope = gravel.rg * 2. - 1.;
+        vec3 groundNormal = normalize(vec3(slope.x * 1.45, 1., slope.y * 1.45));
+        float dazzle = max(dot(groundNormal, normalize(sunRay-dir)), 0.);
+        float grit = mix(gravel.b, strata.b, .24);
+        vec3 pavement = vec3(1.04, .98, .92) * pow(grit, 2.2) * 2.3;
+        pavement *= .54 + .84 * max(dot(sunRay, groundNormal), 0.);
+        pavement += vec3(.067, .066, .064) * pow(dazzle, 12.);
         pavement *= .96 + .57 * smoothstep(2., 9., length(hit.xz));
         vec3 color = mix(pavement, distant, field);
         gl_FragColor = vec4(color, 1.);
@@ -146,19 +179,18 @@ function landscape(photo, road) {
 export function daylight(renderer, scene, key, rim, asset, invalidate) {
   const room = scene.environment
   const indoor = key.position.clone()
-  const floor = new THREE.Mesh(new THREE.PlaneGeometry(12,12),
-    new THREE.ShadowMaterial({ color: 0x0c1622, opacity: .54, depthWrite: false }))
-  floor.rotation.x = -Math.PI/2
-  floor.receiveShadow = true
-  floor.visible = false
-  floor.renderOrder = -2
-  scene.add(floor, key.target)
   key.target.position.set(1, .48, 0)
   const map = key.shadow
   const pixels = Math.min(renderer.capabilities.maxTextureSize, innerWidth < 760 ? 1024 : 2048)
   map.mapSize.set(pixels, pixels)
   Object.assign(map.camera, { left: -3, right: 3, top: 3, bottom: -3, near: .1, far: 15 })
   map.camera.updateProjectionMatrix()
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(12,12), sunShadow(map.camera))
+  floor.rotation.x = -Math.PI/2
+  floor.receiveShadow = true
+  floor.visible = false
+  floor.renderOrder = -2
+  scene.add(floor, key.target)
   map.normalBias = .004
   map.bias = -.00015
   renderer.shadowMap.type = THREE.PCFShadowMap
@@ -174,19 +206,15 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
   }
 
   Promise.all([
-    new HDRLoader().loadAsync(asset('light/red_hill_curve_1k.hdr')),
-    new THREE.TextureLoader().loadAsync(asset('light/asphalt.png')),
+    new THREE.TextureLoader().loadAsync(asset('light/red_hill_2k.png')),
+    new THREE.TextureLoader().loadAsync(asset('light/pavement.png')),
   ]).then(([hdr, road]) => {
-    // Separar la fuente que proyecta sombra del cielo y el rebote del suelo.
-    // Evita duplicar la energía del disco solar en el filtrado del entorno.
-    const max = THREE.DataUtils.toHalfFloat(7)
-    const data = hdr.image.data
-    for (let i = 0; i < data.length; i++) if (data[i] > max) data[i] = max
+    // El mapa ya viene sin la energía del disco solar (scripts/pack-light.mjs).
+    sky = landscape(hdr, road)
     const pmrem = new THREE.PMREMGenerator(renderer)
     reflections = pmrem.fromEquirectangular(hdr).texture
     pmrem.dispose()
     lacquer.photo.value = hdr
-    sky = landscape(hdr, road)
     scene.add(sky)
     invalidate()
   }).catch(() => console.warn('El entorno de carretera no está disponible. Se conserva el estudio.'))
@@ -212,14 +240,13 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
       sky.visible = outside
       sky.material.uniforms.origin.value.set(1.02, ground.y, 0)
     }
-    floor.visible = shadows
+    floor.visible = outside
     floor.position.copy(ground)
-    floor.material.opacity = outside ? .47 : .045
     scene.environment = outside ? reflections : room
     scene.environmentRotation.y = outside ? yaw : 0
     if (car) {
-      scene.environmentIntensity = outside ? 4.65 : .86
-      renderer.toneMappingExposure = outside ? 1.24 : 1.04
+      scene.environmentIntensity = outside ? 8.15 : .86
+      renderer.toneMappingExposure = outside ? 1.28 : 1.04
     }
     renderer.toneMapping = outside ? THREE.AgXToneMapping : THREE.ACESFilmicToneMapping
     key.color.setHex(outside ? 0xffefda : 0xfff8ee)
@@ -229,8 +256,8 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
     else key.position.copy(indoor).add(key.target.position)
     if (outside) rim.position.set(-4.7, 2.8, 2.75)
     else rim.position.set(2, 3, -4)
-    rim.color.setHex(outside ? 0xfff0de : 0xd0e4ff)
-    rim.intensity = outside ? 1.67 : 2
+    rim.color.setHex(outside ? 0xfff6ef : 0xd0e4ff)
+    rim.intensity = outside ? 1.92 : 2
     return outside
   }
   return { prepare, light }

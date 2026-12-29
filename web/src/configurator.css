@@ -26,7 +26,16 @@
   font-weight: 600;
   line-height: 1.45;
 }
-.finish { margin: 15px 0 13px }
+.finish { margin: 12px 0 5px }
+.finishes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 4px }
+.finishes button {
+  min-height: 40px;
+  gap: 5px;
+  justify-content: space-between;
+  white-space: normal;
+  text-align: left;
+  font-size: 12px;
+}
 #paints { display: flex; justify-content: space-between; margin-top: 8px }
 #paints > * {
   position: relative;
@@ -74,16 +83,17 @@
 .equipment + .equipment { border-bottom: 1px solid var(--line) }
 .equipment small { margin-left: auto; margin-right: 5px; white-space: normal }
 .toggle {
-  width: 42px;
-  height: 24px;
+  --knob: 18px;
+  width: calc(2 * var(--knob) + 6px);
   border-radius: 12px;
   padding: 3px;
   background: #73808c;
   flex-shrink: 0;
 }
-.toggle::before { content: ''; display: block; width: 18px; height: 18px; border-radius: 50%; background: white }
-.equipment[aria-checked=true] .toggle { background: var(--ink) }
-.equipment[aria-checked=true] .toggle::before { transform: translateX(18px) }
+.finishes .toggle { --knob: 14px }
+.toggle::before { content: ''; display: block; width: var(--knob); height: var(--knob); border-radius: 50%; background: white }
+[aria-checked=true] .toggle { background: var(--ink) }
+[aria-checked=true] .toggle::before { transform: translateX(100%) }
 @media (prefers-reduced-motion: no-preference) {
   .toggle::before { transition: transform .18s ease-out }
   .toggle { transition: background-color .18s ease-out }
@@ -112,7 +122,9 @@
   #configPanel h3, .equipment { font-size: 13px }
   #configPanel .row button { height: 33px }
   #paints { margin-top: 1px }
-  .finish { margin: 6px 0 7px }
+  .finish { margin: 6px 0 2px }
+  .finishes { margin-top: 0 }
+  .finishes button { min-height: 36px }
   .equipment { padding: 9px 0 }
   .equipment small { margin-top: 0 }
   .suspension { padding: 4px 0 8px }

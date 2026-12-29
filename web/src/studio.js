@@ -3,6 +3,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { sectionEdges } from './section.js'
 import { daylight } from './photography.js'
+import { hoodMirror } from './hood.js'
 import { ambientContact } from './contact.js'
 import { hatching } from './hatching.js'
 
@@ -23,11 +24,61 @@ function shadowMap(renderer, scene) {
   const depth = new THREE.ShaderMaterial({
     side: THREE.DoubleSide,
     vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: 'void main(){float h=gl_FragCoord.z; gl_FragColor=vec4(exp(-h*10.), exp(-h*39.), 0., 1.);}',
+    uniforms: { span: { value: 0 } },
+    fragmentShader: `
+      uniform float span;
+      void main() {
+        // Atenuar antes de promediar para conservar los tacos de las llantas.
+        // R mantiene la profundidad relativa de los bancos de piezas.
+        float h = gl_FragCoord.z * span;
+        gl_FragColor = vec4(exp(-gl_FragCoord.z * 10.), exp(-h / vec3(.043, .155, .95)));
+      }`,
   })
+  // Integrar la penumbra una vez por pose. La huella, la parte baja de
+  // las ruedas y el chasis se filtran con radios crecientes en metros.
+  const shade = new THREE.WebGLRenderTarget(size, size, {
+    format: THREE.RedFormat, depthBuffer: false,
+    generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter,
+  })
+  const filter = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
+    depthWrite: false, depthTest: false,
+    uniforms: { tex: { value: map.texture }, span: depth.uniforms.span },
+    vertexShader: `
+      varying vec2 vUv;
+      void main() {
+        vUv = uv;
+        gl_Position = vec4(position.xy, 0., 1.);
+      }`,
+    fragmentShader: `
+      uniform sampler2D tex;
+      uniform float span;
+      varying vec2 vUv;
+      float blur(float radius, vec4 channel) {
+        float r = radius / span;
+        float lod = log2(r * float(textureSize(tex,0).x) * .46);
+        float sum = 0., weight = 0.;
+        for (int i = 0; i < 16; i++) {
+          float t = (float(i) + .5) / 16.;
+          float a = float(i) * 2.399963;
+          vec2 offset = vec2(cos(a),sin(a)) * sqrt(t) * r;
+          float w = exp(-2.5 * t);
+          sum += w * dot(channel, textureLod(tex, vUv + offset, lod));
+          weight += w;
+        }
+        return sum / weight;
+      }
+      void main() {
+        float tread = blur(.038, vec4(0,1,0,0));
+        float wheel = blur(.166, vec4(0,0,1,0));
+        float chassis = blur(.74, vec4(0,0,0,1));
+        float sky = (1. - .91 * chassis) * (1. - .94 * wheel) * (1. - tread);
+        gl_FragColor = vec4(1. - sky);
+      }`,
+  }))
+  filter.frustumCulled = false
   const material = new THREE.ShaderMaterial({
     transparent: true, depthWrite: false,
-    uniforms: { tex: { value: map.texture }, vehicle: { value: false } },
+    uniforms: { tex: { value: map.texture }, shade: { value: shade.texture }, vehicle: { value: false } },
     vertexShader: `
       varying vec2 vUv;
       void main() {
@@ -36,18 +87,12 @@ function shadowMap(renderer, scene) {
       }`,
     fragmentShader: `
       uniform sampler2D tex;
+      uniform sampler2D shade;
       uniform bool vehicle;
       varying vec2 vUv;
       void main() {
         if (vehicle) {
-          float near = textureLod(tex,vUv,1.65).g;
-          float wide = 0.;
-          for (int i=0; i<12; i++) {
-            float t = float(i) * 2.399963;
-            vec2 offset = vec2(cos(t),sin(t)) * sqrt(float(i)/12.);
-            wide += textureLod(tex,vUv + offset*.074,3.75).r;
-          }
-          gl_FragColor = vec4(.023,.028,.039,min(.94,.73*near + wide/13.));
+          gl_FragColor = vec4(.023,.028,.039,texture2D(shade,vUv).r);
           return;
         }
         float alpha = 0.;
@@ -78,11 +123,16 @@ function shadowMap(renderer, scene) {
       camera.position.copy(target)
       camera.lookAt(target.clone().add(up))
       camera.updateProjectionMatrix()
+      depth.uniforms.span.value = width
       scene.overrideMaterial = depth
       renderer.setRenderTarget(map)
       renderer.render(scene, camera)
-      renderer.setRenderTarget(null)
       scene.overrideMaterial = null
+      if (material.uniforms.vehicle.value) {
+        renderer.setRenderTarget(shade)
+        renderer.render(filter, camera)
+      }
+      renderer.setRenderTarget(null)
       plane.visible = true
     },
   }
@@ -134,6 +184,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   const invalidate = () => { dirty = true }
   const lighting = daylight(renderer, scene, key, rim, asset, invalidate)
   const contact = ambientContact(renderer)
+  const reflect = hoodMirror(renderer, scene, key, rim)
   controls.addEventListener('change', invalidate)
   controls.addEventListener('start', () => {
     flight = null
@@ -311,6 +362,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
     shadow.plane.visible = !isSolo && !renderer.clippingPlanes.length && camera.position.y > shadow.plane.position.y
     const full = mode === 'car' && !isSolo && !renderer.clippingPlanes.length
     const outside = lighting.light(mode === 'car', full, shadow.plane.position, camera, changed)
+    reflect(active, camera, full)
     if (full) contact.render(scene, camera, outside)
     else renderer.render(scene, camera)
     if (hatched && renderer.clippingPlanes.length) hatch(active)

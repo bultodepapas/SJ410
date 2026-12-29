@@ -116,6 +116,10 @@
             <div id="paints" role="group" aria-labelledby="paintTitle">
               <label title="Elegir otro color"><i data-lucide="pipette"></i><input type="color" id="customPaint" aria-label="Elegir otro color"></label>
             </div>
+            <div class="finishes">
+              <button id="satinPaint" role="switch" aria-checked="false">Pintura satinada<span class="toggle"></span></button>
+              <button id="wheelDust" role="switch" aria-checked="true">Polvo en ruedas<span class="toggle"></span></button>
+            </div>
           </div>
           <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros" aria-describedby="bullbarNote">
             <span>Mataburros</span><small id="bullbarNote">2 exploradoras</small>
@@ -347,7 +351,8 @@
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
       <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
-      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige un tono o usa el cuentagotas. Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
+      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige un tono o usa el cuentagotas. Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
+      <p>Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
       <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>

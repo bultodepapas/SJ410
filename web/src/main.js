@@ -10,6 +10,7 @@ import {
 } from 'lucide'
 import { configurator } from './configurator.js'
 import { bullbarPieces } from './bullbar.js'
+import { loadSky } from './sky.js'
 import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
 import { mountSuspension } from './suspension.js'
@@ -41,6 +42,7 @@ let circuitViewer, lamps
 const embedded = JSON.parse($('#embedded')?.textContent || '{}')
 $('#embedded')?.remove()
 const asset = path => embedded[path] || './' + path
+const skyData = loadSky(asset('light/sky.bin'))
 const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
@@ -147,6 +149,7 @@ const config = configurator({
     const all = visible().length === groups().length
     active.configuration = options
     active.paint(options.paint)
+    active.finish.apply(options)
     if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs) {
       clearSelection()
       if (rackChanged) {
@@ -578,10 +581,11 @@ async function load(next) {
     }
     const gltf=file==='chain' ? await cache.get('powertrain') :
       file==='freewheel' ? await cache.get('manualHubs') : await model(file)
+    const skylight = file === 'sj413q' ? await skyData : undefined
     if (file === 'sj413q' && !circuitViewer) {
       // Instantánea armada antes de aplicar las aperturas o el despiece.
       circuitViewer = wireViewer(gltf.scene.clone())
-      vehicleFinish(gltf.scene)
+      gltf.finish = vehicleFinish(gltf.scene, skylight)
       lamps = lampControls(gltf.scene, () => view.invalidate(), clearSelection, reduced)
       $('#electric').disabled = false
       $('#electric').onclick = circuitViewer
@@ -652,6 +656,8 @@ function loop(now) {
     if(mode==='pedals')pedals.tick(dt)
     if(mode==='axles' && axles.tick(dt,reduced.matches)) view.invalidate()
     section.tick(dt)
+    active.finish?.pose(mode === 'car' && !section.enabled && !pieces.hidden.size &&
+      visible().length === groups().length, Math.max(hood, tail, doors))
     view.draw(dt, poseChanged)
   }
   requestAnimationFrame(loop)
