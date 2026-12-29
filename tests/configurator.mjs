@@ -9,6 +9,13 @@ const errors = []
 const custom = { color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', suspension: 'r75' }
 const ready = mode => '#viewer[data-mode=' + mode + ']:not(.loading)'
 
+// El orden de los parámetros depende del orden en que se accionen los controles.
+function sortedUrl(href) {
+  const url = new URL(href)
+  url.searchParams.sort()
+  return url.href
+}
+
 async function open(url, mobile = false) {
   const page = await browser.newPage({
     viewport: mobile ? { width: 390, height: 844 } : { width: 1440, height: 900 },
@@ -120,7 +127,7 @@ try {
   } else {
     await click('#shareConfig')
     link = await page.evaluate(() => window.copiedLink)
-    assert.equal(link, expected.href)
+    assert.equal(sortedUrl(link), sortedUrl(expected.href))
     assert.equal(page.url(), link)
   }
   await click('#configClose')
