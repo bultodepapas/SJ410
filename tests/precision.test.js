@@ -100,26 +100,52 @@ test('Three.js conserva el avance de 1,25 mm por vuelta, la salida y la vuelta a
 
 test('la copia reabierta en Blender y los modelos de entrega coinciden con los registros', async () => {
   const {createHash} = await import('node:crypto')
-  const {createReadStream} = await import('node:fs')
-  const current = async name => JSON.parse(await load('docs/combustion/datos/'+name+'.json'))
-  const paths = new Map((await load('docs/combustion/SHA256SUMS')).toString().trim()
+  const {createReadStream, existsSync} = await import('node:fs')
+  const current = async name => JSON.parse(await load('docs/ballestas/datos/'+name+'.json'))
+  const paths = new Map((await load('docs/ballestas/SHA256SUMS')).toString().trim()
     .split(/\r?\n/).map(line => line.split('  ').reverse()))
   const [car,assembly,report] = await Promise.all(['vehiculo','despiece','despiece-objetos'].map(current))
-  assert.equal(paths.size,28)
-  for (const key of ['R35','R36','R37','Herrajes','R38','R39','R40','R41','R42','R43','R44','R45','R46','R47']) {
+  assert.equal(paths.size,72)
+  for (const key of ['R35','R36','R37','Herrajes','R38','R39','R40','R41','R42','R43','R44','R45','R46','R47','R48','R49','R50','R51','R52','R53','Motor_R53','R54','R55','R56','R57','Transmision_R57','R58','R59','Ejes_R59','Transmision_R59','R60','R63','R65','R67']) {
     const stem = 'SJ413Q_1984_'+key
-    const folder = {R47:'combustion',R46:'asientos',R45:'pistones',R44:'opticas',R43:'electricidad',R42:'porton',R41:'carroceria',R40:'refrigeracion',R39:'admision'}[key] ?? 'lubricacion'
+    const folder = {R67:'ballestas',R65:'amortiguadores',R63:'suspension',R60:'gemelas',R59:'ejes',Ejes_R59:'ejes',Transmision_R59:'ejes',R58:'travesano',R57:'mandos',Transmision_R57:'mandos',R56:'transmision',R55:'anclajes',R54:'techo',R53:'sincronia',Motor_R53:'sincronia',R52:'accesorios',R51:'consola',R50:'piso',R49:'escape',R48:'apoyacabezas',R47:'combustion',R46:'asientos',R45:'pistones',R44:'opticas',R43:'electricidad',R42:'porton',R41:'carroceria',R40:'refrigeracion',R39:'admision'}[key] ?? 'lubricacion'
     const copy = JSON.parse(await load('docs/'+folder+'/datos/'+stem+'.json'))
     assert.equal(paths.get('model/'+stem+'.blend'),copy.sha256)
   }
-  assert.equal(paths.get('model/SJ413Q_1984_R47.blend'),car.sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_R67.blend'),car.sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Ballestas_R67.blend'),JSON.parse(await load('docs/ballestas/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Amortiguadores_R65.blend'),JSON.parse(await load('docs/amortiguadores/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Suspension_R63.blend'),JSON.parse(await load('docs/suspension/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Gemelas_R60.blend'),JSON.parse(await load('docs/gemelas/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Travesano_R58.blend'),JSON.parse(await load('docs/travesano/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Transmision_R56.blend'),JSON.parse(await load('docs/transmision/datos/SJ413Q_1984_Transmision_R56.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Anclajes_R55.blend'),JSON.parse(await load('docs/anclajes/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Techo_R54.blend'),JSON.parse(await load('docs/techo/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Piso_R50.blend'),JSON.parse(await load('docs/piso/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Consola_R51.blend'),JSON.parse(await load('docs/consola/datos/estudio.json')).sha256)
+  assert.equal(paths.get('model/SJ413Q_1984_Asientos_R48.blend'),JSON.parse(await load('docs/apoyacabezas/datos/estudio.json')).sha256)
   assert.equal(paths.get('model/SJ413Q_1984_Asientos.blend'),JSON.parse(await load('docs/asientos/datos/estudio.json')).sha256)
   assert.equal(paths.get('model/SJ413Q_1984_Despiece.blend'),assembly.sha256)
   assert.equal(paths.get('web/public/model/sj413q.glb'),report.sha256)
   assert.equal(car.objects,Object.keys(await current('sistemas')).length)
   assert.equal(car.raw['systems.json'],createHash('sha256')
-    .update(await load('docs/combustion/datos/sistemas.json')).digest('hex'))
-  for(const [name,expected] of paths) {
+    .update(await load('docs/ballestas/datos/sistemas.json')).digest('hex'))
+  // La distribución del visor actualiza los GLB sobre los editables públicos
+  // R47. El taller conserva además la serie completa de Blender hasta R67.
+  const files = new Map(paths)
+  if (!existsSync(new URL('../model/SJ413Q_1984_R67.blend', import.meta.url))) {
+    const base = new Map((await load('docs/combustion/SHA256SUMS')).toString().trim()
+      .split(/\r?\n/).map(line => line.split('  ').reverse()))
+    for (const name of paths.keys()) {
+      if (!name.endsWith('.blend')) continue
+      if (base.has(name)) files.set(name, base.get(name))
+      else {
+        assert.equal(existsSync(new URL('../'+name, import.meta.url)), false, 'Serie local de Blender incompleta')
+        files.delete(name)
+      }
+    }
+  }
+  for(const [name,expected] of files) {
     const hash = createHash('sha256')
     for await(const bytes of createReadStream(new URL('../'+name,import.meta.url))) hash.update(bytes)
     assert.equal(hash.digest('hex'),expected,name)

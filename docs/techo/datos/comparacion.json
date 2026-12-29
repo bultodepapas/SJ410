@@ -1,0 +1,116 @@
+{
+  "frame": 31,
+  "objetos": 9598,
+  "iguales": 9577,
+  "revisados": [
+    "Hardtop / headliner"
+  ],
+  "nuevos": [
+    "Roof / R54 / Acoustic backing",
+    "Roof / R54 / Bright ring",
+    "Roof / R54 / Cone",
+    "Roof / R54 / Cover screw 01",
+    "Roof / R54 / Cover screw 02",
+    "Roof / R54 / Cover screw 03",
+    "Roof / R54 / Cover screw 04",
+    "Roof / R54 / Dust cap",
+    "Roof / R54 / Header bead LH",
+    "Roof / R54 / Header bead RH",
+    "Roof / R54 / Header seal LH",
+    "Roof / R54 / Header seal RH",
+    "Roof / R54 / Header trim LH",
+    "Roof / R54 / Header trim RH",
+    "Roof / R54 / Moulded side pod",
+    "Roof / R54 / Perimeter bead",
+    "Roof / R54 / Rear welt",
+    "Roof / R54 / Slotted cover",
+    "Roof / R54 / Speaker frame",
+    "Roof / R54 / Speaker roll"
+  ],
+  "triangulos": {
+    "Hardtop / headliner": {
+      "antes": 316,
+      "despues": 3228
+    },
+    "Roof / R54 / Acoustic backing": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Bright ring": {
+      "antes": 0,
+      "despues": 2560
+    },
+    "Roof / R54 / Cone": {
+      "antes": 0,
+      "despues": 2048
+    },
+    "Roof / R54 / Cover screw 01": {
+      "antes": 0,
+      "despues": 476
+    },
+    "Roof / R54 / Cover screw 02": {
+      "antes": 0,
+      "despues": 476
+    },
+    "Roof / R54 / Cover screw 03": {
+      "antes": 0,
+      "despues": 476
+    },
+    "Roof / R54 / Cover screw 04": {
+      "antes": 0,
+      "despues": 476
+    },
+    "Roof / R54 / Dust cap": {
+      "antes": 0,
+      "despues": 2556
+    },
+    "Roof / R54 / Header bead LH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Header bead RH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Header seal LH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Header seal RH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Header trim LH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Header trim RH": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Moulded side pod": {
+      "antes": 0,
+      "despues": 2252
+    },
+    "Roof / R54 / Perimeter bead": {
+      "antes": 0,
+      "despues": 720
+    },
+    "Roof / R54 / Rear welt": {
+      "antes": 0,
+      "despues": 428
+    },
+    "Roof / R54 / Slotted cover": {
+      "antes": 0,
+      "despues": 4672
+    },
+    "Roof / R54 / Speaker frame": {
+      "antes": 0,
+      "despues": 3328
+    },
+    "Roof / R54 / Speaker roll": {
+      "antes": 0,
+      "despues": 2304
+    }
+  }
+}

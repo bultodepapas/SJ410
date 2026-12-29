@@ -1,0 +1,23 @@
+{
+  "frame": 31,
+  "objetos": 9606,
+  "iguales": 9592,
+  "revisados": [
+    "Head restraint",
+    "Head restraint.001",
+    "SJ D / Apoyacabezas · Canto A",
+    "SJ D / Apoyacabezas · Canto B",
+    "SJ D / Apoyacabezas · Corona",
+    "SJ I / Apoyacabezas · Canto A",
+    "SJ I / Apoyacabezas · Canto B",
+    "SJ I / Apoyacabezas · Corona"
+  ],
+  "nuevos": [
+    "R48 / Travesaño D",
+    "R48 / Travesaño I",
+    "SJ D / Apoyacabezas · Vivo A",
+    "SJ D / Apoyacabezas · Vivo B",
+    "SJ I / Apoyacabezas · Vivo A",
+    "SJ I / Apoyacabezas · Vivo B"
+  ]
+}

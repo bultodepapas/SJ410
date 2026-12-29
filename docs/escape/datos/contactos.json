@@ -1,0 +1,168 @@
+{
+  "frame": 31,
+  "neighbors": 34,
+  "contacts": {
+    "R49 / Junta de cuatro puertos": [
+      "Eight-valve cylinder head",
+      "R49 / Colector hueco 4 a 1"
+    ],
+    "R49 / Colector hueco 4 a 1": [
+      "R49 / Apoyo inferior 1",
+      "R49 / Apoyo inferior 2",
+      "R49 / Apoyo inferior 3",
+      "R49 / Aro de estanqueidad",
+      "R49 / Junta de cuatro puertos",
+      "R49 / Perno de unión 1",
+      "R49 / Perno de unión 2",
+      "R49 / Torre de escudo 1",
+      "R49 / Torre de escudo 2",
+      "R49 / Torre de escudo 3"
+    ],
+    "R49 / Aro de estanqueidad": [
+      "R49 / Brida del tubo delantero",
+      "R49 / Colector hueco 4 a 1"
+    ],
+    "R49 / Brida del tubo delantero": [
+      "Front downpipe",
+      "R49 / Aro de estanqueidad",
+      "R49 / Tuerca de unión 1",
+      "R49 / Tuerca de unión 2"
+    ],
+    "R49 / Arandela de culata 1": [
+      "R49 / Tuerca de culata 1"
+    ],
+    "R49 / Espárrago de culata 1": [],
+    "R49 / Tuerca de culata 1": [
+      "R49 / Arandela de culata 1"
+    ],
+    "R49 / Arandela de culata 2": [
+      "R49 / Tornillo de culata 2"
+    ],
+    "R49 / Tornillo de culata 2": [
+      "R49 / Arandela de culata 2"
+    ],
+    "R49 / Arandela de culata 3": [
+      "R49 / Tornillo de culata 3"
+    ],
+    "R49 / Tornillo de culata 3": [
+      "R49 / Arandela de culata 3"
+    ],
+    "R49 / Arandela de culata 4": [
+      "R49 / Tornillo de culata 4"
+    ],
+    "R49 / Tornillo de culata 4": [
+      "R49 / Arandela de culata 4"
+    ],
+    "R49 / Arandela de culata 5": [
+      "R49 / Tornillo de culata 5"
+    ],
+    "R49 / Tornillo de culata 5": [
+      "R49 / Arandela de culata 5"
+    ],
+    "R49 / Arandela de culata 6": [
+      "R49 / Tornillo de culata 6"
+    ],
+    "R49 / Tornillo de culata 6": [
+      "R49 / Arandela de culata 6"
+    ],
+    "R49 / Arandela de culata 7": [
+      "R49 / Tornillo de culata 7"
+    ],
+    "R49 / Tornillo de culata 7": [
+      "R49 / Arandela de culata 7"
+    ],
+    "R49 / Arandela de culata 8": [
+      "R49 / Tuerca de culata 8"
+    ],
+    "R49 / Espárrago de culata 8": [],
+    "R49 / Tuerca de culata 8": [
+      "R49 / Arandela de culata 8"
+    ],
+    "R49 / Perno de unión 1": [
+      "R49 / Colector hueco 4 a 1"
+    ],
+    "R49 / Tuerca de unión 1": [
+      "R49 / Brida del tubo delantero"
+    ],
+    "R49 / Perno de unión 2": [
+      "R49 / Colector hueco 4 a 1"
+    ],
+    "R49 / Tuerca de unión 2": [
+      "R49 / Brida del tubo delantero"
+    ],
+    "R49 / Torre de escudo 1": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo superior"
+    ],
+    "R49 / Collar superior 1": [
+      "R49 / Escudo superior",
+      "R49 / Fijación superior 1"
+    ],
+    "R49 / Fijación superior 1": [
+      "R49 / Collar superior 1"
+    ],
+    "R49 / Torre de escudo 2": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo superior"
+    ],
+    "R49 / Collar superior 2": [
+      "R49 / Escudo superior",
+      "R49 / Fijación superior 2"
+    ],
+    "R49 / Fijación superior 2": [
+      "R49 / Collar superior 2"
+    ],
+    "R49 / Torre de escudo 3": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo superior"
+    ],
+    "R49 / Collar superior 3": [
+      "R49 / Escudo superior",
+      "R49 / Fijación superior 3"
+    ],
+    "R49 / Fijación superior 3": [
+      "R49 / Collar superior 3"
+    ],
+    "R49 / Apoyo inferior 1": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Fijación inferior 1": [
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Apoyo inferior 2": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Fijación inferior 2": [
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Apoyo inferior 3": [
+      "R49 / Colector hueco 4 a 1",
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Fijación inferior 3": [
+      "R49 / Escudo inferior"
+    ],
+    "R49 / Escudo superior": [
+      "R49 / Collar superior 1",
+      "R49 / Collar superior 2",
+      "R49 / Collar superior 3",
+      "R49 / Toma de precalentamiento",
+      "R49 / Torre de escudo 1",
+      "R49 / Torre de escudo 2",
+      "R49 / Torre de escudo 3"
+    ],
+    "R49 / Escudo inferior": [
+      "R49 / Apoyo inferior 1",
+      "R49 / Apoyo inferior 2",
+      "R49 / Apoyo inferior 3",
+      "R49 / Fijación inferior 1",
+      "R49 / Fijación inferior 2",
+      "R49 / Fijación inferior 3"
+    ],
+    "R49 / Toma de precalentamiento": [
+      "R49 / Escudo superior"
+    ]
+  }
+}

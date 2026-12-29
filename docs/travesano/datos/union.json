@@ -1,0 +1,2691 @@
+{
+  "origen": "SJ413Q R57 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 194,
+  "geometria": {
+    "Cross tube": {
+      "volumen_mm3": 756961.46,
+      "genero": 1,
+      "grupo": "Travesaño",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -548.75,
+          -665.0,
+          130.25
+        ],
+        [
+          -485.25,
+          665.0,
+          193.75
+        ]
+      ]
+    },
+    "R58 / Argolla / Varilla en U": {
+      "volumen_mm3": 25387.9,
+      "genero": 0,
+      "grupo": "Argolla",
+      "diametro": 12,
+      "ancho": 84,
+      "radio_eje": 36,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -547.0,
+          76.0,
+          36.0
+        ],
+        [
+          -535.0,
+          160.0,
+          140.289
+        ]
+      ]
+    },
+    "Loop base": {
+      "volumen_mm3": 2488.09,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.937,
+          73.0,
+          128.79
+        ],
+        [
+          -530.953,
+          91.0,
+          151.637
+        ]
+      ]
+    },
+    "R58 / Argolla / Base 1 · 1": {
+      "volumen_mm3": 55.69,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -531.993,
+          73.7,
+          131.174
+        ],
+        [
+          -528.696,
+          90.3,
+          133.39
+        ]
+      ]
+    },
+    "R58 / Argolla / Base 1 · 2": {
+      "volumen_mm3": 55.69,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -549.424,
+          73.7,
+          150.876
+        ],
+        [
+          -547.092,
+          90.3,
+          154.01
+        ]
+      ]
+    },
+    "Loop base.002": {
+      "volumen_mm3": 2488.09,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.937,
+          145.0,
+          128.79
+        ],
+        [
+          -530.953,
+          163.0,
+          151.637
+        ]
+      ]
+    },
+    "R58 / Argolla / Base 2 · 1": {
+      "volumen_mm3": 55.69,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -531.993,
+          145.7,
+          131.174
+        ],
+        [
+          -528.696,
+          162.3,
+          133.39
+        ]
+      ]
+    },
+    "R58 / Argolla / Base 2 · 2": {
+      "volumen_mm3": 55.69,
+      "genero": 0,
+      "grupo": "Argolla",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -549.424,
+          145.7,
+          150.876
+        ],
+        [
+          -547.092,
+          162.3,
+          154.01
+        ]
+      ]
+    },
+    "R58 / Plataforma / Bandeja": {
+      "volumen_mm3": 196998.74,
+      "genero": 4,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -531.0,
+          -177.0,
+          202.0
+        ],
+        [
+          -423.0,
+          225.0,
+          219.0
+        ]
+      ]
+    },
+    "R58 / Plataforma / Puente 1": {
+      "volumen_mm3": 6856.9,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -528.0,
+          -105.0,
+          193.79
+        ],
+        [
+          -475.0,
+          -85.0,
+          201.98
+        ]
+      ]
+    },
+    "R58 / Plataforma / Asiento 1 · 1": {
+      "volumen_mm3": 99.84,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -524.0,
+          -106.965,
+          200.035
+        ],
+        [
+          -477.0,
+          -105.038,
+          201.962
+        ]
+      ]
+    },
+    "R58 / Plataforma / Asiento 1 · 2": {
+      "volumen_mm3": 99.84,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -524.0,
+          -84.962,
+          200.035
+        ],
+        [
+          -477.0,
+          -83.035,
+          201.962
+        ]
+      ]
+    },
+    "R58 / Plataforma / Puente 2": {
+      "volumen_mm3": 6856.9,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -528.0,
+          100.0,
+          193.79
+        ],
+        [
+          -475.0,
+          120.0,
+          201.98
+        ]
+      ]
+    },
+    "R58 / Plataforma / Asiento 2 · 1": {
+      "volumen_mm3": 99.84,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -524.0,
+          98.035,
+          200.035
+        ],
+        [
+          -477.0,
+          99.962,
+          201.962
+        ]
+      ]
+    },
+    "R58 / Plataforma / Asiento 2 · 2": {
+      "volumen_mm3": 99.84,
+      "genero": 0,
+      "grupo": "Plataforma",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -524.0,
+          120.038,
+          200.035
+        ],
+        [
+          -477.0,
+          121.965,
+          201.962
+        ]
+      ]
+    },
+    "Front splash pressing": {
+      "ajuste_labio_mm": -2.95,
+      "grupo": "Protector",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -521.0,
+          -262.0,
+          11.65
+        ],
+        [
+          -357.0,
+          262.0,
+          129.384
+        ]
+      ]
+    },
+    "Washer.247": {
+      "ajuste_labio_mm": -2.95,
+      "grupo": "Protector",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -513.284,
+          -220.284,
+          124.65
+        ],
+        [
+          -494.716,
+          -201.716,
+          126.05
+        ]
+      ]
+    },
+    "Washer.249": {
+      "ajuste_labio_mm": -2.95,
+      "grupo": "Protector",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -513.284,
+          201.716,
+          124.65
+        ],
+        [
+          -494.716,
+          220.284,
+          126.05
+        ]
+      ]
+    },
+    "Hex fastener.247": {
+      "ajuste_labio_mm": -2.95,
+      "grupo": "Protector",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -511.303,
+          -218.303,
+          118.48
+        ],
+        [
+          -496.697,
+          -203.697,
+          124.63
+        ]
+      ]
+    },
+    "Hex fastener.249": {
+      "ajuste_labio_mm": -2.95,
+      "grupo": "Protector",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -511.303,
+          203.697,
+          118.48
+        ],
+        [
+          -496.697,
+          218.303,
+          124.63
+        ]
+      ]
+    },
+    "Weld collar": {
+      "volumen_mm3": 1710.16,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -552.31,
+          -287.945,
+          126.69
+        ],
+        [
+          -481.69,
+          -284.41,
+          197.31
+        ]
+      ]
+    },
+    "Outboard collar": {
+      "volumen_mm3": 172.35,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -549.93,
+          -353.24,
+          129.07
+        ],
+        [
+          -484.07,
+          -352.085,
+          194.93
+        ]
+      ]
+    },
+    "End doubler": {
+      "volumen_mm3": 34778.64,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -479.0,
+          -358.5,
+          134.0
+        ],
+        [
+          -386.5,
+          -352.13,
+          196.0
+        ]
+      ]
+    },
+    "Washer.032": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.52,
+          -360.53,
+          153.48
+        ],
+        [
+          -447.48,
+          -358.53,
+          174.52
+        ]
+      ]
+    },
+    "Washer.033": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.52,
+          -287.97,
+          153.48
+        ],
+        [
+          -447.48,
+          -285.97,
+          174.52
+        ]
+      ]
+    },
+    "Hex fastener.032": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -466.0,
+          -367.35,
+          154.762
+        ],
+        [
+          -450.0,
+          -360.56,
+          173.238
+        ]
+      ]
+    },
+    "Hex fastener.033": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -466.0,
+          -285.94,
+          154.762
+        ],
+        [
+          -450.0,
+          -277.75,
+          173.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Refuerzo perno": {
+      "volumen_mm3": 6597.11,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -463.0,
+          -360.55,
+          159.0
+        ],
+        [
+          -453.0,
+          -274.02,
+          169.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Refuerzo casquillo": {
+      "volumen_mm3": 5400.4,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -465.17,
+          -358.45,
+          156.83
+        ],
+        [
+          -450.83,
+          -288.04,
+          171.17
+        ]
+      ]
+    },
+    "R58 / Izquierda / Filete inferior": {
+      "volumen_mm3": 134.19,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -467.0,
+          -354.027,
+          131.973
+        ],
+        [
+          -408.0,
+          -352.038,
+          133.962
+        ]
+      ]
+    },
+    "R58 / Izquierda / Filete posterior": {
+      "volumen_mm3": 189.51,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -386.462,
+          -354.815,
+          142.0
+        ],
+        [
+          -383.685,
+          -352.038,
+          185.0
+        ]
+      ]
+    },
+    "Bumper horn": {
+      "volumen_mm3": 8048.38,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          -295.8,
+          127.0
+        ],
+        [
+          -555.04,
+          -282.8,
+          188.0
+        ]
+      ]
+    },
+    "Bumper horn.001": {
+      "volumen_mm3": 8048.38,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          -357.2,
+          127.0
+        ],
+        [
+          -555.04,
+          -344.2,
+          188.0
+        ]
+      ]
+    },
+    "Horn bridge": {
+      "volumen_mm3": 6068.38,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          -344.15,
+          184.0
+        ],
+        [
+          -555.04,
+          -295.85,
+          188.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Empalme 1": {
+      "volumen_mm3": 173.83,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.732,
+          -289.532,
+          138.0
+        ],
+        [
+          -555.038,
+          -286.838,
+          180.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Empalme 2": {
+      "volumen_mm3": 173.83,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.732,
+          -353.162,
+          138.0
+        ],
+        [
+          -555.038,
+          -350.468,
+          180.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Unión del retorno 1": {
+      "volumen_mm3": 25.38,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.0,
+          -296.388,
+          188.002
+        ],
+        [
+          -556.0,
+          -295.252,
+          189.138
+        ]
+      ]
+    },
+    "R58 / Izquierda / Unión del retorno 2": {
+      "volumen_mm3": 25.38,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.0,
+          -344.748,
+          188.002
+        ],
+        [
+          -556.0,
+          -343.612,
+          189.138
+        ]
+      ]
+    },
+    "Washer.051": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -581.52,
+          -359.23,
+          144.48
+        ],
+        [
+          -560.48,
+          -357.23,
+          165.52
+        ]
+      ]
+    },
+    "Washer.052": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -581.52,
+          -282.77,
+          144.48
+        ],
+        [
+          -560.48,
+          -280.77,
+          165.52
+        ]
+      ]
+    },
+    "Hex fastener.051": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.0,
+          -366.05,
+          145.762
+        ],
+        [
+          -563.0,
+          -359.26,
+          164.238
+        ]
+      ]
+    },
+    "Hex fastener.052": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.0,
+          -280.74,
+          145.762
+        ],
+        [
+          -563.0,
+          -272.55,
+          164.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Punta perno": {
+      "volumen_mm3": 6902.16,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -576.0,
+          -359.25,
+          150.0
+        ],
+        [
+          -566.0,
+          -268.82,
+          160.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Punta casquillo": {
+      "volumen_mm3": 10869.16,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.9,
+          -353.16,
+          146.1
+        ],
+        [
+          -562.1,
+          -286.84,
+          163.9
+        ]
+      ]
+    },
+    "Nose saddle gusset": {
+      "volumen_mm3": 327.14,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -534.0,
+          -356.9,
+          190.7
+        ],
+        [
+          -523.0,
+          -352.9,
+          200.46
+        ]
+      ]
+    },
+    "Nose saddle gusset.001": {
+      "volumen_mm3": 815.04,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -489.0,
+          -356.9,
+          173.4
+        ],
+        [
+          -480.0,
+          -352.9,
+          200.46
+        ]
+      ]
+    },
+    "Front bumper stay": {
+      "volumen_mm3": 19493.9,
+      "genero": 3,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -560.0,
+          -577.0,
+          115.0
+        ],
+        [
+          -474.0,
+          -572.0,
+          213.65
+        ]
+      ]
+    },
+    "Outboard collar.001": {
+      "volumen_mm3": 1389.46,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.97,
+          -571.955,
+          127.03
+        ],
+        [
+          -482.03,
+          -568.76,
+          196.97
+        ]
+      ]
+    },
+    "Outboard collar.002": {
+      "volumen_mm3": 1389.46,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.97,
+          -580.24,
+          127.03
+        ],
+        [
+          -482.03,
+          -577.045,
+          196.97
+        ]
+      ]
+    },
+    "Washer": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -559.52,
+          -579.03,
+          116.48
+        ],
+        [
+          -538.48,
+          -577.03,
+          137.52
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 1 arandela interior": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -559.52,
+          -571.97,
+          116.48
+        ],
+        [
+          -538.48,
+          -569.97,
+          137.52
+        ]
+      ]
+    },
+    "Hex fastener": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.0,
+          -585.85,
+          117.762
+        ],
+        [
+          -541.0,
+          -579.06,
+          136.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 1 tuerca": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.0,
+          -569.94,
+          117.762
+        ],
+        [
+          -541.0,
+          -561.75,
+          136.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 1 perno": {
+      "volumen_mm3": 1473.88,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -554.0,
+          -579.05,
+          122.0
+        ],
+        [
+          -544.0,
+          -558.02,
+          132.0
+        ]
+      ]
+    },
+    "Washer.001": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -495.52,
+          -579.03,
+          186.48
+        ],
+        [
+          -474.48,
+          -577.03,
+          207.52
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 2 arandela interior": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -495.52,
+          -571.97,
+          186.48
+        ],
+        [
+          -474.48,
+          -569.97,
+          207.52
+        ]
+      ]
+    },
+    "Hex fastener.001": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -493.0,
+          -585.85,
+          187.762
+        ],
+        [
+          -477.0,
+          -579.06,
+          206.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 2 tuerca": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -493.0,
+          -569.94,
+          187.762
+        ],
+        [
+          -477.0,
+          -561.75,
+          206.238
+        ]
+      ]
+    },
+    "R58 / Izquierda / Aleta 2 perno": {
+      "volumen_mm3": 1473.88,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -490.0,
+          -579.05,
+          192.0
+        ],
+        [
+          -480.0,
+          -558.02,
+          202.0
+        ]
+      ]
+    },
+    "Nose stay fin": {
+      "volumen_mm3": 6830.5,
+      "genero": 1,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -489.417,
+          -423.3,
+          146.07
+        ],
+        [
+          -425.0,
+          -418.5,
+          181.0
+        ]
+      ]
+    },
+    "R58 / Izquierda / Nervio 1": {
+      "volumen_mm3": 99.15,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -488.67,
+          -418.46,
+          146.51
+        ],
+        [
+          -482.88,
+          -416.25,
+          177.49
+        ]
+      ]
+    },
+    "R58 / Izquierda / Nervio 2": {
+      "volumen_mm3": 99.15,
+      "genero": 0,
+      "grupo": "Izquierda",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -488.67,
+          -425.55,
+          146.51
+        ],
+        [
+          -482.88,
+          -423.34,
+          177.49
+        ]
+      ]
+    },
+    "Weld collar.001": {
+      "volumen_mm3": 1710.16,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -552.31,
+          284.41,
+          126.69
+        ],
+        [
+          -481.69,
+          287.945,
+          197.31
+        ]
+      ]
+    },
+    "Outboard collar.003": {
+      "volumen_mm3": 172.35,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -549.93,
+          352.085,
+          129.07
+        ],
+        [
+          -484.07,
+          353.24,
+          194.93
+        ]
+      ]
+    },
+    "End doubler.002": {
+      "volumen_mm3": 34778.64,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -479.0,
+          352.13,
+          134.0
+        ],
+        [
+          -386.5,
+          358.5,
+          196.0
+        ]
+      ]
+    },
+    "Washer.047": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.52,
+          358.53,
+          153.48
+        ],
+        [
+          -447.48,
+          360.53,
+          174.52
+        ]
+      ]
+    },
+    "Washer.048": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.52,
+          285.97,
+          153.48
+        ],
+        [
+          -447.48,
+          287.97,
+          174.52
+        ]
+      ]
+    },
+    "Hex fastener.047": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -466.0,
+          360.56,
+          154.762
+        ],
+        [
+          -450.0,
+          367.35,
+          173.238
+        ]
+      ]
+    },
+    "Hex fastener.048": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -466.0,
+          277.75,
+          154.762
+        ],
+        [
+          -450.0,
+          285.94,
+          173.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Refuerzo perno": {
+      "volumen_mm3": 6597.11,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -463.0,
+          274.02,
+          159.0
+        ],
+        [
+          -453.0,
+          360.55,
+          169.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Refuerzo casquillo": {
+      "volumen_mm3": 5400.4,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -465.17,
+          288.04,
+          156.83
+        ],
+        [
+          -450.83,
+          358.45,
+          171.17
+        ]
+      ]
+    },
+    "R58 / Derecha / Filete inferior": {
+      "volumen_mm3": 134.19,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -467.0,
+          352.038,
+          131.973
+        ],
+        [
+          -408.0,
+          354.027,
+          133.962
+        ]
+      ]
+    },
+    "R58 / Derecha / Filete posterior": {
+      "volumen_mm3": 189.51,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -386.462,
+          352.038,
+          142.0
+        ],
+        [
+          -383.685,
+          354.815,
+          185.0
+        ]
+      ]
+    },
+    "Bumper horn.002": {
+      "volumen_mm3": 8048.38,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          282.8,
+          127.0
+        ],
+        [
+          -555.04,
+          295.8,
+          188.0
+        ]
+      ]
+    },
+    "Bumper horn.003": {
+      "volumen_mm3": 8048.38,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          344.2,
+          127.0
+        ],
+        [
+          -555.04,
+          357.2,
+          188.0
+        ]
+      ]
+    },
+    "Horn bridge.001": {
+      "volumen_mm3": 6068.38,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.6,
+          295.85,
+          184.0
+        ],
+        [
+          -555.04,
+          344.15,
+          188.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Empalme 1": {
+      "volumen_mm3": 173.83,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.732,
+          286.838,
+          138.0
+        ],
+        [
+          -555.038,
+          289.532,
+          180.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Empalme 2": {
+      "volumen_mm3": 173.83,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.732,
+          350.468,
+          138.0
+        ],
+        [
+          -555.038,
+          353.162,
+          180.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Unión del retorno 1": {
+      "volumen_mm3": 25.38,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.0,
+          295.252,
+          188.002
+        ],
+        [
+          -556.0,
+          296.388,
+          189.138
+        ]
+      ]
+    },
+    "R58 / Derecha / Unión del retorno 2": {
+      "volumen_mm3": 25.38,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -586.0,
+          343.612,
+          188.002
+        ],
+        [
+          -556.0,
+          344.748,
+          189.138
+        ]
+      ]
+    },
+    "Washer.053": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -581.52,
+          357.23,
+          144.48
+        ],
+        [
+          -560.48,
+          359.23,
+          165.52
+        ]
+      ]
+    },
+    "Washer.054": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -581.52,
+          280.77,
+          144.48
+        ],
+        [
+          -560.48,
+          282.77,
+          165.52
+        ]
+      ]
+    },
+    "Hex fastener.053": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.0,
+          359.26,
+          145.762
+        ],
+        [
+          -563.0,
+          366.05,
+          164.238
+        ]
+      ]
+    },
+    "Hex fastener.054": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.0,
+          272.55,
+          145.762
+        ],
+        [
+          -563.0,
+          280.74,
+          164.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Punta perno": {
+      "volumen_mm3": 6902.16,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -576.0,
+          268.82,
+          150.0
+        ],
+        [
+          -566.0,
+          359.25,
+          160.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Punta casquillo": {
+      "volumen_mm3": 10869.16,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -579.9,
+          286.84,
+          146.1
+        ],
+        [
+          -562.1,
+          353.16,
+          163.9
+        ]
+      ]
+    },
+    "Nose saddle gusset.002": {
+      "volumen_mm3": 327.14,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -534.0,
+          352.9,
+          190.7
+        ],
+        [
+          -523.0,
+          356.9,
+          200.46
+        ]
+      ]
+    },
+    "Nose saddle gusset.003": {
+      "volumen_mm3": 815.04,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -489.0,
+          352.9,
+          173.4
+        ],
+        [
+          -480.0,
+          356.9,
+          200.46
+        ]
+      ]
+    },
+    "Front bumper stay.001": {
+      "volumen_mm3": 19493.9,
+      "genero": 3,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -560.0,
+          572.0,
+          115.0
+        ],
+        [
+          -474.0,
+          577.0,
+          213.65
+        ]
+      ]
+    },
+    "Outboard collar.004": {
+      "volumen_mm3": 1389.46,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.97,
+          568.76,
+          127.03
+        ],
+        [
+          -482.03,
+          571.955,
+          196.97
+        ]
+      ]
+    },
+    "Outboard collar.005": {
+      "volumen_mm3": 1389.46,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -551.97,
+          577.045,
+          127.03
+        ],
+        [
+          -482.03,
+          580.24,
+          196.97
+        ]
+      ]
+    },
+    "Washer.002": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -559.52,
+          577.03,
+          116.48
+        ],
+        [
+          -538.48,
+          579.03,
+          137.52
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 1 arandela interior": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -559.52,
+          569.97,
+          116.48
+        ],
+        [
+          -538.48,
+          571.97,
+          137.52
+        ]
+      ]
+    },
+    "Hex fastener.002": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.0,
+          579.06,
+          117.762
+        ],
+        [
+          -541.0,
+          585.85,
+          136.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 1 tuerca": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -557.0,
+          561.75,
+          117.762
+        ],
+        [
+          -541.0,
+          569.94,
+          136.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 1 perno": {
+      "volumen_mm3": 1473.88,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -554.0,
+          558.02,
+          122.0
+        ],
+        [
+          -544.0,
+          579.05,
+          132.0
+        ]
+      ]
+    },
+    "Washer.003": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -495.52,
+          577.03,
+          186.48
+        ],
+        [
+          -474.48,
+          579.03,
+          207.52
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 2 arandela interior": {
+      "volumen_mm3": 513.12,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -495.52,
+          569.97,
+          186.48
+        ],
+        [
+          -474.48,
+          571.97,
+          207.52
+        ]
+      ]
+    },
+    "Hex fastener.003": {
+      "volumen_mm3": 1474.39,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -493.0,
+          579.06,
+          187.762
+        ],
+        [
+          -477.0,
+          585.85,
+          206.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 2 tuerca": {
+      "volumen_mm3": 1082.45,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -493.0,
+          561.75,
+          187.762
+        ],
+        [
+          -477.0,
+          569.94,
+          206.238
+        ]
+      ]
+    },
+    "R58 / Derecha / Aleta 2 perno": {
+      "volumen_mm3": 1473.88,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -490.0,
+          558.02,
+          192.0
+        ],
+        [
+          -480.0,
+          579.05,
+          202.0
+        ]
+      ]
+    },
+    "Nose stay fin.001": {
+      "volumen_mm3": 6830.5,
+      "genero": 1,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -489.417,
+          418.5,
+          146.07
+        ],
+        [
+          -425.0,
+          423.3,
+          181.0
+        ]
+      ]
+    },
+    "R58 / Derecha / Nervio 1": {
+      "volumen_mm3": 99.15,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -488.67,
+          416.25,
+          146.51
+        ],
+        [
+          -482.88,
+          418.46,
+          177.49
+        ]
+      ]
+    },
+    "R58 / Derecha / Nervio 2": {
+      "volumen_mm3": 99.15,
+      "genero": 0,
+      "grupo": "Derecha",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -488.67,
+          423.34,
+          146.51
+        ],
+        [
+          -482.88,
+          425.55,
+          177.49
+        ]
+      ]
+    }
+  },
+  "antes": [
+    [
+      "Bumper horn",
+      "Cross tube"
+    ],
+    [
+      "Bumper horn",
+      "Horn bridge"
+    ],
+    [
+      "Bumper horn",
+      "Longeron  /  LH"
+    ],
+    [
+      "Bumper horn",
+      "R25 / Bumper / rolled shell"
+    ],
+    [
+      "Bumper horn",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Bumper horn",
+      "Weld collar"
+    ],
+    [
+      "Bumper horn.001",
+      "Cross tube"
+    ],
+    [
+      "Bumper horn.001",
+      "Horn bridge"
+    ],
+    [
+      "Bumper horn.001",
+      "Longeron  /  LH"
+    ],
+    [
+      "Bumper horn.001",
+      "Nose saddle gusset"
+    ],
+    [
+      "Bumper horn.001",
+      "Pressed seam"
+    ],
+    [
+      "Bumper horn.001",
+      "Pressed seam.001"
+    ],
+    [
+      "Bumper horn.001",
+      "R25 / Bumper / rolled shell"
+    ],
+    [
+      "Bumper horn.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Bumper horn.002",
+      "Cross tube"
+    ],
+    [
+      "Bumper horn.002",
+      "Horn bridge.001"
+    ],
+    [
+      "Bumper horn.002",
+      "Longeron  /  RH"
+    ],
+    [
+      "Bumper horn.002",
+      "R25 / Bumper / rolled shell"
+    ],
+    [
+      "Bumper horn.002",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Bumper horn.002",
+      "Weld collar.001"
+    ],
+    [
+      "Bumper horn.003",
+      "Cross tube"
+    ],
+    [
+      "Bumper horn.003",
+      "Horn bridge.001"
+    ],
+    [
+      "Bumper horn.003",
+      "Longeron  /  RH"
+    ],
+    [
+      "Bumper horn.003",
+      "Nose saddle gusset.002"
+    ],
+    [
+      "Bumper horn.003",
+      "Pressed seam.002"
+    ],
+    [
+      "Bumper horn.003",
+      "Pressed seam.003"
+    ],
+    [
+      "Bumper horn.003",
+      "R25 / Bumper / rolled shell"
+    ],
+    [
+      "Bumper horn.003",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Cross tube",
+      "End doubler"
+    ],
+    [
+      "Cross tube",
+      "End doubler.002"
+    ],
+    [
+      "Cross tube",
+      "Front bumper stay"
+    ],
+    [
+      "Cross tube",
+      "Front bumper stay.001"
+    ],
+    [
+      "Cross tube",
+      "Front splash pressing"
+    ],
+    [
+      "Cross tube",
+      "Front wing"
+    ],
+    [
+      "Cross tube",
+      "Front wing.001"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener.002"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener.032"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener.047"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener.051"
+    ],
+    [
+      "Cross tube",
+      "Hex fastener.053"
+    ],
+    [
+      "Cross tube",
+      "Longeron  /  LH"
+    ],
+    [
+      "Cross tube",
+      "Longeron  /  RH"
+    ],
+    [
+      "Cross tube",
+      "Nose saddle gusset"
+    ],
+    [
+      "Cross tube",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "Cross tube",
+      "Nose saddle gusset.002"
+    ],
+    [
+      "Cross tube",
+      "Nose saddle gusset.003"
+    ],
+    [
+      "Cross tube",
+      "Nose stay fin"
+    ],
+    [
+      "Cross tube",
+      "Nose stay fin.001"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar.001"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar.002"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar.003"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar.004"
+    ],
+    [
+      "Cross tube",
+      "Outboard collar.005"
+    ],
+    [
+      "Cross tube",
+      "Pressed seam.001"
+    ],
+    [
+      "Cross tube",
+      "Pressed seam.003"
+    ],
+    [
+      "Cross tube",
+      "Washer"
+    ],
+    [
+      "Cross tube",
+      "Washer.002"
+    ],
+    [
+      "Cross tube",
+      "Washer.032"
+    ],
+    [
+      "Cross tube",
+      "Washer.047"
+    ],
+    [
+      "Cross tube",
+      "Washer.051"
+    ],
+    [
+      "Cross tube",
+      "Washer.052"
+    ],
+    [
+      "Cross tube",
+      "Washer.053"
+    ],
+    [
+      "Cross tube",
+      "Washer.054"
+    ],
+    [
+      "Cross tube",
+      "Weld collar"
+    ],
+    [
+      "Cross tube",
+      "Weld collar.001"
+    ],
+    [
+      "End doubler",
+      "Longeron  /  LH"
+    ],
+    [
+      "End doubler",
+      "Nose saddle"
+    ],
+    [
+      "End doubler",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "End doubler",
+      "Pressed seam"
+    ],
+    [
+      "End doubler",
+      "Pressed seam.001"
+    ],
+    [
+      "End doubler",
+      "Washer.032"
+    ],
+    [
+      "End doubler",
+      "Washer.033"
+    ],
+    [
+      "End doubler.002",
+      "Longeron  /  RH"
+    ],
+    [
+      "End doubler.002",
+      "Nose saddle gusset.003"
+    ],
+    [
+      "End doubler.002",
+      "Nose saddle.001"
+    ],
+    [
+      "End doubler.002",
+      "Pressed seam.002"
+    ],
+    [
+      "End doubler.002",
+      "Pressed seam.003"
+    ],
+    [
+      "End doubler.002",
+      "Washer.047"
+    ],
+    [
+      "End doubler.002",
+      "Washer.048"
+    ],
+    [
+      "Front bumper stay",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Front bumper stay",
+      "Washer"
+    ],
+    [
+      "Front bumper stay",
+      "Washer.001"
+    ],
+    [
+      "Front bumper stay.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Front bumper stay.001",
+      "Washer.002"
+    ],
+    [
+      "Front bumper stay.001",
+      "Washer.003"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.001"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.002"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.003"
+    ],
+    [
+      "Front splash pressing",
+      "Splash stay"
+    ],
+    [
+      "Front splash pressing",
+      "Splash stay.001"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.001"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.002"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.003"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.247"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.248"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.249"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.250"
+    ],
+    [
+      "Hex fastener",
+      "Washer"
+    ],
+    [
+      "Hex fastener.001",
+      "Washer.001"
+    ],
+    [
+      "Hex fastener.002",
+      "Washer.002"
+    ],
+    [
+      "Hex fastener.003",
+      "Washer.003"
+    ],
+    [
+      "Hex fastener.032",
+      "Outboard collar"
+    ],
+    [
+      "Hex fastener.032",
+      "Washer.032"
+    ],
+    [
+      "Hex fastener.033",
+      "Washer.033"
+    ],
+    [
+      "Hex fastener.047",
+      "Outboard collar.003"
+    ],
+    [
+      "Hex fastener.047",
+      "Washer.047"
+    ],
+    [
+      "Hex fastener.048",
+      "Washer.048"
+    ],
+    [
+      "Hex fastener.051",
+      "Outboard collar"
+    ],
+    [
+      "Hex fastener.051",
+      "Washer.051"
+    ],
+    [
+      "Hex fastener.052",
+      "Nose saddle gusset"
+    ],
+    [
+      "Hex fastener.052",
+      "Washer.052"
+    ],
+    [
+      "Hex fastener.053",
+      "Outboard collar.003"
+    ],
+    [
+      "Hex fastener.053",
+      "Washer.053"
+    ],
+    [
+      "Hex fastener.054",
+      "Nose saddle gusset.002"
+    ],
+    [
+      "Hex fastener.054",
+      "Washer.054"
+    ],
+    [
+      "Hex fastener.247",
+      "Washer.247"
+    ],
+    [
+      "Hex fastener.249",
+      "Washer.249"
+    ],
+    [
+      "Horn bridge",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Horn bridge",
+      "R30 / Guard / plate"
+    ],
+    [
+      "Horn bridge.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Horn bridge.001",
+      "R30 / Guard / plate.001"
+    ],
+    [
+      "Longeron  /  LH",
+      "Loop base"
+    ],
+    [
+      "Longeron  /  LH",
+      "Nose saddle gusset"
+    ],
+    [
+      "Longeron  /  LH",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "Longeron  /  LH",
+      "Weld collar"
+    ],
+    [
+      "Longeron  /  RH",
+      "Loop base.002"
+    ],
+    [
+      "Longeron  /  RH",
+      "Nose saddle gusset.002"
+    ],
+    [
+      "Longeron  /  RH",
+      "Nose saddle gusset.003"
+    ],
+    [
+      "Longeron  /  RH",
+      "Weld collar.001"
+    ],
+    [
+      "Loop base",
+      "Tie-down loop"
+    ],
+    [
+      "Loop base.002",
+      "Tie-down loop.002"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "Nose saddle",
+      "Weld collar"
+    ],
+    [
+      "Nose saddle gusset",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle gusset",
+      "Washer.052"
+    ],
+    [
+      "Nose saddle gusset.001",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Washer.054"
+    ],
+    [
+      "Nose saddle gusset.003",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose saddle gusset.003",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle.001",
+      "Weld collar.001"
+    ],
+    [
+      "Outboard collar",
+      "Washer.032"
+    ],
+    [
+      "Outboard collar.002",
+      "Wing / front end cap"
+    ],
+    [
+      "Outboard collar.003",
+      "Washer.047"
+    ],
+    [
+      "Outboard collar.005",
+      "Wing / front end cap.001"
+    ]
+  ],
+  "despues": [
+    [
+      "Front splash pressing",
+      "Pressed channel"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.001"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.002"
+    ],
+    [
+      "Front splash pressing",
+      "Pressed channel.003"
+    ],
+    [
+      "Front splash pressing",
+      "Splash stay"
+    ],
+    [
+      "Front splash pressing",
+      "Splash stay.001"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.001"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.002"
+    ],
+    [
+      "Front splash pressing",
+      "Swaged rib.003"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.248"
+    ],
+    [
+      "Front splash pressing",
+      "Washer.250"
+    ]
+  ],
+  "nuevos": [],
+  "retiradas": [
+    "Tie-down loop",
+    "Tie-down loop.002"
+  ],
+  "pernos": {
+    "Izquierda / Refuerzo": {
+      "x": -458,
+      "z": 164,
+      "caras": [
+        288,
+        358.5
+      ],
+      "espesor_total": 70.5,
+      "largo": 86.54,
+      "casquillo": [
+        288.04,
+        358.45,
+        7.17
+      ],
+      "obstaculos": []
+    },
+    "Izquierda / Punta": {
+      "x": -571,
+      "z": 155,
+      "caras": [
+        282.8,
+        357.2
+      ],
+      "espesor_total": 74.4,
+      "largo": 90.44,
+      "casquillo": [
+        286.84,
+        353.16,
+        8.9
+      ],
+      "obstaculos": []
+    },
+    "Izquierda / Aleta 1": {
+      "x": -549,
+      "z": 127,
+      "caras": [
+        572.0,
+        577.0
+      ],
+      "espesor_total": 5.0,
+      "largo": 21.04,
+      "casquillo": null,
+      "obstaculos": []
+    },
+    "Izquierda / Aleta 2": {
+      "x": -485,
+      "z": 197,
+      "caras": [
+        572.0,
+        577.0
+      ],
+      "espesor_total": 5.0,
+      "largo": 21.04,
+      "casquillo": null,
+      "obstaculos": []
+    },
+    "Derecha / Refuerzo": {
+      "x": -458,
+      "z": 164,
+      "caras": [
+        288,
+        358.5
+      ],
+      "espesor_total": 70.5,
+      "largo": 86.54,
+      "casquillo": [
+        288.04,
+        358.45,
+        7.17
+      ],
+      "obstaculos": []
+    },
+    "Derecha / Punta": {
+      "x": -571,
+      "z": 155,
+      "caras": [
+        282.8,
+        357.2
+      ],
+      "espesor_total": 74.4,
+      "largo": 90.44,
+      "casquillo": [
+        286.84,
+        353.16,
+        8.9
+      ],
+      "obstaculos": []
+    },
+    "Derecha / Aleta 1": {
+      "x": -549,
+      "z": 127,
+      "caras": [
+        572.0,
+        577.0
+      ],
+      "espesor_total": 5.0,
+      "largo": 21.04,
+      "casquillo": null,
+      "obstaculos": []
+    },
+    "Derecha / Aleta 2": {
+      "x": -485,
+      "z": 197,
+      "caras": [
+        572.0,
+        577.0
+      ],
+      "espesor_total": 5.0,
+      "largo": 21.04,
+      "casquillo": null,
+      "obstaculos": []
+    }
+  },
+  "medicion": {
+    "Izquierda": [
+      {
+        "y": -289.6,
+        "minimo_mm": 0.3856,
+        "maximo_mm": 0.548
+      },
+      {
+        "y": -350.4,
+        "minimo_mm": 0.3856,
+        "maximo_mm": 0.548
+      }
+    ],
+    "Derecha": [
+      {
+        "y": 289.6,
+        "minimo_mm": 0.3856,
+        "maximo_mm": 0.548
+      },
+      {
+        "y": 350.4,
+        "minimo_mm": 0.3856,
+        "maximo_mm": 0.548
+      }
+    ],
+    "obstaculos": [],
+    "tubo": {
+      "anterior": {
+        "eje_z_mm": 164,
+        "diametro_mm": 64.0,
+        "espesor_mm": 3.0
+      },
+      "actual": {
+        "eje_z_mm": 162.0,
+        "diametro_mm": 63.5,
+        "espesor_mm": 3.0
+      }
+    }
+  }
+}

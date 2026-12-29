@@ -1,0 +1,37 @@
+# Configurador del SJ413Q
+
+[Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=r75)
+
+En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los cuatro ajustes.
+
+- **Pintura** incluye el negro del modelo y cinco propuestas. El cuentagotas abre el selector del navegador. Se conserva el acabado del techo de fibra, las molduras, las manijas y las bisagras.
+- **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
+- **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
+- **Suspensión** alterna entre las ballestas de R67 y los espirales de Unificada R75. Pulsa **Ver ejes** para comparar ambos montajes sin carrocería ni ruedas. **Ver carro** recupera el vehículo.
+
+El botón de enlace copia la combinación. La dirección conserva las opciones al recargar el sitio. No incluye la cámara, las luces encendidas ni las piezas ocultas manualmente. Los bancos mecánicos y eléctricos siguen siendo modelos de referencia independientes.
+
+## Procedencia y alcance
+
+El modelo web principal es el R67 de 9.666 objetos. La conversión de suspensión es una visualización experimental en reposo. Sustituye la rama de ejes de 1.153 objetos por 478 elementos de los puentes y 435 piezas de la conversión, incluidos cuatro resortes y dos barras Panhard. También intercambia los dos pasos interiores de rueda y siete elementos de combustible y escape. El resto del carro conserva la geometría del visor. No simula el recorrido o las cargas ni valida un montaje físico.
+
+El archivo adicional se descarga solo al pedir la variante. Para reproducirlo en el taller hace falta el editable local SJ413Q_1984_Unificada_R75.blend de Blender 5.3. El exportador verifica la copia por SHA-256. El repositorio público del visor conserva los editables anteriores de R47 y las pruebas de los GLB publicados.
+
+Desde la raíz, con Blender en el PATH y Node 24, crea una carpeta temporal y empaqueta allí la variante para mantener intactos el carro y su índice.
+
+```sh
+root="$PWD"
+mkdir -p .work
+trial=$(mktemp -d "$root/.work/espirales.XXXXXXXX")
+mkdir -p "$trial/web/src" "$trial/scripts"
+cp model/SJ413Q_1984_Unificada_R75.blend "$trial/car.blend"
+cp scripts/piece-index.mjs "$trial/scripts/"
+blender -b -t 4 --factory-startup --offline-mode --disable-autoexec \
+  --disable-depsgraph-on-file-load "$trial/car.blend" --python-exit-code 1 \
+  -P model/export-suspension.py -- "$trial/.work/raw"
+(cd "$trial" && node "$root/model/pack.mjs" --trace && node scripts/piece-index.mjs)
+cmp "$trial/web/public/model/sj413q.glb" web/public/model/espirales.glb
+cmp "$trial/web/src/pieces.json" web/src/espirales.json
+```
+
+Para probar el visor usa `pnpm check`, `pnpm offline`, `node tests/configurator.mjs` y `pnpm check:viewer`. La copia portátil incluye la suspensión alternativa y funciona sin red. La opción de copiar un enlace solo aparece al abrir la web.

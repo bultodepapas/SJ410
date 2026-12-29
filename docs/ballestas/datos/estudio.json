@@ -1,0 +1,165 @@
+{
+  "scene": "R67 / 37 · Ballestas",
+  "camera": "Ballesta · conjunto",
+  "frame": 31,
+  "views": {
+    "tope": [
+      [
+        2.2,
+        -0.585,
+        0.073
+      ],
+      [
+        2.03,
+        -0.436,
+        0.063
+      ],
+      0.232
+    ],
+    "inferior": [
+      [
+        2.148,
+        -0.58,
+        -0.235
+      ],
+      [
+        2.03,
+        -0.435,
+        -0.062
+      ],
+      0.244
+    ],
+    "tuerca": [
+      [
+        1.957,
+        -0.512,
+        -0.142
+      ],
+      [
+        1.995,
+        -0.469,
+        -0.091
+      ],
+      0.096
+    ],
+    "placa": [
+      [
+        2.03,
+        -0.4349,
+        -0.32
+      ],
+      [
+        2.03,
+        -0.435,
+        -0.085
+      ],
+      0.173
+    ],
+    "conjunto": [
+      [
+        1.87,
+        -0.702,
+        -0.005
+      ],
+      [
+        2.03,
+        -0.434,
+        0.023
+      ],
+      0.403
+    ],
+    "eje": [
+      [
+        2.183,
+        0,
+        0.054
+      ],
+      [
+        2.032,
+        0,
+        0.054
+      ],
+      1.456
+    ],
+    "puente": [
+      [
+        1.265,
+        -1.237,
+        -0.376
+      ],
+      [
+        2.088,
+        0,
+        0.064
+      ],
+      1.889
+    ]
+  },
+  "sha256": "38a2943d5fc01f0aeb53b0a7d5dedfc50ad15d1b63aea4df32bfd2d6c63d6136",
+  "size": 11800180,
+  "shared": [
+    "Axle U-bolt.003",
+    "Axle U-bolt.004",
+    "Axle U-bolt.005",
+    "Axle U-bolt.006",
+    "Axle strike pad.002",
+    "Axle strike pad.003",
+    "Hex fastener.201",
+    "Hex fastener.202",
+    "Hex fastener.203",
+    "Hex fastener.204",
+    "Hex fastener.205",
+    "Hex fastener.220",
+    "Hex fastener.221",
+    "Hex fastener.222",
+    "Hex fastener.223",
+    "Hex fastener.224",
+    "Leaf 01  /  50 mm.002",
+    "Leaf 01  /  50 mm.003",
+    "Leaf 02  /  50 mm.002",
+    "Leaf 02  /  50 mm.003",
+    "Leaf 03  /  50 mm.002",
+    "Leaf 03  /  50 mm.003",
+    "Leaf 04  /  50 mm",
+    "Leaf 04  /  50 mm.001",
+    "Leaf centre pin.002",
+    "Leaf centre pin.003",
+    "Perch fold.004",
+    "Perch fold.005",
+    "Perch fold.006",
+    "Perch fold.007",
+    "Pressed clamp ridge.004",
+    "Pressed clamp ridge.005",
+    "Pressed clamp ridge.006",
+    "Pressed clamp ridge.007",
+    "Saddle cheek.004",
+    "Saddle cheek.005",
+    "Saddle cheek.006",
+    "Saddle cheek.007",
+    "Saddle seam.008",
+    "Saddle seam.009",
+    "Saddle seam.010",
+    "Saddle seam.011",
+    "Saddle seam.012",
+    "Saddle seam.013",
+    "Saddle seam.014",
+    "Saddle seam.015",
+    "Spring locating sleeve.002",
+    "Spring locating sleeve.003",
+    "Spring perch.002",
+    "Spring perch.003",
+    "Stamped clamp plate.002",
+    "Stamped clamp plate.003",
+    "Washer.201",
+    "Washer.202",
+    "Washer.203",
+    "Washer.204",
+    "Washer.205",
+    "Washer.220",
+    "Washer.221",
+    "Washer.222",
+    "Washer.223",
+    "Washer.224"
+  ],
+  "escenas_vehiculo": 41
+}

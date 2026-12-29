@@ -1,0 +1,2583 @@
+{
+  "origen": "SJ413Q R65 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 1772,
+  "geometria": {
+    "Stamped clamp plate.002": {
+      "volumen_mm3": 98209.17,
+      "genero": 5,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1976.0,
+          -485.0,
+          -87.1
+        ],
+        [
+          2084.0,
+          -385.0,
+          -77.02
+        ]
+      ]
+    },
+    "Pressed clamp ridge.004": {
+      "volumen_mm3": 2029.99,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2004.55,
+          -479.0,
+          -91.03
+        ],
+        [
+          2013.45,
+          -391.0,
+          -87.19
+        ]
+      ]
+    },
+    "Pressed clamp ridge.005": {
+      "volumen_mm3": 2029.96,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2046.55,
+          -479.0,
+          -91.03
+        ],
+        [
+          2055.45,
+          -391.0,
+          -87.19
+        ]
+      ]
+    },
+    "Axle U-bolt.003": {
+      "volumen_mm3": 35907.36,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1984.0,
+          -406.0,
+          -100.35
+        ],
+        [
+          2076.0,
+          -394.0,
+          44.65
+        ]
+      ]
+    },
+    "Hex fastener.201": {
+      "volumen_mm3": 1867.06,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1980.5,
+          -410.97,
+          -97.07
+        ],
+        [
+          1999.5,
+          -389.03,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.201": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1979.48,
+          -410.515,
+          -86.97
+        ],
+        [
+          2000.52,
+          -389.489,
+          -84.27
+        ]
+      ]
+    },
+    "Hex fastener.202": {
+      "volumen_mm3": 1867.07,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2060.5,
+          -410.97,
+          -97.07
+        ],
+        [
+          2079.5,
+          -389.03,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.202": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.48,
+          -410.515,
+          -86.97
+        ],
+        [
+          2080.52,
+          -389.489,
+          -84.27
+        ]
+      ]
+    },
+    "Axle U-bolt.004": {
+      "volumen_mm3": 35907.36,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1984.0,
+          -476.0,
+          -100.35
+        ],
+        [
+          2076.0,
+          -464.0,
+          44.65
+        ]
+      ]
+    },
+    "Hex fastener.203": {
+      "volumen_mm3": 1867.06,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1980.5,
+          -480.97,
+          -97.07
+        ],
+        [
+          1999.5,
+          -459.03,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.203": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1979.48,
+          -480.515,
+          -86.97
+        ],
+        [
+          2000.52,
+          -459.489,
+          -84.27
+        ]
+      ]
+    },
+    "Hex fastener.204": {
+      "volumen_mm3": 1867.07,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2060.5,
+          -480.97,
+          -97.07
+        ],
+        [
+          2079.5,
+          -459.03,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.204": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.48,
+          -480.515,
+          -86.97
+        ],
+        [
+          2080.52,
+          -459.489,
+          -84.27
+        ]
+      ]
+    },
+    "Leaf centre pin.002": {
+      "volumen_mm3": 4305.09,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2025.0,
+          -440.0,
+          -99.8
+        ],
+        [
+          2035.0,
+          -430.0,
+          -42.4
+        ]
+      ]
+    },
+    "Leaf 01  /  50 mm.002": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1524.515,
+          -460.0,
+          -55.5
+        ],
+        [
+          2545.603,
+          -410.0,
+          10.159
+        ]
+      ]
+    },
+    "Leaf 02  /  50 mm.002": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1583.402,
+          -460.0,
+          -62.62
+        ],
+        [
+          2486.161,
+          -410.0,
+          -11.52
+        ]
+      ]
+    },
+    "Leaf 03  /  50 mm.002": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1698.478,
+          -460.0,
+          -69.74
+        ],
+        [
+          2369.258,
+          -410.0,
+          -40.428
+        ]
+      ]
+    },
+    "Leaf 04  /  50 mm": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1830.235,
+          -460.0,
+          -76.86
+        ],
+        [
+          2234.737,
+          -410.0,
+          -63.461
+        ]
+      ]
+    },
+    "Washer.205": {
+      "volumen_mm3": 445.06,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2019.15,
+          -445.85,
+          -88.84
+        ],
+        [
+          2040.85,
+          -424.15,
+          -87.19
+        ]
+      ]
+    },
+    "Hex fastener.205": {
+      "volumen_mm3": 1135.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2021.5,
+          -444.815,
+          -96.08
+        ],
+        [
+          2038.5,
+          -425.185,
+          -88.93
+        ]
+      ]
+    },
+    "Spring perch.002": {
+      "volumen_mm3": 30201.06,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1988.0,
+          -461.5,
+          -48.36
+        ],
+        [
+          2072.0,
+          -408.5,
+          -41.12
+        ]
+      ]
+    },
+    "Spring locating sleeve.002": {
+      "volumen_mm3": 3016.14,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2021.39,
+          -443.61,
+          -48.02
+        ],
+        [
+          2038.61,
+          -426.39,
+          -32.74
+        ]
+      ]
+    },
+    "Axle strike pad.002": {
+      "volumen_mm3": 19034.21,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2008.2,
+          -459.5,
+          24.36
+        ],
+        [
+          2051.8,
+          -410.5,
+          39.0
+        ]
+      ]
+    },
+    "Saddle cheek.004": {
+      "volumen_mm3": 5906.24,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1992.1,
+          -418.0,
+          -41.01
+        ],
+        [
+          2067.9,
+          -413.0,
+          -11.6
+        ]
+      ]
+    },
+    "Perch fold.004": {
+      "volumen_mm3": 2298.71,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1991.0,
+          -451.87,
+          -41.01
+        ],
+        [
+          1997.0,
+          -418.13,
+          -27.9
+        ]
+      ]
+    },
+    "Saddle seam.008": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1998.787,
+          -412.88,
+          -33.546
+        ],
+        [
+          2020.264,
+          -410.046,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle seam.009": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2039.736,
+          -412.88,
+          -33.546
+        ],
+        [
+          2061.213,
+          -410.046,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle cheek.005": {
+      "volumen_mm3": 5906.24,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1992.1,
+          -457.0,
+          -41.01
+        ],
+        [
+          2067.9,
+          -452.0,
+          -11.6
+        ]
+      ]
+    },
+    "Perch fold.005": {
+      "volumen_mm3": 2298.69,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2063.0,
+          -451.87,
+          -41.01
+        ],
+        [
+          2069.0,
+          -418.13,
+          -27.9
+        ]
+      ]
+    },
+    "Saddle seam.010": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1998.787,
+          -459.954,
+          -33.546
+        ],
+        [
+          2020.264,
+          -457.12,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle seam.011": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2039.736,
+          -459.954,
+          -33.546
+        ],
+        [
+          2061.213,
+          -457.12,
+          -14.882
+        ]
+      ]
+    },
+    "Stamped clamp plate.003": {
+      "volumen_mm3": 98209.17,
+      "genero": 5,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1976.0,
+          385.0,
+          -87.1
+        ],
+        [
+          2084.0,
+          485.0,
+          -77.02
+        ]
+      ]
+    },
+    "Pressed clamp ridge.006": {
+      "volumen_mm3": 2029.99,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2004.55,
+          391.0,
+          -91.03
+        ],
+        [
+          2013.45,
+          479.0,
+          -87.19
+        ]
+      ]
+    },
+    "Pressed clamp ridge.007": {
+      "volumen_mm3": 2029.96,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2046.55,
+          391.0,
+          -91.03
+        ],
+        [
+          2055.45,
+          479.0,
+          -87.19
+        ]
+      ]
+    },
+    "Axle U-bolt.005": {
+      "volumen_mm3": 35906.55,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1984.0,
+          394.0,
+          -100.35
+        ],
+        [
+          2076.0,
+          406.0,
+          44.65
+        ]
+      ]
+    },
+    "Hex fastener.220": {
+      "volumen_mm3": 1867.06,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1980.5,
+          389.03,
+          -97.07
+        ],
+        [
+          1999.5,
+          410.97,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.220": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1979.48,
+          389.489,
+          -86.97
+        ],
+        [
+          2000.52,
+          410.515,
+          -84.27
+        ]
+      ]
+    },
+    "Hex fastener.221": {
+      "volumen_mm3": 1867.07,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2060.5,
+          389.03,
+          -97.07
+        ],
+        [
+          2079.5,
+          410.97,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.221": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.48,
+          389.489,
+          -86.97
+        ],
+        [
+          2080.52,
+          410.515,
+          -84.27
+        ]
+      ]
+    },
+    "Axle U-bolt.006": {
+      "volumen_mm3": 35906.55,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1984.0,
+          464.0,
+          -100.35
+        ],
+        [
+          2076.0,
+          476.0,
+          44.65
+        ]
+      ]
+    },
+    "Hex fastener.222": {
+      "volumen_mm3": 1867.06,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1980.5,
+          459.03,
+          -97.07
+        ],
+        [
+          1999.5,
+          480.97,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.222": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1979.48,
+          459.489,
+          -86.97
+        ],
+        [
+          2000.52,
+          480.515,
+          -84.27
+        ]
+      ]
+    },
+    "Hex fastener.223": {
+      "volumen_mm3": 1867.07,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2060.5,
+          459.03,
+          -97.07
+        ],
+        [
+          2079.5,
+          480.97,
+          -87.07
+        ]
+      ]
+    },
+    "Washer.223": {
+      "volumen_mm3": 545.12,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.48,
+          459.489,
+          -86.97
+        ],
+        [
+          2080.52,
+          480.515,
+          -84.27
+        ]
+      ]
+    },
+    "Leaf centre pin.003": {
+      "volumen_mm3": 4305.09,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2025.0,
+          430.0,
+          -99.8
+        ],
+        [
+          2035.0,
+          440.0,
+          -42.4
+        ]
+      ]
+    },
+    "Leaf 01  /  50 mm.003": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1524.515,
+          410.0,
+          -55.5
+        ],
+        [
+          2545.603,
+          460.0,
+          10.159
+        ]
+      ]
+    },
+    "Leaf 02  /  50 mm.003": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1583.402,
+          410.0,
+          -62.62
+        ],
+        [
+          2486.16,
+          460.0,
+          -11.52
+        ]
+      ]
+    },
+    "Leaf 03  /  50 mm.003": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1698.478,
+          410.0,
+          -69.74
+        ],
+        [
+          2369.257,
+          460.0,
+          -40.428
+        ]
+      ]
+    },
+    "Leaf 04  /  50 mm.001": {
+      "taladro_mm": 10.9,
+      "claves": 40,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1830.235,
+          410.0,
+          -76.86
+        ],
+        [
+          2234.737,
+          460.0,
+          -63.461
+        ]
+      ]
+    },
+    "Washer.224": {
+      "volumen_mm3": 445.06,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2019.15,
+          424.15,
+          -88.84
+        ],
+        [
+          2040.85,
+          445.85,
+          -87.19
+        ]
+      ]
+    },
+    "Hex fastener.224": {
+      "volumen_mm3": 1135.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2021.5,
+          425.185,
+          -96.08
+        ],
+        [
+          2038.5,
+          444.815,
+          -88.93
+        ]
+      ]
+    },
+    "Spring perch.003": {
+      "volumen_mm3": 30201.06,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1988.0,
+          408.5,
+          -48.36
+        ],
+        [
+          2072.0,
+          461.5,
+          -41.12
+        ]
+      ]
+    },
+    "Spring locating sleeve.003": {
+      "volumen_mm3": 3016.14,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2021.39,
+          426.39,
+          -48.02
+        ],
+        [
+          2038.61,
+          443.61,
+          -32.74
+        ]
+      ]
+    },
+    "Axle strike pad.003": {
+      "volumen_mm3": 19034.21,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2008.2,
+          410.5,
+          24.36
+        ],
+        [
+          2051.8,
+          459.5,
+          39.0
+        ]
+      ]
+    },
+    "Saddle cheek.006": {
+      "volumen_mm3": 5906.24,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1992.1,
+          413.0,
+          -41.01
+        ],
+        [
+          2067.9,
+          418.0,
+          -11.6
+        ]
+      ]
+    },
+    "Perch fold.006": {
+      "volumen_mm3": 2298.71,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1991.0,
+          418.13,
+          -41.01
+        ],
+        [
+          1997.0,
+          451.87,
+          -27.9
+        ]
+      ]
+    },
+    "Saddle seam.012": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1998.787,
+          410.046,
+          -33.546
+        ],
+        [
+          2020.264,
+          412.88,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle seam.013": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2039.736,
+          410.046,
+          -33.546
+        ],
+        [
+          2061.213,
+          412.88,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle cheek.007": {
+      "volumen_mm3": 5906.24,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1992.1,
+          452.0,
+          -41.01
+        ],
+        [
+          2067.9,
+          457.0,
+          -11.6
+        ]
+      ]
+    },
+    "Perch fold.007": {
+      "volumen_mm3": 2298.69,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2063.0,
+          418.13,
+          -41.01
+        ],
+        [
+          2069.0,
+          451.87,
+          -27.9
+        ]
+      ]
+    },
+    "Saddle seam.014": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1998.787,
+          457.12,
+          -33.546
+        ],
+        [
+          2020.264,
+          459.954,
+          -14.882
+        ]
+      ]
+    },
+    "Saddle seam.015": {
+      "volumen_mm3": 111.27,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2039.736,
+          457.12,
+          -33.546
+        ],
+        [
+          2061.213,
+          459.954,
+          -14.882
+        ]
+      ]
+    }
+  },
+  "antes": [
+    [
+      "Axle U-bolt.003",
+      "Axle tube / Rear / LH"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Hex fastener.201"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Hex fastener.202"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.032"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.033"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.034"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.035"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.036"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.037"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.038"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.039"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Washer.201"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Washer.202"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Axle tube / Rear / LH"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Hex fastener.203"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Hex fastener.204"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.040"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.041"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.042"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.043"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.044"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.045"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.046"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.047"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Washer.203"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Washer.204"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Axle tube / Rear / RH"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Hex fastener.220"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Hex fastener.221"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.048"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.049"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.050"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.051"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.052"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.053"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.054"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.055"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Washer.220"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Washer.221"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Axle tube / Rear / RH"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Hex fastener.222"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Hex fastener.223"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.056"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.057"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.058"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.059"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.060"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.061"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.062"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.063"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Washer.222"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Washer.223"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.008"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.009"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.010"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.011"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Spring perch.002"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.012"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.013"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.014"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.015"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Spring perch.003"
+    ],
+    [
+      "Hex fastener.201",
+      "Washer.201"
+    ],
+    [
+      "Hex fastener.202",
+      "Washer.202"
+    ],
+    [
+      "Hex fastener.203",
+      "Washer.203"
+    ],
+    [
+      "Hex fastener.204",
+      "Washer.204"
+    ],
+    [
+      "Hex fastener.205",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Hex fastener.205",
+      "Washer.205"
+    ],
+    [
+      "Hex fastener.220",
+      "Washer.220"
+    ],
+    [
+      "Hex fastener.221",
+      "Washer.221"
+    ],
+    [
+      "Hex fastener.222",
+      "Washer.222"
+    ],
+    [
+      "Hex fastener.223",
+      "Washer.223"
+    ],
+    [
+      "Hex fastener.224",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Hex fastener.224",
+      "Washer.224"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "RL / 41331-62020 fixed bush.001"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rolled eye.004"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Spring perch.002"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "RR / 41331-62020 fixed bush"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.015"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rolled eye.006"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Spring perch.003"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.015"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.015"
+    ],
+    [
+      "Leaf 04  /  50 mm",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 04  /  50 mm",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Leaf 04  /  50 mm.001",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 04  /  50 mm.001",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Leaf centre pin.002",
+      "Spring perch.002"
+    ],
+    [
+      "Leaf centre pin.002",
+      "Washer.205"
+    ],
+    [
+      "Leaf centre pin.003",
+      "Spring perch.003"
+    ],
+    [
+      "Leaf centre pin.003",
+      "Washer.224"
+    ],
+    [
+      "Perch fold.004",
+      "Saddle cheek.004"
+    ],
+    [
+      "Perch fold.004",
+      "Saddle cheek.005"
+    ],
+    [
+      "Perch fold.004",
+      "Spring perch.002"
+    ],
+    [
+      "Perch fold.005",
+      "Saddle cheek.004"
+    ],
+    [
+      "Perch fold.005",
+      "Saddle cheek.005"
+    ],
+    [
+      "Perch fold.005",
+      "Spring perch.002"
+    ],
+    [
+      "Perch fold.006",
+      "Saddle cheek.006"
+    ],
+    [
+      "Perch fold.006",
+      "Saddle cheek.007"
+    ],
+    [
+      "Perch fold.006",
+      "Spring perch.003"
+    ],
+    [
+      "Perch fold.007",
+      "Saddle cheek.006"
+    ],
+    [
+      "Perch fold.007",
+      "Saddle cheek.007"
+    ],
+    [
+      "Perch fold.007",
+      "Spring perch.003"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Washer.201"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Washer.203"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Washer.202"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Washer.204"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Washer.220"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Washer.222"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Washer.221"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Washer.223"
+    ],
+    [
+      "Saddle cheek.004",
+      "Saddle seam.008"
+    ],
+    [
+      "Saddle cheek.004",
+      "Saddle seam.009"
+    ],
+    [
+      "Saddle cheek.004",
+      "Spring perch.002"
+    ],
+    [
+      "Saddle cheek.005",
+      "Saddle seam.010"
+    ],
+    [
+      "Saddle cheek.005",
+      "Saddle seam.011"
+    ],
+    [
+      "Saddle cheek.005",
+      "Spring perch.002"
+    ],
+    [
+      "Saddle cheek.006",
+      "Saddle seam.012"
+    ],
+    [
+      "Saddle cheek.006",
+      "Saddle seam.013"
+    ],
+    [
+      "Saddle cheek.006",
+      "Spring perch.003"
+    ],
+    [
+      "Saddle cheek.007",
+      "Saddle seam.014"
+    ],
+    [
+      "Saddle cheek.007",
+      "Saddle seam.015"
+    ],
+    [
+      "Saddle cheek.007",
+      "Spring perch.003"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.201"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.202"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.203"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.204"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.205"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.220"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.221"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.222"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.223"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.224"
+    ]
+  ],
+  "despues": [
+    [
+      "Leaf 01  /  50 mm.002",
+      "RL / 41331-62020 fixed bush.001"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Rolled eye.004"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "RR / 41331-62020 fixed bush"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rebound clip.015"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Rolled eye.006"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Rebound clip.015"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.008"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.010"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Rebound clip.011"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.012"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.014"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Rebound clip.015"
+    ]
+  ],
+  "nuevos": [],
+  "retiradas": [
+    "Thread ridge.032",
+    "Thread ridge.033",
+    "Thread ridge.034",
+    "Thread ridge.035",
+    "Thread ridge.036",
+    "Thread ridge.037",
+    "Thread ridge.038",
+    "Thread ridge.039",
+    "Thread ridge.040",
+    "Thread ridge.041",
+    "Thread ridge.042",
+    "Thread ridge.043",
+    "Thread ridge.044",
+    "Thread ridge.045",
+    "Thread ridge.046",
+    "Thread ridge.047",
+    "Thread ridge.048",
+    "Thread ridge.049",
+    "Thread ridge.050",
+    "Thread ridge.051",
+    "Thread ridge.052",
+    "Thread ridge.053",
+    "Thread ridge.054",
+    "Thread ridge.055",
+    "Thread ridge.056",
+    "Thread ridge.057",
+    "Thread ridge.058",
+    "Thread ridge.059",
+    "Thread ridge.060",
+    "Thread ridge.061",
+    "Thread ridge.062",
+    "Thread ridge.063"
+  ],
+  "pernos": {
+    "Hex fastener.201": {
+      "centro": [
+        1990,
+        -400,
+        -78
+      ],
+      "grapa": "Axle U-bolt.003",
+      "arandela": "Washer.201",
+      "placa": "Stamped clamp plate.002",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7665,
+        0.781
+      ]
+    },
+    "Hex fastener.202": {
+      "centro": [
+        2070,
+        -400,
+        -78
+      ],
+      "grapa": "Axle U-bolt.003",
+      "arandela": "Washer.202",
+      "placa": "Stamped clamp plate.002",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7664,
+        0.781
+      ]
+    },
+    "Hex fastener.203": {
+      "centro": [
+        1990,
+        -470,
+        -78
+      ],
+      "grapa": "Axle U-bolt.004",
+      "arandela": "Washer.203",
+      "placa": "Stamped clamp plate.002",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7665,
+        0.781
+      ]
+    },
+    "Hex fastener.204": {
+      "centro": [
+        2070,
+        -470,
+        -78
+      ],
+      "grapa": "Axle U-bolt.004",
+      "arandela": "Washer.204",
+      "placa": "Stamped clamp plate.002",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7664,
+        0.781
+      ]
+    },
+    "Hex fastener.220": {
+      "centro": [
+        1990,
+        400,
+        -78
+      ],
+      "grapa": "Axle U-bolt.005",
+      "arandela": "Washer.220",
+      "placa": "Stamped clamp plate.003",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7665,
+        0.781
+      ]
+    },
+    "Hex fastener.221": {
+      "centro": [
+        2070,
+        400,
+        -78
+      ],
+      "grapa": "Axle U-bolt.005",
+      "arandela": "Washer.221",
+      "placa": "Stamped clamp plate.003",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7664,
+        0.781
+      ]
+    },
+    "Hex fastener.222": {
+      "centro": [
+        1990,
+        470,
+        -78
+      ],
+      "grapa": "Axle U-bolt.006",
+      "arandela": "Washer.222",
+      "placa": "Stamped clamp plate.003",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7664,
+        0.781
+      ]
+    },
+    "Hex fastener.223": {
+      "centro": [
+        2070,
+        470,
+        -78
+      ],
+      "grapa": "Axle U-bolt.006",
+      "arandela": "Washer.223",
+      "placa": "Stamped clamp plate.003",
+      "obstaculos": [],
+      "radial_mm": [
+        0.7664,
+        0.781
+      ]
+    }
+  },
+  "locales": [],
+  "locales_antes": [
+    [
+      "Axle U-bolt.003",
+      "Axle tube / Rear / LH"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Hex fastener.201"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Hex fastener.202"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.032"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.033"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.034"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.035"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.036"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.037"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.038"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Thread ridge.039"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Washer.201"
+    ],
+    [
+      "Axle U-bolt.003",
+      "Washer.202"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Axle tube / Rear / LH"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Hex fastener.203"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Hex fastener.204"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.040"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.041"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.042"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.043"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.044"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.045"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.046"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Thread ridge.047"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Washer.203"
+    ],
+    [
+      "Axle U-bolt.004",
+      "Washer.204"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Axle tube / Rear / RH"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Hex fastener.220"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Hex fastener.221"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.048"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.049"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.050"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.051"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.052"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.053"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.054"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Thread ridge.055"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Washer.220"
+    ],
+    [
+      "Axle U-bolt.005",
+      "Washer.221"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Axle tube / Rear / RH"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Hex fastener.222"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Hex fastener.223"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.056"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.057"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.058"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.059"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.060"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.061"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.062"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Thread ridge.063"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Washer.222"
+    ],
+    [
+      "Axle U-bolt.006",
+      "Washer.223"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.008"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.009"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.010"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Saddle seam.011"
+    ],
+    [
+      "Axle tube / Rear / LH",
+      "Spring perch.002"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.012"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.013"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.014"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Saddle seam.015"
+    ],
+    [
+      "Axle tube / Rear / RH",
+      "Spring perch.003"
+    ],
+    [
+      "Hex fastener.201",
+      "Washer.201"
+    ],
+    [
+      "Hex fastener.202",
+      "Washer.202"
+    ],
+    [
+      "Hex fastener.203",
+      "Washer.203"
+    ],
+    [
+      "Hex fastener.204",
+      "Washer.204"
+    ],
+    [
+      "Hex fastener.205",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Hex fastener.205",
+      "Washer.205"
+    ],
+    [
+      "Hex fastener.220",
+      "Washer.220"
+    ],
+    [
+      "Hex fastener.221",
+      "Washer.221"
+    ],
+    [
+      "Hex fastener.222",
+      "Washer.222"
+    ],
+    [
+      "Hex fastener.223",
+      "Washer.223"
+    ],
+    [
+      "Hex fastener.224",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Hex fastener.224",
+      "Washer.224"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 01  /  50 mm.002",
+      "Spring perch.002"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 01  /  50 mm.003",
+      "Spring perch.003"
+    ],
+    [
+      "Leaf 02  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 02  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 03  /  50 mm.002",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 03  /  50 mm.003",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 04  /  50 mm",
+      "Leaf centre pin.002"
+    ],
+    [
+      "Leaf 04  /  50 mm",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Leaf 04  /  50 mm.001",
+      "Leaf centre pin.003"
+    ],
+    [
+      "Leaf 04  /  50 mm.001",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Leaf centre pin.002",
+      "Spring perch.002"
+    ],
+    [
+      "Leaf centre pin.002",
+      "Washer.205"
+    ],
+    [
+      "Leaf centre pin.003",
+      "Spring perch.003"
+    ],
+    [
+      "Leaf centre pin.003",
+      "Washer.224"
+    ],
+    [
+      "Perch fold.004",
+      "Saddle cheek.004"
+    ],
+    [
+      "Perch fold.004",
+      "Saddle cheek.005"
+    ],
+    [
+      "Perch fold.004",
+      "Spring perch.002"
+    ],
+    [
+      "Perch fold.005",
+      "Saddle cheek.004"
+    ],
+    [
+      "Perch fold.005",
+      "Saddle cheek.005"
+    ],
+    [
+      "Perch fold.005",
+      "Spring perch.002"
+    ],
+    [
+      "Perch fold.006",
+      "Saddle cheek.006"
+    ],
+    [
+      "Perch fold.006",
+      "Saddle cheek.007"
+    ],
+    [
+      "Perch fold.006",
+      "Spring perch.003"
+    ],
+    [
+      "Perch fold.007",
+      "Saddle cheek.006"
+    ],
+    [
+      "Perch fold.007",
+      "Saddle cheek.007"
+    ],
+    [
+      "Perch fold.007",
+      "Spring perch.003"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Washer.201"
+    ],
+    [
+      "Pressed clamp ridge.004",
+      "Washer.203"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Washer.202"
+    ],
+    [
+      "Pressed clamp ridge.005",
+      "Washer.204"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Washer.220"
+    ],
+    [
+      "Pressed clamp ridge.006",
+      "Washer.222"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Washer.221"
+    ],
+    [
+      "Pressed clamp ridge.007",
+      "Washer.223"
+    ],
+    [
+      "Saddle cheek.004",
+      "Saddle seam.008"
+    ],
+    [
+      "Saddle cheek.004",
+      "Saddle seam.009"
+    ],
+    [
+      "Saddle cheek.004",
+      "Spring perch.002"
+    ],
+    [
+      "Saddle cheek.005",
+      "Saddle seam.010"
+    ],
+    [
+      "Saddle cheek.005",
+      "Saddle seam.011"
+    ],
+    [
+      "Saddle cheek.005",
+      "Spring perch.002"
+    ],
+    [
+      "Saddle cheek.006",
+      "Saddle seam.012"
+    ],
+    [
+      "Saddle cheek.006",
+      "Saddle seam.013"
+    ],
+    [
+      "Saddle cheek.006",
+      "Spring perch.003"
+    ],
+    [
+      "Saddle cheek.007",
+      "Saddle seam.014"
+    ],
+    [
+      "Saddle cheek.007",
+      "Saddle seam.015"
+    ],
+    [
+      "Saddle cheek.007",
+      "Spring perch.003"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.201"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.202"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.203"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.204"
+    ],
+    [
+      "Stamped clamp plate.002",
+      "Washer.205"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.220"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.221"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.222"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.223"
+    ],
+    [
+      "Stamped clamp plate.003",
+      "Washer.224"
+    ]
+  ],
+  "medicion": {
+    "centradores": [
+      {
+        "hojas": [
+          "Leaf 01  /  50 mm.002",
+          "Leaf 02  /  50 mm.002",
+          "Leaf 03  /  50 mm.002",
+          "Leaf 04  /  50 mm"
+        ],
+        "rayos_por_hoja": 48
+      },
+      {
+        "hojas": [
+          "Leaf 01  /  50 mm.003",
+          "Leaf 02  /  50 mm.003",
+          "Leaf 03  /  50 mm.003",
+          "Leaf 04  /  50 mm.001"
+        ],
+        "rayos_por_hoja": 48
+      }
+    ],
+    "minimo": 0.7664,
+    "maximo": 0.781
+  }
+}

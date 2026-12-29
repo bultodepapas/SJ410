@@ -1,0 +1,148 @@
+// node tests/configurator.mjs [URL] · sin URL usa el HTML portátil y bloquea la red.
+import assert from 'node:assert/strict'
+import { chromium } from 'playwright'
+
+const source = new URL(process.argv[2] ?? '../SJ413Q.html', import.meta.url)
+const offline = source.protocol === 'file:'
+const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
+const errors = []
+const custom = { color: '386f54', mataburros: '0', parrilla: '0', suspension: 'r75' }
+const ready = mode => '#viewer[data-mode=' + mode + ']:not(.loading)'
+
+async function open(url, mobile = false) {
+  const page = await browser.newPage({
+    viewport: mobile ? { width: 390, height: 844 } : { width: 1440, height: 900 },
+    reducedMotion: 'reduce', isMobile: mobile, hasTouch: mobile,
+  })
+  page.setDefaultTimeout(45_000)
+  page.on('pageerror', error => errors.push(error.message.slice(0, 250)))
+  page.on('console', msg => { if (msg.type() === 'error') errors.push(msg.text().slice(0, 250)) })
+  if (offline) await page.route(/^https?:/, route => {
+    errors.push('Petición externa en la copia portátil')
+    return route.abort()
+  })
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      value: { async writeText(value) { window.copiedLink = value } },
+    })
+  })
+  await page.goto(url)
+  await page.waitForSelector(ready('car'))
+  return page
+}
+
+async function status(page, configured) {
+  const stock = !configured
+  await page.waitForFunction(() => !document.querySelector('#configStatus').textContent.startsWith('Cargando'))
+  assert.equal(await page.inputValue('#customPaint'), stock ? '#161b22' : '#' + custom.color)
+  for (const id of ['bullbar', 'roofRack']) {
+    assert.equal(await page.getAttribute('#' + id, 'aria-checked'), String(stock), id)
+  }
+  assert.equal(await page.getAttribute('#springs [aria-pressed=true]', 'value'), stock ? 'stock' : 'r75')
+  assert.equal(await page.locator('#items .item').count(), stock ? 20 : 19)
+  for (const selector of ['[data-lamp=pods]', '[data-closeup=pod]', '[data-lamp=roof]']) {
+    assert.equal(await page.isDisabled(selector), configured, selector)
+  }
+  assert.deepEqual(errors, [])
+}
+
+// Comparar solo la zona de render a la derecha del panel, sin los textos de estado.
+async function frame(page, name) {
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+  await page.screenshot({ path: '.work/configurador/' + name + '.png' })
+  return page.screenshot({ clip: { x: 410, y: 130, width: 930, height: 575 } })
+}
+
+try {
+  const page = await open(source.href)
+  const click = selector => page.locator(selector).click()
+  const base = new URL(page.url())
+  const expected = new URL(base)
+  for (const [key, value] of Object.entries(custom)) expected.searchParams.set(key, value)
+  await status(page, false)
+  await click('#lamps')
+  for (const id of ['pods','roof']) await click('[data-lamp=' + id + ']')
+  assert.equal(await page.textContent('#lamps small'), '3')
+  await click('#lamp-close')
+  await click('#configure')
+  assert.ok(await page.isDisabled('#configReset'))
+  const black = await frame(page, 'e2e-negro')
+  await click('#paints [aria-label="Arena"]')
+  assert.equal(await page.textContent('#paintName'), 'Arena')
+  assert.ok(!black.equals(await frame(page, 'e2e-arena')), 'La pintura debe cambiar el render')
+  await page.fill('#customPaint', '#' + custom.color)
+  assert.equal(await page.textContent('#paintName'), '#' + custom.color.toUpperCase())
+  await click('#bullbar')
+  assert.ok(await page.isDisabled('[data-lamp=pods]'))
+  assert.equal(await page.getAttribute('[data-lamp=pods]', 'aria-pressed'), 'false')
+  assert.equal(await page.getAttribute('[data-lamp=roof]', 'aria-pressed'), 'true')
+  await click('#roofRack')
+  assert.equal(await page.getAttribute('[data-lamp=roof]', 'aria-pressed'), 'false')
+  assert.equal(await page.textContent('#lamps small'), '1')
+  await click('#springs [value=r75]')
+  await status(page, true)
+  assert.equal(await page.textContent('#configure small'), '4')
+  await click('#focusAxles')
+  assert.equal(await page.locator('#items .off').count(), 18)
+  assert.match(await page.textContent('#items .on'), /ejes/i)
+  const coils = await frame(page, 'e2e-espirales')
+  await click('#compare')
+  await status(page, false)
+  assert.equal(await page.getAttribute('#compare', 'aria-pressed'), 'true')
+  assert.equal(await page.getAttribute('#focusAxles', 'aria-pressed'), 'true')
+  assert.ok(!coils.equals(await frame(page, 'e2e-ballestas')), 'Los dos montajes deben verse distintos')
+  await click('#compare')
+  await status(page, true)
+  await click('#focusAxles')
+  assert.equal(await page.locator('#items .off').count(), 0)
+  await frame(page, 'e2e-personalizado')
+
+  let link = expected.href
+  if (offline) {
+    assert.ok(await page.isHidden('#shareConfig'))
+    assert.equal(page.url(), base.href)
+  } else {
+    await click('#shareConfig')
+    link = await page.evaluate(() => window.copiedLink)
+    assert.equal(link, expected.href)
+    assert.equal(page.url(), link)
+  }
+  await click('#configClose')
+  for (const mode of ['exploded', 'car']) {
+    await click('nav [data-mode=' + mode + ']')
+    await page.waitForSelector(ready(mode))
+    await status(page, true)
+    if (mode === 'exploded') {
+      await page.locator('#distance').press('End')
+      assert.equal(await page.inputValue('#distance'), '100')
+      await frame(page, 'e2e-despiece')
+    }
+  }
+  await click('#configure')
+  await click('#configReset')
+  await status(page, false)
+  assert.ok(await page.isDisabled('#compare'))
+  assert.equal(page.url(), base.href)
+  await page.close()
+  console.log('Escritorio · pintura, accesorios, luces, suspensión, comparación, despiece y restauración')
+
+  // Un contexto nuevo evita que la sesión anterior enmascare errores del enlace.
+  const phone = await open(link, true)
+  await phone.tap('#configure')
+  await status(phone, true)
+  assert.equal(await phone.textContent('#configure small'), '4')
+  assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
+  await phone.screenshot({ path: '.work/configurador/e2e-movil.png' })
+  await phone.tap('#focusAxles')
+  await phone.tap('#springs [value=stock]')
+  assert.equal(await phone.getAttribute('#focusAxles', 'aria-pressed'), 'true')
+  await phone.tap('#configReset')
+  await status(phone, false)
+  await phone.tap('#configClose')
+  assert.ok(await phone.isHidden('#configPanel'))
+  assert.deepEqual(errors, [])
+  console.log('Móvil · configuración por enlace, ejes y restauración')
+} finally {
+  await browser.close()
+  if (errors.length) console.error(errors)
+}

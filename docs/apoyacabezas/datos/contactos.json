@@ -1,0 +1,3060 @@
+{
+ "bounds_mm": {
+  "Backrest": [
+   [
+    1203.169,
+    -617.796,
+    408.0
+   ],
+   [
+    1419.0,
+    -204.0,
+    900.0
+   ]
+  ],
+  "Backrest.001": [
+   [
+    1203.259,
+    204.0,
+    408.0
+   ],
+   [
+    1419.0,
+    617.796,
+    900.0
+   ]
+  ],
+  "Head restraint": [
+   [
+    1342.096,
+    -555.0,
+    919.0
+   ],
+   [
+    1450.0,
+    -267.0,
+    1062.0
+   ]
+  ],
+  "Head restraint.001": [
+   [
+    1342.096,
+    267.0,
+    919.0
+   ],
+   [
+    1450.0,
+    555.0,
+    1062.0
+   ]
+  ],
+  "R48 / Travesaño D": [
+   [
+    1084.0,
+    197.0,
+    262.5
+   ],
+   [
+    1148.0,
+    576.5,
+    277.0
+   ]
+  ],
+  "R48 / Travesaño I": [
+   [
+    1084.0,
+    -576.5,
+    262.5
+   ],
+   [
+    1148.0,
+    -197.0,
+    277.0
+   ]
+  ],
+  "Rear backrest": [
+   [
+    2130.575,
+    -346.0,
+    551.0
+   ],
+   [
+    2281.0,
+    346.0,
+    902.0
+   ]
+  ],
+  "Rear bench": [
+   [
+    1806.0,
+    -391.0,
+    456.5
+   ],
+   [
+    2207.0,
+    391.0,
+    599.0
+   ]
+  ],
+  "Rear bench / Anclaje 0": [
+   [
+    2131.0,
+    -379.0,
+    495.0
+   ],
+   [
+    2151.0,
+    -375.0,
+    515.0
+   ]
+  ],
+  "Rear bench / Anclaje 1": [
+   [
+    2131.0,
+    375.0,
+    495.0
+   ],
+   [
+    2151.0,
+    379.0,
+    515.0
+   ]
+  ],
+  "Rear bench / Asa 0": [
+   [
+    2201.673,
+    -373.65,
+    504.446
+   ],
+   [
+    2258.554,
+    -368.35,
+    530.649
+   ]
+  ],
+  "Rear bench / Asa 1": [
+   [
+    2201.673,
+    368.35,
+    504.446
+   ],
+   [
+    2258.554,
+    373.65,
+    530.649
+   ]
+  ],
+  "Rear bench / Banqueta · Nariz": [
+   [
+    1804.36,
+    -310.68,
+    546.006
+   ],
+   [
+    1807.64,
+    310.68,
+    549.64
+   ]
+  ],
+  "Rear bench / Banqueta · Retorno A": [
+   [
+    1804.37,
+    -385.908,
+    520.22
+   ],
+   [
+    2208.614,
+    -304.054,
+    587.921
+   ]
+  ],
+  "Rear bench / Banqueta · Retorno B": [
+   [
+    1804.37,
+    304.054,
+    520.22
+   ],
+   [
+    2208.614,
+    385.908,
+    587.921
+   ]
+  ],
+  "Rear bench / Bisagra 0": [
+   [
+    2118.139,
+    -375.0,
+    480.143
+   ],
+   [
+    2227.0,
+    -368.0,
+    586.659
+   ]
+  ],
+  "Rear bench / Bisagra 1": [
+   [
+    2118.139,
+    368.0,
+    480.143
+   ],
+   [
+    2227.0,
+    375.0,
+    586.659
+   ]
+  ],
+  "Rear bench / Dorso · Corona": [
+   [
+    2217.85,
+    -264.037,
+    900.85
+   ],
+   [
+    2220.715,
+    264.037,
+    903.15
+   ]
+  ],
+  "Rear bench / Dorso · Retorno A": [
+   [
+    2142.634,
+    -341.719,
+    549.373
+   ],
+   [
+    2220.815,
+    -262.825,
+    903.542
+   ]
+  ],
+  "Rear bench / Dorso · Retorno B": [
+   [
+    2142.634,
+    262.825,
+    549.373
+   ],
+   [
+    2220.815,
+    341.719,
+    903.542
+   ]
+  ],
+  "Rear bench / Perno 0": [
+   [
+    2178.0,
+    -382.0,
+    554.0
+   ],
+   [
+    2210.0,
+    -308.0,
+    586.0
+   ]
+  ],
+  "Rear bench / Perno 1": [
+   [
+    2178.0,
+    308.0,
+    554.0
+   ],
+   [
+    2210.0,
+    382.0,
+    586.0
+   ]
+  ],
+  "Rear bench / Tapón 0": [
+   [
+    2179.0,
+    -386.0,
+    555.0
+   ],
+   [
+    2209.0,
+    -382.0,
+    585.0
+   ]
+  ],
+  "Rear bench / Tapón 1": [
+   [
+    2179.0,
+    382.0,
+    555.0
+   ],
+   [
+    2209.0,
+    386.0,
+    585.0
+   ]
+  ],
+  "SJ D / Apoyacabezas · Canto A": [
+   [
+    1392.406,
+    265.833,
+    917.829
+   ],
+   [
+    1408.221,
+    315.104,
+    1063.154
+   ]
+  ],
+  "SJ D / Apoyacabezas · Canto B": [
+   [
+    1392.406,
+    506.896,
+    917.829
+   ],
+   [
+    1408.221,
+    556.167,
+    1063.154
+   ]
+  ],
+  "SJ D / Apoyacabezas · Corona": [
+   [
+    1405.948,
+    314.554,
+    1060.82
+   ],
+   [
+    1409.93,
+    507.446,
+    1063.18
+   ]
+  ],
+  "SJ D / Apoyacabezas · Vivo A": [
+   [
+    1351.245,
+    273.863,
+    918.62
+   ],
+   [
+    1402.528,
+    321.753,
+    1062.381
+   ]
+  ],
+  "SJ D / Apoyacabezas · Vivo B": [
+   [
+    1351.246,
+    500.247,
+    918.62
+   ],
+   [
+    1402.528,
+    548.137,
+    1062.381
+   ]
+  ],
+  "SJ D / Apoyo 10": [
+   [
+    886.0,
+    267.0,
+    274.5
+   ],
+   [
+    918.0,
+    285.0,
+    277.0
+   ]
+  ],
+  "SJ D / Apoyo 11": [
+   [
+    1282.0,
+    264.0,
+    271.5
+   ],
+   [
+    1314.0,
+    296.0,
+    277.0
+   ]
+  ],
+  "SJ D / Apoyo 20": [
+   [
+    886.0,
+    529.0,
+    274.5
+   ],
+   [
+    918.0,
+    541.0,
+    277.0
+   ]
+  ],
+  "SJ D / Apoyo 21": [
+   [
+    1282.0,
+    528.0,
+    271.5
+   ],
+   [
+    1314.0,
+    560.0,
+    277.0
+   ]
+  ],
+  "SJ D / Barra corredera": [
+   [
+    802.502,
+    275.5,
+    286.5
+   ],
+   [
+    893.0,
+    548.5,
+    295.5
+   ]
+  ],
+  "SJ D / Brazo del respaldo": [
+   [
+    1270.079,
+    596.0,
+    408.074
+   ],
+   [
+    1328.936,
+    600.0,
+    585.789
+   ]
+  ],
+  "SJ D / Bulón": [
+   [
+    1237.0,
+    609.0,
+    385.0
+   ],
+   [
+    1249.0,
+    613.0,
+    397.0
+   ]
+  ],
+  "SJ D / Carril 1": [
+   [
+    881.0,
+    264.0,
+    277.0
+   ],
+   [
+    1319.0,
+    296.0,
+    296.0
+   ]
+  ],
+  "SJ D / Carril 2": [
+   [
+    881.0,
+    528.0,
+    277.0
+   ],
+   [
+    1319.0,
+    560.0,
+    296.0
+   ]
+  ],
+  "SJ D / Carro 1": [
+   [
+    911.0,
+    265.0,
+    300.0
+   ],
+   [
+    1292.0,
+    295.0,
+    317.0
+   ]
+  ],
+  "SJ D / Carro 2": [
+   [
+    911.0,
+    529.0,
+    300.0
+   ],
+   [
+    1292.0,
+    559.0,
+    317.0
+   ]
+  ],
+  "SJ D / Casquillo 1": [
+   [
+    1361.091,
+    323.0,
+    884.493
+   ],
+   [
+    1391.222,
+    353.0,
+    906.319
+   ]
+  ],
+  "SJ D / Casquillo 2": [
+   [
+    1361.091,
+    469.0,
+    884.493
+   ],
+   [
+    1391.222,
+    499.0,
+    906.319
+   ]
+  ],
+  "SJ D / Cojín · Nariz": [
+   [
+    873.713,
+    230.265,
+    395.333
+   ],
+   [
+    898.539,
+    591.735,
+    430.576
+   ]
+  ],
+  "SJ D / Cojín · Vivo exterior A": [
+   [
+    895.71,
+    213.437,
+    393.31
+   ],
+   [
+    1284.895,
+    234.016,
+    442.306
+   ]
+  ],
+  "SJ D / Cojín · Vivo exterior B": [
+   [
+    895.71,
+    580.908,
+    392.942
+   ],
+   [
+    1284.892,
+    608.563,
+    442.301
+   ]
+  ],
+  "SJ D / Cojín · Vivo interior A": [
+   [
+    902.344,
+    259.125,
+    411.068
+   ],
+   [
+    1250.029,
+    289.71,
+    456.957
+   ]
+  ],
+  "SJ D / Cojín · Vivo interior B": [
+   [
+    902.363,
+    532.29,
+    410.696
+   ],
+   [
+    1250.066,
+    562.876,
+    456.218
+   ]
+  ],
+  "SJ D / Eje": [
+   [
+    1288.0,
+    584.0,
+    415.0
+   ],
+   [
+    1312.0,
+    608.0,
+    439.0
+   ]
+  ],
+  "SJ D / Empuñadura": [
+   [
+    1096.467,
+    610.0,
+    424.517
+   ],
+   [
+    1172.921,
+    620.0,
+    456.655
+   ]
+  ],
+  "SJ D / Entrada 1": [
+   [
+    1366.812,
+    325.0,
+    916.347
+   ],
+   [
+    1393.148,
+    351.0,
+    927.623
+   ]
+  ],
+  "SJ D / Entrada 2": [
+   [
+    1366.812,
+    471.0,
+    916.347
+   ],
+   [
+    1393.148,
+    497.0,
+    927.623
+   ]
+  ],
+  "SJ D / Escuadra": [
+   [
+    1174.211,
+    598.0,
+    335.0
+   ],
+   [
+    1343.0,
+    603.0,
+    466.815
+   ]
+  ],
+  "SJ D / Espiral": [
+   [
+    1274.21,
+    608.3,
+    404.232
+   ],
+   [
+    1323.789,
+    611.7,
+    451.799
+   ]
+  ],
+  "SJ D / Faldón de tapa": [
+   [
+    1173.018,
+    603.5,
+    330.0
+   ],
+   [
+    1347.0,
+    615.5,
+    469.989
+   ]
+  ],
+  "SJ D / Labio 1": [
+   [
+    1367.615,
+    328.5,
+    902.507
+   ],
+   [
+    1386.569,
+    347.5,
+    907.322
+   ]
+  ],
+  "SJ D / Labio 2": [
+   [
+    1367.615,
+    474.5,
+    902.507
+   ],
+   [
+    1386.569,
+    493.5,
+    907.322
+   ]
+  ],
+  "SJ D / Muelle": [
+   [
+    1226.08,
+    606.539,
+    348.036
+   ],
+   [
+    1303.918,
+    614.661,
+    361.208
+   ]
+  ],
+  "SJ D / Nervio 0": [
+   [
+    1108.122,
+    619.11,
+    437.854
+   ],
+   [
+    1111.878,
+    620.89,
+    450.146
+   ]
+  ],
+  "SJ D / Nervio 1": [
+   [
+    1118.122,
+    619.11,
+    436.104
+   ],
+   [
+    1121.878,
+    620.89,
+    448.396
+   ]
+  ],
+  "SJ D / Nervio 2": [
+   [
+    1128.122,
+    619.11,
+    434.354
+   ],
+   [
+    1131.878,
+    620.89,
+    446.646
+   ]
+  ],
+  "SJ D / Nervio 3": [
+   [
+    1138.122,
+    619.11,
+    432.604
+   ],
+   [
+    1141.878,
+    620.89,
+    444.896
+   ]
+  ],
+  "SJ D / Nervio 4": [
+   [
+    1148.122,
+    619.11,
+    430.854
+   ],
+   [
+    1151.878,
+    620.89,
+    443.146
+   ]
+  ],
+  "SJ D / Palanca": [
+   [
+    1123.0,
+    606.0,
+    394.295
+   ],
+   [
+    1258.406,
+    611.0,
+    448.802
+   ]
+  ],
+  "SJ D / Pasador espiral": [
+   [
+    1274.5,
+    603.0,
+    424.5
+   ],
+   [
+    1279.5,
+    612.0,
+    429.5
+   ]
+  ],
+  "SJ D / Pasador muelle 0": [
+   [
+    1221.0,
+    599.0,
+    353.0
+   ],
+   [
+    1229.0,
+    612.0,
+    361.0
+   ]
+  ],
+  "SJ D / Pasador muelle 1": [
+   [
+    1301.0,
+    599.0,
+    348.0
+   ],
+   [
+    1309.0,
+    612.0,
+    356.0
+   ]
+  ],
+  "SJ D / Patín 1": [
+   [
+    901.0,
+    270.0,
+    283.0
+   ],
+   [
+    1303.0,
+    290.0,
+    301.0
+   ]
+  ],
+  "SJ D / Patín 2": [
+   [
+    901.0,
+    534.0,
+    283.0
+   ],
+   [
+    1303.0,
+    554.0,
+    301.0
+   ]
+  ],
+  "SJ D / Pivote interior": [
+   [
+    1280.0,
+    200.0,
+    401.0
+   ],
+   [
+    1320.0,
+    230.0,
+    441.0
+   ]
+  ],
+  "SJ D / Ranura 0": [
+   [
+    1297.0,
+    620.27,
+    404.42
+   ],
+   [
+    1303.0,
+    621.43,
+    405.58
+   ]
+  ],
+  "SJ D / Ranura 1": [
+   [
+    1299.42,
+    620.27,
+    402.0
+   ],
+   [
+    1300.58,
+    621.43,
+    408.0
+   ]
+  ],
+  "SJ D / Rebaje": [
+   [
+    1293.0,
+    619.4,
+    398.0
+   ],
+   [
+    1307.0,
+    620.0,
+    412.0
+   ]
+  ],
+  "SJ D / Remache 0": [
+   [
+    1187.0,
+    603.0,
+    346.0
+   ],
+   [
+    1201.0,
+    607.0,
+    360.0
+   ]
+  ],
+  "SJ D / Remache 1": [
+   [
+    1314.0,
+    603.0,
+    347.0
+   ],
+   [
+    1328.0,
+    607.0,
+    361.0
+   ]
+  ],
+  "SJ D / Resalte": [
+   [
+    1261.234,
+    617.0,
+    388.234
+   ],
+   [
+    1338.766,
+    619.6,
+    465.766
+   ]
+  ],
+  "SJ D / Respaldo · Contorno A": [
+   [
+    1316.627,
+    245.159,
+    773.29
+   ],
+   [
+    1370.034,
+    325.665,
+    901.294
+   ]
+  ],
+  "SJ D / Respaldo · Contorno B": [
+   [
+    1316.629,
+    496.335,
+    773.29
+   ],
+   [
+    1370.034,
+    576.841,
+    901.294
+   ]
+  ],
+  "SJ D / Respaldo · Corona": [
+   [
+    1366.85,
+    325.068,
+    898.85
+   ],
+   [
+    1369.91,
+    496.932,
+    901.15
+   ]
+  ],
+  "SJ D / Respaldo · Vivo exterior A": [
+   [
+    1234.479,
+    210.572,
+    422.747
+   ],
+   [
+    1319.324,
+    253.636,
+    776.076
+   ]
+  ],
+  "SJ D / Respaldo · Vivo exterior B": [
+   [
+    1234.689,
+    568.376,
+    422.826
+   ],
+   [
+    1319.318,
+    611.197,
+    776.092
+   ]
+  ],
+  "SJ D / Respaldo · Vivo interior A": [
+   [
+    1215.513,
+    257.023,
+    430.394
+   ],
+   [
+    1309.968,
+    305.575,
+    775.612
+   ]
+  ],
+  "SJ D / Respaldo · Vivo interior B": [
+   [
+    1215.261,
+    516.412,
+    430.371
+   ],
+   [
+    1310.391,
+    564.86,
+    775.536
+   ]
+  ],
+  "SJ D / Retén espiral": [
+   [
+    1294.0,
+    606.0,
+    421.0
+   ],
+   [
+    1306.0,
+    613.0,
+    433.0
+   ]
+  ],
+  "SJ D / Sector": [
+   [
+    1229.345,
+    603.0,
+    346.0
+   ],
+   [
+    1330.0,
+    607.0,
+    437.937
+   ]
+  ],
+  "SJ D / Separador 0": [
+   [
+    1184.0,
+    584.0,
+    343.0
+   ],
+   [
+    1204.0,
+    598.0,
+    363.0
+   ]
+  ],
+  "SJ D / Separador 1": [
+   [
+    1311.0,
+    584.0,
+    344.0
+   ],
+   [
+    1331.0,
+    598.0,
+    364.0
+   ]
+  ],
+  "SJ D / Tapa": [
+   [
+    1173.229,
+    614.5,
+    330.0
+   ],
+   [
+    1347.0,
+    617.8,
+    469.989
+   ]
+  ],
+  "SJ D / Tapón interior": [
+   [
+    1287.176,
+    198.5,
+    408.176
+   ],
+   [
+    1312.824,
+    201.0,
+    433.824
+   ]
+  ],
+  "SJ D / Tope 10": [
+   [
+    892.0,
+    262.0,
+    282.0
+   ],
+   [
+    900.0,
+    298.0,
+    290.0
+   ]
+  ],
+  "SJ D / Tope 11": [
+   [
+    1304.0,
+    262.0,
+    282.0
+   ],
+   [
+    1312.0,
+    298.0,
+    290.0
+   ]
+  ],
+  "SJ D / Tope 20": [
+   [
+    892.0,
+    526.0,
+    282.0
+   ],
+   [
+    900.0,
+    562.0,
+    290.0
+   ]
+  ],
+  "SJ D / Tope 21": [
+   [
+    1304.0,
+    526.0,
+    282.0
+   ],
+   [
+    1312.0,
+    562.0,
+    290.0
+   ]
+  ],
+  "SJ D / Tornillo": [
+   [
+    1295.399,
+    619.9,
+    400.399
+   ],
+   [
+    1304.601,
+    620.85,
+    409.601
+   ]
+  ],
+  "SJ D / Trinquete": [
+   [
+    1229.0,
+    604.0,
+    377.0
+   ],
+   [
+    1257.0,
+    609.0,
+    405.0
+   ]
+  ],
+  "SJ D / Varilla 1": [
+   [
+    1365.897,
+    331.5,
+    873.342
+   ],
+   [
+    1391.253,
+    344.5,
+    955.253
+   ]
+  ],
+  "SJ D / Varilla 2": [
+   [
+    1365.897,
+    477.5,
+    873.342
+   ],
+   [
+    1391.253,
+    490.5,
+    955.253
+   ]
+  ],
+  "SJ I / Apoyacabezas · Canto A": [
+   [
+    1392.406,
+    -556.167,
+    917.829
+   ],
+   [
+    1408.221,
+    -506.896,
+    1063.154
+   ]
+  ],
+  "SJ I / Apoyacabezas · Canto B": [
+   [
+    1392.406,
+    -315.104,
+    917.829
+   ],
+   [
+    1408.221,
+    -265.833,
+    1063.154
+   ]
+  ],
+  "SJ I / Apoyacabezas · Corona": [
+   [
+    1405.948,
+    -507.446,
+    1060.82
+   ],
+   [
+    1409.93,
+    -314.554,
+    1063.18
+   ]
+  ],
+  "SJ I / Apoyacabezas · Vivo A": [
+   [
+    1351.245,
+    -548.137,
+    918.62
+   ],
+   [
+    1402.528,
+    -500.247,
+    1062.381
+   ]
+  ],
+  "SJ I / Apoyacabezas · Vivo B": [
+   [
+    1351.246,
+    -321.754,
+    918.62
+   ],
+   [
+    1402.528,
+    -273.863,
+    1062.381
+   ]
+  ],
+  "SJ I / Apoyo 10": [
+   [
+    886.0,
+    -285.0,
+    274.5
+   ],
+   [
+    918.0,
+    -267.0,
+    277.0
+   ]
+  ],
+  "SJ I / Apoyo 11": [
+   [
+    1282.0,
+    -296.0,
+    271.5
+   ],
+   [
+    1314.0,
+    -264.0,
+    277.0
+   ]
+  ],
+  "SJ I / Apoyo 20": [
+   [
+    886.0,
+    -541.0,
+    274.5
+   ],
+   [
+    918.0,
+    -529.0,
+    277.0
+   ]
+  ],
+  "SJ I / Apoyo 21": [
+   [
+    1282.0,
+    -560.0,
+    271.5
+   ],
+   [
+    1314.0,
+    -528.0,
+    277.0
+   ]
+  ],
+  "SJ I / Barra corredera": [
+   [
+    802.502,
+    -548.5,
+    286.5
+   ],
+   [
+    893.0,
+    -275.5,
+    295.5
+   ]
+  ],
+  "SJ I / Brazo del respaldo": [
+   [
+    1270.079,
+    -600.0,
+    408.074
+   ],
+   [
+    1328.936,
+    -596.0,
+    585.789
+   ]
+  ],
+  "SJ I / Bulón": [
+   [
+    1237.0,
+    -613.0,
+    385.0
+   ],
+   [
+    1249.0,
+    -609.0,
+    397.0
+   ]
+  ],
+  "SJ I / Carril 1": [
+   [
+    881.0,
+    -296.0,
+    277.0
+   ],
+   [
+    1319.0,
+    -264.0,
+    296.0
+   ]
+  ],
+  "SJ I / Carril 2": [
+   [
+    881.0,
+    -560.0,
+    277.0
+   ],
+   [
+    1319.0,
+    -528.0,
+    296.0
+   ]
+  ],
+  "SJ I / Carro 1": [
+   [
+    911.0,
+    -295.0,
+    300.0
+   ],
+   [
+    1292.0,
+    -265.0,
+    317.0
+   ]
+  ],
+  "SJ I / Carro 2": [
+   [
+    911.0,
+    -559.0,
+    300.0
+   ],
+   [
+    1292.0,
+    -529.0,
+    317.0
+   ]
+  ],
+  "SJ I / Casquillo 1": [
+   [
+    1361.091,
+    -499.0,
+    884.493
+   ],
+   [
+    1391.222,
+    -469.0,
+    906.319
+   ]
+  ],
+  "SJ I / Casquillo 2": [
+   [
+    1361.091,
+    -353.0,
+    884.493
+   ],
+   [
+    1391.222,
+    -323.0,
+    906.319
+   ]
+  ],
+  "SJ I / Cojín · Nariz": [
+   [
+    873.713,
+    -591.735,
+    395.333
+   ],
+   [
+    898.539,
+    -230.265,
+    430.578
+   ]
+  ],
+  "SJ I / Cojín · Vivo exterior A": [
+   [
+    895.711,
+    -608.563,
+    392.94
+   ],
+   [
+    1284.893,
+    -580.908,
+    442.3
+   ]
+  ],
+  "SJ I / Cojín · Vivo exterior B": [
+   [
+    895.71,
+    -234.016,
+    393.31
+   ],
+   [
+    1284.895,
+    -213.437,
+    442.307
+   ]
+  ],
+  "SJ I / Cojín · Vivo interior A": [
+   [
+    902.342,
+    -562.877,
+    410.916
+   ],
+   [
+    1249.797,
+    -532.29,
+    456.776
+   ]
+  ],
+  "SJ I / Cojín · Vivo interior B": [
+   [
+    902.36,
+    -289.71,
+    411.131
+   ],
+   [
+    1249.838,
+    -259.123,
+    457.092
+   ]
+  ],
+  "SJ I / Eje": [
+   [
+    1288.0,
+    -608.0,
+    415.0
+   ],
+   [
+    1312.0,
+    -584.0,
+    439.0
+   ]
+  ],
+  "SJ I / Empuñadura": [
+   [
+    1096.467,
+    -620.0,
+    424.517
+   ],
+   [
+    1172.921,
+    -610.0,
+    456.655
+   ]
+  ],
+  "SJ I / Entrada 1": [
+   [
+    1366.812,
+    -497.0,
+    916.347
+   ],
+   [
+    1393.148,
+    -471.0,
+    927.623
+   ]
+  ],
+  "SJ I / Entrada 2": [
+   [
+    1366.812,
+    -351.0,
+    916.347
+   ],
+   [
+    1393.148,
+    -325.0,
+    927.623
+   ]
+  ],
+  "SJ I / Escuadra": [
+   [
+    1174.211,
+    -603.0,
+    335.0
+   ],
+   [
+    1343.0,
+    -598.0,
+    466.815
+   ]
+  ],
+  "SJ I / Espiral": [
+   [
+    1274.21,
+    -611.7,
+    404.232
+   ],
+   [
+    1323.789,
+    -608.3,
+    451.799
+   ]
+  ],
+  "SJ I / Faldón de tapa": [
+   [
+    1173.018,
+    -615.5,
+    330.0
+   ],
+   [
+    1347.0,
+    -603.5,
+    469.989
+   ]
+  ],
+  "SJ I / Labio 1": [
+   [
+    1367.615,
+    -493.5,
+    902.507
+   ],
+   [
+    1386.569,
+    -474.5,
+    907.322
+   ]
+  ],
+  "SJ I / Labio 2": [
+   [
+    1367.615,
+    -347.5,
+    902.507
+   ],
+   [
+    1386.569,
+    -328.5,
+    907.322
+   ]
+  ],
+  "SJ I / Muelle": [
+   [
+    1226.08,
+    -614.661,
+    348.036
+   ],
+   [
+    1303.918,
+    -606.539,
+    361.208
+   ]
+  ],
+  "SJ I / Nervio 0": [
+   [
+    1108.122,
+    -620.89,
+    437.854
+   ],
+   [
+    1111.878,
+    -619.11,
+    450.146
+   ]
+  ],
+  "SJ I / Nervio 1": [
+   [
+    1118.122,
+    -620.89,
+    436.104
+   ],
+   [
+    1121.878,
+    -619.11,
+    448.396
+   ]
+  ],
+  "SJ I / Nervio 2": [
+   [
+    1128.122,
+    -620.89,
+    434.354
+   ],
+   [
+    1131.878,
+    -619.11,
+    446.646
+   ]
+  ],
+  "SJ I / Nervio 3": [
+   [
+    1138.122,
+    -620.89,
+    432.604
+   ],
+   [
+    1141.878,
+    -619.11,
+    444.896
+   ]
+  ],
+  "SJ I / Nervio 4": [
+   [
+    1148.122,
+    -620.89,
+    430.854
+   ],
+   [
+    1151.878,
+    -619.11,
+    443.146
+   ]
+  ],
+  "SJ I / Palanca": [
+   [
+    1123.0,
+    -611.0,
+    394.295
+   ],
+   [
+    1258.406,
+    -606.0,
+    448.802
+   ]
+  ],
+  "SJ I / Pasador espiral": [
+   [
+    1274.5,
+    -612.0,
+    424.5
+   ],
+   [
+    1279.5,
+    -603.0,
+    429.5
+   ]
+  ],
+  "SJ I / Pasador muelle 0": [
+   [
+    1221.0,
+    -612.0,
+    353.0
+   ],
+   [
+    1229.0,
+    -599.0,
+    361.0
+   ]
+  ],
+  "SJ I / Pasador muelle 1": [
+   [
+    1301.0,
+    -612.0,
+    348.0
+   ],
+   [
+    1309.0,
+    -599.0,
+    356.0
+   ]
+  ],
+  "SJ I / Patín 1": [
+   [
+    901.0,
+    -290.0,
+    283.0
+   ],
+   [
+    1303.0,
+    -270.0,
+    301.0
+   ]
+  ],
+  "SJ I / Patín 2": [
+   [
+    901.0,
+    -554.0,
+    283.0
+   ],
+   [
+    1303.0,
+    -534.0,
+    301.0
+   ]
+  ],
+  "SJ I / Pivote interior": [
+   [
+    1280.0,
+    -230.0,
+    401.0
+   ],
+   [
+    1320.0,
+    -200.0,
+    441.0
+   ]
+  ],
+  "SJ I / Ranura 0": [
+   [
+    1297.0,
+    -621.43,
+    404.42
+   ],
+   [
+    1303.0,
+    -620.27,
+    405.58
+   ]
+  ],
+  "SJ I / Ranura 1": [
+   [
+    1299.42,
+    -621.43,
+    402.0
+   ],
+   [
+    1300.58,
+    -620.27,
+    408.0
+   ]
+  ],
+  "SJ I / Rebaje": [
+   [
+    1293.0,
+    -620.0,
+    398.0
+   ],
+   [
+    1307.0,
+    -619.4,
+    412.0
+   ]
+  ],
+  "SJ I / Remache 0": [
+   [
+    1187.0,
+    -607.0,
+    346.0
+   ],
+   [
+    1201.0,
+    -603.0,
+    360.0
+   ]
+  ],
+  "SJ I / Remache 1": [
+   [
+    1314.0,
+    -607.0,
+    347.0
+   ],
+   [
+    1328.0,
+    -603.0,
+    361.0
+   ]
+  ],
+  "SJ I / Resalte": [
+   [
+    1261.234,
+    -619.6,
+    388.234
+   ],
+   [
+    1338.766,
+    -617.0,
+    465.766
+   ]
+  ],
+  "SJ I / Respaldo · Contorno A": [
+   [
+    1316.629,
+    -576.841,
+    773.29
+   ],
+   [
+    1370.034,
+    -496.335,
+    901.294
+   ]
+  ],
+  "SJ I / Respaldo · Contorno B": [
+   [
+    1316.629,
+    -325.665,
+    773.29
+   ],
+   [
+    1370.034,
+    -245.159,
+    901.294
+   ]
+  ],
+  "SJ I / Respaldo · Corona": [
+   [
+    1366.85,
+    -496.932,
+    898.85
+   ],
+   [
+    1369.91,
+    -325.068,
+    901.15
+   ]
+  ],
+  "SJ I / Respaldo · Vivo exterior A": [
+   [
+    1234.688,
+    -611.197,
+    422.826
+   ],
+   [
+    1319.323,
+    -568.376,
+    776.092
+   ]
+  ],
+  "SJ I / Respaldo · Vivo exterior B": [
+   [
+    1234.479,
+    -253.636,
+    422.746
+   ],
+   [
+    1319.327,
+    -210.572,
+    776.076
+   ]
+  ],
+  "SJ I / Respaldo · Vivo interior A": [
+   [
+    1215.768,
+    -564.85,
+    430.483
+   ],
+   [
+    1311.084,
+    -516.404,
+    775.59
+   ]
+  ],
+  "SJ I / Respaldo · Vivo interior B": [
+   [
+    1215.411,
+    -305.583,
+    430.48
+   ],
+   [
+    1311.106,
+    -257.035,
+    775.635
+   ]
+  ],
+  "SJ I / Retén espiral": [
+   [
+    1294.0,
+    -613.0,
+    421.0
+   ],
+   [
+    1306.0,
+    -606.0,
+    433.0
+   ]
+  ],
+  "SJ I / Sector": [
+   [
+    1229.345,
+    -607.0,
+    346.0
+   ],
+   [
+    1330.0,
+    -603.0,
+    437.937
+   ]
+  ],
+  "SJ I / Separador 0": [
+   [
+    1184.0,
+    -598.0,
+    343.0
+   ],
+   [
+    1204.0,
+    -584.0,
+    363.0
+   ]
+  ],
+  "SJ I / Separador 1": [
+   [
+    1311.0,
+    -598.0,
+    344.0
+   ],
+   [
+    1331.0,
+    -584.0,
+    364.0
+   ]
+  ],
+  "SJ I / Tapa": [
+   [
+    1173.229,
+    -617.8,
+    330.0
+   ],
+   [
+    1347.0,
+    -614.5,
+    469.989
+   ]
+  ],
+  "SJ I / Tapón interior": [
+   [
+    1287.176,
+    -201.0,
+    408.176
+   ],
+   [
+    1312.824,
+    -198.5,
+    433.824
+   ]
+  ],
+  "SJ I / Tope 10": [
+   [
+    892.0,
+    -298.0,
+    282.0
+   ],
+   [
+    900.0,
+    -262.0,
+    290.0
+   ]
+  ],
+  "SJ I / Tope 11": [
+   [
+    1304.0,
+    -298.0,
+    282.0
+   ],
+   [
+    1312.0,
+    -262.0,
+    290.0
+   ]
+  ],
+  "SJ I / Tope 20": [
+   [
+    892.0,
+    -562.0,
+    282.0
+   ],
+   [
+    900.0,
+    -526.0,
+    290.0
+   ]
+  ],
+  "SJ I / Tope 21": [
+   [
+    1304.0,
+    -562.0,
+    282.0
+   ],
+   [
+    1312.0,
+    -526.0,
+    290.0
+   ]
+  ],
+  "SJ I / Tornillo": [
+   [
+    1295.399,
+    -620.85,
+    400.399
+   ],
+   [
+    1304.601,
+    -619.9,
+    409.601
+   ]
+  ],
+  "SJ I / Trinquete": [
+   [
+    1229.0,
+    -609.0,
+    377.0
+   ],
+   [
+    1257.0,
+    -604.0,
+    405.0
+   ]
+  ],
+  "SJ I / Varilla 1": [
+   [
+    1365.897,
+    -490.5,
+    873.342
+   ],
+   [
+    1391.253,
+    -477.5,
+    955.253
+   ]
+  ],
+  "SJ I / Varilla 2": [
+   [
+    1365.897,
+    -344.5,
+    873.342
+   ],
+   [
+    1391.253,
+    -331.5,
+    955.253
+   ]
+  ],
+  "Seat base": [
+   [
+    876.0,
+    -615.0,
+    316.0
+   ],
+   [
+    1336.0,
+    -207.0,
+    460.492
+   ]
+  ],
+  "Seat base.001": [
+   [
+    876.0,
+    207.0,
+    316.0
+   ],
+   [
+    1336.0,
+    615.0,
+    460.356
+   ]
+  ]
+ },
+ "within": [
+  [
+   "Backrest",
+   "SJ I / Brazo del respaldo"
+  ],
+  [
+   "Backrest",
+   "SJ I / Casquillo 1"
+  ],
+  [
+   "Backrest",
+   "SJ I / Casquillo 2"
+  ],
+  [
+   "Backrest",
+   "SJ I / Eje"
+  ],
+  [
+   "Backrest",
+   "SJ I / Pivote interior"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Contorno A"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Contorno B"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Corona"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Vivo exterior A"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Vivo exterior B"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Vivo interior A"
+  ],
+  [
+   "Backrest",
+   "SJ I / Respaldo · Vivo interior B"
+  ],
+  [
+   "Backrest",
+   "SJ I / Varilla 1"
+  ],
+  [
+   "Backrest",
+   "SJ I / Varilla 2"
+  ],
+  [
+   "Backrest",
+   "Seat base"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Brazo del respaldo"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Casquillo 1"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Casquillo 2"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Eje"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Pivote interior"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Contorno A"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Contorno B"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Corona"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Vivo exterior A"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Vivo exterior B"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Vivo interior A"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Respaldo · Vivo interior B"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Varilla 1"
+  ],
+  [
+   "Backrest.001",
+   "SJ D / Varilla 2"
+  ],
+  [
+   "Backrest.001",
+   "Seat base.001"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Apoyacabezas · Canto A"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Apoyacabezas · Canto B"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Apoyacabezas · Corona"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Apoyacabezas · Vivo A"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Apoyacabezas · Vivo B"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Entrada 1"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Entrada 2"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Varilla 1"
+  ],
+  [
+   "Head restraint",
+   "SJ I / Varilla 2"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Apoyacabezas · Canto A"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Apoyacabezas · Canto B"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Apoyacabezas · Corona"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Apoyacabezas · Vivo A"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Apoyacabezas · Vivo B"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Entrada 1"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Entrada 2"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Varilla 1"
+  ],
+  [
+   "Head restraint.001",
+   "SJ D / Varilla 2"
+  ],
+  [
+   "R48 / Travesaño D",
+   "SJ D / Carril 2"
+  ],
+  [
+   "R48 / Travesaño I",
+   "SJ I / Carril 1"
+  ],
+  [
+   "R48 / Travesaño I",
+   "SJ I / Carril 2"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench / Dorso · Corona"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench / Dorso · Retorno A"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench / Dorso · Retorno B"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench / Perno 0"
+  ],
+  [
+   "Rear backrest",
+   "Rear bench / Perno 1"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Anclaje 0"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Anclaje 1"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Banqueta · Nariz"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Banqueta · Retorno A"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Banqueta · Retorno B"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Bisagra 0"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Bisagra 1"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Dorso · Retorno A"
+  ],
+  [
+   "Rear bench",
+   "Rear bench / Dorso · Retorno B"
+  ],
+  [
+   "Rear bench / Anclaje 0",
+   "Rear bench / Bisagra 0"
+  ],
+  [
+   "Rear bench / Anclaje 1",
+   "Rear bench / Bisagra 1"
+  ],
+  [
+   "Rear bench / Asa 0",
+   "Rear bench / Bisagra 0"
+  ],
+  [
+   "Rear bench / Asa 1",
+   "Rear bench / Bisagra 1"
+  ],
+  [
+   "Rear bench / Banqueta · Nariz",
+   "Rear bench / Banqueta · Retorno A"
+  ],
+  [
+   "Rear bench / Banqueta · Nariz",
+   "Rear bench / Banqueta · Retorno B"
+  ],
+  [
+   "Rear bench / Bisagra 0",
+   "Rear bench / Perno 0"
+  ],
+  [
+   "Rear bench / Bisagra 1",
+   "Rear bench / Perno 1"
+  ],
+  [
+   "Rear bench / Dorso · Corona",
+   "Rear bench / Dorso · Retorno A"
+  ],
+  [
+   "Rear bench / Dorso · Corona",
+   "Rear bench / Dorso · Retorno B"
+  ],
+  [
+   "Rear bench / Perno 0",
+   "Rear bench / Tapón 0"
+  ],
+  [
+   "Rear bench / Perno 1",
+   "Rear bench / Tapón 1"
+  ],
+  [
+   "SJ D / Apoyacabezas · Canto A",
+   "SJ D / Apoyacabezas · Corona"
+  ],
+  [
+   "SJ D / Apoyacabezas · Canto B",
+   "SJ D / Apoyacabezas · Corona"
+  ],
+  [
+   "SJ D / Apoyo 10",
+   "SJ D / Carril 1"
+  ],
+  [
+   "SJ D / Apoyo 20",
+   "SJ D / Carril 2"
+  ],
+  [
+   "SJ D / Apoyo 21",
+   "SJ D / Carril 2"
+  ],
+  [
+   "SJ D / Brazo del respaldo",
+   "SJ D / Eje"
+  ],
+  [
+   "SJ D / Brazo del respaldo",
+   "SJ D / Escuadra"
+  ],
+  [
+   "SJ D / Bulón",
+   "SJ D / Palanca"
+  ],
+  [
+   "SJ D / Bulón",
+   "SJ D / Trinquete"
+  ],
+  [
+   "SJ D / Carril 1",
+   "SJ D / Tope 10"
+  ],
+  [
+   "SJ D / Carril 1",
+   "SJ D / Tope 11"
+  ],
+  [
+   "SJ D / Carril 2",
+   "SJ D / Tope 20"
+  ],
+  [
+   "SJ D / Carril 2",
+   "SJ D / Tope 21"
+  ],
+  [
+   "SJ D / Carro 1",
+   "SJ D / Patín 1"
+  ],
+  [
+   "SJ D / Carro 1",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Carro 2",
+   "SJ D / Patín 2"
+  ],
+  [
+   "SJ D / Carro 2",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Casquillo 1",
+   "SJ D / Labio 1"
+  ],
+  [
+   "SJ D / Casquillo 1",
+   "SJ D / Respaldo · Contorno A"
+  ],
+  [
+   "SJ D / Casquillo 1",
+   "SJ D / Respaldo · Corona"
+  ],
+  [
+   "SJ D / Casquillo 1",
+   "SJ D / Varilla 1"
+  ],
+  [
+   "SJ D / Casquillo 2",
+   "SJ D / Labio 2"
+  ],
+  [
+   "SJ D / Casquillo 2",
+   "SJ D / Respaldo · Contorno B"
+  ],
+  [
+   "SJ D / Casquillo 2",
+   "SJ D / Respaldo · Corona"
+  ],
+  [
+   "SJ D / Casquillo 2",
+   "SJ D / Varilla 2"
+  ],
+  [
+   "SJ D / Cojín · Nariz",
+   "SJ D / Cojín · Vivo exterior A"
+  ],
+  [
+   "SJ D / Cojín · Nariz",
+   "SJ D / Cojín · Vivo exterior B"
+  ],
+  [
+   "SJ D / Cojín · Nariz",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Cojín · Vivo exterior A",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Cojín · Vivo exterior B",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Cojín · Vivo interior A",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Cojín · Vivo interior B",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Eje",
+   "SJ D / Escuadra"
+  ],
+  [
+   "SJ D / Eje",
+   "SJ D / Retén espiral"
+  ],
+  [
+   "SJ D / Eje",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Nervio 0"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Nervio 1"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Nervio 2"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Nervio 3"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Nervio 4"
+  ],
+  [
+   "SJ D / Empuñadura",
+   "SJ D / Palanca"
+  ],
+  [
+   "SJ D / Entrada 1",
+   "SJ D / Varilla 1"
+  ],
+  [
+   "SJ D / Entrada 2",
+   "SJ D / Varilla 2"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Pasador espiral"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Pasador muelle 0"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Pasador muelle 1"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Remache 0"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Remache 1"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Separador 0"
+  ],
+  [
+   "SJ D / Escuadra",
+   "SJ D / Separador 1"
+  ],
+  [
+   "SJ D / Espiral",
+   "SJ D / Pasador espiral"
+  ],
+  [
+   "SJ D / Espiral",
+   "SJ D / Retén espiral"
+  ],
+  [
+   "SJ D / Faldón de tapa",
+   "SJ D / Tapa"
+  ],
+  [
+   "SJ D / Labio 1",
+   "SJ D / Varilla 1"
+  ],
+  [
+   "SJ D / Labio 2",
+   "SJ D / Varilla 2"
+  ],
+  [
+   "SJ D / Muelle",
+   "SJ D / Pasador muelle 0"
+  ],
+  [
+   "SJ D / Muelle",
+   "SJ D / Pasador muelle 1"
+  ],
+  [
+   "SJ D / Muelle",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Muelle",
+   "SJ D / Tapa"
+  ],
+  [
+   "SJ D / Palanca",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Palanca",
+   "SJ D / Trinquete"
+  ],
+  [
+   "SJ D / Pasador espiral",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Pasador muelle 1",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Pivote interior",
+   "SJ D / Tapón interior"
+  ],
+  [
+   "SJ D / Ranura 0",
+   "SJ D / Ranura 1"
+  ],
+  [
+   "SJ D / Ranura 0",
+   "SJ D / Tornillo"
+  ],
+  [
+   "SJ D / Ranura 1",
+   "SJ D / Tornillo"
+  ],
+  [
+   "SJ D / Rebaje",
+   "SJ D / Resalte"
+  ],
+  [
+   "SJ D / Rebaje",
+   "SJ D / Tornillo"
+  ],
+  [
+   "SJ D / Remache 1",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Resalte",
+   "SJ D / Tapa"
+  ],
+  [
+   "SJ D / Respaldo · Contorno A",
+   "SJ D / Respaldo · Corona"
+  ],
+  [
+   "SJ D / Respaldo · Contorno B",
+   "SJ D / Respaldo · Corona"
+  ],
+  [
+   "SJ D / Retén espiral",
+   "SJ D / Sector"
+  ],
+  [
+   "SJ D / Sector",
+   "SJ D / Trinquete"
+  ],
+  [
+   "SJ D / Separador 0",
+   "Seat base.001"
+  ],
+  [
+   "SJ D / Separador 1",
+   "Seat base.001"
+  ],
+  [
+   "SJ I / Apoyacabezas · Canto A",
+   "SJ I / Apoyacabezas · Corona"
+  ],
+  [
+   "SJ I / Apoyacabezas · Canto B",
+   "SJ I / Apoyacabezas · Corona"
+  ],
+  [
+   "SJ I / Apoyo 10",
+   "SJ I / Carril 1"
+  ],
+  [
+   "SJ I / Apoyo 11",
+   "SJ I / Carril 1"
+  ],
+  [
+   "SJ I / Apoyo 20",
+   "SJ I / Carril 2"
+  ],
+  [
+   "SJ I / Apoyo 21",
+   "SJ I / Carril 2"
+  ],
+  [
+   "SJ I / Brazo del respaldo",
+   "SJ I / Eje"
+  ],
+  [
+   "SJ I / Brazo del respaldo",
+   "SJ I / Escuadra"
+  ],
+  [
+   "SJ I / Bulón",
+   "SJ I / Palanca"
+  ],
+  [
+   "SJ I / Bulón",
+   "SJ I / Trinquete"
+  ],
+  [
+   "SJ I / Carril 1",
+   "SJ I / Tope 10"
+  ],
+  [
+   "SJ I / Carril 1",
+   "SJ I / Tope 11"
+  ],
+  [
+   "SJ I / Carril 2",
+   "SJ I / Tope 20"
+  ],
+  [
+   "SJ I / Carril 2",
+   "SJ I / Tope 21"
+  ],
+  [
+   "SJ I / Carro 1",
+   "SJ I / Patín 1"
+  ],
+  [
+   "SJ I / Carro 1",
+   "Seat base"
+  ],
+  [
+   "SJ I / Carro 2",
+   "SJ I / Patín 2"
+  ],
+  [
+   "SJ I / Carro 2",
+   "Seat base"
+  ],
+  [
+   "SJ I / Casquillo 1",
+   "SJ I / Labio 1"
+  ],
+  [
+   "SJ I / Casquillo 1",
+   "SJ I / Respaldo · Contorno A"
+  ],
+  [
+   "SJ I / Casquillo 1",
+   "SJ I / Respaldo · Corona"
+  ],
+  [
+   "SJ I / Casquillo 1",
+   "SJ I / Varilla 1"
+  ],
+  [
+   "SJ I / Casquillo 2",
+   "SJ I / Labio 2"
+  ],
+  [
+   "SJ I / Casquillo 2",
+   "SJ I / Respaldo · Contorno B"
+  ],
+  [
+   "SJ I / Casquillo 2",
+   "SJ I / Respaldo · Corona"
+  ],
+  [
+   "SJ I / Casquillo 2",
+   "SJ I / Varilla 2"
+  ],
+  [
+   "SJ I / Cojín · Nariz",
+   "SJ I / Cojín · Vivo exterior A"
+  ],
+  [
+   "SJ I / Cojín · Nariz",
+   "SJ I / Cojín · Vivo exterior B"
+  ],
+  [
+   "SJ I / Cojín · Nariz",
+   "Seat base"
+  ],
+  [
+   "SJ I / Cojín · Vivo exterior A",
+   "Seat base"
+  ],
+  [
+   "SJ I / Cojín · Vivo exterior B",
+   "Seat base"
+  ],
+  [
+   "SJ I / Cojín · Vivo interior A",
+   "Seat base"
+  ],
+  [
+   "SJ I / Cojín · Vivo interior B",
+   "Seat base"
+  ],
+  [
+   "SJ I / Eje",
+   "SJ I / Escuadra"
+  ],
+  [
+   "SJ I / Eje",
+   "SJ I / Retén espiral"
+  ],
+  [
+   "SJ I / Eje",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Nervio 0"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Nervio 1"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Nervio 2"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Nervio 3"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Nervio 4"
+  ],
+  [
+   "SJ I / Empuñadura",
+   "SJ I / Palanca"
+  ],
+  [
+   "SJ I / Entrada 1",
+   "SJ I / Varilla 1"
+  ],
+  [
+   "SJ I / Entrada 2",
+   "SJ I / Varilla 2"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Pasador espiral"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Pasador muelle 0"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Pasador muelle 1"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Remache 0"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Remache 1"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Separador 0"
+  ],
+  [
+   "SJ I / Escuadra",
+   "SJ I / Separador 1"
+  ],
+  [
+   "SJ I / Espiral",
+   "SJ I / Pasador espiral"
+  ],
+  [
+   "SJ I / Espiral",
+   "SJ I / Retén espiral"
+  ],
+  [
+   "SJ I / Faldón de tapa",
+   "SJ I / Tapa"
+  ],
+  [
+   "SJ I / Labio 1",
+   "SJ I / Varilla 1"
+  ],
+  [
+   "SJ I / Labio 2",
+   "SJ I / Varilla 2"
+  ],
+  [
+   "SJ I / Muelle",
+   "SJ I / Pasador muelle 0"
+  ],
+  [
+   "SJ I / Muelle",
+   "SJ I / Pasador muelle 1"
+  ],
+  [
+   "SJ I / Muelle",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Muelle",
+   "SJ I / Tapa"
+  ],
+  [
+   "SJ I / Palanca",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Palanca",
+   "SJ I / Trinquete"
+  ],
+  [
+   "SJ I / Pasador espiral",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Pasador muelle 1",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Pivote interior",
+   "SJ I / Tapón interior"
+  ],
+  [
+   "SJ I / Ranura 0",
+   "SJ I / Ranura 1"
+  ],
+  [
+   "SJ I / Ranura 0",
+   "SJ I / Tornillo"
+  ],
+  [
+   "SJ I / Ranura 1",
+   "SJ I / Tornillo"
+  ],
+  [
+   "SJ I / Rebaje",
+   "SJ I / Resalte"
+  ],
+  [
+   "SJ I / Rebaje",
+   "SJ I / Tornillo"
+  ],
+  [
+   "SJ I / Remache 1",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Resalte",
+   "SJ I / Tapa"
+  ],
+  [
+   "SJ I / Respaldo · Contorno A",
+   "SJ I / Respaldo · Corona"
+  ],
+  [
+   "SJ I / Respaldo · Contorno B",
+   "SJ I / Respaldo · Corona"
+  ],
+  [
+   "SJ I / Retén espiral",
+   "SJ I / Sector"
+  ],
+  [
+   "SJ I / Sector",
+   "SJ I / Trinquete"
+  ],
+  [
+   "SJ I / Separador 0",
+   "Seat base"
+  ],
+  [
+   "SJ I / Separador 1",
+   "Seat base"
+  ]
+ ],
+ "others": 620,
+ "31": [
+  [
+   "R48 / Travesaño D",
+   "Cabin pan.001"
+  ],
+  [
+   "R48 / Travesaño I",
+   "Cabin pan"
+  ],
+  [
+   "Rear bench",
+   "Under seat riser"
+  ],
+  [
+   "SJ D / Apoyo 10",
+   "Footwell mat.001"
+  ],
+  [
+   "SJ D / Apoyo 11",
+   "Slide / foot.005"
+  ],
+  [
+   "SJ D / Apoyo 20",
+   "Footwell mat.001"
+  ],
+  [
+   "SJ D / Apoyo 21",
+   "Slide / foot.007"
+  ],
+  [
+   "SJ D / Barra corredera",
+   "Seat / release grip.001"
+  ],
+  [
+   "SJ I / Apoyo 10",
+   "Footwell mat"
+  ],
+  [
+   "SJ I / Apoyo 11",
+   "Slide / foot.003"
+  ],
+  [
+   "SJ I / Apoyo 20",
+   "Footwell mat"
+  ],
+  [
+   "SJ I / Apoyo 21",
+   "Slide / foot.001"
+  ],
+  [
+   "SJ I / Barra corredera",
+   "Seat / release grip"
+  ]
+ ],
+ "angle_31": [
+  0.0,
+  0.0
+ ],
+ "105": [],
+ "angle_105": [
+  -0.16145,
+  0.16145
+ ],
+ "112": [],
+ "angle_112": [
+  -0.65296,
+  0.65296
+ ],
+ "119": [],
+ "angle_119": [
+  -0.94248,
+  0.94248
+ ]
+}

@@ -4,11 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Suzuki SJ413Q · 1984 | Visor 3D</title>
-    <meta name="description" content="Explora el Suzuki SJ413Q de 1984 en 3D. Haz cortes móviles, oculta piezas y observa el motor en movimiento.">
+    <meta name="description" content="Configura el Suzuki SJ413Q de 1984 en 3D. Prueba colores, quita el mataburros y compara la suspensión de ballestas con la de espirales.">
     <meta name="theme-color" content="#eef1f2">
     <link rel="icon" href="./suzuki.svg">
     <link rel="stylesheet" href="./src/style.css">
     <link rel="stylesheet" href="./src/inspection.css">
+    <link rel="stylesheet" href="./src/configurator.css">
   </head>
   <body>
     <header>
@@ -64,8 +65,15 @@
         <p id="subtitle">1984 <b></b> 4×4 <b></b> Serie SJ</p>
         <select id="testRig" class="floating" aria-label="Ensayo mecánico" hidden>
           <option value="internals">Tren motriz</option>
+          <option value="chain">Motor a ruedas</option>
+          <option value="freewheel">Rueda libre</option>
+          <option value="pedals">Pedales y frenos</option>
+          <option value="transmission">Transmisión 4×4</option>
+          <option value="axles">Ejes y planetarios</option>
           <option value="piston">Pistón y biela</option>
           <option value="combustion">Bujía, carburador y agua</option>
+          <option value="alternador">Alternador</option>
+          <option value="escape">Colector de escape</option>
           <option value="starter">Arranque</option>
           <option value="thread">Tuerca de rueda</option>
           <option value="wipers">Limpiaparabrisas</option>
@@ -90,11 +98,52 @@
         </section>
         <p id="travel" hidden></p>
         <div id="inspectionTools">
+          <button id="configure" hidden class="floating" aria-controls="configPanel" aria-expanded="false">
+            <i data-lucide="sliders-horizontal"></i>Configurar<small hidden></small>
+          </button>
           <button id="section" class="floating" aria-controls="sectionPanel" aria-pressed="false" aria-expanded="false" title="Corte 3D (C)">
             <i data-lucide="slice"></i><span>Corte 3D</span>
           </button>
           <button id="undoHidden" class="floating" title="Recuperar última pieza" hidden><i data-lucide="undo-2"></i><span></span></button>
         </div>
+        <section id="configPanel" class="floating" aria-labelledby="configTitle" hidden>
+          <div class="row">
+            <h2 id="configTitle">Configurar SJ413Q</h2>
+            <button id="configClose" aria-label="Cerrar configuración"><i data-lucide="x"></i></button>
+          </div>
+          <div class="finish">
+            <div class="row"><h3 id="paintTitle">Pintura</h3><span id="paintName"></span></div>
+            <div id="paints" role="group" aria-labelledby="paintTitle">
+              <label title="Elegir otro color"><i data-lucide="pipette"></i><input type="color" id="customPaint" aria-label="Elegir otro color"></label>
+            </div>
+          </div>
+          <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros" aria-describedby="bullbarNote">
+            <span>Mataburros</span><small id="bullbarNote">2 exploradoras</small>
+            <span class="toggle"></span>
+          </button>
+          <button class="equipment" id="roofRack" role="switch" aria-checked="true" aria-label="Parrilla de techo" aria-describedby="roofNote">
+            <span>Parrilla de techo</span><small id="roofNote">4 luces</small>
+            <span class="toggle"></span>
+          </button>
+          <div class="suspension">
+            <div class="row">
+              <h3 id="suspensionTitle">Suspensión</h3>
+              <button id="focusAxles" aria-pressed="false"><i data-lucide="focus"></i><span>Ver ejes</span></button>
+            </div>
+            <div id="springs" role="group" aria-labelledby="suspensionTitle">
+              <button value="stock" aria-pressed="true">Ballestas</button>
+              <button value="r75" aria-pressed="false">Espirales R75</button>
+            </div>
+            <p id="springNote"></p>
+          </div>
+          <div id="configStatus" role="status"></div>
+          <div class="configActions">
+            <button id="compare" aria-pressed="false" disabled><i data-lucide="arrow-left-right"></i><span>Ver original</span></button>
+            <button id="configReset" title="Restablecer configuración" aria-label="Restablecer configuración" disabled><i data-lucide="rotate-ccw"></i></button>
+            <button id="shareConfig" title="Copiar enlace" aria-label="Copiar enlace"><i data-lucide="link"></i></button>
+          </div>
+          <input id="configLink" aria-label="Enlace de configuración" readonly hidden>
+        </section>
         <section class="floating" id="sectionPanel" aria-label="Corte 3D" hidden>
           <div class="row">
             <h2>Corte 3D</h2>
@@ -124,10 +173,118 @@
             <button id="faceSection" title="Mirar perpendicular al corte"><i data-lucide="scan"></i>De frente</button>
           </div>
         </section>
+        <section id="pedalBench" class="floating" aria-label="Mandos de pie" hidden>
+          <div class="pedalLine">
+            <button id="press-c" aria-pressed="false" title="Pisar o soltar">Embrague</button>
+            <span id="reading-c"></span>
+            <input type="range" id="pedal-c" aria-label="Recorrido del embrague" min="0" max="100" step="1" value="0">
+          </div>
+          <div class="pedalLine">
+            <button id="press-b" aria-pressed="false" title="Pisar o soltar">Freno</button>
+            <span id="reading-b"></span>
+            <input type="range" id="pedal-b" aria-label="Recorrido del freno" min="0" max="100" step="1" value="0">
+          </div>
+          <div class="pedalLine">
+            <button id="press-g" aria-pressed="false" title="Pisar o soltar">Acelerador</button>
+            <span id="reading-g"></span>
+            <input type="range" id="pedal-g" aria-label="Recorrido del acelerador" min="0" max="100" step="1" value="0">
+          </div>
+          <div class="row"><span id="pedal-stop" role="status"></span><button id="releasePedals">Soltar todo</button></div>
+          <div id="brakeDetail" hidden>
+            <div class="row"><button id="brakeSpin" aria-pressed="false" title="Impulso ilustrativo de las cuatro ruedas">Girar</button><button id="brakeSide" title="Cambiar de lado">Izquierda</button><span id="brakeState"></span></div>
+            <div id="brakeGap"></div>
+          </div>
+          <div id="pedalViews" aria-label="Vista de los mandos">
+            <button value="board">Pedales</button><button value="cables">Guayas</button><button value="clutch">Prensa</button>
+            <button value="brake">Bomba</button><button value="gas">Carbur.</button><button value="pads">Disco</button>
+            <button value="rear">Zapatas</button><button value="lights">Luces</button><button value="cabin">Cabina</button>
+            <button value="lines" title="Circuitos de freno">Circuitos</button><button value="caliper">Pinza</button><button value="drum">Tambor</button>
+          </div>
+        </section>
+        <section id="hubBench" class="floating" aria-label="Rueda libre delantera" hidden>
+          <div id="hubSide" aria-label="Cubo en pantalla"><button value="FL">Izquierdo</button><button value="FR">Derecho</button></div>
+          <div id="hubCommands" aria-label="Posición de ambos cubos">
+            <button id="hubFree" title="Desacoplar las dos ruedas">FREE</button>
+            <button id="hubLock" title="Acoplar las dos ruedas">LOCK</button>
+          </div>
+          <strong id="hubStatus"></strong>
+          <div id="hubStroke" title="Recorrido axial de los dos manguitos"></div>
+          <div id="hubTrials"><button id="hubRoll">Rodar 2H</button><button id="hubDrive" title="Requiere ambos cubos en LOCK">Tracción 4H</button></div>
+          <div id="hubDetail" aria-label="Inspección del mecanismo">
+            <button value="dial">Mando</button><button value="open">Interior</button><button value="clutch">Estrías</button>
+            <button value="cam">Leva</button><button value="wheel">Rueda</button><button value="all">Puente</button>
+          </div>
+        </section>
+        <section id="chainBench" class="floating" aria-label="Motor a ruedas" hidden>
+          <strong id="chainAngle"></strong>
+          <div id="chainState"></div>
+          <div id="chainTests" aria-label="Marcha y transferencia">
+            <button>N</button><button>1</button><button>2</button><button>3 ↶</button><button>4</button>
+            <button>5</button><button>R</button><button>4H</button><button>4L</button><button title="Transferencia en neutro">N·T</button>
+          </div>
+          <div id="chainHubs"></div>
+          <div id="chainTurns" aria-label="Vueltas de rueda desde el inicio del ensayo">
+            <span>DI <b></b></span><span>DD <b></b></span><span>TI <b></b></span><span>TD <b></b></span>
+          </div>
+          <button id="runChain">Repetir ensayo</button>
+          <div id="chainDetail" aria-label="Inspeccionar mecanismo">
+            <button value="cycle">Ciclo</button><button value="valves">Válvulas</button><button value="timing">Tiempos</button>
+            <button value="clutch">Clutch</button><button value="box">Caja</button><button value="range">Bajo</button>
+            <button value="hubs" title="Inspeccionar los cubos delanteros">Cubos</button><button value="axle">Ejes</button><button value="all">Todo</button>
+          </div>
+        </section>
+        <section id="axleBench" class="floating" aria-label="Banco de ejes" hidden>
+          <div id="bridge"><button value="F">Delantero</button><button value="R">Trasero</button></div>
+          <div id="rpm" aria-label="Revoluciones por minuto">
+            <span>Izq.<b></b></span><span title="Portasatélites">Caja · rpm<b></b></span><span>Der.<b></b></span>
+          </div>
+          <div id="axleTrials" aria-label="Condición de giro">
+            <button>Recta</button><button>Curva izq.</button><button>Curva der.</button>
+            <button>Izq. fijo</button><button>Der. fijo</button><button>Caja fija</button>
+          </div>
+          <button id="axlePlay">Repetir ensayo</button>
+          <div id="axleDetail" aria-label="Vista del puente">
+            <button value="side">Planetarios</button><button value="cross">Satélites</button>
+            <button value="final">Corona</button><button value="spline">Estrías</button>
+            <button value="bearing">Rodillos</button><button value="all">Eje entero</button>
+          </div>
+        </section>
+        <section id="driveBench" class="floating" aria-label="Ensayos de transmisión" hidden>
+          <div class="row"><strong id="gearName"></strong><span id="gearRatio"></span></div>
+          <div id="driveState"></div>
+          <svg id="shiftGates" viewBox="0 0 210 63" role="img" aria-label="Posición de las palancas de cambios y bajo vista desde arriba">
+            <path d="M16 18V45M49 18V45M82 18V45M16 31.5H82M138 31.5V45H178V18"/>
+            <path class="divider" d="M105 6V57"/>
+            <text x="16" y="11">1</text><text x="49" y="11">3</text><text x="82" y="11">5</text>
+            <text x="16" y="61">2</text><text x="49" y="61">4</text><text x="82" y="61">R</text>
+            <text x="178" y="11">4L</text><text x="138" y="23">2H</text>
+            <text x="158" y="61">4H</text><text x="194" y="35">N</text>
+            <circle id="gearDot" r="5" cx="49" cy="31.5"/><circle id="rangeDot" r="5" cx="138" cy="31.5"/>
+          </svg>
+          <div id="trials" aria-label="Selección de ensayo"></div>
+          <div id="driveDetail">
+            <button value="shifts">Cambios</button><button value="range">Reductora</button><button value="lock">Trabas</button>
+            <button value="clutch">Embrague</button><button value="disc">Disco</button><button value="gear">Caja</button>
+            <button value="synchro" title="Sincronizador de primera y segunda">1ª / 2ª</button><button value="needles">Agujas</button><button value="double" title="Apoyos del piñón doble de la reductora">Doble</button>
+            <button value="low">Bajo</button><button value="prop">Cardanes</button><button value="shafts">Ejes</button>
+            <button value="front" title="Diferencial delantero">Dif. del.</button><button value="axle" title="Diferencial trasero">Dif. tras.</button><button value="all">Todo</button>
+          </div>
+          <div id="driveOptions">
+            <button id="engage" title="Reproducir desde el embrague abierto hasta el disco acoplado">Acoplar</button>
+            <button id="powerRoute" aria-pressed="true">Ruta de giro</button>
+          </div>
+        </section>
         <div id="engineGauge" class="floating" hidden>
-          <div><span>Cigüeñal</span><strong id="degrees">0°</strong></div>
+          <div id="shaftReadings"><div><span>Cigüeñal</span><strong id="degrees">0°</strong></div>
           <div id="pistons" aria-label="Altura relativa de los pistones">
             <span>1</span><span>2</span><span>3</span><span>4</span>
+          </div><div><span>Levas</span><strong id="camAngle">0°</strong></div></div>
+          <div id="cycleState">PMS · 1</div>
+          <div id="ignitions" aria-label="Ir a la chispa de cada cilindro">
+            <button value="1" aria-label="Chispa del cilindro 1">1</button><button value="3" aria-label="Chispa del cilindro 3">3</button><button value="4" aria-label="Chispa del cilindro 4">4</button><button value="2" aria-label="Chispa del cilindro 2">2</button>
+          </div>
+          <div id="cycleTools">
+            <button id="alignMarks">Calado</button><button id="detailSpark">Arco</button><button id="fullEngine">Todo</button>
           </div>
         </div>
         <section id="panel" class="floating" aria-label="Inspección por sistemas" hidden>
@@ -152,6 +309,8 @@
       </div>
       <div id="selection" hidden class="floating">
         <div><small></small><strong></strong></div>
+        <button id="openPedals" hidden>Pedales</button>
+        <button id="openHub" hidden>Rueda libre</button>
         <button id="hidePiece" title="Ocultar pieza" aria-label="Ocultar pieza"><i data-lucide="eye-off"></i>Ocultar</button>
         <button id="isolate">Aislar</button>
         <button id="clear" aria-label="Quitar selección"><i data-lucide="x"></i></button>
@@ -182,21 +341,27 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p>Modelo de Blender de la revisión R47. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <h3>Configurar el SJ413Q</h3>
+      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige un tono o usa el cuentagotas. Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
+      <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
       <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
       <h3>Motor</h3>
+      <p>Cada paso en Motor equivale a 2° de cigüeñal y 1° de levas. Pulsa 1, 3, 4 o 2 para detener la animación en la chispa de ese cilindro. <b>Arco</b> acerca los electrodos y <b>Calado</b> muestra las marcas con el cilindro 4 en compresión. <b>Todo</b> recupera el conjunto. El avance fijo de 10° corresponde a un manual de referencia. La curva de válvulas es ilustrativa, basada en la leva Isky L-110.</p>
       <p>En <b>Motor</b> sigue los cuatro pistones durante dos vueltas del cigüeñal. En <b>Internos → Pistón y biela</b>, mueve el control hasta F112 para inspeccionar el bulón, las ranuras y los cinco elementos del paquete de aros.</p>
       <p>En <b>Internos → Bujía, carburador y agua</b>, compara el arranque en frío (F1) con la apertura del termostato (F105) y la entrada del segundo cuerpo (F168). Aísla las mariposas para ver los tres ejes. La secuencia ilustra una variante con arranque automático.</p>
+      <p>En <b>Internos → Alternador</b> mira cómo giran juntos la polea, el ventilador y el rotor. Detén el despiece en F121 y aísla el estator o el rectificador. El montaje toma como referencia varias versiones del SJ413.</p>
+      <p>En <b>Internos → Colector de escape</b>, lleva el recorrido a F121 para ver los dos escudos y la unión de la bajante. Aísla <b>Fundición y apoyos</b> y activa el corte 3D para seguir los cuatro conductos.</p>
+      <h3>Transmisión 4×4</h3>
+      <p>En <b>Internos → Transmisión 4×4</b> elige una marcha y pulsa <b>Acoplar</b> para observar la selección y el cierre del embrague. Los puntos de las guías siguen la inclinación de las palancas. En <b>Cambios</b> mira el recorrido en H. Usa <b>Trabas</b> para aislar las varillas y <b>Reductora</b> para ver la palanca del bajo. Prueba <b>4L → Acoplar</b> a 0,25× para seguir el paso por neutro. En tercera, compara los semiejes en curva. En 2H los cubos delanteros están libres. 4H usa segunda y 4L usa primera. <b>N·T</b> libera la entrada de la reductora y mantiene las salidas unidas. <b>Ruta de giro</b> marca en azul las piezas acopladas durante la fase de tracción. El valor de salida indica las vueltas del motor por vuelta media del eje trasero con el embrague cerrado.</p>
       <h3>Luces delanteras</h3>
       <p>En <b>Vehículo → Luces</b>, prueba los aros, bajas, altas, exploradoras y los intermitentes delanteros. El encendido es ilustrativo e independiente de la prueba de fallos eléctricos.</p>
       <h3>Corte 3D y piezas</h3>
       <p>Activa <b>Corte 3D</b> con el botón o la tecla C. Elige el plano y mueve el control, arrastra sobre el modelo con Mayús o pulsa reproducir para hacer un barrido. El signo menos minimiza el panel y la X quita el corte.</p>
       <p>La línea naranja marca la intersección. <b>Rayado</b> resalta los volúmenes cortados y puede mostrar huecos en mallas abiertas. Usa <b>Franja</b> para aislar una sección con espesor ajustable en milímetros del modelo.</p>
       <p>Toca una pieza y pulsa <b>Ocultar</b> o H. Recupera la última con la flecha de deshacer. Usa <b>Sistemas → Mostrar todo</b> para restablecer la visibilidad. Las piezas conservan los nombres del archivo de Blender. Algunas caras simplificadas solo identifican el conjunto.</p>
-      <h3>Motor</h3>
-      <p>Observa los cuatro pistones, las válvulas y la distribución durante dos vueltas del cigüeñal. Las barras siguen la altura de cada pistón. Puedes pausar, avanzar paso a paso, cambiar la velocidad o repetir el movimiento. La velocidad es ilustrativa.</p>
       <h3>Electricidad</h3>
       <p>Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
       <h3>Despiece y herrajes</h3>

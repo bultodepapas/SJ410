@@ -1,0 +1,1302 @@
+{
+  "origen": "SJ413Q R59 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 595,
+  "geometria": {
+    "FL / top weld pad": {
+      "volumen_mm3": 12734.99,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -469.0,
+          -345.0,
+          117.63
+        ],
+        [
+          -405.0,
+          -295.0,
+          123.105
+        ]
+      ]
+    },
+    "Frame eye": {
+      "volumen_mm3": 19378.58,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -455.78,
+          -345.0,
+          74.366
+        ],
+        [
+          -418.22,
+          -295.0,
+          111.926
+        ]
+      ]
+    },
+    "FL / socket band": {
+      "volumen_mm3": 15217.38,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -459.1,
+          -341.0,
+          71.046
+        ],
+        [
+          -414.9,
+          -299.0,
+          117.58
+        ]
+      ]
+    },
+    "FL / socket cheek": {
+      "volumen_mm3": 411.3,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.0,
+          -322.0,
+          97.346
+        ],
+        [
+          -459.16,
+          -318.0,
+          117.57
+        ]
+      ]
+    },
+    "FL / socket seam": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.79,
+          -317.86,
+          114.94
+        ],
+        [
+          -459.138,
+          -299.3,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FL / Retorno 1": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.79,
+          -340.7,
+          114.94
+        ],
+        [
+          -459.138,
+          -322.14,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FL / Cartela 1": {
+      "volumen_mm3": 39.05,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.21,
+          -317.962,
+          98.146
+        ],
+        [
+          -459.138,
+          -315.89,
+          114.63
+        ]
+      ]
+    },
+    "R60 / FL / Larguero 1": {
+      "volumen_mm3": 237.79,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -471.98,
+          -344.0,
+          117.927
+        ],
+        [
+          -469.038,
+          -296.0,
+          120.869
+        ]
+      ]
+    },
+    "FL / socket cheek.001": {
+      "volumen_mm3": 411.3,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.84,
+          -322.0,
+          97.346
+        ],
+        [
+          -406.0,
+          -318.0,
+          117.57
+        ]
+      ]
+    },
+    "FL / socket seam.001": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          -317.86,
+          114.94
+        ],
+        [
+          -412.21,
+          -299.3,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FL / Retorno 2": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          -340.7,
+          114.94
+        ],
+        [
+          -412.21,
+          -322.14,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FL / Cartela 2": {
+      "volumen_mm3": 39.05,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          -317.962,
+          98.146
+        ],
+        [
+          -412.79,
+          -315.89,
+          114.63
+        ]
+      ]
+    },
+    "R60 / FL / Larguero 2": {
+      "volumen_mm3": 237.79,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -404.962,
+          -344.0,
+          120.092
+        ],
+        [
+          -402.02,
+          -296.0,
+          123.034
+        ]
+      ]
+    },
+    "FL / shackle cheek": {
+      "volumen_mm3": 15586.35,
+      "genero": 2,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -472.29,
+          -357.56,
+          8.21
+        ],
+        [
+          -419.71,
+          -352.06,
+          110.436
+        ]
+      ]
+    },
+    "FL / shackle cheek.001": {
+      "volumen_mm3": 14626.92,
+      "genero": 2,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -472.29,
+          -287.94,
+          8.21
+        ],
+        [
+          -419.71,
+          -282.94,
+          110.436
+        ]
+      ]
+    },
+    "Rolled eye": {
+      "volumen_mm3": 35047.55,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -476.995,
+          -345.0,
+          3.534
+        ],
+        [
+          -433.001,
+          -295.0,
+          47.498
+        ]
+      ]
+    },
+    "FL / 09305-13002 moving bush.001": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -475.03,
+          -319.92,
+          5.47
+        ],
+        [
+          -434.97,
+          -288.01,
+          45.53
+        ]
+      ]
+    },
+    "FL / 09305-13002 moving bush": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -475.03,
+          -351.99,
+          5.47
+        ],
+        [
+          -434.97,
+          -320.08,
+          45.53
+        ]
+      ]
+    },
+    "Pivot shaft": {
+      "volumen_mm3": 11156.82,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -464.9,
+          -361.54,
+          15.6
+        ],
+        [
+          -445.1,
+          -270.38,
+          35.4
+        ]
+      ]
+    },
+    "Washer.151": {
+      "volumen_mm3": 322.9,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -463.816,
+          -282.87,
+          16.681
+        ],
+        [
+          -446.184,
+          -280.49,
+          34.319
+        ]
+      ]
+    },
+    "Hex fastener.151": {
+      "volumen_mm3": 580.33,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -462.0,
+          -280.4,
+          17.417
+        ],
+        [
+          -448.0,
+          -273.18,
+          33.583
+        ]
+      ]
+    },
+    "FL / 09305-13002 frame bush.001": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -457.03,
+          -319.92,
+          73.116
+        ],
+        [
+          -416.97,
+          -288.01,
+          113.176
+        ]
+      ]
+    },
+    "FL / 09305-13002 frame bush": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -457.03,
+          -351.99,
+          73.116
+        ],
+        [
+          -416.97,
+          -320.08,
+          113.176
+        ]
+      ]
+    },
+    "Pivot shaft.001": {
+      "volumen_mm3": 11156.82,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -446.9,
+          -361.54,
+          83.246
+        ],
+        [
+          -427.1,
+          -270.38,
+          103.046
+        ]
+      ]
+    },
+    "Washer.153": {
+      "volumen_mm3": 322.9,
+      "genero": 0,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -445.816,
+          -282.87,
+          84.327
+        ],
+        [
+          -428.184,
+          -280.49,
+          101.965
+        ]
+      ]
+    },
+    "Hex fastener.153": {
+      "volumen_mm3": 580.33,
+      "genero": 1,
+      "grupo": "FL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -444.0,
+          -280.4,
+          85.063
+        ],
+        [
+          -430.0,
+          -273.18,
+          101.229
+        ]
+      ]
+    },
+    "FR / top weld pad": {
+      "volumen_mm3": 12734.99,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -469.0,
+          295.0,
+          117.63
+        ],
+        [
+          -405.0,
+          345.0,
+          123.105
+        ]
+      ]
+    },
+    "Frame eye.001": {
+      "volumen_mm3": 19378.58,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -455.78,
+          295.0,
+          74.366
+        ],
+        [
+          -418.22,
+          345.0,
+          111.926
+        ]
+      ]
+    },
+    "FR / socket band": {
+      "volumen_mm3": 15217.38,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -459.1,
+          299.0,
+          71.046
+        ],
+        [
+          -414.9,
+          341.0,
+          117.58
+        ]
+      ]
+    },
+    "FR / socket cheek": {
+      "volumen_mm3": 411.3,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -468.0,
+          318.0,
+          97.346
+        ],
+        [
+          -459.16,
+          322.0,
+          117.57
+        ]
+      ]
+    },
+    "FR / socket seam": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.79,
+          299.3,
+          114.94
+        ],
+        [
+          -459.138,
+          317.86,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FR / Retorno 1": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.79,
+          322.14,
+          114.94
+        ],
+        [
+          -459.138,
+          340.7,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FR / Cartela 1": {
+      "volumen_mm3": 39.05,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -461.21,
+          315.89,
+          98.146
+        ],
+        [
+          -459.138,
+          317.962,
+          114.63
+        ]
+      ]
+    },
+    "R60 / FR / Larguero 1": {
+      "volumen_mm3": 237.79,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -471.98,
+          296.0,
+          117.927
+        ],
+        [
+          -469.038,
+          344.0,
+          120.869
+        ]
+      ]
+    },
+    "FR / socket cheek.001": {
+      "volumen_mm3": 411.3,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.84,
+          318.0,
+          97.346
+        ],
+        [
+          -406.0,
+          322.0,
+          117.57
+        ]
+      ]
+    },
+    "FR / socket seam.001": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          299.3,
+          114.94
+        ],
+        [
+          -412.21,
+          317.86,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FR / Retorno 2": {
+      "volumen_mm3": 72.61,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          322.14,
+          114.94
+        ],
+        [
+          -412.21,
+          340.7,
+          117.592
+        ]
+      ]
+    },
+    "R60 / FR / Cartela 2": {
+      "volumen_mm3": 39.05,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -414.862,
+          315.89,
+          98.146
+        ],
+        [
+          -412.79,
+          317.962,
+          114.63
+        ]
+      ]
+    },
+    "R60 / FR / Larguero 2": {
+      "volumen_mm3": 237.79,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -404.962,
+          296.0,
+          120.092
+        ],
+        [
+          -402.02,
+          344.0,
+          123.034
+        ]
+      ]
+    },
+    "FR / shackle cheek": {
+      "volumen_mm3": 14626.92,
+      "genero": 2,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -472.29,
+          282.94,
+          8.21
+        ],
+        [
+          -419.71,
+          287.94,
+          110.436
+        ]
+      ]
+    },
+    "FR / shackle cheek.001": {
+      "volumen_mm3": 15586.35,
+      "genero": 2,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -472.29,
+          352.06,
+          8.21
+        ],
+        [
+          -419.71,
+          357.56,
+          110.436
+        ]
+      ]
+    },
+    "Rolled eye.002": {
+      "volumen_mm3": 35047.55,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -476.995,
+          295.0,
+          3.534
+        ],
+        [
+          -433.001,
+          345.0,
+          47.498
+        ]
+      ]
+    },
+    "FR / 09305-13002 moving bush": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -475.03,
+          288.01,
+          5.47
+        ],
+        [
+          -434.97,
+          319.92,
+          45.53
+        ]
+      ]
+    },
+    "FR / 09305-13002 moving bush.001": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -475.03,
+          320.08,
+          5.47
+        ],
+        [
+          -434.97,
+          351.99,
+          45.53
+        ]
+      ]
+    },
+    "Pivot shaft.006": {
+      "volumen_mm3": 11156.82,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -464.9,
+          270.38,
+          15.6
+        ],
+        [
+          -445.1,
+          361.54,
+          35.4
+        ]
+      ]
+    },
+    "Washer.171": {
+      "volumen_mm3": 322.9,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -463.816,
+          280.49,
+          16.681
+        ],
+        [
+          -446.184,
+          282.87,
+          34.319
+        ]
+      ]
+    },
+    "Hex fastener.171": {
+      "volumen_mm3": 580.33,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -462.0,
+          273.18,
+          17.417
+        ],
+        [
+          -448.0,
+          280.4,
+          33.583
+        ]
+      ]
+    },
+    "FR / 09305-13002 frame bush": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -457.03,
+          288.01,
+          73.116
+        ],
+        [
+          -416.97,
+          319.92,
+          113.176
+        ]
+      ]
+    },
+    "FR / 09305-13002 frame bush.001": {
+      "volumen_mm3": 21596.19,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -457.03,
+          320.08,
+          73.116
+        ],
+        [
+          -416.97,
+          351.99,
+          113.176
+        ]
+      ]
+    },
+    "Pivot shaft.007": {
+      "volumen_mm3": 11156.82,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -446.9,
+          270.38,
+          83.246
+        ],
+        [
+          -427.1,
+          361.54,
+          103.046
+        ]
+      ]
+    },
+    "Washer.173": {
+      "volumen_mm3": 322.9,
+      "genero": 0,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -445.816,
+          280.49,
+          84.327
+        ],
+        [
+          -428.184,
+          282.87,
+          101.965
+        ]
+      ]
+    },
+    "Hex fastener.173": {
+      "volumen_mm3": 580.33,
+      "genero": 1,
+      "grupo": "FR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -444.0,
+          273.18,
+          85.063
+        ],
+        [
+          -430.0,
+          280.4,
+          101.229
+        ]
+      ]
+    }
+  },
+  "antes": [
+    [
+      "FL / 09305-13002 frame bush",
+      "Frame eye"
+    ],
+    [
+      "FL / 09305-13002 frame bush.001",
+      "Frame eye"
+    ],
+    [
+      "FL / 09305-13002 moving bush",
+      "Leaf 01  /  50 mm"
+    ],
+    [
+      "FL / 09305-13002 moving bush",
+      "Rolled eye"
+    ],
+    [
+      "FL / 09305-13002 moving bush.001",
+      "Leaf 01  /  50 mm"
+    ],
+    [
+      "FL / 09305-13002 moving bush.001",
+      "Rolled eye"
+    ],
+    [
+      "FL / pressed rib",
+      "FL / shackle cheek"
+    ],
+    [
+      "FL / pressed rib.001",
+      "FL / shackle cheek.001"
+    ],
+    [
+      "FL / socket band",
+      "FL / socket cheek"
+    ],
+    [
+      "FL / socket band",
+      "FL / socket cheek.001"
+    ],
+    [
+      "FL / socket band",
+      "FL / socket seam"
+    ],
+    [
+      "FL / socket band",
+      "FL / socket seam.001"
+    ],
+    [
+      "FL / socket band",
+      "Frame eye"
+    ],
+    [
+      "FL / socket cheek",
+      "FL / socket seam"
+    ],
+    [
+      "FL / socket cheek",
+      "FL / top weld pad"
+    ],
+    [
+      "FL / socket cheek",
+      "Longeron  /  LH"
+    ],
+    [
+      "FL / socket cheek.001",
+      "FL / socket seam.001"
+    ],
+    [
+      "FL / socket cheek.001",
+      "FL / top weld pad"
+    ],
+    [
+      "FL / socket cheek.001",
+      "Longeron  /  LH"
+    ],
+    [
+      "FL / top weld pad",
+      "Longeron  /  LH"
+    ],
+    [
+      "FR / 09305-13002 frame bush",
+      "Frame eye.001"
+    ],
+    [
+      "FR / 09305-13002 frame bush.001",
+      "Frame eye.001"
+    ],
+    [
+      "FR / 09305-13002 moving bush",
+      "Leaf 01  /  50 mm.001"
+    ],
+    [
+      "FR / 09305-13002 moving bush",
+      "Rolled eye.002"
+    ],
+    [
+      "FR / 09305-13002 moving bush.001",
+      "Leaf 01  /  50 mm.001"
+    ],
+    [
+      "FR / 09305-13002 moving bush.001",
+      "Rolled eye.002"
+    ],
+    [
+      "FR / pressed rib",
+      "FR / shackle cheek"
+    ],
+    [
+      "FR / pressed rib.001",
+      "FR / shackle cheek.001"
+    ],
+    [
+      "FR / socket band",
+      "FR / socket cheek"
+    ],
+    [
+      "FR / socket band",
+      "FR / socket cheek.001"
+    ],
+    [
+      "FR / socket band",
+      "FR / socket seam"
+    ],
+    [
+      "FR / socket band",
+      "FR / socket seam.001"
+    ],
+    [
+      "FR / socket band",
+      "Frame eye.001"
+    ],
+    [
+      "FR / socket cheek",
+      "FR / socket seam"
+    ],
+    [
+      "FR / socket cheek",
+      "FR / top weld pad"
+    ],
+    [
+      "FR / socket cheek",
+      "Longeron  /  RH"
+    ],
+    [
+      "FR / socket cheek.001",
+      "FR / socket seam.001"
+    ],
+    [
+      "FR / socket cheek.001",
+      "FR / top weld pad"
+    ],
+    [
+      "FR / socket cheek.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "FR / top weld pad",
+      "Longeron  /  RH"
+    ],
+    [
+      "Frame eye",
+      "Longeron  /  LH"
+    ],
+    [
+      "Frame eye.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Hex fastener.151",
+      "Pivot shaft"
+    ],
+    [
+      "Hex fastener.151",
+      "Washer.151"
+    ],
+    [
+      "Hex fastener.152",
+      "Pivot shaft"
+    ],
+    [
+      "Hex fastener.152",
+      "Washer.152"
+    ],
+    [
+      "Hex fastener.153",
+      "Pivot shaft.001"
+    ],
+    [
+      "Hex fastener.153",
+      "Washer.153"
+    ],
+    [
+      "Hex fastener.154",
+      "Pivot shaft.001"
+    ],
+    [
+      "Hex fastener.154",
+      "Washer.154"
+    ],
+    [
+      "Hex fastener.171",
+      "Pivot shaft.006"
+    ],
+    [
+      "Hex fastener.171",
+      "Washer.171"
+    ],
+    [
+      "Hex fastener.172",
+      "Pivot shaft.006"
+    ],
+    [
+      "Hex fastener.172",
+      "Washer.172"
+    ],
+    [
+      "Hex fastener.173",
+      "Pivot shaft.007"
+    ],
+    [
+      "Hex fastener.173",
+      "Washer.173"
+    ],
+    [
+      "Hex fastener.174",
+      "Pivot shaft.007"
+    ],
+    [
+      "Hex fastener.174",
+      "Washer.174"
+    ],
+    [
+      "Leaf 01  /  50 mm",
+      "Rolled eye"
+    ],
+    [
+      "Leaf 01  /  50 mm.001",
+      "Rolled eye.002"
+    ],
+    [
+      "Pivot shaft",
+      "Washer.151"
+    ],
+    [
+      "Pivot shaft",
+      "Washer.152"
+    ],
+    [
+      "Pivot shaft.001",
+      "Washer.153"
+    ],
+    [
+      "Pivot shaft.001",
+      "Washer.154"
+    ],
+    [
+      "Pivot shaft.006",
+      "Washer.171"
+    ],
+    [
+      "Pivot shaft.006",
+      "Washer.172"
+    ],
+    [
+      "Pivot shaft.007",
+      "Washer.173"
+    ],
+    [
+      "Pivot shaft.007",
+      "Washer.174"
+    ]
+  ],
+  "despues": [],
+  "nuevos": [],
+  "retiradas": [
+    "FL / pressed rib",
+    "FL / pressed rib.001",
+    "Washer.152",
+    "Hex fastener.152",
+    "Washer.154",
+    "Hex fastener.154",
+    "FR / pressed rib",
+    "FR / pressed rib.001",
+    "Washer.172",
+    "Hex fastener.172",
+    "Washer.174",
+    "Hex fastener.174"
+  ],
+  "pernos": {
+    "Pivot shaft": {
+      "x": -455.0,
+      "z": 25.5,
+      "lado": -1,
+      "ancho_ojo": 50,
+      "obstaculos": [],
+      "luz_radial": [
+        0.1168,
+        0.1316
+      ]
+    },
+    "Pivot shaft.001": {
+      "x": -437.0,
+      "z": 93.14613810115105,
+      "lado": -1,
+      "ancho_ojo": 50,
+      "obstaculos": [],
+      "luz_radial": [
+        0.1167,
+        0.1316
+      ]
+    },
+    "Pivot shaft.006": {
+      "x": -455.0,
+      "z": 25.5,
+      "lado": 1,
+      "ancho_ojo": 50,
+      "obstaculos": [],
+      "luz_radial": [
+        0.1168,
+        0.1316
+      ]
+    },
+    "Pivot shaft.007": {
+      "x": -437.0,
+      "z": 93.14613810115105,
+      "lado": 1,
+      "ancho_ojo": 50,
+      "obstaculos": [],
+      "luz_radial": [
+        0.1167,
+        0.1316
+      ]
+    }
+  },
+  "medicion": {
+    "FL": [
+      [
+        -11.5,
+        -9.4703
+      ],
+      [
+        0.0599,
+        0.0603
+      ]
+    ],
+    "FR": [
+      [
+        -11.5,
+        -9.4703
+      ],
+      [
+        0.0599,
+        0.0603
+      ]
+    ],
+    "minimo": 0.05993
+  }
+}

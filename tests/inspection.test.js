@@ -44,8 +44,11 @@ test('los cortes conservan el eje físico, la cara inversa y el espesor hasta am
 test('ocultar respeta los tramos del GLB y deja seleccionar lo que hay debajo sin duplicar mallas', async () => {
   const { scene } = await load('sj413q')
   const vehicle = indexVehicle(scene)
-  // En R47, 94 objetos más conservan tramos propios tras la simplificación.
-  assert.equal(vehicle.objects.size, 8775 + 94)
+  // R58 retira dos argollas y permite seleccionar las 48 piezas nuevas.
+  // Los ocho cordones de los amortiguadores en R65 también deben ser seleccionables.
+  const welds = [...vehicle.objects.values()].filter(p => /^R65 \/ R[LR] \/ Cordón /.test(p.label))
+  assert.equal(welds.length, 8)
+  assert.equal(vehicle.objects.size, 8913 - 2 + 48 + welds.length - 32)
   const model = inspection(scene.children, vehicle)
   scene.updateMatrixWorld(true)
   const meshes = []

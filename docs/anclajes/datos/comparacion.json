@@ -1,0 +1,561 @@
+{
+  "frame": 31,
+  "objetos": 9644,
+  "iguales": 9534,
+  "revisados": [
+    "Body bolt stem",
+    "Body bolt stem.001",
+    "Body cushion",
+    "Body cushion.001",
+    "Body rail packing",
+    "Body rail packing.001",
+    "Body shelf",
+    "Body shelf.001",
+    "Cleat compression pad",
+    "Cleat compression pad.001",
+    "Floor cleat pad",
+    "Floor cleat pad.001",
+    "Hex fastener.016",
+    "Hex fastener.017",
+    "Hex fastener.018",
+    "Hex fastener.019",
+    "Hex fastener.020",
+    "Hex fastener.021",
+    "Hex fastener.026",
+    "Hex fastener.027",
+    "Hex fastener.040",
+    "Hex fastener.041",
+    "Isolator packing",
+    "Isolator packing.001",
+    "Lower cushion",
+    "Lower cushion.001",
+    "Mounting flange",
+    "Mounting flange.001",
+    "Nose mounting rubber",
+    "Nose mounting rubber.001",
+    "Nose saddle",
+    "Nose saddle gusset",
+    "Nose saddle gusset.002",
+    "Nose saddle.001",
+    "Pad stem",
+    "Pad stem.001",
+    "Pad stem.002",
+    "Pad stem.003",
+    "Pad washer",
+    "Pad washer.001",
+    "Pad washer.002",
+    "Pad washer.003",
+    "Rear body seat",
+    "Rear body seat.001",
+    "Retainer",
+    "Retainer.001",
+    "Square pad",
+    "Square pad.001",
+    "Square pad.002",
+    "Square pad.003",
+    "Turned flange",
+    "Turned flange.001",
+    "Turned flange.003",
+    "Turned flange.004",
+    "Washer.016",
+    "Washer.017",
+    "Washer.018",
+    "Washer.019",
+    "Washer.020",
+    "Washer.021",
+    "Washer.026",
+    "Washer.027",
+    "Washer.040",
+    "Washer.041"
+  ],
+  "nuevos": [
+    "R55 / A LH / Cup 71632",
+    "R55 / A LH / Sleeve 71631",
+    "R55 / A RH / Cup 71632",
+    "R55 / A RH / Sleeve 71631",
+    "R55 / B LH / Lower cushion 71620",
+    "R55 / B LH / Sleeve 71631",
+    "R55 / B LH / Stud foot",
+    "R55 / B RH / Lower cushion 71620",
+    "R55 / B RH / Sleeve 71631",
+    "R55 / B RH / Stud foot",
+    "R55 / C LH / Inner Pad stem",
+    "R55 / C LH / Inner Pad washer",
+    "R55 / C LH / Inner Square pad",
+    "R55 / C LH / Lock nut",
+    "R55 / C LH / Lower cushion 71620",
+    "R55 / C LH / Nut seat",
+    "R55 / C LH / Seat plate",
+    "R55 / C LH / Sleeve 71631",
+    "R55 / C LH / Stud foot",
+    "R55 / C RH / Inner Pad stem",
+    "R55 / C RH / Inner Pad washer",
+    "R55 / C RH / Inner Square pad",
+    "R55 / C RH / Lock nut",
+    "R55 / C RH / Lower cushion 71620",
+    "R55 / C RH / Nut seat",
+    "R55 / C RH / Seat plate",
+    "R55 / C RH / Sleeve 71631",
+    "R55 / C RH / Stud foot",
+    "R55 / F LH / Bolt 09118",
+    "R55 / F LH / Front foot",
+    "R55 / F LH / Front rib -1",
+    "R55 / F LH / Front rib 1",
+    "R55 / F LH / Split washer",
+    "R55 / F RH / Bolt 09118",
+    "R55 / F RH / Front foot",
+    "R55 / F RH / Front rib -1",
+    "R55 / F RH / Front rib 1",
+    "R55 / F RH / Split washer",
+    "R55 / R LH / Rear riser",
+    "R55 / R LH / Return to deck",
+    "R55 / R LH / Split washer",
+    "R55 / R LH / Top pad 71494",
+    "R55 / R RH / Rear riser",
+    "R55 / R RH / Return to deck",
+    "R55 / R RH / Split washer",
+    "R55 / R RH / Top pad 71494"
+  ],
+  "triangulos": {
+    "Body bolt stem": {
+      "antes": 124,
+      "despues": 9836
+    },
+    "Body bolt stem.001": {
+      "antes": 124,
+      "despues": 9836
+    },
+    "Body cushion": {
+      "antes": 640,
+      "despues": 2304
+    },
+    "Body cushion.001": {
+      "antes": 640,
+      "despues": 2304
+    },
+    "Body rail packing": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Body rail packing.001": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Body shelf": {
+      "antes": 768,
+      "despues": 1028
+    },
+    "Body shelf.001": {
+      "antes": 768,
+      "despues": 1028
+    },
+    "Cleat compression pad": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Cleat compression pad.001": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Floor cleat pad": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Floor cleat pad.001": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Hex fastener.016": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Hex fastener.017": {
+      "antes": 20,
+      "despues": 1200
+    },
+    "Hex fastener.018": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Hex fastener.019": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Hex fastener.020": {
+      "antes": 20,
+      "despues": 1200
+    },
+    "Hex fastener.021": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Hex fastener.026": {
+      "antes": 20,
+      "despues": 1200
+    },
+    "Hex fastener.027": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Hex fastener.040": {
+      "antes": 20,
+      "despues": 1200
+    },
+    "Hex fastener.041": {
+      "antes": 20,
+      "despues": 716
+    },
+    "Isolator packing": {
+      "antes": 320,
+      "despues": 848
+    },
+    "Isolator packing.001": {
+      "antes": 320,
+      "despues": 848
+    },
+    "Lower cushion": {
+      "antes": 640,
+      "despues": 2048
+    },
+    "Lower cushion.001": {
+      "antes": 640,
+      "despues": 2048
+    },
+    "Mounting flange": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Mounting flange.001": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Nose mounting rubber": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Nose mounting rubber.001": {
+      "antes": 44,
+      "despues": 848
+    },
+    "Nose saddle": {
+      "antes": 44,
+      "despues": 844
+    },
+    "Nose saddle gusset": {
+      "antes": 12,
+      "despues": 12
+    },
+    "Nose saddle gusset.002": {
+      "antes": 12,
+      "despues": 12
+    },
+    "Nose saddle.001": {
+      "antes": 44,
+      "despues": 844
+    },
+    "Pad stem": {
+      "antes": 124,
+      "despues": 9836
+    },
+    "Pad stem.001": {
+      "antes": 124,
+      "despues": 9196
+    },
+    "Pad stem.002": {
+      "antes": 124,
+      "despues": 9836
+    },
+    "Pad stem.003": {
+      "antes": 124,
+      "despues": 9196
+    },
+    "Pad washer": {
+      "antes": 320,
+      "despues": 1792
+    },
+    "Pad washer.001": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Pad washer.002": {
+      "antes": 320,
+      "despues": 1792
+    },
+    "Pad washer.003": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Rear body seat": {
+      "antes": 44,
+      "despues": 844
+    },
+    "Rear body seat.001": {
+      "antes": 44,
+      "despues": 844
+    },
+    "Retainer": {
+      "antes": 320,
+      "despues": 848
+    },
+    "Retainer.001": {
+      "antes": 320,
+      "despues": 848
+    },
+    "Square pad": {
+      "antes": 44,
+      "despues": 2304
+    },
+    "Square pad.001": {
+      "antes": 44,
+      "despues": 1024
+    },
+    "Square pad.002": {
+      "antes": 44,
+      "despues": 2304
+    },
+    "Square pad.003": {
+      "antes": 44,
+      "despues": 1024
+    },
+    "Turned flange": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Turned flange.001": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Turned flange.003": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Turned flange.004": {
+      "antes": 320,
+      "despues": 1024
+    },
+    "Washer.016": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.017": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.018": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.019": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.020": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.021": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.026": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.027": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.040": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "Washer.041": {
+      "antes": 76,
+      "despues": 1024
+    },
+    "R55 / A LH / Cup 71632": {
+      "antes": 0,
+      "despues": 1792
+    },
+    "R55 / A LH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / A RH / Cup 71632": {
+      "antes": 0,
+      "despues": 1792
+    },
+    "R55 / A RH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / B LH / Lower cushion 71620": {
+      "antes": 0,
+      "despues": 2048
+    },
+    "R55 / B LH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / B LH / Stud foot": {
+      "antes": 0,
+      "despues": 768
+    },
+    "R55 / B RH / Lower cushion 71620": {
+      "antes": 0,
+      "despues": 2048
+    },
+    "R55 / B RH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / B RH / Stud foot": {
+      "antes": 0,
+      "despues": 768
+    },
+    "R55 / C LH / Inner Pad stem": {
+      "antes": 0,
+      "despues": 9836
+    },
+    "R55 / C LH / Inner Pad washer": {
+      "antes": 0,
+      "despues": 1792
+    },
+    "R55 / C LH / Inner Square pad": {
+      "antes": 0,
+      "despues": 2304
+    },
+    "R55 / C LH / Lock nut": {
+      "antes": 0,
+      "despues": 1200
+    },
+    "R55 / C LH / Lower cushion 71620": {
+      "antes": 0,
+      "despues": 2048
+    },
+    "R55 / C LH / Nut seat": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / C LH / Seat plate": {
+      "antes": 0,
+      "despues": 848
+    },
+    "R55 / C LH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / C LH / Stud foot": {
+      "antes": 0,
+      "despues": 768
+    },
+    "R55 / C RH / Inner Pad stem": {
+      "antes": 0,
+      "despues": 9836
+    },
+    "R55 / C RH / Inner Pad washer": {
+      "antes": 0,
+      "despues": 1792
+    },
+    "R55 / C RH / Inner Square pad": {
+      "antes": 0,
+      "despues": 2304
+    },
+    "R55 / C RH / Lock nut": {
+      "antes": 0,
+      "despues": 1200
+    },
+    "R55 / C RH / Lower cushion 71620": {
+      "antes": 0,
+      "despues": 2048
+    },
+    "R55 / C RH / Nut seat": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / C RH / Seat plate": {
+      "antes": 0,
+      "despues": 848
+    },
+    "R55 / C RH / Sleeve 71631": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / C RH / Stud foot": {
+      "antes": 0,
+      "despues": 768
+    },
+    "R55 / F LH / Bolt 09118": {
+      "antes": 0,
+      "despues": 9196
+    },
+    "R55 / F LH / Front foot": {
+      "antes": 0,
+      "despues": 848
+    },
+    "R55 / F LH / Front rib -1": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / F LH / Front rib 1": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / F LH / Split washer": {
+      "antes": 0,
+      "despues": 1036
+    },
+    "R55 / F RH / Bolt 09118": {
+      "antes": 0,
+      "despues": 9196
+    },
+    "R55 / F RH / Front foot": {
+      "antes": 0,
+      "despues": 848
+    },
+    "R55 / F RH / Front rib -1": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / F RH / Front rib 1": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / F RH / Split washer": {
+      "antes": 0,
+      "despues": 1036
+    },
+    "R55 / R LH / Rear riser": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / R LH / Return to deck": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / R LH / Split washer": {
+      "antes": 0,
+      "despues": 1036
+    },
+    "R55 / R LH / Top pad 71494": {
+      "antes": 0,
+      "despues": 1024
+    },
+    "R55 / R RH / Rear riser": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / R RH / Return to deck": {
+      "antes": 0,
+      "despues": 332
+    },
+    "R55 / R RH / Split washer": {
+      "antes": 0,
+      "despues": 1036
+    },
+    "R55 / R RH / Top pad 71494": {
+      "antes": 0,
+      "despues": 1024
+    }
+  }
+}

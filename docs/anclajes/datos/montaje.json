@@ -1,0 +1,3706 @@
+{
+  "origen": "SJ413Q R54 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 155,
+  "antes": [
+    [
+      "Body bolt stem",
+      "Body shelf"
+    ],
+    [
+      "Body bolt stem",
+      "Hex fastener.026"
+    ],
+    [
+      "Body bolt stem",
+      "Hex fastener.027"
+    ],
+    [
+      "Body bolt stem",
+      "Mounting flange"
+    ],
+    [
+      "Body bolt stem",
+      "Washer.026"
+    ],
+    [
+      "Body bolt stem",
+      "Washer.027"
+    ],
+    [
+      "Body bolt stem.001",
+      "Body shelf.001"
+    ],
+    [
+      "Body bolt stem.001",
+      "Hex fastener.040"
+    ],
+    [
+      "Body bolt stem.001",
+      "Hex fastener.041"
+    ],
+    [
+      "Body bolt stem.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Body bolt stem.001",
+      "Washer.040"
+    ],
+    [
+      "Body bolt stem.001",
+      "Washer.041"
+    ],
+    [
+      "Body cushion",
+      "Cabin pan"
+    ],
+    [
+      "Body cushion",
+      "Mounting flange"
+    ],
+    [
+      "Body cushion.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Body cushion.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Body rail packing",
+      "Pad stem.001"
+    ],
+    [
+      "Body rail packing",
+      "Pad washer.001"
+    ],
+    [
+      "Body rail packing",
+      "Square pad.001"
+    ],
+    [
+      "Body rail packing",
+      "Upper packing cap"
+    ],
+    [
+      "Body rail packing",
+      "Wheel well end.001"
+    ],
+    [
+      "Body rail packing.001",
+      "Hex fastener.021"
+    ],
+    [
+      "Body rail packing.001",
+      "Pad stem.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Pad washer.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Square pad.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Upper packing cap.001"
+    ],
+    [
+      "Body rail packing.001",
+      "Washer.021"
+    ],
+    [
+      "Body rail packing.001",
+      "Wheel well end.003"
+    ],
+    [
+      "Body shelf",
+      "Longeron  /  LH"
+    ],
+    [
+      "Body shelf",
+      "Lower cushion"
+    ],
+    [
+      "Body shelf",
+      "Mounting flange"
+    ],
+    [
+      "Body shelf",
+      "Outrigger folded side"
+    ],
+    [
+      "Body shelf",
+      "Outrigger folded side.001"
+    ],
+    [
+      "Body shelf",
+      "Pressed seam.001"
+    ],
+    [
+      "Body shelf",
+      "Washer.024"
+    ],
+    [
+      "Body shelf",
+      "Washer.025"
+    ],
+    [
+      "Body shelf.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Body shelf.001",
+      "Lower cushion.001"
+    ],
+    [
+      "Body shelf.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Body shelf.001",
+      "Outrigger folded side.002"
+    ],
+    [
+      "Body shelf.001",
+      "Outrigger folded side.003"
+    ],
+    [
+      "Body shelf.001",
+      "Pressed seam.003"
+    ],
+    [
+      "Body shelf.001",
+      "Washer.038"
+    ],
+    [
+      "Body shelf.001",
+      "Washer.039"
+    ],
+    [
+      "Cleat compression pad",
+      "Cabin pan"
+    ],
+    [
+      "Cleat compression pad.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Floor cleat pad",
+      "Raised floor cleat"
+    ],
+    [
+      "Floor cleat pad.001",
+      "Raised floor cleat.001"
+    ],
+    [
+      "Hex fastener.016",
+      "Washer.016"
+    ],
+    [
+      "Hex fastener.017",
+      "Washer.017"
+    ],
+    [
+      "Hex fastener.018",
+      "Pad stem.001"
+    ],
+    [
+      "Hex fastener.018",
+      "Washer.018"
+    ],
+    [
+      "Hex fastener.019",
+      "Washer.019"
+    ],
+    [
+      "Hex fastener.020",
+      "Washer.020"
+    ],
+    [
+      "Hex fastener.021",
+      "Pad stem.003"
+    ],
+    [
+      "Hex fastener.021",
+      "Washer.021"
+    ],
+    [
+      "Hex fastener.026",
+      "Washer.026"
+    ],
+    [
+      "Hex fastener.027",
+      "Washer.027"
+    ],
+    [
+      "Hex fastener.040",
+      "Washer.040"
+    ],
+    [
+      "Hex fastener.041",
+      "Washer.041"
+    ],
+    [
+      "Isolator packing",
+      "Cabin pan"
+    ],
+    [
+      "Isolator packing",
+      "Pad washer"
+    ],
+    [
+      "Isolator packing.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Isolator packing.001",
+      "Pad washer.002"
+    ],
+    [
+      "Nose mounting rubber",
+      "Nose saddle"
+    ],
+    [
+      "Nose mounting rubber",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose mounting rubber",
+      "Washer.016"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "Washer.019"
+    ],
+    [
+      "Nose saddle",
+      "End doubler"
+    ],
+    [
+      "Nose saddle",
+      "Longeron  /  LH"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "Nose saddle",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle",
+      "Weld collar"
+    ],
+    [
+      "Nose saddle gusset",
+      "Cross tube"
+    ],
+    [
+      "Nose saddle gusset",
+      "Longeron  /  LH"
+    ],
+    [
+      "Nose saddle gusset",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle gusset",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Cross tube"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Longeron  /  RH"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle.001",
+      "End doubler.002"
+    ],
+    [
+      "Nose saddle.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Nose saddle.001",
+      "Nose saddle gusset.003"
+    ],
+    [
+      "Nose saddle.001",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle.001",
+      "Weld collar.001"
+    ],
+    [
+      "Pad stem",
+      "Cabin pan"
+    ],
+    [
+      "Pad stem",
+      "Square pad"
+    ],
+    [
+      "Pad stem",
+      "Washer.017"
+    ],
+    [
+      "Pad stem.001",
+      "Rear body seat"
+    ],
+    [
+      "Pad stem.001",
+      "Square pad.001"
+    ],
+    [
+      "Pad stem.001",
+      "Washer.018"
+    ],
+    [
+      "Pad stem.002",
+      "Cabin pan.001"
+    ],
+    [
+      "Pad stem.002",
+      "Square pad.002"
+    ],
+    [
+      "Pad stem.002",
+      "Washer.020"
+    ],
+    [
+      "Pad stem.003",
+      "Rear body seat.001"
+    ],
+    [
+      "Pad stem.003",
+      "Square pad.003"
+    ],
+    [
+      "Pad stem.003",
+      "Washer.021"
+    ],
+    [
+      "Pad washer",
+      "Square pad"
+    ],
+    [
+      "Pad washer.001",
+      "Square pad.001"
+    ],
+    [
+      "Pad washer.001",
+      "Washer.018"
+    ],
+    [
+      "Pad washer.002",
+      "Square pad.002"
+    ],
+    [
+      "Pad washer.003",
+      "Square pad.003"
+    ],
+    [
+      "Pad washer.003",
+      "Washer.021"
+    ],
+    [
+      "Rear body seat",
+      "Longeron  /  LH"
+    ],
+    [
+      "Rear body seat",
+      "Pressed seam.001"
+    ],
+    [
+      "Rear body seat",
+      "Square pad.001"
+    ],
+    [
+      "Rear body seat.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Rear body seat.001",
+      "Pressed seam.003"
+    ],
+    [
+      "Rear body seat.001",
+      "Square pad.003"
+    ],
+    [
+      "Retainer",
+      "Cabin pan"
+    ],
+    [
+      "Retainer",
+      "Washer.027"
+    ],
+    [
+      "Retainer.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Retainer.001",
+      "Washer.041"
+    ],
+    [
+      "Square pad",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Square pad",
+      "Turned flange"
+    ],
+    [
+      "Square pad.002",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Square pad.002",
+      "Turned flange.003"
+    ],
+    [
+      "Turned flange",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.001",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.003",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.004",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Washer.017",
+      "Cabin pan"
+    ],
+    [
+      "Washer.020",
+      "Cabin pan.001"
+    ]
+  ],
+  "despues": [
+    [
+      "Body shelf",
+      "Longeron  /  LH"
+    ],
+    [
+      "Body shelf",
+      "Outrigger folded side"
+    ],
+    [
+      "Body shelf",
+      "Outrigger folded side.001"
+    ],
+    [
+      "Body shelf",
+      "Pressed seam.001"
+    ],
+    [
+      "Body shelf",
+      "Washer.024"
+    ],
+    [
+      "Body shelf",
+      "Washer.025"
+    ],
+    [
+      "Body shelf.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Body shelf.001",
+      "Outrigger folded side.002"
+    ],
+    [
+      "Body shelf.001",
+      "Outrigger folded side.003"
+    ],
+    [
+      "Body shelf.001",
+      "Pressed seam.003"
+    ],
+    [
+      "Body shelf.001",
+      "Washer.038"
+    ],
+    [
+      "Body shelf.001",
+      "Washer.039"
+    ],
+    [
+      "Nose saddle",
+      "End doubler"
+    ],
+    [
+      "Nose saddle",
+      "Longeron  /  LH"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset"
+    ],
+    [
+      "Nose saddle",
+      "Nose saddle gusset.001"
+    ],
+    [
+      "Nose saddle",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle",
+      "Weld collar"
+    ],
+    [
+      "Nose saddle gusset",
+      "Cross tube"
+    ],
+    [
+      "Nose saddle gusset",
+      "Longeron  /  LH"
+    ],
+    [
+      "Nose saddle gusset",
+      "Pressed seam.001"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Cross tube"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Longeron  /  RH"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle.001",
+      "End doubler.002"
+    ],
+    [
+      "Nose saddle.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Nose saddle.001",
+      "Nose saddle gusset.003"
+    ],
+    [
+      "Nose saddle.001",
+      "Pressed seam.003"
+    ],
+    [
+      "Nose saddle.001",
+      "Weld collar.001"
+    ],
+    [
+      "Rear body seat",
+      "Longeron  /  LH"
+    ],
+    [
+      "Rear body seat",
+      "Pressed seam.001"
+    ],
+    [
+      "Rear body seat.001",
+      "Longeron  /  RH"
+    ],
+    [
+      "Rear body seat.001",
+      "Pressed seam.003"
+    ]
+  ],
+  "nuevos": [],
+  "eliminados": [
+    [
+      "Body bolt stem",
+      "Body shelf"
+    ],
+    [
+      "Body bolt stem",
+      "Hex fastener.026"
+    ],
+    [
+      "Body bolt stem",
+      "Hex fastener.027"
+    ],
+    [
+      "Body bolt stem",
+      "Mounting flange"
+    ],
+    [
+      "Body bolt stem",
+      "Washer.026"
+    ],
+    [
+      "Body bolt stem",
+      "Washer.027"
+    ],
+    [
+      "Body bolt stem.001",
+      "Body shelf.001"
+    ],
+    [
+      "Body bolt stem.001",
+      "Hex fastener.040"
+    ],
+    [
+      "Body bolt stem.001",
+      "Hex fastener.041"
+    ],
+    [
+      "Body bolt stem.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Body bolt stem.001",
+      "Washer.040"
+    ],
+    [
+      "Body bolt stem.001",
+      "Washer.041"
+    ],
+    [
+      "Body cushion",
+      "Cabin pan"
+    ],
+    [
+      "Body cushion",
+      "Mounting flange"
+    ],
+    [
+      "Body cushion.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Body cushion.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Body rail packing",
+      "Pad stem.001"
+    ],
+    [
+      "Body rail packing",
+      "Pad washer.001"
+    ],
+    [
+      "Body rail packing",
+      "Square pad.001"
+    ],
+    [
+      "Body rail packing",
+      "Upper packing cap"
+    ],
+    [
+      "Body rail packing",
+      "Wheel well end.001"
+    ],
+    [
+      "Body rail packing.001",
+      "Hex fastener.021"
+    ],
+    [
+      "Body rail packing.001",
+      "Pad stem.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Pad washer.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Square pad.003"
+    ],
+    [
+      "Body rail packing.001",
+      "Upper packing cap.001"
+    ],
+    [
+      "Body rail packing.001",
+      "Washer.021"
+    ],
+    [
+      "Body rail packing.001",
+      "Wheel well end.003"
+    ],
+    [
+      "Body shelf",
+      "Lower cushion"
+    ],
+    [
+      "Body shelf",
+      "Mounting flange"
+    ],
+    [
+      "Body shelf.001",
+      "Lower cushion.001"
+    ],
+    [
+      "Body shelf.001",
+      "Mounting flange.001"
+    ],
+    [
+      "Cleat compression pad",
+      "Cabin pan"
+    ],
+    [
+      "Cleat compression pad.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Floor cleat pad",
+      "Raised floor cleat"
+    ],
+    [
+      "Floor cleat pad.001",
+      "Raised floor cleat.001"
+    ],
+    [
+      "Hex fastener.016",
+      "Washer.016"
+    ],
+    [
+      "Hex fastener.017",
+      "Washer.017"
+    ],
+    [
+      "Hex fastener.018",
+      "Pad stem.001"
+    ],
+    [
+      "Hex fastener.018",
+      "Washer.018"
+    ],
+    [
+      "Hex fastener.019",
+      "Washer.019"
+    ],
+    [
+      "Hex fastener.020",
+      "Washer.020"
+    ],
+    [
+      "Hex fastener.021",
+      "Pad stem.003"
+    ],
+    [
+      "Hex fastener.021",
+      "Washer.021"
+    ],
+    [
+      "Hex fastener.026",
+      "Washer.026"
+    ],
+    [
+      "Hex fastener.027",
+      "Washer.027"
+    ],
+    [
+      "Hex fastener.040",
+      "Washer.040"
+    ],
+    [
+      "Hex fastener.041",
+      "Washer.041"
+    ],
+    [
+      "Isolator packing",
+      "Cabin pan"
+    ],
+    [
+      "Isolator packing",
+      "Pad washer"
+    ],
+    [
+      "Isolator packing.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Isolator packing.001",
+      "Pad washer.002"
+    ],
+    [
+      "Nose mounting rubber",
+      "Nose saddle"
+    ],
+    [
+      "Nose mounting rubber",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose mounting rubber",
+      "Washer.016"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "Nose saddle.001"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose mounting rubber.001",
+      "Washer.019"
+    ],
+    [
+      "Nose saddle",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle gusset",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle gusset.002",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Nose saddle.001",
+      "R25 / Bumper / steel channel"
+    ],
+    [
+      "Pad stem",
+      "Cabin pan"
+    ],
+    [
+      "Pad stem",
+      "Square pad"
+    ],
+    [
+      "Pad stem",
+      "Washer.017"
+    ],
+    [
+      "Pad stem.001",
+      "Rear body seat"
+    ],
+    [
+      "Pad stem.001",
+      "Square pad.001"
+    ],
+    [
+      "Pad stem.001",
+      "Washer.018"
+    ],
+    [
+      "Pad stem.002",
+      "Cabin pan.001"
+    ],
+    [
+      "Pad stem.002",
+      "Square pad.002"
+    ],
+    [
+      "Pad stem.002",
+      "Washer.020"
+    ],
+    [
+      "Pad stem.003",
+      "Rear body seat.001"
+    ],
+    [
+      "Pad stem.003",
+      "Square pad.003"
+    ],
+    [
+      "Pad stem.003",
+      "Washer.021"
+    ],
+    [
+      "Pad washer",
+      "Square pad"
+    ],
+    [
+      "Pad washer.001",
+      "Square pad.001"
+    ],
+    [
+      "Pad washer.001",
+      "Washer.018"
+    ],
+    [
+      "Pad washer.002",
+      "Square pad.002"
+    ],
+    [
+      "Pad washer.003",
+      "Square pad.003"
+    ],
+    [
+      "Pad washer.003",
+      "Washer.021"
+    ],
+    [
+      "Rear body seat",
+      "Square pad.001"
+    ],
+    [
+      "Rear body seat.001",
+      "Square pad.003"
+    ],
+    [
+      "Retainer",
+      "Cabin pan"
+    ],
+    [
+      "Retainer",
+      "Washer.027"
+    ],
+    [
+      "Retainer.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Retainer.001",
+      "Washer.041"
+    ],
+    [
+      "Square pad",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Square pad",
+      "Turned flange"
+    ],
+    [
+      "Square pad.002",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Square pad.002",
+      "Turned flange.003"
+    ],
+    [
+      "Turned flange",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.001",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.003",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Turned flange.004",
+      "Crossmember   /   pierced top"
+    ],
+    [
+      "Washer.017",
+      "Cabin pan"
+    ],
+    [
+      "Washer.020",
+      "Cabin pan.001"
+    ]
+  ],
+  "geometria": {
+    "Body shelf": {
+      "vertices": 512,
+      "caras": 418,
+      "euler": -2,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          360.164,
+          -556.0,
+          184.188
+        ],
+        [
+          511.836,
+          -350.587,
+          227.5
+        ]
+      ]
+    },
+    "Mounting flange": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          407.0,
+          -550.0,
+          220.01
+        ],
+        [
+          465.0,
+          -490.0,
+          222.49
+        ]
+      ]
+    },
+    "Retainer": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          406.0,
+          -549.0,
+          239.0
+        ],
+        [
+          492.0,
+          -491.0,
+          241.48
+        ]
+      ]
+    },
+    "Washer.027": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          424.5,
+          -531.5,
+          241.5
+        ],
+        [
+          447.5,
+          -508.5,
+          243.35
+        ]
+      ]
+    },
+    "Hex fastener.027": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          429.0,
+          -528.083,
+          243.37
+        ],
+        [
+          443.0,
+          -511.917,
+          249.5
+        ]
+      ]
+    },
+    "Body cushion": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          408.85,
+          -547.15,
+          222.64
+        ],
+        [
+          463.15,
+          -492.85,
+          238.97
+        ]
+      ]
+    },
+    "R55 / A LH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          428.25,
+          -527.75,
+          207.515
+        ],
+        [
+          443.75,
+          -512.25,
+          238.988
+        ]
+      ]
+    },
+    "Lower cushion": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          410.9,
+          -545.1,
+          207.54
+        ],
+        [
+          461.1,
+          -494.9,
+          222.18
+        ]
+      ]
+    },
+    "R55 / A LH / Cup 71632": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          409.68,
+          -546.32,
+          205.46
+        ],
+        [
+          462.32,
+          -493.68,
+          211.02
+        ]
+      ]
+    },
+    "Washer.026": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          425.35,
+          -530.65,
+          203.7
+        ],
+        [
+          446.65,
+          -509.35,
+          205.44
+        ]
+      ]
+    },
+    "Hex fastener.026": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          429.0,
+          -528.083,
+          195.5
+        ],
+        [
+          443.0,
+          -511.917,
+          203.68
+        ]
+      ]
+    },
+    "Body bolt stem": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "A LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          431.0,
+          -525.0,
+          190.3
+        ],
+        [
+          441.0,
+          -515.0,
+          243.35
+        ]
+      ]
+    },
+    "Turned flange": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1425.7,
+          -564.3,
+          217.01
+        ],
+        [
+          1454.3,
+          -535.7,
+          219.49
+        ]
+      ]
+    },
+    "Isolator packing": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1409.0,
+          -581.0,
+          239.0
+        ],
+        [
+          1471.0,
+          -519.0,
+          241.48
+        ]
+      ]
+    },
+    "R55 / B LH / Stud foot": {
+      "vertices": 384,
+      "caras": 384,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1431.5,
+          -558.5,
+          239.06
+        ],
+        [
+          1448.5,
+          -541.5,
+          241.46
+        ]
+      ]
+    },
+    "Square pad": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1412.85,
+          -577.15,
+          219.64
+        ],
+        [
+          1467.15,
+          -522.85,
+          238.97
+        ]
+      ]
+    },
+    "R55 / B LH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1432.25,
+          -557.75,
+          204.515
+        ],
+        [
+          1447.75,
+          -542.25,
+          238.988
+        ]
+      ]
+    },
+    "R55 / B LH / Lower cushion 71620": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1414.9,
+          -575.1,
+          204.54
+        ],
+        [
+          1465.1,
+          -524.9,
+          219.18
+        ]
+      ]
+    },
+    "Pad washer": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1413.68,
+          -576.32,
+          202.46
+        ],
+        [
+          1466.32,
+          -523.68,
+          208.02
+        ]
+      ]
+    },
+    "Washer.017": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1429.35,
+          -560.65,
+          200.7
+        ],
+        [
+          1450.65,
+          -539.35,
+          202.44
+        ]
+      ]
+    },
+    "Hex fastener.017": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1433.0,
+          -558.083,
+          192.5
+        ],
+        [
+          1447.0,
+          -541.917,
+          200.68
+        ]
+      ]
+    },
+    "Pad stem": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "B LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1435.0,
+          -555.0,
+          187.3
+        ],
+        [
+          1445.0,
+          -545.0,
+          241.45
+        ]
+      ]
+    },
+    "Turned flange.001": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1416.3,
+          -288.7,
+          217.01
+        ],
+        [
+          1463.7,
+          -241.3,
+          219.49
+        ]
+      ]
+    },
+    "R55 / C LH / Seat plate": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1409.0,
+          -296.0,
+          239.0
+        ],
+        [
+          1471.0,
+          -234.0,
+          241.48
+        ]
+      ]
+    },
+    "R55 / C LH / Stud foot": {
+      "vertices": 384,
+      "caras": 384,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1431.5,
+          -273.5,
+          239.06
+        ],
+        [
+          1448.5,
+          -256.5,
+          241.46
+        ]
+      ]
+    },
+    "R55 / C LH / Inner Square pad": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1412.85,
+          -292.15,
+          219.64
+        ],
+        [
+          1467.15,
+          -237.85,
+          238.97
+        ]
+      ]
+    },
+    "R55 / C LH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1432.25,
+          -272.75,
+          204.515
+        ],
+        [
+          1447.75,
+          -257.25,
+          238.988
+        ]
+      ]
+    },
+    "R55 / C LH / Lower cushion 71620": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1414.9,
+          -290.1,
+          204.54
+        ],
+        [
+          1465.1,
+          -239.9,
+          219.18
+        ]
+      ]
+    },
+    "R55 / C LH / Inner Pad washer": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1413.68,
+          -291.32,
+          202.46
+        ],
+        [
+          1466.32,
+          -238.68,
+          208.02
+        ]
+      ]
+    },
+    "R55 / C LH / Nut seat": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1429.35,
+          -275.65,
+          200.7
+        ],
+        [
+          1450.65,
+          -254.35,
+          202.44
+        ]
+      ]
+    },
+    "R55 / C LH / Lock nut": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1433.0,
+          -273.083,
+          192.5
+        ],
+        [
+          1447.0,
+          -256.917,
+          200.68
+        ]
+      ]
+    },
+    "R55 / C LH / Inner Pad stem": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "C LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1435.0,
+          -270.0,
+          187.3
+        ],
+        [
+          1445.0,
+          -260.0,
+          241.45
+        ]
+      ]
+    },
+    "Nose saddle": {
+      "vertices": 424,
+      "caras": 426,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -534.5,
+          -358.0,
+          200.5
+        ],
+        [
+          -475.5,
+          -282.0,
+          222.5
+        ]
+      ]
+    },
+    "Nose saddle gusset": {
+      "vertices": 8,
+      "caras": 6,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -535.951,
+          -356.0,
+          157.0
+        ],
+        [
+          -520.049,
+          -352.0,
+          212.0
+        ]
+      ]
+    },
+    "Nose mounting rubber": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -533.5,
+          -342.5,
+          222.52
+        ],
+        [
+          -488.5,
+          -297.5,
+          237.5
+        ]
+      ]
+    },
+    "R55 / F LH / Front foot": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -528.75,
+          -349.0,
+          237.52
+        ],
+        [
+          -488.75,
+          -291.0,
+          240.5
+        ]
+      ]
+    },
+    "R55 / F LH / Front rib -1": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -527.8,
+          -347.925,
+          240.52
+        ],
+        [
+          -489.8,
+          -345.275,
+          287.46
+        ]
+      ]
+    },
+    "R55 / F LH / Front rib 1": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -527.8,
+          -294.725,
+          240.52
+        ],
+        [
+          -489.8,
+          -292.075,
+          287.46
+        ]
+      ]
+    },
+    "Washer.016": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -526.0,
+          -335.0,
+          240.52
+        ],
+        [
+          -496.0,
+          -305.0,
+          243.72
+        ]
+      ]
+    },
+    "R55 / F LH / Split washer": {
+      "vertices": 520,
+      "caras": 514,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -519.816,
+          -328.819,
+          243.74
+        ],
+        [
+          -502.184,
+          -311.181,
+          246.12
+        ]
+      ]
+    },
+    "Hex fastener.016": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -518.0,
+          -328.083,
+          246.14
+        ],
+        [
+          -504.0,
+          -311.917,
+          252.69
+        ]
+      ]
+    },
+    "R55 / F LH / Bolt 09118": {
+      "vertices": 4600,
+      "caras": 4562,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -516.0,
+          -325.0,
+          206.14
+        ],
+        [
+          -506.0,
+          -315.0,
+          246.13
+        ]
+      ]
+    },
+    "Rear body seat": {
+      "vertices": 424,
+      "caras": 426,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2450.5,
+          -467.5,
+          210.0
+        ],
+        [
+          2531.5,
+          -399.5,
+          236.0
+        ]
+      ]
+    },
+    "Square pad.001": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2471.0,
+          -453.5,
+          236.02
+        ],
+        [
+          2511.0,
+          -413.5,
+          244.0
+        ]
+      ]
+    },
+    "Body rail packing": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2465.0,
+          -460.5,
+          244.02
+        ],
+        [
+          2517.0,
+          -406.5,
+          246.0
+        ]
+      ]
+    },
+    "Pad washer.001": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2470.5,
+          -454.0,
+          246.02
+        ],
+        [
+          2511.5,
+          -413.0,
+          247.0
+        ]
+      ]
+    },
+    "R55 / R LH / Rear riser": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2469.5,
+          -410.0,
+          247.02
+        ],
+        [
+          2512.5,
+          -407.0,
+          306.45
+        ]
+      ]
+    },
+    "R55 / R LH / Return to deck": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2466.5,
+          -411.5,
+          306.47
+        ],
+        [
+          2515.5,
+          -375.5,
+          308.96
+        ]
+      ]
+    },
+    "R55 / R LH / Top pad 71494": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2471.0,
+          -453.5,
+          247.02
+        ],
+        [
+          2511.0,
+          -413.5,
+          255.0
+        ]
+      ]
+    },
+    "Washer.018": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2476.0,
+          -448.5,
+          255.02
+        ],
+        [
+          2506.0,
+          -418.5,
+          258.22
+        ]
+      ]
+    },
+    "R55 / R LH / Split washer": {
+      "vertices": 520,
+      "caras": 514,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2482.184,
+          -442.319,
+          258.24
+        ],
+        [
+          2499.816,
+          -424.681,
+          260.62
+        ]
+      ]
+    },
+    "Hex fastener.018": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2484.0,
+          -441.583,
+          260.64
+        ],
+        [
+          2498.0,
+          -425.417,
+          267.19
+        ]
+      ]
+    },
+    "Pad stem.001": {
+      "vertices": 4600,
+      "caras": 4562,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2486.0,
+          -438.5,
+          223.64
+        ],
+        [
+          2496.0,
+          -428.5,
+          260.63
+        ]
+      ]
+    },
+    "Floor cleat pad": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "P LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1136.5,
+          -441.0,
+          222.02
+        ],
+        [
+          1189.5,
+          -403.0,
+          230.01
+        ]
+      ]
+    },
+    "Cleat compression pad": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "P LH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1136.5,
+          -441.0,
+          230.03
+        ],
+        [
+          1189.5,
+          -403.0,
+          241.48
+        ]
+      ]
+    },
+    "Body shelf.001": {
+      "vertices": 512,
+      "caras": 418,
+      "euler": -2,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          360.164,
+          350.587,
+          184.188
+        ],
+        [
+          511.836,
+          556.0,
+          227.5
+        ]
+      ]
+    },
+    "Mounting flange.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          407.0,
+          490.0,
+          220.01
+        ],
+        [
+          465.0,
+          550.0,
+          222.49
+        ]
+      ]
+    },
+    "Retainer.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          406.0,
+          491.0,
+          239.0
+        ],
+        [
+          492.0,
+          549.0,
+          241.48
+        ]
+      ]
+    },
+    "Washer.041": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          424.5,
+          508.5,
+          241.5
+        ],
+        [
+          447.5,
+          531.5,
+          243.35
+        ]
+      ]
+    },
+    "Hex fastener.041": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          429.0,
+          511.917,
+          243.37
+        ],
+        [
+          443.0,
+          528.083,
+          249.5
+        ]
+      ]
+    },
+    "Body cushion.001": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          408.85,
+          492.85,
+          222.64
+        ],
+        [
+          463.15,
+          547.15,
+          238.97
+        ]
+      ]
+    },
+    "R55 / A RH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          428.25,
+          512.25,
+          207.515
+        ],
+        [
+          443.75,
+          527.75,
+          238.988
+        ]
+      ]
+    },
+    "Lower cushion.001": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          410.9,
+          494.9,
+          207.54
+        ],
+        [
+          461.1,
+          545.1,
+          222.18
+        ]
+      ]
+    },
+    "R55 / A RH / Cup 71632": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          409.68,
+          493.68,
+          205.46
+        ],
+        [
+          462.32,
+          546.32,
+          211.02
+        ]
+      ]
+    },
+    "Washer.040": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          425.35,
+          509.35,
+          203.7
+        ],
+        [
+          446.65,
+          530.65,
+          205.44
+        ]
+      ]
+    },
+    "Hex fastener.040": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          429.0,
+          511.917,
+          195.5
+        ],
+        [
+          443.0,
+          528.083,
+          203.68
+        ]
+      ]
+    },
+    "Body bolt stem.001": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "A RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          431.0,
+          515.0,
+          190.3
+        ],
+        [
+          441.0,
+          525.0,
+          243.35
+        ]
+      ]
+    },
+    "Turned flange.003": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1425.7,
+          535.7,
+          217.01
+        ],
+        [
+          1454.3,
+          564.3,
+          219.49
+        ]
+      ]
+    },
+    "Isolator packing.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1409.0,
+          519.0,
+          239.0
+        ],
+        [
+          1471.0,
+          581.0,
+          241.48
+        ]
+      ]
+    },
+    "R55 / B RH / Stud foot": {
+      "vertices": 384,
+      "caras": 384,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1431.5,
+          541.5,
+          239.06
+        ],
+        [
+          1448.5,
+          558.5,
+          241.46
+        ]
+      ]
+    },
+    "Square pad.002": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1412.85,
+          522.85,
+          219.64
+        ],
+        [
+          1467.15,
+          577.15,
+          238.97
+        ]
+      ]
+    },
+    "R55 / B RH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1432.25,
+          542.25,
+          204.515
+        ],
+        [
+          1447.75,
+          557.75,
+          238.988
+        ]
+      ]
+    },
+    "R55 / B RH / Lower cushion 71620": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1414.9,
+          524.9,
+          204.54
+        ],
+        [
+          1465.1,
+          575.1,
+          219.18
+        ]
+      ]
+    },
+    "Pad washer.002": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1413.68,
+          523.68,
+          202.46
+        ],
+        [
+          1466.32,
+          576.32,
+          208.02
+        ]
+      ]
+    },
+    "Washer.020": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1429.35,
+          539.35,
+          200.7
+        ],
+        [
+          1450.65,
+          560.65,
+          202.44
+        ]
+      ]
+    },
+    "Hex fastener.020": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1433.0,
+          541.917,
+          192.5
+        ],
+        [
+          1447.0,
+          558.083,
+          200.68
+        ]
+      ]
+    },
+    "Pad stem.002": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "B RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1435.0,
+          545.0,
+          187.3
+        ],
+        [
+          1445.0,
+          555.0,
+          241.45
+        ]
+      ]
+    },
+    "Turned flange.004": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1416.3,
+          241.3,
+          217.01
+        ],
+        [
+          1463.7,
+          288.7,
+          219.49
+        ]
+      ]
+    },
+    "R55 / C RH / Seat plate": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1409.0,
+          234.0,
+          239.0
+        ],
+        [
+          1471.0,
+          296.0,
+          241.48
+        ]
+      ]
+    },
+    "R55 / C RH / Stud foot": {
+      "vertices": 384,
+      "caras": 384,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1431.5,
+          256.5,
+          239.06
+        ],
+        [
+          1448.5,
+          273.5,
+          241.46
+        ]
+      ]
+    },
+    "R55 / C RH / Inner Square pad": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1412.85,
+          237.85,
+          219.64
+        ],
+        [
+          1467.15,
+          292.15,
+          238.97
+        ]
+      ]
+    },
+    "R55 / C RH / Sleeve 71631": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1432.25,
+          257.25,
+          204.515
+        ],
+        [
+          1447.75,
+          272.75,
+          238.988
+        ]
+      ]
+    },
+    "R55 / C RH / Lower cushion 71620": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1414.9,
+          239.9,
+          204.54
+        ],
+        [
+          1465.1,
+          290.1,
+          219.18
+        ]
+      ]
+    },
+    "R55 / C RH / Inner Pad washer": {
+      "vertices": 896,
+      "caras": 896,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1413.68,
+          238.68,
+          202.46
+        ],
+        [
+          1466.32,
+          291.32,
+          208.02
+        ]
+      ]
+    },
+    "R55 / C RH / Nut seat": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1429.35,
+          254.35,
+          200.7
+        ],
+        [
+          1450.65,
+          275.65,
+          202.44
+        ]
+      ]
+    },
+    "R55 / C RH / Lock nut": {
+      "vertices": 600,
+      "caras": 600,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1433.0,
+          256.917,
+          192.5
+        ],
+        [
+          1447.0,
+          273.083,
+          200.68
+        ]
+      ]
+    },
+    "R55 / C RH / Inner Pad stem": {
+      "vertices": 4920,
+      "caras": 4882,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "C RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1435.0,
+          260.0,
+          187.3
+        ],
+        [
+          1445.0,
+          270.0,
+          241.45
+        ]
+      ]
+    },
+    "Nose saddle.001": {
+      "vertices": 424,
+      "caras": 426,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -534.5,
+          282.0,
+          200.5
+        ],
+        [
+          -475.5,
+          358.0,
+          222.5
+        ]
+      ]
+    },
+    "Nose saddle gusset.002": {
+      "vertices": 8,
+      "caras": 6,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -535.951,
+          352.0,
+          157.0
+        ],
+        [
+          -520.049,
+          356.0,
+          212.0
+        ]
+      ]
+    },
+    "Nose mounting rubber.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -533.5,
+          297.5,
+          222.52
+        ],
+        [
+          -488.5,
+          342.5,
+          237.5
+        ]
+      ]
+    },
+    "R55 / F RH / Front foot": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -528.75,
+          291.0,
+          237.52
+        ],
+        [
+          -488.75,
+          349.0,
+          240.5
+        ]
+      ]
+    },
+    "R55 / F RH / Front rib -1": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -527.8,
+          292.075,
+          240.52
+        ],
+        [
+          -489.8,
+          294.725,
+          287.46
+        ]
+      ]
+    },
+    "R55 / F RH / Front rib 1": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -527.8,
+          345.275,
+          240.52
+        ],
+        [
+          -489.8,
+          347.925,
+          287.46
+        ]
+      ]
+    },
+    "Washer.019": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -526.0,
+          305.0,
+          240.52
+        ],
+        [
+          -496.0,
+          335.0,
+          243.72
+        ]
+      ]
+    },
+    "R55 / F RH / Split washer": {
+      "vertices": 520,
+      "caras": 514,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -519.816,
+          311.181,
+          243.74
+        ],
+        [
+          -502.184,
+          328.819,
+          246.12
+        ]
+      ]
+    },
+    "Hex fastener.019": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -518.0,
+          311.917,
+          246.14
+        ],
+        [
+          -504.0,
+          328.083,
+          252.69
+        ]
+      ]
+    },
+    "R55 / F RH / Bolt 09118": {
+      "vertices": 4600,
+      "caras": 4562,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "F RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          -516.0,
+          315.0,
+          206.14
+        ],
+        [
+          -506.0,
+          325.0,
+          246.13
+        ]
+      ]
+    },
+    "Rear body seat.001": {
+      "vertices": 424,
+      "caras": 426,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2450.5,
+          399.5,
+          210.0
+        ],
+        [
+          2531.5,
+          467.5,
+          236.0
+        ]
+      ]
+    },
+    "Square pad.003": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2471.0,
+          413.5,
+          236.02
+        ],
+        [
+          2511.0,
+          453.5,
+          244.0
+        ]
+      ]
+    },
+    "Body rail packing.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2465.0,
+          406.5,
+          244.02
+        ],
+        [
+          2517.0,
+          460.5,
+          246.0
+        ]
+      ]
+    },
+    "Pad washer.003": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2470.5,
+          413.0,
+          246.02
+        ],
+        [
+          2511.5,
+          454.0,
+          247.0
+        ]
+      ]
+    },
+    "R55 / R RH / Rear riser": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2469.5,
+          407.0,
+          247.02
+        ],
+        [
+          2512.5,
+          410.0,
+          306.45
+        ]
+      ]
+    },
+    "R55 / R RH / Return to deck": {
+      "vertices": 168,
+      "caras": 142,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2425.0,
+          375.5,
+          306.47
+        ],
+        [
+          2501.0,
+          411.5,
+          308.96
+        ]
+      ]
+    },
+    "R55 / R RH / Top pad 71494": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2471.0,
+          413.5,
+          247.02
+        ],
+        [
+          2511.0,
+          453.5,
+          255.0
+        ]
+      ]
+    },
+    "Washer.021": {
+      "vertices": 512,
+      "caras": 512,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2476.0,
+          418.5,
+          255.02
+        ],
+        [
+          2506.0,
+          448.5,
+          258.22
+        ]
+      ]
+    },
+    "R55 / R RH / Split washer": {
+      "vertices": 520,
+      "caras": 514,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2482.184,
+          424.681,
+          258.24
+        ],
+        [
+          2499.816,
+          442.319,
+          260.62
+        ]
+      ]
+    },
+    "Hex fastener.021": {
+      "vertices": 360,
+      "caras": 302,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2484.0,
+          425.417,
+          260.64
+        ],
+        [
+          2498.0,
+          441.583,
+          267.19
+        ]
+      ]
+    },
+    "Pad stem.003": {
+      "vertices": 4600,
+      "caras": 4562,
+      "euler": 2,
+      "abiertas": 0,
+      "estacion": "R RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2486.0,
+          428.5,
+          223.64
+        ],
+        [
+          2496.0,
+          438.5,
+          260.63
+        ]
+      ]
+    },
+    "Floor cleat pad.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "P RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1136.5,
+          403.0,
+          222.02
+        ],
+        [
+          1189.5,
+          441.0,
+          230.01
+        ]
+      ]
+    },
+    "Cleat compression pad.001": {
+      "vertices": 424,
+      "caras": 516,
+      "euler": 0,
+      "abiertas": 0,
+      "estacion": "P RH",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1136.5,
+          403.0,
+          230.03
+        ],
+        [
+          1189.5,
+          441.0,
+          241.48
+        ]
+      ]
+    }
+  },
+  "asientos": {
+    "A LH": {
+      "apoyo": "Retainer",
+      "carroceria": "Cabin pan",
+      "xy_mm": [
+        478,
+        -520
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "B LH": {
+      "apoyo": "Isolator packing",
+      "carroceria": "Cabin pan",
+      "xy_mm": [
+        1454,
+        -550
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "C LH": {
+      "apoyo": "R55 / C LH / Seat plate",
+      "carroceria": "Cabin pan",
+      "xy_mm": [
+        1454,
+        -265
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "F LH": {
+      "apoyo": "R55 / F LH / Front rib 1",
+      "carroceria": "R30 / Grille / lower apron",
+      "xy_mm": [
+        -510,
+        -293.4
+      ],
+      "superior_mm": 287.46,
+      "inferior_mm": 287.5,
+      "holgura_mm": 0.04
+    },
+    "R LH": {
+      "apoyo": "R55 / R LH / Return to deck",
+      "carroceria": "Luggage deck",
+      "xy_mm": [
+        2491,
+        -393.5
+      ],
+      "superior_mm": 308.96,
+      "inferior_mm": 309.0,
+      "holgura_mm": 0.04
+    },
+    "P LH": {
+      "apoyo": "Cleat compression pad",
+      "carroceria": "Cabin pan",
+      "xy_mm": [
+        1174,
+        -422
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "A RH": {
+      "apoyo": "Retainer.001",
+      "carroceria": "Cabin pan.001",
+      "xy_mm": [
+        478,
+        520
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "B RH": {
+      "apoyo": "Isolator packing.001",
+      "carroceria": "Cabin pan.001",
+      "xy_mm": [
+        1454,
+        550
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "C RH": {
+      "apoyo": "R55 / C RH / Seat plate",
+      "carroceria": "Cabin pan.001",
+      "xy_mm": [
+        1454,
+        265
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    },
+    "F RH": {
+      "apoyo": "R55 / F RH / Front rib 1",
+      "carroceria": "R30 / Grille / lower apron",
+      "xy_mm": [
+        -510,
+        346.6
+      ],
+      "superior_mm": 287.46,
+      "inferior_mm": 287.5,
+      "holgura_mm": 0.04
+    },
+    "R RH": {
+      "apoyo": "R55 / R RH / Return to deck",
+      "carroceria": "Luggage deck",
+      "xy_mm": [
+        2448,
+        393.5
+      ],
+      "superior_mm": 308.96,
+      "inferior_mm": 309.0,
+      "holgura_mm": 0.04
+    },
+    "P RH": {
+      "apoyo": "Cleat compression pad.001",
+      "carroceria": "Cabin pan.001",
+      "xy_mm": [
+        1174,
+        422
+      ],
+      "superior_mm": 241.48,
+      "inferior_mm": 241.5,
+      "holgura_mm": 0.02
+    }
+  },
+  "distancias_vertices_mm": {
+    "Fill spout": 27.772,
+    "Tank filler hose": 82.188,
+    "Tank filler hose.001": 20.196,
+    "Tank vent": 41.332
+  },
+  "estaciones": {
+    "A LH": {
+      "x": 436,
+      "y": -520,
+      "tab": 227.5,
+      "cup": 207.5,
+      "upper": "Body cushion",
+      "plate": "Body shelf",
+      "pillow": "Lower cushion",
+      "sleeve": "R55 / A LH / Sleeve 71631",
+      "base": 222.5,
+      "tip": 190.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        222.5,
+        227.54
+      ],
+      "apoyo_casquillo": 207.515
+    },
+    "B LH": {
+      "x": 1440,
+      "y": -550,
+      "tab": 224.5,
+      "cup": 204.5,
+      "upper": "Square pad",
+      "plate": "Crossmember   /   pierced top",
+      "pillow": "R55 / B LH / Lower cushion 71620",
+      "sleeve": "R55 / B LH / Sleeve 71631",
+      "base": 219.5,
+      "tip": 187.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        219.5,
+        224.54
+      ],
+      "apoyo_casquillo": 204.515
+    },
+    "C LH": {
+      "x": 1440,
+      "y": -265,
+      "tab": 224.5,
+      "cup": 204.5,
+      "upper": "R55 / C LH / Inner Square pad",
+      "plate": "Crossmember   /   pierced top",
+      "pillow": "R55 / C LH / Lower cushion 71620",
+      "sleeve": "R55 / C LH / Sleeve 71631",
+      "base": 219.5,
+      "tip": 187.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        219.5,
+        224.54
+      ],
+      "apoyo_casquillo": 204.515
+    },
+    "F LH": {
+      "x": -511,
+      "y": -320,
+      "underhead": 246.14000000000001,
+      "length": 40,
+      "tip": 206.14000000000001,
+      "plate": "Nose saddle",
+      "fondo": 205.65
+    },
+    "R LH": {
+      "x": 2491,
+      "y": -433.5,
+      "underhead": 260.64,
+      "length": 37,
+      "tip": 223.64,
+      "plate": "Rear body seat",
+      "fondo": 222.91
+    },
+    "A RH": {
+      "x": 436,
+      "y": 520,
+      "tab": 227.5,
+      "cup": 207.5,
+      "upper": "Body cushion.001",
+      "plate": "Body shelf.001",
+      "pillow": "Lower cushion.001",
+      "sleeve": "R55 / A RH / Sleeve 71631",
+      "base": 222.5,
+      "tip": 190.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        222.5,
+        227.54
+      ],
+      "apoyo_casquillo": 207.515
+    },
+    "B RH": {
+      "x": 1440,
+      "y": 550,
+      "tab": 224.5,
+      "cup": 204.5,
+      "upper": "Square pad.002",
+      "plate": "Crossmember   /   pierced top",
+      "pillow": "R55 / B RH / Lower cushion 71620",
+      "sleeve": "R55 / B RH / Sleeve 71631",
+      "base": 219.5,
+      "tip": 187.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        219.5,
+        224.54
+      ],
+      "apoyo_casquillo": 204.515
+    },
+    "C RH": {
+      "x": 1440,
+      "y": 265,
+      "tab": 224.5,
+      "cup": 204.5,
+      "upper": "R55 / C RH / Inner Square pad",
+      "plate": "Crossmember   /   pierced top",
+      "pillow": "R55 / C RH / Lower cushion 71620",
+      "sleeve": "R55 / C RH / Sleeve 71631",
+      "base": 219.5,
+      "tip": 187.3,
+      "libre": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "contacto": [
+        219.5,
+        224.54
+      ],
+      "apoyo_casquillo": 204.515
+    },
+    "F RH": {
+      "x": -511,
+      "y": 320,
+      "underhead": 246.14000000000001,
+      "length": 40,
+      "tip": 206.14000000000001,
+      "plate": "Nose saddle.001",
+      "fondo": 205.65
+    },
+    "R RH": {
+      "x": 2491,
+      "y": 433.5,
+      "underhead": 260.64,
+      "length": 37,
+      "tip": 223.64,
+      "plate": "Rear body seat.001",
+      "fondo": 222.91
+    }
+  },
+  "piezas": {
+    "A LH": [
+      "Body shelf",
+      "Mounting flange",
+      "Retainer",
+      "Washer.027",
+      "Hex fastener.027",
+      "Body cushion",
+      "R55 / A LH / Sleeve 71631",
+      "Lower cushion",
+      "R55 / A LH / Cup 71632",
+      "Washer.026",
+      "Hex fastener.026",
+      "Body bolt stem"
+    ],
+    "B LH": [
+      "Turned flange",
+      "Isolator packing",
+      "R55 / B LH / Stud foot",
+      "Square pad",
+      "R55 / B LH / Sleeve 71631",
+      "R55 / B LH / Lower cushion 71620",
+      "Pad washer",
+      "Washer.017",
+      "Hex fastener.017",
+      "Pad stem"
+    ],
+    "C LH": [
+      "Turned flange.001",
+      "R55 / C LH / Seat plate",
+      "R55 / C LH / Stud foot",
+      "R55 / C LH / Inner Square pad",
+      "R55 / C LH / Sleeve 71631",
+      "R55 / C LH / Lower cushion 71620",
+      "R55 / C LH / Inner Pad washer",
+      "R55 / C LH / Nut seat",
+      "R55 / C LH / Lock nut",
+      "R55 / C LH / Inner Pad stem"
+    ],
+    "F LH": [
+      "Nose saddle",
+      "Nose saddle gusset",
+      "Nose mounting rubber",
+      "R55 / F LH / Front foot",
+      "R55 / F LH / Front rib -1",
+      "R55 / F LH / Front rib 1",
+      "Washer.016",
+      "R55 / F LH / Split washer",
+      "Hex fastener.016",
+      "R55 / F LH / Bolt 09118"
+    ],
+    "R LH": [
+      "Rear body seat",
+      "Square pad.001",
+      "Body rail packing",
+      "Pad washer.001",
+      "R55 / R LH / Rear riser",
+      "R55 / R LH / Return to deck",
+      "R55 / R LH / Top pad 71494",
+      "Washer.018",
+      "R55 / R LH / Split washer",
+      "Hex fastener.018",
+      "Pad stem.001"
+    ],
+    "P LH": [
+      "Floor cleat pad",
+      "Cleat compression pad"
+    ],
+    "A RH": [
+      "Body shelf.001",
+      "Mounting flange.001",
+      "Retainer.001",
+      "Washer.041",
+      "Hex fastener.041",
+      "Body cushion.001",
+      "R55 / A RH / Sleeve 71631",
+      "Lower cushion.001",
+      "R55 / A RH / Cup 71632",
+      "Washer.040",
+      "Hex fastener.040",
+      "Body bolt stem.001"
+    ],
+    "B RH": [
+      "Turned flange.003",
+      "Isolator packing.001",
+      "R55 / B RH / Stud foot",
+      "Square pad.002",
+      "R55 / B RH / Sleeve 71631",
+      "R55 / B RH / Lower cushion 71620",
+      "Pad washer.002",
+      "Washer.020",
+      "Hex fastener.020",
+      "Pad stem.002"
+    ],
+    "C RH": [
+      "Turned flange.004",
+      "R55 / C RH / Seat plate",
+      "R55 / C RH / Stud foot",
+      "R55 / C RH / Inner Square pad",
+      "R55 / C RH / Sleeve 71631",
+      "R55 / C RH / Lower cushion 71620",
+      "R55 / C RH / Inner Pad washer",
+      "R55 / C RH / Nut seat",
+      "R55 / C RH / Lock nut",
+      "R55 / C RH / Inner Pad stem"
+    ],
+    "F RH": [
+      "Nose saddle.001",
+      "Nose saddle gusset.002",
+      "Nose mounting rubber.001",
+      "R55 / F RH / Front foot",
+      "R55 / F RH / Front rib -1",
+      "R55 / F RH / Front rib 1",
+      "Washer.019",
+      "R55 / F RH / Split washer",
+      "Hex fastener.019",
+      "R55 / F RH / Bolt 09118"
+    ],
+    "R RH": [
+      "Rear body seat.001",
+      "Square pad.003",
+      "Body rail packing.001",
+      "Pad washer.003",
+      "R55 / R RH / Rear riser",
+      "R55 / R RH / Return to deck",
+      "R55 / R RH / Top pad 71494",
+      "Washer.021",
+      "R55 / R RH / Split washer",
+      "Hex fastener.021",
+      "Pad stem.003"
+    ],
+    "P RH": [
+      "Floor cleat pad.001",
+      "Cleat compression pad.001"
+    ]
+  }
+}

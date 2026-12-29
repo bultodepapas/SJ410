@@ -1,0 +1,168 @@
+{
+  "scene": "R60 / 30 · Gemelas delanteras",
+  "camera": "Gemela · union",
+  "frame": 31,
+  "views": {
+    "union": [
+      [
+        -0.777,
+        -0.715,
+        0.179
+      ],
+      [
+        -0.445,
+        -0.32,
+        0.088
+      ],
+      0.286
+    ],
+    "interior": [
+      [
+        -0.79,
+        0.028,
+        -0.049
+      ],
+      [
+        -0.443,
+        -0.321,
+        0.079
+      ],
+      0.275
+    ],
+    "perfil": [
+      [
+        -0.443,
+        -1.23,
+        0.082
+      ],
+      [
+        -0.443,
+        -0.32,
+        0.082
+      ],
+      0.249
+    ],
+    "cuna": [
+      [
+        -0.345,
+        -0.581,
+        -0.058
+      ],
+      [
+        -0.435,
+        -0.32,
+        0.113
+      ],
+      0.167
+    ],
+    "bajos": [
+      [
+        -0.791,
+        -0.509,
+        -0.339
+      ],
+      [
+        -0.457,
+        -0.32,
+        0.056
+      ],
+      0.279
+    ],
+    "planta": [
+      [
+        1.04,
+        0,
+        4
+      ],
+      [
+        1.04,
+        0,
+        0.13
+      ],
+      3.62
+    ],
+    "frente": [
+      [
+        -2.46,
+        0,
+        0.101
+      ],
+      [
+        -0.49,
+        0,
+        0.102
+      ],
+      1.432
+    ],
+    "chasis": [
+      [
+        -2.5,
+        -3.48,
+        2.98
+      ],
+      [
+        0.965,
+        0,
+        0.148
+      ],
+      3.67
+    ]
+  },
+  "sha256": "af433b7eb803b620d0889ecfd52bada330a13bfc3d0103ce0b8ed24b25050910",
+  "size": 5274938,
+  "shared": [
+    "FL / 09305-13002 frame bush",
+    "FL / 09305-13002 frame bush.001",
+    "FL / 09305-13002 moving bush",
+    "FL / 09305-13002 moving bush.001",
+    "FL / shackle cheek",
+    "FL / shackle cheek.001",
+    "FL / socket band",
+    "FL / socket cheek",
+    "FL / socket cheek.001",
+    "FL / socket seam",
+    "FL / socket seam.001",
+    "FL / top weld pad",
+    "FR / 09305-13002 frame bush",
+    "FR / 09305-13002 frame bush.001",
+    "FR / 09305-13002 moving bush",
+    "FR / 09305-13002 moving bush.001",
+    "FR / shackle cheek",
+    "FR / shackle cheek.001",
+    "FR / socket band",
+    "FR / socket cheek",
+    "FR / socket cheek.001",
+    "FR / socket seam",
+    "FR / socket seam.001",
+    "FR / top weld pad",
+    "Frame eye",
+    "Frame eye.001",
+    "Hex fastener.151",
+    "Hex fastener.153",
+    "Hex fastener.171",
+    "Hex fastener.173",
+    "Pivot shaft",
+    "Pivot shaft.001",
+    "Pivot shaft.006",
+    "Pivot shaft.007",
+    "R60 / FL / Cartela 1",
+    "R60 / FL / Cartela 2",
+    "R60 / FL / Larguero 1",
+    "R60 / FL / Larguero 2",
+    "R60 / FL / Retorno 1",
+    "R60 / FL / Retorno 2",
+    "R60 / FR / Cartela 1",
+    "R60 / FR / Cartela 2",
+    "R60 / FR / Larguero 1",
+    "R60 / FR / Larguero 2",
+    "R60 / FR / Retorno 1",
+    "R60 / FR / Retorno 2",
+    "Rolled eye",
+    "Rolled eye.002",
+    "Washer.151",
+    "Washer.153",
+    "Washer.171",
+    "Washer.173"
+  ],
+  "escenas_vehiculo": 38
+}

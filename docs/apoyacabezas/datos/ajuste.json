@@ -1,0 +1,22 @@
+{
+  "I": {
+    "separacion_vivos_max_mm": {
+      "A": -0.3825,
+      "B": -0.3825
+    },
+    "distancia_carriles_mm": [
+      0.0,
+      0.0
+    ]
+  },
+  "D": {
+    "separacion_vivos_max_mm": {
+      "A": -0.3825,
+      "B": -0.3825
+    },
+    "distancia_carriles_mm": [
+      0.0,
+      0.0
+    ]
+  }
+}

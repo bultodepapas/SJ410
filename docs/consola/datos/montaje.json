@@ -1,0 +1,2299 @@
+{
+  "frame": 31,
+  "vecinos": 456,
+  "asientos_mm": [
+    [
+      769,
+      0,
+      410,
+      76,
+      62,
+      21,
+      93,
+      80
+    ],
+    [
+      1215,
+      13,
+      357.5,
+      54,
+      51,
+      13,
+      70,
+      67
+    ]
+  ],
+  "espesor_mm": 1.8,
+  "antes": [
+    [
+      "Accordion gear boot",
+      "Boot ferrule"
+    ],
+    [
+      "Accordion gear boot",
+      "Retaining frame"
+    ],
+    [
+      "Accordion gear boot",
+      "Retaining frame.002"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Boot ferrule.001"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.004"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.005"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.006"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.007"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Selector lever.001"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Bent selector"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Gaiter"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.001"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.002"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.003"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Tunnel top"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.004"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.005"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.006"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.007"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Selector lever.001"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Tunnel top"
+    ],
+    [
+      "Hex fastener.539",
+      "Washer.539"
+    ],
+    [
+      "Hex fastener.540",
+      "Washer.540"
+    ],
+    [
+      "Hex fastener.541",
+      "Washer.541"
+    ],
+    [
+      "Hex fastener.542",
+      "Washer.542"
+    ],
+    [
+      "Hex fastener.543",
+      "Washer.543"
+    ],
+    [
+      "Hex fastener.544",
+      "Washer.544"
+    ],
+    [
+      "Hex fastener.545",
+      "Washer.545"
+    ],
+    [
+      "Hex fastener.546",
+      "Washer.546"
+    ],
+    [
+      "Retaining frame",
+      "Retaining frame.001"
+    ],
+    [
+      "Retaining frame",
+      "Retaining frame.003"
+    ],
+    [
+      "Retaining frame",
+      "Washer.539"
+    ],
+    [
+      "Retaining frame",
+      "Washer.540"
+    ],
+    [
+      "Retaining frame.001",
+      "Retaining frame.002"
+    ],
+    [
+      "Retaining frame.001",
+      "Washer.539"
+    ],
+    [
+      "Retaining frame.001",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame.002",
+      "Retaining frame.003"
+    ],
+    [
+      "Retaining frame.002",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame.002",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.003",
+      "Washer.540"
+    ],
+    [
+      "Retaining frame.003",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.004",
+      "Retaining frame.005"
+    ],
+    [
+      "Retaining frame.004",
+      "Retaining frame.007"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.543"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.544"
+    ],
+    [
+      "Retaining frame.005",
+      "Retaining frame.006"
+    ],
+    [
+      "Retaining frame.005",
+      "Washer.543"
+    ],
+    [
+      "Retaining frame.005",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.006",
+      "Retaining frame.007"
+    ],
+    [
+      "Retaining frame.006",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.006",
+      "Washer.546"
+    ],
+    [
+      "Retaining frame.007",
+      "Washer.544"
+    ],
+    [
+      "Retaining frame.007",
+      "Washer.546"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / vertical support"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / vertical support.001"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel brow"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel brow",
+      "R15 / Loom blister"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / vertical support"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / vertical support.001"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel closure"
+    ],
+    [
+      "Tunnel side",
+      "Belt stalk"
+    ],
+    [
+      "Tunnel side",
+      "Cabin pan"
+    ],
+    [
+      "Tunnel side",
+      "Luggage deck"
+    ],
+    [
+      "Tunnel side",
+      "Rear bulkhead"
+    ],
+    [
+      "Tunnel side",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel side.001",
+      "Belt stalk.001"
+    ],
+    [
+      "Tunnel side.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Tunnel side.001",
+      "Luggage deck"
+    ],
+    [
+      "Tunnel side.001",
+      "Rear bulkhead"
+    ],
+    [
+      "Tunnel side.001",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel top",
+      "Belt stalk"
+    ],
+    [
+      "Tunnel top",
+      "Belt stalk.001"
+    ],
+    [
+      "Tunnel top",
+      "Brake pivot"
+    ],
+    [
+      "Tunnel top",
+      "Harness P clip.001"
+    ],
+    [
+      "Tunnel top",
+      "Reverse loom core"
+    ],
+    [
+      "Tunnel top",
+      "Reverse loom core.001"
+    ]
+  ],
+  "despues": [
+    [
+      "Accordion gear boot",
+      "Boot ferrule"
+    ],
+    [
+      "Accordion gear boot",
+      "Retaining frame"
+    ],
+    [
+      "Accordion gear boot",
+      "Retaining frame.001"
+    ],
+    [
+      "Accordion gear boot",
+      "Retaining frame.002"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Boot ferrule.001"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.004"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.005"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.006"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.002"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.003"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Tunnel top"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.004"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.006"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.007"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Tunnel top"
+    ],
+    [
+      "Hex fastener.539",
+      "Washer.539"
+    ],
+    [
+      "Hex fastener.540",
+      "Washer.540"
+    ],
+    [
+      "Hex fastener.541",
+      "Washer.541"
+    ],
+    [
+      "Hex fastener.542",
+      "Washer.542"
+    ],
+    [
+      "Hex fastener.543",
+      "Washer.543"
+    ],
+    [
+      "Hex fastener.544",
+      "Washer.544"
+    ],
+    [
+      "Hex fastener.545",
+      "Washer.545"
+    ],
+    [
+      "Hex fastener.546",
+      "Washer.546"
+    ],
+    [
+      "Retaining frame",
+      "Retaining frame.001"
+    ],
+    [
+      "Retaining frame",
+      "Retaining frame.003"
+    ],
+    [
+      "Retaining frame",
+      "Washer.539"
+    ],
+    [
+      "Retaining frame",
+      "Washer.540"
+    ],
+    [
+      "Retaining frame",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.001",
+      "Retaining frame.002"
+    ],
+    [
+      "Retaining frame.004",
+      "Retaining frame.005"
+    ],
+    [
+      "Retaining frame.004",
+      "Retaining frame.007"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.543"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.544"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.546"
+    ],
+    [
+      "Retaining frame.005",
+      "Retaining frame.006"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel brow"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel side"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel side.001"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel brow",
+      "R15 / Loom blister"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel closure"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel side"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel side.001"
+    ],
+    [
+      "Tunnel side",
+      "Cabin pan"
+    ],
+    [
+      "Tunnel side",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel side.001",
+      "Cabin pan.001"
+    ],
+    [
+      "Tunnel side.001",
+      "Rear bulkhead"
+    ],
+    [
+      "Tunnel side.001",
+      "Tunnel top"
+    ],
+    [
+      "Tunnel top",
+      "Brake pivot"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel top",
+      "Rear bulkhead"
+    ]
+  ],
+  "nuevos": [
+    [
+      "Accordion gear boot",
+      "Retaining frame.001"
+    ],
+    [
+      "Retaining frame",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.004",
+      "Washer.546"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel side"
+    ],
+    [
+      "Tunnel bend",
+      "Tunnel side.001"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel side"
+    ],
+    [
+      "Tunnel brow",
+      "Tunnel side.001"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel top",
+      "Rear bulkhead"
+    ]
+  ],
+  "eliminados": [
+    [
+      "Accordion gear boot.001",
+      "Retaining frame.007"
+    ],
+    [
+      "Accordion gear boot.001",
+      "Selector lever.001"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Bent selector"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Gaiter"
+    ],
+    [
+      "Gaiter sealing flange",
+      "Retaining frame.001"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Retaining frame.005"
+    ],
+    [
+      "Gaiter sealing flange.001",
+      "Selector lever.001"
+    ],
+    [
+      "Retaining frame.001",
+      "Washer.539"
+    ],
+    [
+      "Retaining frame.001",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame.002",
+      "Retaining frame.003"
+    ],
+    [
+      "Retaining frame.002",
+      "Washer.541"
+    ],
+    [
+      "Retaining frame.002",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.003",
+      "Washer.540"
+    ],
+    [
+      "Retaining frame.003",
+      "Washer.542"
+    ],
+    [
+      "Retaining frame.005",
+      "Washer.543"
+    ],
+    [
+      "Retaining frame.005",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.006",
+      "Retaining frame.007"
+    ],
+    [
+      "Retaining frame.006",
+      "Washer.545"
+    ],
+    [
+      "Retaining frame.006",
+      "Washer.546"
+    ],
+    [
+      "Retaining frame.007",
+      "Washer.544"
+    ],
+    [
+      "Retaining frame.007",
+      "Washer.546"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / vertical support"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / vertical support.001"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / vertical support"
+    ],
+    [
+      "Tunnel brow",
+      "R26 / Centre / vertical support.001"
+    ],
+    [
+      "Tunnel side",
+      "Belt stalk"
+    ],
+    [
+      "Tunnel side",
+      "Luggage deck"
+    ],
+    [
+      "Tunnel side",
+      "Rear bulkhead"
+    ],
+    [
+      "Tunnel side.001",
+      "Belt stalk.001"
+    ],
+    [
+      "Tunnel side.001",
+      "Luggage deck"
+    ],
+    [
+      "Tunnel top",
+      "Belt stalk"
+    ],
+    [
+      "Tunnel top",
+      "Belt stalk.001"
+    ],
+    [
+      "Tunnel top",
+      "Harness P clip.001"
+    ],
+    [
+      "Tunnel top",
+      "Reverse loom core"
+    ],
+    [
+      "Tunnel top",
+      "Reverse loom core.001"
+    ]
+  ],
+  "geometria": {
+    "Tunnel brow": {
+      "vertices": 936,
+      "caras": 934,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Tunnel bend": {
+      "vertices": 5382,
+      "caras": 5380,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Tunnel top": {
+      "vertices": 32584,
+      "caras": 33326,
+      "euler": -20,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Tunnel side": {
+      "vertices": 4320,
+      "caras": 4298,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Tunnel side.001": {
+      "vertices": 4320,
+      "caras": 4298,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Gaiter sealing flange": {
+      "vertices": 768,
+      "caras": 952,
+      "euler": -8,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame": {
+      "vertices": 768,
+      "caras": 952,
+      "euler": -8,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.001": {
+      "vertices": 288,
+      "caras": 288,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.002": {
+      "vertices": 216,
+      "caras": 216,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.003": {
+      "vertices": 252,
+      "caras": 252,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Accordion gear boot": {
+      "vertices": 4896,
+      "caras": 4896,
+      "poses": 70,
+      "cruces": 0
+    },
+    "Gaiter sealing flange.001": {
+      "vertices": 768,
+      "caras": 952,
+      "euler": -8,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.004": {
+      "vertices": 768,
+      "caras": 952,
+      "euler": -8,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.005": {
+      "vertices": 288,
+      "caras": 288,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.006": {
+      "vertices": 216,
+      "caras": 216,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Retaining frame.007": {
+      "vertices": 252,
+      "caras": 252,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0
+    },
+    "Accordion gear boot.001": {
+      "vertices": 4896,
+      "caras": 4896,
+      "poses": 0,
+      "cruces": 0
+    }
+  },
+  "muestras": {
+    "Accordion gear boot": {
+      "centro": [
+        null,
+        null,
+        null
+      ],
+      "plano": [
+        410.0,
+        410.0,
+        410.0,
+        410.0
+      ],
+      "tornillos": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ]
+    },
+    "Accordion gear boot.001": {
+      "centro": [
+        null,
+        null,
+        null
+      ],
+      "plano": [
+        357.5,
+        357.5,
+        357.5,
+        357.5
+      ],
+      "tornillos": [
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "bajo_fijo": true,
+  "externos_nuevos": [
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel bend",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab"
+    ],
+    [
+      "Tunnel top",
+      "R26 / Centre / lower tab.001"
+    ],
+    [
+      "Tunnel top",
+      "Rear bulkhead"
+    ]
+  ],
+  "movimiento": {
+    "1": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "6": {
+      "pos_mm": [
+        804.206,
+        -20.035,
+        505.622
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "11": {
+      "pos_mm": [
+        803.616,
+        -40.1,
+        500.467
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "16": {
+      "pos_mm": [
+        791.271,
+        -40.743,
+        503.373
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "19": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "21": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "26": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "31": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "36": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "41": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "46": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "51": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "56": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "61": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "66": {
+      "pos_mm": [
+        786.642,
+        -40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "71": {
+      "pos_mm": [
+        796.977,
+        -40.448,
+        502.208
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "76": {
+      "pos_mm": [
+        804.206,
+        -38.347,
+        500.903
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "79": {
+      "pos_mm": [
+        804.206,
+        -20.035,
+        505.622
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "81": {
+      "pos_mm": [
+        804.206,
+        -6.261,
+        507.178
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "86": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "91": {
+      "pos_mm": [
+        804.206,
+        -27.391,
+        504.104
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "96": {
+      "pos_mm": [
+        806.367,
+        -39.955,
+        499.621
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "101": {
+      "pos_mm": [
+        818.913,
+        -39.273,
+        494.765
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "103": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "106": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "111": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "116": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "121": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "126": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "131": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "136": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "141": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "146": {
+      "pos_mm": [
+        820.987,
+        -39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "151": {
+      "pos_mm": [
+        820.425,
+        -39.188,
+        494.063
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "156": {
+      "pos_mm": [
+        808.632,
+        -39.834,
+        498.867
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "161": {
+      "pos_mm": [
+        804.206,
+        -33.808,
+        502.37
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "166": {
+      "pos_mm": [
+        804.206,
+        -1.722,
+        507.333
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "171": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "176": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "181": {
+      "pos_mm": [
+        799.728,
+        0.0,
+        508.596
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "186": {
+      "pos_mm": [
+        787.269,
+        0.0,
+        511.143
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "187": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "191": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "196": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "201": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "206": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "211": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "216": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "221": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "226": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "231": {
+      "pos_mm": [
+        786.654,
+        0.0,
+        511.234
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "236": {
+      "pos_mm": [
+        788.911,
+        0.0,
+        510.884
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "241": {
+      "pos_mm": [
+        802.032,
+        0.0,
+        507.975
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "246": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "251": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "256": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "261": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "266": {
+      "pos_mm": [
+        811.301,
+        0.0,
+        504.978
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "271": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "276": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "281": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "286": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "291": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "296": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "301": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "306": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "311": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "316": {
+      "pos_mm": [
+        820.999,
+        0.0,
+        500.93
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "321": {
+      "pos_mm": [
+        816.719,
+        0.0,
+        502.837
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "326": {
+      "pos_mm": [
+        804.794,
+        0.0,
+        507.167
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "331": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "336": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "341": {
+      "pos_mm": [
+        804.206,
+        12.678,
+        506.658
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "346": {
+      "pos_mm": [
+        804.206,
+        40.069,
+        500.292
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "351": {
+      "pos_mm": [
+        794.062,
+        40.599,
+        502.841
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "355": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "356": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "361": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "366": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "371": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "376": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "381": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "386": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "391": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "396": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "401": {
+      "pos_mm": [
+        786.642,
+        40.981,
+        504.099
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "406": {
+      "pos_mm": [
+        794.062,
+        40.599,
+        502.841
+      ],
+      "desvio_mm": 0.0004,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "411": {
+      "pos_mm": [
+        804.206,
+        40.069,
+        500.292
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "416": {
+      "pos_mm": [
+        804.206,
+        12.678,
+        506.658
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "421": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "426": {
+      "pos_mm": [
+        804.206,
+        20.035,
+        505.622
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "431": {
+      "pos_mm": [
+        804.794,
+        40.038,
+        500.114
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "436": {
+      "pos_mm": [
+        816.712,
+        39.395,
+        495.74
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "439": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "441": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "446": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "451": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "456": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "461": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "466": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "471": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "476": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "481": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "486": {
+      "pos_mm": [
+        820.987,
+        39.157,
+        493.795
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "491": {
+      "pos_mm": [
+        811.299,
+        39.691,
+        497.911
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "496": {
+      "pos_mm": [
+        804.206,
+        38.347,
+        500.903
+      ],
+      "desvio_mm": 0.0002,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "501": {
+      "pos_mm": [
+        804.206,
+        6.261,
+        507.178
+      ],
+      "desvio_mm": 0.0003,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    },
+    "505": {
+      "pos_mm": [
+        804.206,
+        0.0,
+        507.345
+      ],
+      "desvio_mm": 0.0001,
+      "cruces": 0,
+      "roce": false,
+      "palanca_chapa": false,
+      "freno_chapa": false
+    }
+  }
+}

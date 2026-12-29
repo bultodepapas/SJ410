@@ -1,0 +1,267 @@
+{
+  "scene": "R55 / 25 · Apoyos de carrocería",
+  "despiece": "R55 / 25b · Despiece de un apoyo",
+  "frame": 31,
+  "sha256": "1e68089df9f9622680124d68746dc2bc08ed3576a9b431cbab69fdd74c589ebe",
+  "size": 3433394,
+  "objects": 154,
+  "camera": "Apoyo · mensula",
+  "views": {
+    "mapa": [
+      [
+        2.95,
+        -3.76,
+        4.1
+      ],
+      [
+        1.024,
+        0,
+        0.188
+      ],
+      3.71
+    ],
+    "travesano": [
+      [
+        1.008,
+        -0.892,
+        -0.481
+      ],
+      [
+        1.44,
+        0,
+        0.21
+      ],
+      1.094
+    ],
+    "mensula": [
+      [
+        0.197,
+        -0.84,
+        0.028
+      ],
+      [
+        0.436,
+        -0.504,
+        0.215
+      ],
+      0.201
+    ],
+    "central": [
+      [
+        1.213,
+        -0.827,
+        0.075
+      ],
+      [
+        1.44,
+        -0.537,
+        0.215
+      ],
+      0.159
+    ],
+    "interior": [
+      [
+        1.326,
+        -0.363,
+        0.015
+      ],
+      [
+        1.44,
+        -0.265,
+        0.211
+      ],
+      0.159
+    ],
+    "frente": [
+      [
+        -0.657,
+        -0.533,
+        0.36
+      ],
+      [
+        -0.517,
+        -0.32,
+        0.24
+      ],
+      0.174
+    ],
+    "cola": [
+      [
+        2.711,
+        -0.625,
+        0.4
+      ],
+      [
+        2.491,
+        -0.419,
+        0.258
+      ],
+      0.183
+    ],
+    "despiece": [
+      [
+        1.65,
+        -0.963,
+        0.39
+      ],
+      [
+        1.44,
+        -0.55,
+        0.241
+      ],
+      0.313
+    ],
+    "seccion": [
+      [
+        1.682,
+        -0.817,
+        0.241
+      ],
+      [
+        1.635,
+        -0.55,
+        0.216
+      ],
+      0.106
+    ],
+    "apoyo": [
+      [
+        1.559,
+        -0.726,
+        0.303
+      ],
+      [
+        1.44,
+        -0.55,
+        0.219
+      ],
+      0.128
+    ],
+    "rosca": [
+      [
+        1.47,
+        -0.616,
+        0.166
+      ],
+      [
+        1.44,
+        -0.55,
+        0.198
+      ],
+      0.068
+    ]
+  },
+  "shared": [
+    "Body shelf",
+    "Mounting flange",
+    "Retainer",
+    "Washer.027",
+    "Hex fastener.027",
+    "Body cushion",
+    "R55 / A LH / Sleeve 71631",
+    "Lower cushion",
+    "R55 / A LH / Cup 71632",
+    "Washer.026",
+    "Hex fastener.026",
+    "Body bolt stem",
+    "Turned flange",
+    "Isolator packing",
+    "R55 / B LH / Stud foot",
+    "Square pad",
+    "R55 / B LH / Sleeve 71631",
+    "R55 / B LH / Lower cushion 71620",
+    "Pad washer",
+    "Washer.017",
+    "Hex fastener.017",
+    "Pad stem",
+    "Turned flange.001",
+    "R55 / C LH / Seat plate",
+    "R55 / C LH / Stud foot",
+    "R55 / C LH / Inner Square pad",
+    "R55 / C LH / Sleeve 71631",
+    "R55 / C LH / Lower cushion 71620",
+    "R55 / C LH / Inner Pad washer",
+    "R55 / C LH / Nut seat",
+    "R55 / C LH / Lock nut",
+    "R55 / C LH / Inner Pad stem",
+    "Nose saddle",
+    "Nose saddle gusset",
+    "Nose mounting rubber",
+    "R55 / F LH / Front foot",
+    "R55 / F LH / Front rib -1",
+    "R55 / F LH / Front rib 1",
+    "Washer.016",
+    "R55 / F LH / Split washer",
+    "Hex fastener.016",
+    "R55 / F LH / Bolt 09118",
+    "Rear body seat",
+    "Square pad.001",
+    "Body rail packing",
+    "Pad washer.001",
+    "R55 / R LH / Rear riser",
+    "R55 / R LH / Return to deck",
+    "R55 / R LH / Top pad 71494",
+    "Washer.018",
+    "R55 / R LH / Split washer",
+    "Hex fastener.018",
+    "Pad stem.001",
+    "Floor cleat pad",
+    "Cleat compression pad",
+    "Body shelf.001",
+    "Mounting flange.001",
+    "Retainer.001",
+    "Washer.041",
+    "Hex fastener.041",
+    "Body cushion.001",
+    "R55 / A RH / Sleeve 71631",
+    "Lower cushion.001",
+    "R55 / A RH / Cup 71632",
+    "Washer.040",
+    "Hex fastener.040",
+    "Body bolt stem.001",
+    "Turned flange.003",
+    "Isolator packing.001",
+    "R55 / B RH / Stud foot",
+    "Square pad.002",
+    "R55 / B RH / Sleeve 71631",
+    "R55 / B RH / Lower cushion 71620",
+    "Pad washer.002",
+    "Washer.020",
+    "Hex fastener.020",
+    "Pad stem.002",
+    "Turned flange.004",
+    "R55 / C RH / Seat plate",
+    "R55 / C RH / Stud foot",
+    "R55 / C RH / Inner Square pad",
+    "R55 / C RH / Sleeve 71631",
+    "R55 / C RH / Lower cushion 71620",
+    "R55 / C RH / Inner Pad washer",
+    "R55 / C RH / Nut seat",
+    "R55 / C RH / Lock nut",
+    "R55 / C RH / Inner Pad stem",
+    "Nose saddle.001",
+    "Nose saddle gusset.002",
+    "Nose mounting rubber.001",
+    "R55 / F RH / Front foot",
+    "R55 / F RH / Front rib -1",
+    "R55 / F RH / Front rib 1",
+    "Washer.019",
+    "R55 / F RH / Split washer",
+    "Hex fastener.019",
+    "R55 / F RH / Bolt 09118",
+    "Rear body seat.001",
+    "Square pad.003",
+    "Body rail packing.001",
+    "Pad washer.003",
+    "R55 / R RH / Rear riser",
+    "R55 / R RH / Return to deck",
+    "R55 / R RH / Top pad 71494",
+    "Washer.021",
+    "R55 / R RH / Split washer",
+    "Hex fastener.021",
+    "Pad stem.003",
+    "Floor cleat pad.001",
+    "Cleat compression pad.001"
+  ],
+  "escenas_vehiculo": 32
+}

@@ -1,0 +1,220 @@
+{
+  "scene": "R58 / 28 · Travesaño delantero",
+  "camera": "Bastidor · union",
+  "frame": 31,
+  "views": {
+    "foto": [
+      [
+        -2.06,
+        0.59,
+        0.78
+      ],
+      [
+        -0.5,
+        0.016,
+        0.153
+      ],
+      1.64
+    ],
+    "frente": [
+      [
+        -2.4,
+        0,
+        0.275
+      ],
+      [
+        -0.52,
+        0,
+        0.14
+      ],
+      1.43
+    ],
+    "union": [
+      [
+        -0.895,
+        -0.71,
+        0.367
+      ],
+      [
+        -0.507,
+        -0.32,
+        0.163
+      ],
+      0.333
+    ],
+    "reverso": [
+      [
+        -0.847,
+        0.12,
+        -0.054
+      ],
+      [
+        -0.515,
+        -0.3,
+        0.143
+      ],
+      0.32
+    ],
+    "extremo": [
+      [
+        -0.786,
+        -0.98,
+        0.31
+      ],
+      [
+        -0.515,
+        -0.582,
+        0.162
+      ],
+      0.248
+    ],
+    "argolla": [
+      [
+        -0.95,
+        -0.094,
+        -0.016
+      ],
+      [
+        -0.52,
+        0.109,
+        0.113
+      ],
+      0.278
+    ],
+    "plataforma": [
+      [
+        -0.904,
+        0.348,
+        0.7
+      ],
+      [
+        -0.496,
+        0.02,
+        0.176
+      ],
+      0.51
+    ],
+    "pliegue": [
+      [
+        -0.9,
+        -0.46,
+        0.062
+      ],
+      [
+        -0.575,
+        -0.334,
+        0.157
+      ],
+      0.177
+    ]
+  },
+  "sha256": "1c323caae2698ee397502611c6221ebce40d750c2bab682ea2200b5193c26cdc",
+  "size": 3403191,
+  "shared": [
+    "Bumper horn",
+    "Bumper horn.001",
+    "Bumper horn.002",
+    "Bumper horn.003",
+    "Cross tube",
+    "End doubler",
+    "End doubler.002",
+    "Front bumper stay",
+    "Front bumper stay.001",
+    "Front splash pressing",
+    "Hex fastener",
+    "Hex fastener.001",
+    "Hex fastener.002",
+    "Hex fastener.003",
+    "Hex fastener.032",
+    "Hex fastener.033",
+    "Hex fastener.047",
+    "Hex fastener.048",
+    "Hex fastener.051",
+    "Hex fastener.052",
+    "Hex fastener.053",
+    "Hex fastener.054",
+    "Hex fastener.247",
+    "Hex fastener.249",
+    "Horn bridge",
+    "Horn bridge.001",
+    "Loop base",
+    "Loop base.002",
+    "Nose saddle gusset",
+    "Nose saddle gusset.001",
+    "Nose saddle gusset.002",
+    "Nose saddle gusset.003",
+    "Nose stay fin",
+    "Nose stay fin.001",
+    "Outboard collar",
+    "Outboard collar.001",
+    "Outboard collar.002",
+    "Outboard collar.003",
+    "Outboard collar.004",
+    "Outboard collar.005",
+    "R58 / Argolla / Base 1 · 1",
+    "R58 / Argolla / Base 1 · 2",
+    "R58 / Argolla / Base 2 · 1",
+    "R58 / Argolla / Base 2 · 2",
+    "R58 / Argolla / Varilla en U",
+    "R58 / Derecha / Aleta 1 arandela interior",
+    "R58 / Derecha / Aleta 1 perno",
+    "R58 / Derecha / Aleta 1 tuerca",
+    "R58 / Derecha / Aleta 2 arandela interior",
+    "R58 / Derecha / Aleta 2 perno",
+    "R58 / Derecha / Aleta 2 tuerca",
+    "R58 / Derecha / Empalme 1",
+    "R58 / Derecha / Empalme 2",
+    "R58 / Derecha / Filete inferior",
+    "R58 / Derecha / Filete posterior",
+    "R58 / Derecha / Nervio 1",
+    "R58 / Derecha / Nervio 2",
+    "R58 / Derecha / Punta casquillo",
+    "R58 / Derecha / Punta perno",
+    "R58 / Derecha / Refuerzo casquillo",
+    "R58 / Derecha / Refuerzo perno",
+    "R58 / Derecha / Unión del retorno 1",
+    "R58 / Derecha / Unión del retorno 2",
+    "R58 / Izquierda / Aleta 1 arandela interior",
+    "R58 / Izquierda / Aleta 1 perno",
+    "R58 / Izquierda / Aleta 1 tuerca",
+    "R58 / Izquierda / Aleta 2 arandela interior",
+    "R58 / Izquierda / Aleta 2 perno",
+    "R58 / Izquierda / Aleta 2 tuerca",
+    "R58 / Izquierda / Empalme 1",
+    "R58 / Izquierda / Empalme 2",
+    "R58 / Izquierda / Filete inferior",
+    "R58 / Izquierda / Filete posterior",
+    "R58 / Izquierda / Nervio 1",
+    "R58 / Izquierda / Nervio 2",
+    "R58 / Izquierda / Punta casquillo",
+    "R58 / Izquierda / Punta perno",
+    "R58 / Izquierda / Refuerzo casquillo",
+    "R58 / Izquierda / Refuerzo perno",
+    "R58 / Izquierda / Unión del retorno 1",
+    "R58 / Izquierda / Unión del retorno 2",
+    "R58 / Plataforma / Asiento 1 · 1",
+    "R58 / Plataforma / Asiento 1 · 2",
+    "R58 / Plataforma / Asiento 2 · 1",
+    "R58 / Plataforma / Asiento 2 · 2",
+    "R58 / Plataforma / Bandeja",
+    "R58 / Plataforma / Puente 1",
+    "R58 / Plataforma / Puente 2",
+    "Washer",
+    "Washer.001",
+    "Washer.002",
+    "Washer.003",
+    "Washer.032",
+    "Washer.033",
+    "Washer.047",
+    "Washer.048",
+    "Washer.051",
+    "Washer.052",
+    "Washer.053",
+    "Washer.054",
+    "Washer.247",
+    "Washer.249",
+    "Weld collar",
+    "Weld collar.001"
+  ],
+  "escenas_vehiculo": 35
+}

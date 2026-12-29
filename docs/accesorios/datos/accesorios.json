@@ -1,0 +1,480 @@
+{
+ "input": "SJ413Q R51 | Complete vehicle",
+ "removed": [
+  "Alternator housing",
+  "Upper alternator ear",
+  "Alternator shaft",
+  "Alternator fan disc",
+  "Drive sheave.002",
+  "Sheave rim.004",
+  "Sheave rim.005",
+  "Hub register.002",
+  "Pulley snout.002",
+  "Pulley locknut.001",
+  "Pulley shaft end.001",
+  "Pulley witness.002",
+  "Alternator lug",
+  "Alternator lug.002",
+  "Adjuster through bolt",
+  "Alternator adjustment slot",
+  "Alternator adjustment slot.001",
+  "Adjuster standoff",
+  "Tension bracket",
+  "Slot end",
+  "Slot end.001",
+  "Alternator pivot",
+  "Pivot brace",
+  "Pivot pin",
+  "Hex fastener.342",
+  "Washer.342",
+  "Hex fastener.343",
+  "Washer.343",
+  "Hex fastener.344",
+  "Washer.344",
+  "Hex fastener.345",
+  "Washer.345",
+  "Hex fastener.469",
+  "Washer.469",
+  "Hex fastener.471",
+  "Washer.471",
+  "Alternator vent",
+  "Alternator vent.001",
+  "Alternator winding",
+  "Alternator vent.002",
+  "Alternator vent.003",
+  "Alternator winding.001",
+  "Alternator vent.004",
+  "Alternator vent.005",
+  "Alternator winding.002",
+  "Alternator vent.006",
+  "Alternator vent.007",
+  "Alternator winding.003",
+  "Alternator vent.008",
+  "Alternator vent.009",
+  "Alternator winding.004",
+  "Alternator vent.010",
+  "Alternator vent.011",
+  "Alternator winding.005",
+  "Alternator vent.012",
+  "Alternator vent.013",
+  "Alternator winding.006",
+  "Alternator vent.014",
+  "Alternator vent.015",
+  "Alternator winding.007",
+  "Alternator vent.016",
+  "Alternator vent.017",
+  "Alternator winding.008",
+  "Alternator vent.018",
+  "Alternator vent.019",
+  "Alternator winding.009",
+  "Alternator vent.020",
+  "Alternator vent.021",
+  "Alternator winding.010",
+  "Alternator vent.022",
+  "Alternator vent.023",
+  "Alternator winding.011",
+  "Alternator vent.024",
+  "Alternator vent.025",
+  "Alternator winding.012",
+  "Alternator vent.026",
+  "Alternator vent.027",
+  "Alternator winding.013",
+  "Alternator fan vane",
+  "Alternator fan vane.001",
+  "Alternator fan vane.002",
+  "Alternator fan vane.003",
+  "Alternator fan vane.004",
+  "Alternator fan vane.005",
+  "Alternator fan vane.006",
+  "Alternator fan vane.007",
+  "Alternator fan vane.008",
+  "Alternator fan vane.009",
+  "Alternator fan vane.010",
+  "Alternator fan vane.011"
+ ],
+ "physical": {
+  "Eje escalonado": {
+   "object": "R52 / Eje escalonado",
+   "group": "rotor52",
+   "faces": 450,
+   "turns": true
+  },
+  "Polea de garganta en V": {
+   "object": "R52 / Polea de garganta en V",
+   "group": "drive52",
+   "faces": 1440,
+   "turns": true
+  },
+  "Arandela de polea": {
+   "object": "R52 / Arandela de polea",
+   "group": "drive52",
+   "faces": 256,
+   "turns": true
+  },
+  "Tuerca de polea": {
+   "object": "R52 / Tuerca de polea",
+   "group": "drive52",
+   "faces": 146,
+   "turns": true
+  },
+  "Plato del ventilador": {
+   "object": "R52 / Plato del ventilador",
+   "group": "fan52",
+   "faces": 720,
+   "turns": true
+  },
+  "Doce palas de chapa": {
+   "object": "R52 / Doce palas de chapa",
+   "group": "fan52",
+   "faces": 708,
+   "turns": true
+  },
+  "Casquillo del ventilador": {
+   "object": "R52 / Casquillo del ventilador",
+   "group": "fan52",
+   "faces": 256,
+   "turns": true
+  },
+  "Núcleo de campo": {
+   "object": "R52 / Núcleo de campo",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Bobina de excitación": {
+   "object": "R52 / Bobina de excitación",
+   "group": "rotor52",
+   "faces": 3456,
+   "turns": true
+  },
+  "Corona de garras anterior": {
+   "object": "R52 / Corona de garras anterior",
+   "group": "rotor52",
+   "faces": 768,
+   "turns": true
+  },
+  "Corona de garras posterior": {
+   "object": "R52 / Corona de garras posterior",
+   "group": "rotor52",
+   "faces": 768,
+   "turns": true
+  },
+  "Aislante del colector": {
+   "object": "R52 / Aislante del colector",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Anillo rozante 1": {
+   "object": "R52 / Anillo rozante 1",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Anillo rozante 2": {
+   "object": "R52 / Anillo rozante 2",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Estator de 36 ranuras": {
+   "object": "R52 / Estator de 36 ranuras",
+   "group": "core52",
+   "faces": 1116,
+   "turns": false
+  },
+  "Cantos de las láminas": {
+   "object": "R52 / Cantos de las láminas",
+   "group": "core52",
+   "faces": 5472,
+   "turns": false
+  },
+  "Bobinado U": {
+   "object": "R52 / Bobinado U",
+   "group": "core52",
+   "faces": 3480,
+   "turns": false
+  },
+  "Bobinado V": {
+   "object": "R52 / Bobinado V",
+   "group": "core52",
+   "faces": 3480,
+   "turns": false
+  },
+  "Bobinado W": {
+   "object": "R52 / Bobinado W",
+   "group": "core52",
+   "faces": 3480,
+   "turns": false
+  },
+  "Pista interior delantero": {
+   "object": "R52 / Pista interior delantero",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Blindaje delantero": {
+   "object": "R52 / Blindaje delantero",
+   "group": "bearing52",
+   "faces": 256,
+   "turns": false
+  },
+  "Pista exterior delantero": {
+   "object": "R52 / Pista exterior delantero",
+   "group": "bearing52",
+   "faces": 256,
+   "turns": false
+  },
+  "Pista interior trasero": {
+   "object": "R52 / Pista interior trasero",
+   "group": "rotor52",
+   "faces": 256,
+   "turns": true
+  },
+  "Blindaje trasero": {
+   "object": "R52 / Blindaje trasero",
+   "group": "bearing52",
+   "faces": 256,
+   "turns": false
+  },
+  "Pista exterior trasero": {
+   "object": "R52 / Pista exterior trasero",
+   "group": "bearing52",
+   "faces": 256,
+   "turns": false
+  },
+  "Tapa y oreja de tensado": {
+   "object": "R52 / Tapa y oreja de tensado",
+   "group": "front52",
+   "faces": 1784,
+   "turns": false
+  },
+  "Tapa y oreja de pivote": {
+   "object": "R52 / Tapa y oreja de pivote",
+   "group": "rear52",
+   "faces": 1778,
+   "turns": false
+  },
+  "Tirante de carcasa 1": {
+   "object": "R52 / Tirante de carcasa 1",
+   "group": "bolts52",
+   "faces": 34,
+   "turns": false
+  },
+  "Tirante de carcasa 2": {
+   "object": "R52 / Tirante de carcasa 2",
+   "group": "bolts52",
+   "faces": 34,
+   "turns": false
+  },
+  "Tirante de carcasa 3": {
+   "object": "R52 / Tirante de carcasa 3",
+   "group": "bolts52",
+   "faces": 34,
+   "turns": false
+  },
+  "Tirante de carcasa 4": {
+   "object": "R52 / Tirante de carcasa 4",
+   "group": "bolts52",
+   "faces": 34,
+   "turns": false
+  },
+  "Disipador negativo": {
+   "object": "R52 / Disipador negativo",
+   "group": "rear52",
+   "faces": 226,
+   "turns": false
+  },
+  "Diodos negativos": {
+   "object": "R52 / Diodos negativos",
+   "group": "rear52",
+   "faces": 78,
+   "turns": false
+  },
+  "Disipador positivo": {
+   "object": "R52 / Disipador positivo",
+   "group": "rear52",
+   "faces": 226,
+   "turns": false
+  },
+  "Diodos positivos": {
+   "object": "R52 / Diodos positivos",
+   "group": "rear52",
+   "faces": 78,
+   "turns": false
+  },
+  "Aletas del rectificador": {
+   "object": "R52 / Aletas del rectificador",
+   "group": "rear52",
+   "faces": 180,
+   "turns": false
+  },
+  "Regulador y portaescobillas": {
+   "object": "R52 / Regulador y portaescobillas",
+   "group": "rear52",
+   "faces": 54,
+   "turns": false
+  },
+  "Carbón 1": {
+   "object": "R52 / Carbón 1",
+   "group": "rear52",
+   "faces": 6,
+   "turns": false
+  },
+  "Carbón 2": {
+   "object": "R52 / Carbón 2",
+   "group": "rear52",
+   "faces": 6,
+   "turns": false
+  },
+  "Protector ventilado": {
+   "object": "R52 / Protector ventilado",
+   "group": "shell52",
+   "faces": 1092,
+   "turns": false
+  },
+  "Tapón central": {
+   "object": "R52 / Tapón central",
+   "group": "shell52",
+   "faces": 66,
+   "turns": false
+  },
+  "Tornillo de tapa 1": {
+   "object": "R52 / Tornillo de tapa 1",
+   "group": "shell52",
+   "faces": 80,
+   "turns": false
+  },
+  "Tornillo de tapa 2": {
+   "object": "R52 / Tornillo de tapa 2",
+   "group": "shell52",
+   "faces": 80,
+   "turns": false
+  },
+  "Tornillo de tapa 3": {
+   "object": "R52 / Tornillo de tapa 3",
+   "group": "shell52",
+   "faces": 80,
+   "turns": false
+  },
+  "Corredera del tensor": {
+   "object": "R52 / Corredera del tensor",
+   "group": "mount52",
+   "faces": 276,
+   "turns": false
+  },
+  "Perno de ajuste": {
+   "object": "R52 / Perno de ajuste",
+   "group": "mount52",
+   "faces": 74,
+   "turns": false
+  },
+  "Arandela de ajuste": {
+   "object": "R52 / Arandela de ajuste",
+   "group": "mount52",
+   "faces": 160,
+   "turns": false
+  },
+  "Pasador del pivote": {
+   "object": "R52 / Pasador del pivote",
+   "group": "mount52",
+   "faces": 74,
+   "turns": false
+  },
+  "Arandela de pivote": {
+   "object": "R52 / Arandela de pivote",
+   "group": "mount52",
+   "faces": 160,
+   "turns": false
+  },
+  "Tuerca del pivote": {
+   "object": "R52 / Tuerca del pivote",
+   "group": "mount52",
+   "faces": 146,
+   "turns": false
+  },
+  "Soporte inferior": {
+   "object": "R52 / Soporte inferior",
+   "group": "mount52",
+   "faces": 161,
+   "turns": false
+  }
+ },
+ "tests": {
+  "bench": {
+   "step": 3,
+   "hits": {}
+  }
+ },
+ "materials": {},
+ "benchOnly": [
+  "Aislador de salida",
+  "Borne B+",
+  "Tuerca B+",
+  "Base IG y L",
+  "Contacto IG",
+  "Contacto L"
+ ],
+ "positions": {
+  "1": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "19": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "37": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "52": [
+   -46.072,
+   -12.273,
+   0.0,
+   22.518
+  ],
+  "73": [
+   -178.006,
+   -105.756,
+   0.0,
+   121.635
+  ],
+  "94": [
+   -208.0,
+   -153.0,
+   14.607,
+   195.42
+  ],
+  "121": [
+   -208.0,
+   -153.0,
+   72.0,
+   197.0
+  ],
+  "161": [
+   -205.461,
+   -137.721,
+   0.0,
+   159.147
+  ],
+  "202": [
+   -1.145,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "241": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

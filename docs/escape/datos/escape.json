@@ -1,0 +1,567 @@
+{
+ "input": "SJ413Q R48 | Complete vehicle",
+ "removed": [
+  "Collector",
+  "Collector joint",
+  "Collector joint.001",
+  "Exhaust stud",
+  "Exhaust stud.001",
+  "Port flange",
+  "Port flange.002",
+  "Port flange.004",
+  "Port flange.006",
+  "Exhaust casting",
+  "Exhaust casting.001",
+  "Exhaust casting.002",
+  "Exhaust casting.003",
+  "Washer.314",
+  "Hex fastener.314",
+  "Washer.315",
+  "Hex fastener.315",
+  "Washer.318",
+  "Hex fastener.318",
+  "Washer.319",
+  "Hex fastener.319",
+  "Washer.322",
+  "Hex fastener.322",
+  "Washer.323",
+  "Hex fastener.323",
+  "Washer.326",
+  "Hex fastener.326",
+  "Washer.327",
+  "Hex fastener.327",
+  "Washer.487",
+  "Hex fastener.487",
+  "Washer.488",
+  "Hex fastener.488"
+ ],
+ "physical": {
+  "Junta de cuatro puertos": {
+   "object": "R49 / Junta de cuatro puertos",
+   "group": "seat49",
+   "faces": 571
+  },
+  "Colector hueco 4 a 1": {
+   "object": "R49 / Colector hueco 4 a 1",
+   "group": "cast49",
+   "faces": 6851
+  },
+  "Aro de estanqueidad": {
+   "object": "R49 / Aro de estanqueidad",
+   "group": "link49",
+   "faces": 256
+  },
+  "Brida del tubo delantero": {
+   "object": "R49 / Brida del tubo delantero",
+   "group": "pipe49",
+   "faces": 281
+  },
+  "Arandela de culata 1": {
+   "object": "R49 / Arandela de culata 1",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Espárrago de culata 1": {
+   "object": "R49 / Espárrago de culata 1",
+   "group": "stud49",
+   "faces": 34
+  },
+  "Tuerca de culata 1": {
+   "object": "R49 / Tuerca de culata 1",
+   "group": "stud49",
+   "faces": 50
+  },
+  "Arandela de culata 2": {
+   "object": "R49 / Arandela de culata 2",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 2": {
+   "object": "R49 / Tornillo de culata 2",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 3": {
+   "object": "R49 / Arandela de culata 3",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 3": {
+   "object": "R49 / Tornillo de culata 3",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 4": {
+   "object": "R49 / Arandela de culata 4",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 4": {
+   "object": "R49 / Tornillo de culata 4",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 5": {
+   "object": "R49 / Arandela de culata 5",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 5": {
+   "object": "R49 / Tornillo de culata 5",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 6": {
+   "object": "R49 / Arandela de culata 6",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 6": {
+   "object": "R49 / Tornillo de culata 6",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 7": {
+   "object": "R49 / Arandela de culata 7",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Tornillo de culata 7": {
+   "object": "R49 / Tornillo de culata 7",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Arandela de culata 8": {
+   "object": "R49 / Arandela de culata 8",
+   "group": "stud49",
+   "faces": 128
+  },
+  "Espárrago de culata 8": {
+   "object": "R49 / Espárrago de culata 8",
+   "group": "stud49",
+   "faces": 34
+  },
+  "Tuerca de culata 8": {
+   "object": "R49 / Tuerca de culata 8",
+   "group": "stud49",
+   "faces": 50
+  },
+  "Perno de unión 1": {
+   "object": "R49 / Perno de unión 1",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Tuerca de unión 1": {
+   "object": "R49 / Tuerca de unión 1",
+   "group": "pipe49",
+   "faces": 50
+  },
+  "Perno de unión 2": {
+   "object": "R49 / Perno de unión 2",
+   "group": "stud49",
+   "faces": 42
+  },
+  "Tuerca de unión 2": {
+   "object": "R49 / Tuerca de unión 2",
+   "group": "pipe49",
+   "faces": 50
+  },
+  "Torre de escudo 1": {
+   "object": "R49 / Torre de escudo 1",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Collar superior 1": {
+   "object": "R49 / Collar superior 1",
+   "group": "top49",
+   "faces": 128
+  },
+  "Fijación superior 1": {
+   "object": "R49 / Fijación superior 1",
+   "group": "top49",
+   "faces": 34
+  },
+  "Torre de escudo 2": {
+   "object": "R49 / Torre de escudo 2",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Collar superior 2": {
+   "object": "R49 / Collar superior 2",
+   "group": "top49",
+   "faces": 128
+  },
+  "Fijación superior 2": {
+   "object": "R49 / Fijación superior 2",
+   "group": "top49",
+   "faces": 34
+  },
+  "Torre de escudo 3": {
+   "object": "R49 / Torre de escudo 3",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Collar superior 3": {
+   "object": "R49 / Collar superior 3",
+   "group": "top49",
+   "faces": 128
+  },
+  "Fijación superior 3": {
+   "object": "R49 / Fijación superior 3",
+   "group": "top49",
+   "faces": 34
+  },
+  "Apoyo inferior 1": {
+   "object": "R49 / Apoyo inferior 1",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Fijación inferior 1": {
+   "object": "R49 / Fijación inferior 1",
+   "group": "bottom49",
+   "faces": 34
+  },
+  "Apoyo inferior 2": {
+   "object": "R49 / Apoyo inferior 2",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Fijación inferior 2": {
+   "object": "R49 / Fijación inferior 2",
+   "group": "bottom49",
+   "faces": 34
+  },
+  "Apoyo inferior 3": {
+   "object": "R49 / Apoyo inferior 3",
+   "group": "cast49",
+   "faces": 128
+  },
+  "Fijación inferior 3": {
+   "object": "R49 / Fijación inferior 3",
+   "group": "bottom49",
+   "faces": 34
+  },
+  "Escudo superior": {
+   "object": "R49 / Escudo superior",
+   "group": "top49",
+   "faces": 5407
+  },
+  "Escudo inferior": {
+   "object": "R49 / Escudo inferior",
+   "group": "bottom49",
+   "faces": 4510
+  },
+  "Toma de precalentamiento": {
+   "object": "R49 / Toma de precalentamiento",
+   "group": "top49",
+   "faces": 576
+  }
+ },
+ "tests": {
+  "cast": {
+   "islands": 1,
+   "genus": 14.0,
+   "volume_cm3": 411.849
+  },
+  "1": {
+   "minimum_mm": 14.049,
+   "samples": 216,
+   "hits": []
+  },
+  "2": {
+   "minimum_mm": 13.806,
+   "samples": 72,
+   "hits": []
+  },
+  "3": {
+   "minimum_mm": 14.056,
+   "samples": 72,
+   "hits": []
+  },
+  "4": {
+   "minimum_mm": 14.054,
+   "samples": 72,
+   "hits": []
+  },
+  "bench": {
+   "step": 3,
+   "hits": {
+    "Aro de estanqueidad / Colector hueco 4 a 1": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Brida del tubo delantero / Aro de estanqueidad": [
+     1,
+     241
+    ],
+    "Escudo superior / Torre de escudo 1": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     28,
+     31,
+     34,
+     37,
+     40,
+     43,
+     46,
+     49,
+     52,
+     55,
+     58,
+     61,
+     181,
+     184,
+     187,
+     190,
+     193,
+     196,
+     199,
+     202,
+     205,
+     208,
+     211,
+     214,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Escudo superior / Torre de escudo 2": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     28,
+     31,
+     34,
+     37,
+     40,
+     43,
+     46,
+     49,
+     52,
+     55,
+     58,
+     184,
+     187,
+     190,
+     193,
+     196,
+     199,
+     202,
+     205,
+     208,
+     211,
+     214,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Escudo superior / Torre de escudo 3": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     28,
+     31,
+     34,
+     37,
+     40,
+     43,
+     46,
+     49,
+     52,
+     55,
+     58,
+     61,
+     181,
+     184,
+     187,
+     190,
+     193,
+     196,
+     199,
+     202,
+     205,
+     208,
+     211,
+     214,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Escudo inferior / Apoyo inferior 1": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Escudo inferior / Apoyo inferior 2": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ],
+    "Escudo inferior / Apoyo inferior 3": [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22,
+     25,
+     217,
+     220,
+     223,
+     226,
+     229,
+     232,
+     235,
+     238,
+     241
+    ]
+   }
+  }
+ },
+ "materials": {},
+ "downpipe": {
+  "radius": 20.999999716877937,
+  "thickness": 1.7000000225380063
+ },
+ "positions": {
+  "1": [
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ],
+  "19": [
+   -0.0,
+   -0.0,
+   -1.805,
+   -54.527
+  ],
+  "34": [
+   -0.0,
+   -18.232,
+   -35.437,
+   -96.0
+  ],
+  "64": [
+   5.763,
+   -121.786,
+   -42.0,
+   -96.0
+  ],
+  "82": [
+   68.152,
+   -122.0,
+   -42.0,
+   -96.0
+  ],
+  "108": [
+   145.0,
+   -122.0,
+   -42.0,
+   -96.0
+  ],
+  "121": [
+   145.0,
+   -122.0,
+   -42.0,
+   -96.0
+  ],
+  "160": [
+   68.152,
+   -122.0,
+   -42.0,
+   -96.0
+  ],
+  "208": [
+   -0.0,
+   -18.232,
+   -35.437,
+   -96.0
+  ],
+  "241": [
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0
+  ]
+ }
+}

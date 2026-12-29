@@ -1,0 +1,635 @@
+{
+  "origen": "SJ413Q R53 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 122,
+  "vertices_antes": 80,
+  "posicion_mm": [
+    1632.0004,
+    -0.0,
+    1268.0
+  ],
+  "antes": [
+    [
+      "Hardtop / headliner",
+      "B pillar"
+    ],
+    [
+      "Hardtop / headliner",
+      "B pillar.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / D post"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / D post.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / upper rail"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / upper rail.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Map light"
+    ],
+    [
+      "Hardtop / headliner",
+      "R21 / Feed under lining"
+    ],
+    [
+      "Hardtop / headliner",
+      "R25 / Corner / seal termination"
+    ],
+    [
+      "Hardtop / headliner",
+      "R25 / Corner / seal termination.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "R35 / Mazo / Bajada por parante LH"
+    ],
+    [
+      "Hardtop / headliner",
+      "R35 / Mazo / Conector de techo"
+    ],
+    [
+      "Hardtop / headliner",
+      "Roof / grab handle"
+    ],
+    [
+      "Hardtop / headliner",
+      "Roof / grab handle.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Sun visor"
+    ],
+    [
+      "Hardtop / headliner",
+      "Sun visor.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Visor / shaft"
+    ],
+    [
+      "Hardtop / headliner",
+      "Visor / shaft.001"
+    ]
+  ],
+  "despues": [
+    [
+      "Hardtop / headliner",
+      "B pillar"
+    ],
+    [
+      "Hardtop / headliner",
+      "B pillar.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / D post"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / D post.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / upper rail"
+    ],
+    [
+      "Hardtop / headliner",
+      "Hardtop / upper rail.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Map light"
+    ],
+    [
+      "Hardtop / headliner",
+      "R21 / Feed under lining"
+    ],
+    [
+      "Hardtop / headliner",
+      "R25 / Corner / seal termination"
+    ],
+    [
+      "Hardtop / headliner",
+      "R25 / Corner / seal termination.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "R35 / Mazo / Bajada por parante LH"
+    ],
+    [
+      "Hardtop / headliner",
+      "R35 / Mazo / Conector de techo"
+    ],
+    [
+      "Hardtop / headliner",
+      "Roof / grab handle"
+    ],
+    [
+      "Hardtop / headliner",
+      "Roof / grab handle.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Sun visor"
+    ],
+    [
+      "Hardtop / headliner",
+      "Sun visor.001"
+    ],
+    [
+      "Hardtop / headliner",
+      "Visor / shaft"
+    ],
+    [
+      "Hardtop / headliner",
+      "Visor / shaft.001"
+    ]
+  ],
+  "nuevos": [],
+  "eliminados": [],
+  "geometria": {
+    "Hardtop / headliner": {
+      "vertices": 1616,
+      "caras": 1633,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          713.487,
+          -650.37,
+          1260.0
+        ],
+        [
+          2406.582,
+          650.37,
+          1276.0
+        ]
+      ]
+    },
+    "Roof / R54 / Header seal LH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1358.0,
+          -595.0,
+          1249.0
+        ],
+        [
+          1492.0,
+          -41.0,
+          1259.95
+        ]
+      ]
+    },
+    "Roof / R54 / Header trim LH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1407.0,
+          -593.0,
+          1245.8
+        ],
+        [
+          1485.0,
+          -43.0,
+          1248.96
+        ]
+      ]
+    },
+    "Roof / R54 / Header bead LH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1386.0,
+          -593.0,
+          1245.8
+        ],
+        [
+          1394.0,
+          -43.0,
+          1248.96
+        ]
+      ]
+    },
+    "Roof / R54 / Header seal RH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1358.0,
+          41.0,
+          1249.0
+        ],
+        [
+          1492.0,
+          595.0,
+          1259.95
+        ]
+      ]
+    },
+    "Roof / R54 / Header trim RH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1407.0,
+          43.0,
+          1245.8
+        ],
+        [
+          1485.0,
+          593.0,
+          1248.96
+        ]
+      ]
+    },
+    "Roof / R54 / Header bead RH": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1386.0,
+          43.0,
+          1245.8
+        ],
+        [
+          1394.0,
+          593.0,
+          1248.96
+        ]
+      ]
+    },
+    "Roof / R54 / Rear welt": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2314.0,
+          -583.0,
+          1254.5
+        ],
+        [
+          2332.0,
+          583.0,
+          1259.95
+        ]
+      ]
+    },
+    "Roof / R54 / Moulded side pod": {
+      "vertices": 1128,
+      "caras": 1133,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1502.0,
+          372.0,
+          1212.0
+        ],
+        [
+          2290.0,
+          600.0,
+          1259.9
+        ]
+      ]
+    },
+    "Roof / R54 / Perimeter bead": {
+      "vertices": 360,
+      "caras": 360,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1501.1,
+          371.1,
+          1252.0
+        ],
+        [
+          2290.9,
+          600.9,
+          1255.55
+        ]
+      ]
+    },
+    "Roof / R54 / Speaker frame": {
+      "vertices": 1664,
+      "caras": 1664,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1558.0,
+          384.0,
+          1194.0
+        ],
+        [
+          1762.0,
+          588.0,
+          1211.95
+        ]
+      ]
+    },
+    "Roof / R54 / Bright ring": {
+      "vertices": 1280,
+      "caras": 1280,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1560.2,
+          386.2,
+          1193.45
+        ],
+        [
+          1759.8,
+          585.8,
+          1203.0
+        ]
+      ]
+    },
+    "Roof / R54 / Speaker roll": {
+      "vertices": 1152,
+      "caras": 1152,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1578.15,
+          404.15,
+          1195.7
+        ],
+        [
+          1741.85,
+          567.85,
+          1206.0
+        ]
+      ]
+    },
+    "Roof / R54 / Cone": {
+      "vertices": 1024,
+      "caras": 1024,
+      "euler": 0,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1589.1,
+          415.1,
+          1202.0
+        ],
+        [
+          1730.9,
+          556.9,
+          1230.0
+        ]
+      ]
+    },
+    "Roof / R54 / Dust cap": {
+      "vertices": 1280,
+      "caras": 1154,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1634.04,
+          460.04,
+          1213.0
+        ],
+        [
+          1685.96,
+          511.96,
+          1226.5
+        ]
+      ]
+    },
+    "Roof / R54 / Slotted cover": {
+      "vertices": 2312,
+      "caras": 2848,
+      "euler": -24,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1781.0,
+          420.0,
+          1207.0
+        ],
+        [
+          1959.0,
+          552.0,
+          1211.95
+        ]
+      ]
+    },
+    "Roof / R54 / Acoustic backing": {
+      "vertices": 216,
+      "caras": 182,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1802.0,
+          436.0,
+          1214.0
+        ],
+        [
+          1938.0,
+          536.0,
+          1217.0
+        ]
+      ]
+    },
+    "Roof / R54 / Cover screw 01": {
+      "vertices": 240,
+      "caras": 242,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1789.5,
+          432.5,
+          1206.05
+        ],
+        [
+          1798.5,
+          441.5,
+          1211.93
+        ]
+      ]
+    },
+    "Roof / R54 / Cover screw 02": {
+      "vertices": 240,
+      "caras": 242,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1789.5,
+          530.5,
+          1206.05
+        ],
+        [
+          1798.5,
+          539.5,
+          1211.93
+        ]
+      ]
+    },
+    "Roof / R54 / Cover screw 03": {
+      "vertices": 240,
+      "caras": 242,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1941.5,
+          432.5,
+          1206.05
+        ],
+        [
+          1950.5,
+          441.5,
+          1211.93
+        ]
+      ]
+    },
+    "Roof / R54 / Cover screw 04": {
+      "vertices": 240,
+      "caras": 242,
+      "euler": 2,
+      "abiertas": 0,
+      "cruces": 0,
+      "caja_mm": [
+        [
+          1941.5,
+          530.5,
+          1206.05
+        ],
+        [
+          1950.5,
+          539.5,
+          1211.93
+        ]
+      ]
+    }
+  },
+  "franjas": [
+    {
+      "x_mm": 1610,
+      "ancho_mm": 22,
+      "z_mm": [
+        1264.6,
+        1260.0,
+        1264.6
+      ]
+    },
+    {
+      "x_mm": 1880,
+      "ancho_mm": 44,
+      "z_mm": [
+        1264.6,
+        1260.0,
+        1264.6
+      ]
+    },
+    {
+      "x_mm": 2200,
+      "ancho_mm": 54,
+      "z_mm": [
+        1264.6,
+        1260.0,
+        1264.6
+      ]
+    }
+  ],
+  "ranuras": [
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ],
+    [
+      null,
+      1214.0
+    ]
+  ],
+  "parlante": {
+    "Speaker frame": null,
+    "Cone": null,
+    "Dust cap": 1213.0,
+    "Moulded side pod": 1255.4
+  }
+}

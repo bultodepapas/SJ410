@@ -80,7 +80,7 @@ function floorGrid() {
   return grid
 }
 
-export function studio(canvas, onNavigate, sectionPanel) {
+export function studio(canvas, onNavigate, sectionPanel, configPanel) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, stencil: true, powerPreference: 'high-performance' })
   renderer.setClearColor(0x000000, 0)
   renderer.toneMapping = THREE.ACESFilmicToneMapping
@@ -113,7 +113,7 @@ export function studio(canvas, onNavigate, sectionPanel) {
   const small = matchMedia('(max-width:760px) and (min-height:551px), (max-width:760px) and (orientation:portrait)')
   const short = matchMedia('(max-height:550px) and (orientation:landscape)')
   let dirty = true, flight, active, isBench, isSolo, mobileTop, mode, shadowDirty = false
-  let panelWidth = 0, panelHeight = 0
+  let panelWidth = 0, panelHeight = 0, configuring = false
   const invalidate = () => { dirty = true }
   controls.addEventListener('change', invalidate)
   controls.addEventListener('start', () => {
@@ -125,9 +125,10 @@ export function studio(canvas, onNavigate, sectionPanel) {
     const w = canvas.clientWidth, h = canvas.clientHeight
     const top = small.matches ? panelHeight || mobileTop : short.matches ? 8 : 20
     const compactCut = mode === 'car' && panelHeight && innerHeight <= 720 && innerHeight >= w
-    const bottom = small.matches ? compactCut ? 70 : 165 : short.matches ? 55 : Math.min(138, h*.18)
-    const left = small.matches ? 0 : panelWidth || (mode === 'engine' && w < 1100 ? 208 : 0)
-    const right = left ? Math.min(w * .1, 110) : 0
+    const bottom = configuring && (small.matches || short.matches) ? 12 :
+      small.matches ? compactCut ? 70 : 165 : short.matches ? 55 : Math.min(138, h*.18)
+    const left = small.matches ? 0 : panelWidth || (['transmission','axles','chain','freewheel','pedals'].includes(mode) ? (short.matches ? 190 : 290) : mode === 'engine' && w < 1100 ? 208 : 0)
+    const right = short.matches && ['transmission','pedals'].includes(mode) && !panelWidth ? 214 : left ? Math.min(w * .1, 110) : 0
     camera.aspect = w/h
     camera.setViewOffset(w, h, (right-left)/2, (bottom-top)/2, w, h)
     camera.updateProjectionMatrix()
@@ -153,9 +154,10 @@ export function studio(canvas, onNavigate, sectionPanel) {
 
   // Encuadra las ocho esquinas de cada malla en la orientación elegida.
   // Al mirar de lado no se reserva espacio para las esquinas vacías del carro.
-  function framing(direction) {
+  let expanded
+  function framing(direction, extent) {
     const { width, height } = measure()
-    const { box, pieces } = bounds()
+    const { box, pieces } = extent ?? bounds()
     const center = box.getCenter(vec())
     const right = vec().crossVectors(up, direction).normalize()
     const vertical = vec().crossVectors(direction, right)
@@ -193,17 +195,18 @@ export function studio(canvas, onNavigate, sectionPanel) {
     invalidate()
   }
 
-  function fit(view, smooth = true) {
+  function fit(view, smooth = true, extent) {
     if (!active) return
     const dir = view ? vec(...view).normalize() : direction()
-    const { center, distance } = framing(dir)
+    const { center, distance } = framing(dir, extent)
     // En pantallas estrechas el banco de la aleta puede necesitar más de tres metros.
     controls.maxDistance = Math.max(controls.maxDistance, distance * 1.02)
     move(dir, center, distance, smooth)
   }
 
   function measurePanel() {
-    const rect = sectionPanel.getBoundingClientRect()
+    configuring = configPanel && !configPanel.hidden
+    const rect = (configuring ? configPanel : sectionPanel).getBoundingClientRect()
     panelWidth = rect.width ? rect.right + 12 : 0
     panelHeight = rect.height ? rect.bottom - canvas.getBoundingClientRect().top + 8 : 0
   }
@@ -233,11 +236,13 @@ export function studio(canvas, onNavigate, sectionPanel) {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 1.8))
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
     measurePanel()
-    fit(null, false)
+    // Si cambia la orientación con la polea recogida, reservar espacio para F121.
+    fit(null, false, expanded && expanded.pieces.length === bounds().pieces.length ? expanded : undefined)
     invalidate()
   }
   new ResizeObserver(resize).observe(canvas)
   new ResizeObserver(layout).observe(sectionPanel)
+  if (configPanel) new ResizeObserver(layout).observe(configPanel)
   resize()
 
   function refreshGround() {
@@ -279,7 +284,8 @@ export function studio(canvas, onNavigate, sectionPanel) {
     dirty = false
   }
   return {
-    fit, draw, grid, controls, invalidate,
+    fit, draw, grid, controls, invalidate, layout,
+    rememberExpanded() { expanded = bounds() },
     bounds: () => bounds().box,
     clip(planes, fill = false) {
       if (renderer.clippingPlanes.length && !planes.length) shadowDirty = true
@@ -292,15 +298,20 @@ export function studio(canvas, onNavigate, sectionPanel) {
       move(vec(...eye).normalize(), center, distance, false)
     },
     setup(model, parts, nextMode) {
+      expanded = undefined
       mode = nextMode
       // Conservar contraste entre los rieles cromados y el fondo del banco.
-      scene.environmentIntensity = ['piston','combustion'].includes(mode) ? .46 : .94
-      renderer.toneMappingExposure = ['piston','combustion'].includes(mode) ? .81 : 1.04
-      mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : 137
+      scene.environmentIntensity = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .46 : .94
+      renderer.toneMappingExposure = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .81 : 1.04
+      mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : mode==='pedals' ? 280 : mode==='transmission' ? 277 : ['axles','chain','freewheel','pedals'].includes(mode) ? 257 : mode === 'engine' ? 211 : 137
       measurePanel()
       if (active) scene.remove(active)
       active = model
-      active.traverse(o => { if (o.isMesh) sectionEdges(o.material) })
+      active.traverse(o => {
+        if (!o.isMesh) return
+        if (Array.isArray(o.material)) o.material.forEach(sectionEdges)
+        else sectionEdges(o.material)
+      })
       scene.add(active)
       isBench = parts
       camera.near = parts ? .0005 : .004

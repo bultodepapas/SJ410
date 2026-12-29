@@ -1,0 +1,176 @@
+{
+  "scene": "R65 / 35 · Amortiguadores",
+  "camera": "Amortiguador · conjunto",
+  "frame": 31,
+  "views": {
+    "superior": [
+      [
+        1.985,
+        -0.264,
+        0.187
+      ],
+      [
+        2.106,
+        -0.218,
+        0.216
+      ],
+      0.16
+    ],
+    "apoyo": [
+      [
+        2.091,
+        -0.344,
+        0.259
+      ],
+      [
+        2.114,
+        -0.218,
+        0.214
+      ],
+      0.15
+    ],
+    "inferior": [
+      [
+        2.29,
+        -0.294,
+        -0.19
+      ],
+      [
+        2.099,
+        -0.379,
+        -0.077
+      ],
+      0.172
+    ],
+    "tuerca": [
+      [
+        2.176,
+        -0.366,
+        -0.073
+      ],
+      [
+        2.11,
+        -0.37,
+        -0.081
+      ],
+      0.097
+    ],
+    "placa": [
+      [
+        2.192,
+        -0.36,
+        -0.209
+      ],
+      [
+        2.063,
+        -0.414,
+        -0.084
+      ],
+      0.243
+    ],
+    "conjunto": [
+      [
+        2.182,
+        -0.294,
+        0.065
+      ],
+      [
+        2.095,
+        -0.294,
+        0.065
+      ],
+      0.55
+    ],
+    "eje": [
+      [
+        2.183,
+        0,
+        0.054
+      ],
+      [
+        2.032,
+        0,
+        0.054
+      ],
+      1.456
+    ],
+    "puente": [
+      [
+        1.265,
+        -1.237,
+        -0.376
+      ],
+      [
+        2.088,
+        0,
+        0.064
+      ],
+      1.889
+    ]
+  },
+  "sha256": "3c5d699f9d4c7bd0601fbbc36dd092659e579137cb8ad94c3723e0bf70b6921c",
+  "size": 10912849,
+  "shared": [
+    "Damper eye rubber.002",
+    "Damper eye rubber.003",
+    "Damper eye rubber.004",
+    "Damper eye rubber.005",
+    "Damper eye.002",
+    "Damper eye.003",
+    "Damper eye.004",
+    "Damper eye.005",
+    "Hex fastener.207",
+    "Hex fastener.208",
+    "Hex fastener.226",
+    "Hex fastener.227",
+    "Lower lug",
+    "Lower lug.001",
+    "Pivot shaft.017",
+    "Pivot shaft.018",
+    "Pivot shaft.024",
+    "Pivot shaft.025",
+    "R65 / RL / Arandela partida inferior",
+    "R65 / RL / Arandela partida superior",
+    "R65 / RL / Buje inferior exterior",
+    "R65 / RL / Buje superior exterior",
+    "R65 / RL / Cordón placa 1",
+    "R65 / RL / Cordón placa 2",
+    "R65 / RL / Cordón travesaño 1",
+    "R65 / RL / Cordón travesaño 2",
+    "R65 / RR / Arandela partida inferior",
+    "R65 / RR / Arandela partida superior",
+    "R65 / RR / Buje inferior exterior",
+    "R65 / RR / Buje superior exterior",
+    "R65 / RR / Cordón placa 1",
+    "R65 / RR / Cordón placa 2",
+    "R65 / RR / Cordón travesaño 1",
+    "R65 / RR / Cordón travesaño 2",
+    "RL / damper rod",
+    "RL / eye collar",
+    "RL / foot plug",
+    "RL / lower thrust washer",
+    "RL / lug rib",
+    "RL / lug rib.001",
+    "RL / reinforcement",
+    "RL / rod shoulder",
+    "RL / support boss",
+    "RR / damper rod",
+    "RR / eye collar",
+    "RR / foot plug",
+    "RR / lower thrust washer",
+    "RR / lug rib",
+    "RR / lug rib.001",
+    "RR / reinforcement",
+    "RR / rod shoulder",
+    "RR / support boss",
+    "Washer.206",
+    "Washer.207",
+    "Washer.208",
+    "Washer.209",
+    "Washer.225",
+    "Washer.226",
+    "Washer.227",
+    "Washer.228"
+  ],
+  "escenas_vehiculo": 40
+}

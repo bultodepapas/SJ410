@@ -1,0 +1,112 @@
+{
+  "scene": "R54 / 24 · Techo interior",
+  "frame": 31,
+  "sha256": "62cfb31fe5e5115a2b15cce84b36f56cc0bbcb98ffdec79dff9585d2a968478c",
+  "size": 1078732,
+  "objects": 44,
+  "camera": "Techo · conjunto",
+  "views": {
+    "conjunto": [
+      [
+        0.58,
+        -1.43,
+        -0.55
+      ],
+      [
+        1.568,
+        0,
+        1.246
+      ],
+      2.12
+    ],
+    "tapizado": [
+      [
+        1.56,
+        0,
+        -0.83
+      ],
+      [
+        1.56,
+        0,
+        1.26
+      ],
+      1.99
+    ],
+    "modulo": [
+      [
+        1.447,
+        0.054,
+        0.596
+      ],
+      [
+        1.857,
+        0.47,
+        1.218
+      ],
+      0.84
+    ],
+    "parlante": [
+      [
+        1.525,
+        0.392,
+        0.78
+      ],
+      [
+        1.66,
+        0.486,
+        1.208
+      ],
+      0.342
+    ],
+    "rejilla": [
+      [
+        1.88,
+        0.32,
+        0.83
+      ],
+      [
+        1.87,
+        0.486,
+        1.208
+      ],
+      0.287
+    ],
+    "cabina": [
+      [
+        0.747,
+        -0.2375265,
+        0.8993499
+      ],
+      [
+        1.7423456,
+        -0.1890121,
+        0.982618
+      ],
+      0
+    ]
+  },
+  "shared": [
+    "Hardtop / headliner",
+    "Roof / R54 / Header seal LH",
+    "Roof / R54 / Header trim LH",
+    "Roof / R54 / Header bead LH",
+    "Roof / R54 / Header seal RH",
+    "Roof / R54 / Header trim RH",
+    "Roof / R54 / Header bead RH",
+    "Roof / R54 / Rear welt",
+    "Roof / R54 / Moulded side pod",
+    "Roof / R54 / Perimeter bead",
+    "Roof / R54 / Speaker frame",
+    "Roof / R54 / Bright ring",
+    "Roof / R54 / Speaker roll",
+    "Roof / R54 / Cone",
+    "Roof / R54 / Dust cap",
+    "Roof / R54 / Slotted cover",
+    "Roof / R54 / Acoustic backing",
+    "Roof / R54 / Cover screw 01",
+    "Roof / R54 / Cover screw 02",
+    "Roof / R54 / Cover screw 03",
+    "Roof / R54 / Cover screw 04"
+  ],
+  "escenas_vehiculo": 30
+}

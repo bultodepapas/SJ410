@@ -160,3 +160,191 @@
   #viewer:has(#sectionPanel:not([hidden])) :is(#cameras, #openings) { display: none }
   #viewer[data-mode=car]:has(#sectionPanel:not([hidden])) #rail { bottom: 16px }
 }
+
+/* Dos escalas angulares y accesos directos en el mismo control de inspección. */
+#viewer[data-mode=engine] #engineGauge {
+  pointer-events: auto; flex-direction: column; align-items: stretch; gap: 8px;
+  padding: 13px; width: 216px; font-size: 11px
+}
+#shaftReadings, #ignitions, #cycleTools { display: flex; align-items: center; justify-content: space-between; gap: 5px }
+#shaftReadings > div:last-child { text-align: right }
+#shaftReadings span { color: var(--muted) }
+#cycleState { font-size: 13px; border-top: 1px solid var(--line); padding-top: 7px }
+#engineGauge button { font-size: 12px; flex: 1; height: 30px; padding: 0 6px; border-radius: 7px; background: var(--fog) }
+#engineGauge #ignitions button { height:39px; padding:0 2px; flex-direction:column; gap:0 }
+#ignitions small { display:block; font-size:10px; font-weight:550 }
+#engineGauge button:hover, #ignitions button.power { color: white; background: var(--ink) }
+#ignitions button.firing { color: white; background: var(--red) }
+#viewer[data-mode=engine] #heading:has(#sectionPanel:not([hidden])) #engineGauge { display:none }
+@media (max-width:760px) {
+  #viewer[data-mode=engine] #engineGauge { width: 175px; padding: 8px; top: -6px; margin:0; gap:5px }
+  #viewer[data-mode=engine] #engineGauge strong {font-size: 16px}
+  #engineGauge button {font-size:11px; height:26px; padding:0 3px}
+  #cycleState {font-size:11px; padding-top:4px}
+  #viewer[data-mode=engine]:has(#selection:not([hidden])) #engineGauge {visibility:hidden}
+}
+@media (max-height:550px) and (orientation:landscape) {
+  #viewer[data-mode=engine] #engineGauge { position: absolute; top:0; left:calc(100vw - 190px - 2 * var(--edge)); width:166px; padding:7px; gap:4px }
+  #viewer[data-mode=engine] #rail { top:65% }
+}
+
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {
+  margin-top:10px; width:230px; padding:12px; pointer-events:auto;
+  font-size:12px; font-weight:700; font-variant-numeric:tabular-nums
+}
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) .row { justify-content:space-between }
+#gearName { font-size:17px }
+#gearRatio { color:var(--muted); font-size:11px }
+#driveState { color:var(--muted); margin:3px 0 10px }
+#trials, #driveDetail { display:grid; grid-template-columns:repeat(4,1fr); gap:4px }
+#trials {grid-template-columns:repeat(5,1fr)}
+#driveDetail {grid-template-columns:1fr 1fr .75fr; margin-top:8px; border-top:1px solid var(--line); padding-top:8px}
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button { background:var(--fog); height:30px; border-radius:6px; font-size:12px; padding:0 }
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button:hover { background:var(--ink); color:white }
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button[aria-pressed=true] { background:var(--red); color:white }
+#trials button:last-child {font-size:10px}
+.loading :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench), #heading:has(#sectionPanel:not([hidden])) :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {display:none}
+@media(max-width:760px), (max-height:550px) {
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #testRig { width:145px; padding:0 4px }
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) { position:absolute; top:0; right:0; width:182px; padding:7px; margin:0 }
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button {font-size:10px;height:25px}
+  #trials,#driveDetail {gap:3px}
+  #driveDetail {margin-top:5px;padding-top:5px}
+  #driveState {margin:1px 0 6px;font-size:11px}
+  #gearName {font-size:14px}
+  #gearRatio {font-size:10px}
+  #trials button:last-child {font-size:9px}
+  #viewer:has(#selection:not([hidden])) :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {visibility:hidden}
+}
+@media(max-width:370px) and (orientation:portrait) {
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {width:154px}
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #testRig {width:122px; min-width:122px; font-size:10px}
+}
+@media(max-height:550px) and (orientation:landscape) {
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {left:calc(100vw - 190px - 2 * var(--edge))}
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #rail {top:68%}
+}
+#driveOptions {display:grid;grid-template-columns:2fr 3fr;gap:4px;margin-top:7px}
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) #powerRoute {gap:4px}
+:is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) #powerRoute[aria-pressed=true] {color:#07537a;background:#d8effc}
+#powerRoute::before {content:"";border:2px solid currentColor;width:7px;height:7px;border-radius:50%}
+#powerRoute[aria-pressed=true]::before {background:currentColor}
+@media(max-width:760px) {
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {width:min(182px,47vw)}
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #testRig {max-width:calc(51vw - 2 * var(--edge))}
+}
+#shiftGates {display:block;width:100%;height:auto;margin:0 auto 8px;overflow:visible}
+#shiftGates path {fill:none;stroke:#8a9ca6;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#shiftGates .divider {stroke:var(--line);stroke-width:1}
+#shiftGates text {fill:var(--ink);text-anchor:middle;font-size:12px;font-weight:800}
+#shiftGates circle {fill:var(--red);stroke:white;stroke-width:1.5}
+#shiftGates #rangeDot {fill:#0076aa}
+@media (max-width:760px) and (orientation:portrait) {
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #systems {left:0;right:auto;top:133px;height:33px;max-width:39vw}
+  #viewer:is([data-mode=transmission],[data-mode=axles],[data-mode=chain],[data-mode=freewheel],[data-mode=pedals]) #systems span {font-size:11px;max-width:24vw}
+  #shiftGates {position:absolute;right:calc(100% + 2 * var(--edge));top:174px;width:min(145px,39vw);background:white;padding:6px;border-radius:9px}
+  #shiftGates text {font-size:14px}
+}
+@media (max-height:820px) and (min-width:761px) {
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) {width:218px;padding:8px}
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button {height:24px;font-size:11px}
+  #shiftGates {height:46px}
+}
+@media (max-height:550px) and (orientation:landscape) {
+  #shiftGates {display:none}
+  :is(#driveBench,#axleBench,#chainBench,#hubBench,#pedalBench) button {height:21px}
+}
+
+#bridge,#axleTrials,#axleDetail,#rpm {display:grid;gap:4px;grid-template-columns:repeat(2,1fr)}
+#axleTrials,#rpm {grid-template-columns:repeat(3,1fr)}
+#rpm {text-align:center;margin:8px 0;color:var(--muted);font-size:11px}
+#rpm b {display:block;font-size:18px;color:var(--ink)}
+#rpm span:first-child b {color:#006b94}
+#rpm span:last-child b {color:#aa460d}
+#axleBench #axlePlay {width:100%;margin:5px 0;color:white;background:var(--ink)}
+#axleBench #axlePlay:hover {background:#07537a}
+@media(max-width:760px),(max-height:550px) {
+  #axleBench {max-width:182px}
+  #axleBench button {height:22px}
+  #axleBench #axleTrials button {font-size:9px}
+  #rpm {margin:4px 0;font-size:10px;grid-template-columns:1fr 1.25fr 1fr;white-space:nowrap}
+  #rpm b {font-size:14px}
+}
+
+#chainAngle {font-size:15px}
+#chainState,#chainHubs {font-size:11px;color:var(--muted);margin:5px 0}
+#chainTests,#chainTurns,#chainDetail {display:grid;gap:4px;grid-template-columns:repeat(5,1fr)}
+#chainTurns {grid-template-columns:1fr 1fr;color:var(--muted);font-size:11px}
+#chainTurns span {display:flex;justify-content:space-between;padding:2px 6px}
+#chainTurns b {color:var(--ink)}
+#chainDetail {grid-template-columns:repeat(3,1fr)}
+#chainBench #runChain {margin:6px 0;width:100%;background:var(--ink);color:white}
+#chainBench #runChain:hover {background:#07537a}
+@media(max-height:550px),(max-width:760px){
+  #chainBench {max-width:182px}
+  #chainBench button {font-size:10px;height:20px}
+  #chainAngle {font-size:12px}
+  #chainState,#chainHubs,#chainTurns {font-size:10px;margin:3px 0}
+  #chainBench #runChain {margin:3px 0}
+  #chainDetail,#chainTests,#chainTurns {gap:2px}
+}
+
+#hubSide,#hubCommands,#hubTrials,#hubDetail {display:grid;grid-template-columns:1fr 1fr;gap:4px}
+#hubCommands {margin:8px 0}
+#hubCommands button {height:36px;font-size:15px;letter-spacing:.07em}
+#hubCommands #hubFree[aria-pressed=true] {background:#126588}
+#hubStatus {font-size:13px;display:block}
+#hubStroke {font-size:11px;margin:3px 0 9px;color:var(--muted)}
+#hubBench #hubTrials button {background:var(--ink);color:white}
+#hubBench #hubTrials button:hover {background:#07537a}
+#hubBench #hubTrials button:disabled {background:var(--fog);color:var(--muted);opacity:.66;cursor:default}
+#hubDetail {grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:9px;padding-top:9px}
+@media(max-height:550px),(max-width:760px) {
+  #hubBench {max-width:182px}
+  #hubBench button {height:21px;font-size:10px}
+  #hubCommands button {height:25px;font-size:13px}
+  #hubStatus {font-size:11px}
+  #hubStroke {margin:3px 0 6px;font-size:10px}
+  #hubDetail {margin-top:6px;padding-top:6px;gap:2px}
+}
+
+@media (max-width:760px) and (orientation:portrait) {
+  #driveBench button {height:21px}
+  #driveBench #driveOptions {margin-top:4px}
+}
+@media (max-height:550px) and (orientation:landscape) {
+  #viewer #driveBench {width:182px;padding:6px}
+  #driveBench button {height:19px;font-size:10px}
+}
+@media (max-width:370px) {
+  #driveBench button {font-size:9px}
+  #driveBench #gearRatio {font-size:9px}
+}
+
+#pedalBench .pedalLine {display:grid;grid-template-columns:auto 1fr;gap:1px 5px;align-items:center}
+#pedalBench .pedalLine span {font-size:10px;text-align:right;color:var(--muted)}
+#pedalBench input {width:100%;grid-column:1/-1;height:21px;accent-color:var(--red);cursor:pointer}
+#pedalBench .pedalLine button,#releasePedals {padding:0 7px;height:24px;font-size:11px}
+#pedalBench .row {margin:6px 0}
+#pedal-stop {color:var(--muted);font-size:11px}
+#pedal-stop[data-lit=true] {color:var(--red)}
+#pedalViews {display:grid;grid-template-columns:repeat(3,1fr);gap:3px;border-top:1px solid var(--line);padding-top:7px}
+#pedalViews button {height:25px;font-size:11px}
+@media(max-width:760px),(max-height:550px) {
+  #viewer #pedalBench {max-width:180px;padding:6px}
+  #pedalBench .pedalLine button,#pedalBench button,#pedalViews button {height:19px;font-size:10px;padding:0 3px}
+  #pedalBench .pedalLine span,#pedal-stop {font-size:9px}
+  #pedalBench input {height:18px}
+  #pedalBench .row {margin:4px 0}
+  #pedalViews {padding-top:4px}
+}
+#pedalBench[data-brakes=true] .pedalLine:not(:has(#press-b)) {display:none}
+#brakeDetail {font-size:11px;margin:3px 0 7px}
+#brakeDetail button {padding:0 7px;height:25px}
+#brakeDetail button:disabled {opacity:.56;cursor:default}
+#brakeState {font-weight:700}
+#brakeGap {font-variant-numeric:tabular-nums;color:var(--muted)}
+@media(max-width:760px),(max-height:550px){
+  #brakeDetail {font-size:9px}
+  #brakeDetail button {height:20px;font-size:9px;padding:0 4px}
+}

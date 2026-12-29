@@ -1,0 +1,207 @@
+{
+  "scene": "R63 / 33 · Suspensión",
+  "camera": "Suspensión · trasera",
+  "frame": 31,
+  "views": {
+    "union": [
+      [
+        2.279,
+        -0.893,
+        0.047
+      ],
+      [
+        2.529,
+        -0.435,
+        0.075
+      ],
+      0.303
+    ],
+    "interior": [
+      [
+        2.516,
+        -0.336,
+        0.05
+      ],
+      [
+        2.535,
+        -0.435,
+        0.073
+      ],
+      0.268
+    ],
+    "perfil": [
+      [
+        2.53,
+        -1.35,
+        0.077
+      ],
+      [
+        2.53,
+        -0.435,
+        0.077
+      ],
+      0.286
+    ],
+    "cuna": [
+      [
+        2.311,
+        -0.71,
+        -0.054
+      ],
+      [
+        2.512,
+        -0.435,
+        0.113
+      ],
+      0.175
+    ],
+    "bajos": [
+      [
+        2.866,
+        -0.568,
+        -0.386
+      ],
+      [
+        2.528,
+        -0.435,
+        0.06
+      ],
+      0.301
+    ],
+    "paquete": [
+      [
+        2.823,
+        -2.54,
+        0.179
+      ],
+      [
+        2.045,
+        -0.422,
+        0.088
+      ],
+      1.4
+    ],
+    "trasera": [
+      [
+        1.176,
+        -1.239,
+        -0.437
+      ],
+      [
+        2.115,
+        0,
+        0.083
+      ],
+      1.971
+    ],
+    "eje": [
+      [
+        2.183,
+        0,
+        0.054
+      ],
+      [
+        2.032,
+        0,
+        0.054
+      ],
+      1.456
+    ],
+    "chasis": [
+      [
+        4.39,
+        -4.345,
+        2.078
+      ],
+      [
+        1.07,
+        0,
+        0.09
+      ],
+      3.85
+    ],
+    "frente": [
+      [
+        -2.547,
+        -1.343,
+        -0.664
+      ],
+      [
+        0.007,
+        0,
+        0.095
+      ],
+      1.98
+    ],
+    "planta": [
+      [
+        1.04,
+        0,
+        4
+      ],
+      [
+        1.04,
+        0,
+        0.13
+      ],
+      3.62
+    ]
+  },
+  "sha256": "9153084f1c5bcd864634364e281ce0d9a8a72986324cdaca58084733ee5ca2ab",
+  "size": 10414193,
+  "shared": [
+    "Frame eye.002",
+    "Frame eye.003",
+    "Hex fastener.193",
+    "Hex fastener.195",
+    "Hex fastener.212",
+    "Hex fastener.214",
+    "Pivot shaft.013",
+    "Pivot shaft.014",
+    "Pivot shaft.020",
+    "Pivot shaft.021",
+    "R63 / RL / Cartela 1",
+    "R63 / RL / Cartela 2",
+    "R63 / RL / Larguero 1",
+    "R63 / RL / Larguero 2",
+    "R63 / RL / Retorno 1",
+    "R63 / RL / Retorno 2",
+    "R63 / RR / Cartela 1",
+    "R63 / RR / Cartela 2",
+    "R63 / RR / Larguero 1",
+    "R63 / RR / Larguero 2",
+    "R63 / RR / Retorno 1",
+    "R63 / RR / Retorno 2",
+    "RL / 09305-13002 frame bush",
+    "RL / 09305-13002 frame bush.001",
+    "RL / 09305-13002 moving bush",
+    "RL / 09305-13002 moving bush.001",
+    "RL / shackle cheek",
+    "RL / shackle cheek.001",
+    "RL / socket band",
+    "RL / socket cheek",
+    "RL / socket cheek.001",
+    "RL / socket seam",
+    "RL / socket seam.001",
+    "RL / top weld pad",
+    "RR / 09305-13002 frame bush",
+    "RR / 09305-13002 frame bush.001",
+    "RR / 09305-13002 moving bush",
+    "RR / 09305-13002 moving bush.001",
+    "RR / shackle cheek",
+    "RR / shackle cheek.001",
+    "RR / socket band",
+    "RR / socket cheek",
+    "RR / socket cheek.001",
+    "RR / socket seam",
+    "RR / socket seam.001",
+    "RR / top weld pad",
+    "Rolled eye.005",
+    "Rolled eye.007",
+    "Washer.193",
+    "Washer.195",
+    "Washer.212",
+    "Washer.214"
+  ],
+  "escenas_vehiculo": 39
+}

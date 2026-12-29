@@ -10,7 +10,7 @@ for (let n = 0; n < 5; n++) {
   const path = 'views/' + n + '.png'
   assets[path] = data(path, 'image/png')
 }
-for (const file of ['sj413q', 'parts', 'internals', 'starter', 'thread', 'wipers', 'oil', 'air', 'cooling', 'fender', 'piston', 'combustion']) {
+for (const file of ['sj413q', 'espirales', 'parts', 'internals', 'starter', 'thread', 'wipers', 'oil', 'air', 'cooling', 'fender', 'piston', 'combustion', 'escape', 'alternador', 'engine', 'caja64', 'axles', 'chain', 'freewheel', 'frenos68']) {
   const path = 'model/' + file + '.glb'
   assets[path] = data(path, 'model/gltf-binary')
 }

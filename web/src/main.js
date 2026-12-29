@@ -6,10 +6,21 @@ import {
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
   Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2, Gauge, StepBack, StepForward, Repeat,
+  SlidersHorizontal, Pipette, Link,
 } from 'lucide'
+import { configurator } from './configurator.js'
+import { bullbarPieces } from './bullbar.js'
+import { bodyPaint } from './paint.js'
+import { mountSuspension } from './suspension.js'
 import { indexVehicle, inspection } from './pieces.js'
 import { sectionControls } from './section.js'
 import { advance, engineLabel, pistonGauge } from './engine.js'
+import { pedalPanel } from './pedals.js'
+import { hubPanel } from './freewheel.js'
+import { powertrain, chainPanel, addTyres } from './chain.js'
+import { axlePanel } from './axles.js'
+import { transmissionPanel, traceDrive, trialAt } from './driveline.js'
+import { cycleDisplay, ignitionAngle, accessories } from './cycle.js'
 import { offsetAt, relativeOffsetAt } from './explosion.js'
 import { rearOpening } from './tailgate.js'
 import { setupWipers } from './wipers.js'
@@ -33,19 +44,27 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
+createIcons({ icons: { SlidersHorizontal, Pipette, Link, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
   Gauge, StepBack, StepForward, Repeat, EyeOff, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, pieces, section, pointerDown
+let cycles = 0, chosenPlug = 1
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
 let tail = 0, tailTarget = 0
 let needsFrame = false
 const parts = () => mode === 'parts'
 const rigBars = $$('#pistons span')
 const rigs = {
-  engine: { start: 31, span: 120, seconds: 5, eye: [-.48,.27,1] },
+  engine: { start: 1, span: 360, seconds: 12, eye: [-.51,.32,1] },
+  pedals: { start: 1, span: 360, seconds: 12, eye: [1,.18,.19] },
+  freewheel: { start: 1, span: 480, seconds: 16, eye: [.19,.13,1] },
+  chain: { start: 1, span: 4000, seconds: 4000/30, eye: [-.41,.97,1] },
+  axles: { start: 1, span: 480, seconds: 20, eye: [.54,.28,-.14] },
+  transmission: { start: 1, span: 800, seconds: 800/24, eye: [-.6,.98,1] },
   internals: { start: 31, span: 120, seconds: 5, eye: [-.35,.55,1] },
+  alternador: { probe: 'shell52', axis: 'x', travel: 'Protector', start: 1, span: 240, seconds: 10, eye: [-.58,.37,1] },
+  escape: { probe: 'top49', axis: 'y', travel: 'Escudo', start: 1, span: 240, seconds: 10, eye: [-.42,.42,1] },
   combustion: { probe: 'thermo', axis: 'y', sign: -1, travel: 'Termostato', start: 1, span: 240, seconds: 10, eye: [-.16,.94,1] },
   piston: { start: 1, span: 240, seconds: 10, eye: [-1.15,.37,1] },
   starter: { probe: 'pinion', axis: 'x', travel: 'Avance', start: 505, span: 15, seconds: 5, eye: [1,.40,-.55] },
@@ -58,7 +77,8 @@ const rigs = {
 }
 const inside = () => Object.hasOwn(rigs, mode)
 const millimeters = new Intl.NumberFormat('es-CO',{ minimumFractionDigits: 2, maximumFractionDigits: 2 })
-const groups = () => mode === 'engine' ? active.engine : inside() ? active.systems : active.scene.children
+const groups = () => mode === 'engine' ? active.engine : inside() ? active.systems :
+  active.configuration?.rack === false ? active.withoutRack : active.scene.children
 const visible = () => groups().filter(group => group.visible)
 const setPressed = (el, value) => el.setAttribute('aria-pressed', String(value))
 
@@ -94,7 +114,58 @@ cameras.forEach(([label], index) => {
   $('#cameras').append(button)
 })
 
+const config = configurator({
+  onOpen() {
+    openPanel(false)
+    section.collapse()
+    clearSelection()
+    spin(false)
+    if (mode === 'exploded') pause()
+  },
+  layout: () => view.layout(),
+  focus(axes) {
+    spin(false)
+    section.close()
+    clearSelection()
+    for (const group of groups()) group.visible = !axes || group.userData.id === 'axles'
+    visibilityChanged(false)
+    setView(axes ? -1 : 0)
+    view.fit(axes ? [-.64,.63,1] : cameras[0][1])
+  },
+  async prepare() {
+    const vehicle = active
+    const extra = await loader.loadAsync(asset('model/espirales.glb'))
+    vehicle.suspension = mountSuspension(vehicle, extra.scene)
+  },
+  apply(options) {
+    const previous = active.configuration
+    const rackChanged = (previous?.rack ?? true) !== options.rack
+    const all = visible().length === groups().length
+    active.configuration = options
+    active.paint(options.paint)
+    if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs) {
+      clearSelection()
+      if (rackChanged) {
+        active.rack.visible = options.rack && all
+        if (!visible().length) {
+          groups().forEach(g => { g.visible = true })
+          view.fit(cameras[0][1])
+        }
+        buildPanel()
+      }
+      const excluded = new Set(options.bullbar ? [] : active.guard)
+      active.suspension?.(options.springs === 'r75', excluded)
+      pieces.exclude(excluded)
+      lamps.equipment(options)
+      section.reframe()
+      view.ground(mode === 'exploded' || visible().length !== groups().length)
+    }
+    view.invalidate()
+  },
+})
+
 function openPanel(show) {
+  if (show) config.close()
   lamps?.close()
   if (show) section.collapse()
   $('#systems').setAttribute('aria-expanded', String(show))
@@ -105,6 +176,7 @@ function openPanel(show) {
 function syncPanel() {
   const shown = visible()
   const count = shown.length
+  config.setAxles(count === 1 && shown[0].userData.id === 'axles')
   const hidden = pieces.hidden.size
   $('#showAll').disabled = count === groups().length && !hidden
   $('#mechanics').hidden = inside() || parts()
@@ -147,6 +219,7 @@ function buildPanel() {
     const eye = document.createElement('button')
     eye.onclick = () => {
       clearSelection()
+      if(mode==='axles') axles.reset()
       group.visible = !group.visible
       if (group.visible) pieces.refresh(group)
       visibilityChanged(true)
@@ -165,6 +238,7 @@ function visibilityChanged(refit = true) {
 }
 
 function isolate(group) {
+  if(mode==='axles') axles.reset()
   clearSelection()
   if (!group) pieces.reset()
   groups().forEach(g => { g.visible = !group || group === g })
@@ -196,6 +270,12 @@ function inspect(hit) {
   $('#selection strong').textContent = mode === 'engine' ? engineLabel(name) : name
   $('#selection strong').title = name
   $('#selection').hidden = false
+  const wheelBrake = /^(Brake disc|Brake drum|Caliper|Front friction pad|Steel backing plate|Curved lining|Wheel cylinder|Brake hose|Master tube)/.test(name)
+  $('#openPedals').value = wheelBrake ? 'lines' : 'board'
+  $('#openPedals').textContent = wheelBrake ? 'Frenos' : 'Pedales'
+  $('#openPedals').hidden = inside() || !wheelBrake && !/^(Pedal|R26 \/ (Accelerator|Clutch|Brake)|Clutch cable|Throttle cable|Master pushrod)/.test(name)
+  $('#openHub').value = mesh.userData.corner || group.userData.id.toUpperCase()
+  $('#openHub').hidden = !['fl','fr'].includes(group.userData.id) && !(mode==='chain' && mesh.userData.corner?.startsWith('F'))
   const solo = visible().length === 1
   $('#isolate').textContent = solo ? 'Ver todo' : 'Aislar grupo'
   controlName($('#isolate'), solo ? 'Ver todo' : 'Aislar grupo ' + label)
@@ -260,7 +340,11 @@ function toggleDoors(open) {
   setPressed($('#doors'), open)
 }
 
+let engagementEnd = null
+let afterRoll = null
 function pause() {
+  afterRoll = null
+  engagementEnd = null
   playing = false
   $('#play').replaceChildren(icon(Play))
   controlName($('#play'), inside() ? 'Reproducir mecanismos' : 'Reproducir despiece')
@@ -271,10 +355,21 @@ function separate(t) {
   $('#distance').value = Math.round(t*(inside() ? rigs[mode].span : 100))
   $('#motion output').value = inside() ? 'F' + (rigs[mode].start + Math.round(t*rigs[mode].span)) : Math.round(t*100) + ' %'
   if (inside()) {
+    if(mode==='pedals')return pedals.frame(t)
     active.action.time = t * active.animations[0].duration
     active.mixer.update(0)
+    if (mode === 'freewheel') manualHubs.update(t,active.scene)
+    if (mode === 'chain') chainReadout(active.sync(t))
+    if (mode === 'axles') axles.frame(1+Math.round(t*480))
+    if (mode === 'transmission') {
+      const frame=1+Math.round(t*800)
+      driveReadout(frame,active.scene)
+      active.trace(frame,$('#powerRoute').getAttribute('aria-pressed')==='true')
+    }
     if (mode === 'engine') {
       $('#degrees').textContent = Math.round(t * 720) + '°'
+      accessories(active.cycle.parts, cycles+t)
+      active.cycle.update(720*t)
       active.gauge.forEach((read, i) => rigBars[i].style.setProperty('--height', read()))
     }
     if (mode === 'cooling') {
@@ -293,7 +388,8 @@ function separate(t) {
     active.action.time = Math.min(active.animations[0].duration, (13 + 52*t)/24)
     active.mixer.update(0)
   } else {
-    for (const group of groups()) {
+    // También mover la parrilla desmontada por si se vuelve a montar a mitad del despiece.
+    for (const group of active.scene.children) {
       group.position.fromArray(offsetAt(group.userData.id, t))
       for (const branch of group.children) {
         if (branch.name.startsWith(group.userData.id + '_')) branch.position.fromArray(relativeOffsetAt(branch.name, t))
@@ -309,8 +405,9 @@ function display(gltf) {
   const hardware = parts()
   if (hardware) hardwareFinish(active.scene)
   if (inside() && !active.systems) active.systems = internalSystems(active.scene)
+  if (mode === 'transmission') active.trace ??= traceDrive(active.systems)
   if (mode === 'wipers' && !active.arm) setupWipers(active)
-  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender','piston','combustion'].includes(mode), mode)
+  view.setup(active.scene, hardware || ['thread','oil','air','cooling','fender','piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode), mode)
   if (inside()) view.controls.minDistance = .025
   if ((hardware || inside()) && !active.action) {
     active.mixer = new AnimationMixer(active.scene)
@@ -324,6 +421,7 @@ function display(gltf) {
     const id = rigs[mode].probe
     const group = active.systems.find(g => g.userData.id === id)
     let root = group.meshes[0]
+    if (mode === 'escape') root = group.meshes.find(m=>m.userData.part==='Escudo superior')
     if (mode === 'combustion') root = group.meshes.find(m=>m.userData.part==='Plato de cierre')
     if (mode === 'starter') root = group.meshes.find(m=>m.userData.part==='Piñón')
     while (root.parent !== active.scene) root = root.parent
@@ -333,13 +431,28 @@ function display(gltf) {
   }
   $('#travel').hidden = !active.probe && !active.arm && mode !== 'cooling'
   if (mode === 'engine') {
-    active.engine ??= active.systems.filter(g => ['pistons','valves','timing'].includes(g.userData.id))
+    active.engine = active.systems
+    active.cycle ??= cycleDisplay(active.engine)
+    cycles = 0
+    chosenPlug = 1
     active.gauge ??= pistonGauge(active.engine[0], active.animations[0])
     for (const group of active.systems) group.visible = active.engine.includes(group)
   } else groups().forEach(g => { g.visible = true })
-  if (car || mode === 'exploded') active.index ??= indexVehicle(active.scene)
+  if (car || mode === 'exploded') {
+    active.index ??= indexVehicle(active.scene)
+    active.paint ??= bodyPaint(active.scene)
+    active.guard ??= bullbarPieces(active.index)
+    active.rack ??= active.scene.children.find(g => g.userData.id === 'rack')
+    active.withoutRack ??= active.scene.children.filter(g => g !== active.rack)
+  }
   pieces = inspection(groups(), active.index)
+  config.show(car || mode === 'exploded')
   $('#engineGauge').hidden = mode !== 'engine'
+  $('#pedalBench').hidden = mode !== 'pedals'
+  $('#hubBench').hidden = mode !== 'freewheel'
+  $('#chainBench').hidden = mode !== 'chain'
+  $('#axleBench').hidden = mode !== 'axles'
+  $('#driveBench').hidden = mode !== 'transmission'
   $('#speed').value = '1'
   setPressed($('#repeat'), mode === 'engine')
   direction = 1
@@ -360,10 +473,10 @@ function display(gltf) {
   $('#panel h2').textContent = hardware ? 'Herrajes de puerta' : 'Sistemas'
   $('#subtitle').hidden = inside() && mode !== 'engine'
   $('#subtitle').innerHTML = hardware ? 'Puerta delantera izquierda' : initialSubtitle
-  if (mode === 'engine') $('#subtitle').textContent = 'Motor · 4 cilindros'
+  if (mode === 'engine') $('#subtitle').textContent = 'Motor · 4 tiempos'
   $('#testRig').hidden = !inside() || mode === 'engine'
   if (inside() && mode !== 'engine') $('#testRig').value = mode
-  $('#motion label').textContent = mode === 'engine' ? 'Ciclo' : mode === 'starter' ? 'Cámara lenta' : inside() ? 'Movimiento' : 'Separación'
+  $('#motion label').textContent = ['transmission','axles','chain','freewheel','pedals'].includes(mode) ? 'Ensayo' : mode === 'engine' ? 'Ciclo' : mode === 'starter' ? 'Cámara lenta' : inside() ? 'Movimiento' : 'Separación'
   $('#distance').max = inside() ? rigs[mode].span : 100
   $('#motion').hidden = car
   $('#cameras').hidden = !car
@@ -373,6 +486,27 @@ function display(gltf) {
   $('#viewer').dataset.mode = mode
   setView(0)
   buildPanel()
+  if (mode === 'pedals') {
+    pedals.open(active,initialPedalView)
+    initialPedalView='board'
+    separate(0)
+    return
+  }
+  if (mode === 'freewheel') {
+    separate(0)
+    manualHubs.open(preferredHub)
+    return
+  }
+  if (mode === 'chain') {
+    separate(2960/4000)
+    view.fit(rigs.chain.eye,false)
+    return
+  }
+  if (mode === 'axles') {
+    axles.open(active.animations[0])
+    separate(120/480)
+    return
+  }
   separate(0)
   if (mode === 'engine' && !reduced.matches) startPlayback(1)
   if (mode === 'exploded') {
@@ -387,10 +521,11 @@ function display(gltf) {
     view.detail(rigs.starter.eye, center, small.matches ? .245 : .145)
     return
   }
-  // Reservar el espacio de los aros y el bulón durante toda la extracción.
-  if (mode === 'piston') {
-    separate(111 / rigs.piston.span)
-    view.fit(rigs.piston.eye, false)
+  // Encuadrar el despiece completo antes de volver a la posición inicial.
+  if (mode === 'piston' || mode === 'escape' || mode === 'alternador') {
+    separate((mode === 'piston' ? 111 : 120) / rigs[mode].span)
+    if (mode === 'alternador') view.rememberExpanded()
+    view.fit(rigs[mode].eye, false)
     separate(0)
     return
   }
@@ -398,7 +533,9 @@ function display(gltf) {
 }
 
 async function load(next) {
+  if(mode==='axles') axles.reset()
   const token = ++request
+  config.show(false)
   if (active) {
     clearSelection()
     pieces.reset()
@@ -408,7 +545,7 @@ async function load(next) {
   mode = next
   openPanel(false)
   needsFrame = false
-  const file = mode === 'engine' ? 'internals' : parts() || inside() ? mode : 'sj413q'
+  const file = parts() || inside() ? mode : 'sj413q'
   $$('nav button').forEach(el => setPressed(el, el.dataset.mode === (inside() && mode !== 'engine' ? 'internals' : mode)))
   $('#viewer').classList.add('loading')
   $('#loader').hidden = false
@@ -417,10 +554,26 @@ async function load(next) {
   $('progress').hidden = false
   $('progress').removeAttribute('value')
   try {
-    if (!cache.has(file)) cache.set(file, loader.loadAsync(asset('model/' + file + '.glb'), event => {
-      if (mode === next && event.total) $('progress').value = event.loaded / event.total
-    }))
-    const gltf = await cache.get(file)
+    function model(name) {
+      if (!cache.has(name)) cache.set(name,loader.loadAsync(asset('model/' + (name==='transmission'?'caja64':name==='pedals'?'frenos68':name) + '.glb'), event=>{
+        if(mode === next && name===file && event.total)$('progress').value=event.loaded/event.total
+      }).catch(error=>{cache.delete(name);throw error}))
+      return cache.get(name)
+    }
+    if(file==='chain' && !cache.has('powertrain')){
+      const inputs=['chain','engine','transmission','sj413q','freewheel'].map(model)
+      cache.set('powertrain',Promise.all(inputs).then(parts=>powertrain(...parts))
+        .catch(error=>{cache.delete('powertrain');throw error}))
+    }
+    if(file==='freewheel' && !cache.has('manualHubs')){
+      cache.set('manualHubs',Promise.all([model('freewheel'),model('sj413q')]).then(([raw,vehicle])=>{
+        const scene=raw.scene.clone(true)
+        addTyres(scene,vehicle)
+        return {scene,animations:raw.animations}
+      }).catch(error=>{cache.delete('manualHubs');throw error}))
+    }
+    const gltf=file==='chain' ? await cache.get('powertrain') :
+      file==='freewheel' ? await cache.get('manualHubs') : await model(file)
     if (file === 'sj413q' && !circuitViewer) {
       // Instantánea armada antes de aplicar las aperturas o el despiece.
       circuitViewer = wireViewer(gltf.scene.clone())
@@ -471,11 +624,15 @@ function loop(now) {
     if (playing) {
       const duration = parts() ? 52/24 : inside() ? rigs[mode].seconds : 3.5
       const next = advance(distance, direction, dt * Number($('#speed').value) / duration,
-        $('#repeat').getAttribute('aria-pressed') === 'true', mode === 'engine')
+        engagementEnd === null && $('#repeat').getAttribute('aria-pressed') === 'true', ['engine','transmission','axles','chain','freewheel','pedals'].includes(mode))
+      if (mode === 'engine' && !next.stop && direction*(next.t-distance)<0) cycles += direction
       direction = next.direction
-      separate(next.t)
-      if (next.stop) {
+      const engaged = engagementEnd !== null && next.t >= engagementEnd
+      separate(engaged ? engagementEnd : next.t)
+      if (next.stop || engaged) {
+        const resume = afterRoll
         pause()
+        resume?.()
         if (parts()) view.ground(visible().length !== groups().length)
       }
       needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
@@ -486,6 +643,8 @@ function loop(now) {
       needsFrame = false
     }
     if (mode === 'car' || mode === 'exploded') lamps?.tick(now)
+    if(mode==='pedals')pedals.tick(dt)
+    if(mode==='axles' && axles.tick(dt,reduced.matches)) view.invalidate()
     section.tick(dt)
     view.draw(dt)
   }
@@ -544,13 +703,24 @@ $('#systems').onclick = () => openPanel($('#panel').hidden)
 $('#closePanel').onclick = () => { openPanel(false); $('#systems').focus() }
 $('#isolate').onclick = () => isolate(visible().length === 1 ? null : selected)
 $('#clear').onclick = clearSelection
+let preferredHub='FL'
+let initialPedalView='board'
+$('#openPedals').onclick=()=>{
+  initialPedalView=$('#openPedals').value
+  load('pedals')
+}
+$('#openHub').onclick = ()=>{
+  preferredHub=$('#openHub').value==='FR'?'FR':'FL'
+  load('freewheel')
+}
 $('#hidePiece').onclick = hidePiece
 $('#undoHidden').onclick = () => {
   clearSelection()
   pieces.undo()
+  if (active.configuration?.rack === false) active.rack.visible = false
   visibilityChanged(false)
 }
-$('#lamps').addEventListener('click', () => section.collapse())
+$('#lamps').addEventListener('click', () => { config.close(); section.collapse() })
 $('#repeat').onclick = e => setPressed(e.currentTarget, e.currentTarget.getAttribute('aria-pressed') !== 'true')
 function scrub(by = 0) {
   const slider = $('#distance')
@@ -560,13 +730,199 @@ function scrub(by = 0) {
   needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
   if (by && parts()) view.ground(visible().length !== groups().length)
 }
+$('#engage').onclick = () => {
+  const {span} = rigs.transmission
+  const {start, engaged} = trialAt(1+Math.round(distance*span))
+  // En baja también se observa el cruce lateral al terminar 4H.
+  separate((start===641 ? 631 : start-1)/span)
+  engagementEnd = (engaged-1)/span
+  startPlayback(1)
+}
+$('#powerRoute').onclick = event=>{
+  const button=event.currentTarget
+  const show=button.getAttribute('aria-pressed')!=='true'
+  setPressed(button,show)
+  active.trace(1+Math.round(distance*800),show)
+  view.invalidate()
+}
+const pedals=pedalPanel(pause,({show,eye,cabin})=>{
+  section.close()
+  clearSelection()
+  pieces.reset()
+  for(const g of groups())for(const mesh of g.meshes)mesh.visible=show(mesh.userData)
+  // Encuadrar el área de los pies sin que la longitud del piso aleje la cámara.
+  const floor=cabin && groups().find(g=>g.userData.id==='foot66')
+  if(floor)floor.visible=false
+  view.fit(eye,false)
+  if(floor)floor.visible=true
+  visibilityChanged(false)
+},()=>view.invalidate(),reduced)
+const manualHubs=hubPanel((from,to,resume)=>{
+  pause()
+  direction=1
+  separate((reduced.matches && !resume && to-from<=60?to:from)/480)
+  if(distance<to/480){
+    engagementEnd=to/480
+    afterRoll=resume
+    startPlayback(1)
+  }else resume?.()
+},({show,eye})=>{
+  section.close()
+  clearSelection()
+  pieces.reset()
+  for(const g of groups())for(const mesh of g.meshes)mesh.visible=show(mesh.userData)
+  visibilityChanged(false)
+  view.fit(eye,false)
+})
+const chainReadout=chainPanel((step,play)=>{
+  pause()
+  direction=1
+  separate((play && step===2800 ? 2765 : step)/4000)
+  if(play){
+    engagementEnd=(step+399)/4000
+    startPlayback(1)
+  }
+},detail=>{
+  section.close()
+  clearSelection()
+  pieces.reset()
+  const scopes={
+    cycle:[['pistons','valves','spark53','timing','distributor53'],[-.28,.38,1]],
+    valves:[['valves','pistons'],[-.17,.24,1]],
+    timing:[['timing','accessory53','charging53'],[-1,.14,.23]],
+    clutch:[['clutch56','release56'],[1,.35,.64]],
+    box:[['gear56','select56','manual57'],[-.22,.48,1]],
+    range:[['transfer56','range57'],[-.65,.33,-1]],
+    axle:[['front56','rear56','half56','prop56','wheels61','hubBody','hubCam','hubAxle','hubSpring','hubRing'],[-.44,1,.75]],
+    hubs:[['hubCam','hubSpring','hubAxle','hubRing'],[1,.34,-.35]],
+    all:[null,rigs.chain.eye]
+  }
+  const [ids,eye]=scopes[detail]
+  for(const group of groups()){
+    group.visible=!ids||ids.includes(group.userData.id)
+    if(detail==='hubs' && group.visible)for(const m of group.meshes)
+      m.visible=m.userData.corner==='FL'
+  }
+  visibilityChanged(false)
+  view.fit(eye,false)
+})
+const axles = axlePanel((step,play)=>{
+  pause()
+  direction=1
+  separate(step/480)
+  if(play) {
+    engagementEnd=(step+79)/480
+    startPlayback(1)
+  }
+},({show,eye,withdraw})=>{
+  section.close()
+  clearSelection()
+  pieces.reset()
+  let tip
+  for(const g of groups()) for(const mesh of g.meshes) {
+    mesh.visible=show(mesh.userData)
+    if(withdraw && mesh.visible && mesh.userData.family==='shaft'){
+      tip=mesh
+      tip.position.z=-.036
+    }
+  }
+  visibilityChanged(false)
+  view.fit(eye,false)
+  axles.frame(1+Math.round(distance*480))
+  return tip
+})
+const driveReadout = transmissionPanel(frame=>{
+  pause()
+  direction = 1
+  separate((frame-1)/800)
+}, detail=>{
+  section.close()
+  clearSelection()
+  pieces.reset()
+  const scopes = {
+    needles: [['gear56'],[-.36,.46,1]],
+    double: [['transfer56'],[.42,.54,1]],
+    synchro: [['gear56','select56'],[.43,.19,1]],
+    shifts: [['manual57','gear56','select56'],[.47,.39,1]],
+    range: [['range57','transfer56'],[.55,.38,-1]],
+    lock: [['select56'],[.12,1,.25]],
+    clutch: [['clutch56','release56'],[1,.35,.64]],
+    disc: [['clutch56'],[1,.26,.46]],
+    gear: [['gear56','select56'],[-.22,.48,1]],
+    low: [['transfer56'],[-.65,.33,-1]],
+    prop: [['prop56'],[-.47,.86,1]],
+    shafts: [['front56','rear56','half56'],[-.32,1,.64]],
+    front: [['front56'],[.69,.38,1]],
+    axle: [['rear56'],[-.69,.38,-1]],
+    all: [null,rigs.transmission.eye],
+  }
+  const [keys,eye]=scopes[detail]
+  for (const group of groups()) group.visible=!keys || keys.includes(group.userData.id)
+  const filter={
+    needles:/^(Punta piloto|Aguja |Aro |Eje secundario)/,
+    double:/^(Perno fijo|Aguja doble|Aro doble|Arandela de empuje|Placa de retención|Intermedio doble)/,
+    synchro:/^(Núcleo 12|Dientes de acople 12|Dientes del manguito 12|Estriado 12|Anillo de bloqueo 12|Cono 12|Collar 12|Conducida [12]|Horquilla 12)/
+  }[detail]
+  if(filter) for(const group of groups())if(keys.includes(group.userData.id)){
+    for(const mesh of group.meshes)mesh.visible=filter.test(mesh.userData.part)
+  }
+  if (detail==='lock') {
+    for(const m of groups().find(g=>g.userData.id==='select56').meshes)
+      m.visible=/^(Selector |Casquillo |Labio |Base de cuna |Guía |Bola |Resorte |Tapón |Pasador )/.test(m.userData.part)
+  }
+  if (detail==='disc') {
+    const carrier=groups().find(g=>g.userData.id==='clutch56')
+    for (const m of carrier.meshes) {
+      m.visible = m.userData.part!=='Plato de presión' && !/volante|fricción|Corona de arranque/i.test(m.userData.part)
+    }
+  }
+  visibilityChanged(false)
+  view.fit(eye,false)
+})
+function motorStep(angle) {
+  pause()
+  section.close()
+  clearSelection()
+  cycles = 0
+  separate(angle/720)
+  direction = 1
+}
+for (const button of $$('#ignitions button')) button.onclick = () => {
+  chosenPlug = Number(button.value)
+  motorStep(ignitionAngle(chosenPlug))
+  isolate(null)
+  view.fit(rigs.engine.eye, false)
+}
+$('#alignMarks').onclick = () => {
+  chosenPlug = 4
+  motorStep(360)
+  isolate(groups().find(g=>g.userData.id==='timing'))
+  view.fit([-1,.015,.005],false)
+}
+$('#detailSpark').onclick = () => {
+  const firing = $('#ignitions .firing')
+  if (firing) chosenPlug = Number(firing.value)
+  motorStep(ignitionAngle(chosenPlug))
+  isolate(groups().find(g=>g.userData.id==='spark53'))
+  const gap = active.cycle.parts.get('Arco '+chosenPlug).getWorldPosition(new Vector3())
+  view.controls.minDistance = .004
+  view.detail([.09,-1.24,1],gap,.013)
+}
+$('#fullEngine').onclick = () => {
+  pause()
+  section.close()
+  clearSelection()
+  isolate(null)
+  view.controls.minDistance = .025
+  view.fit(rigs.engine.eye,false)
+}
 $('#previousFrame').onclick = () => scrub(-1)
 $('#nextFrame').onclick = () => scrub(1)
 $('#distance').oninput = () => scrub()
 $('#distance').onchange = () => { if (parts()) view.ground(visible().length !== groups().length) }
 $('#play').onclick = () => {
   if (playing) return pause()
-  if (mode === 'engine' && distance === 1) separate(0)
+  if (['engine','transmission','axles','chain','freewheel','pedals'].includes(mode) && distance === 1) separate(0)
   startPlayback(distance === 1 ? -1 : distance === 0 ? 1 : direction)
 }
 $('#help').onclick = () => $('#info').showModal()
@@ -586,7 +942,11 @@ canvas.addEventListener('pointerdown', e => {
 })
 canvas.addEventListener('pointerup', e => {
   if (!active || !pointerDown) return
-  if (Math.hypot(e.clientX-pointerDown[0],e.clientY-pointerDown[1]) < 5) inspect(view.pick(e))
+  if (Math.hypot(e.clientX-pointerDown[0],e.clientY-pointerDown[1]) < 5) {
+    const hit = view.pick(e)
+    config.close()
+    inspect(hit)
+  }
   pointerDown = null
 })
 document.addEventListener('keydown', e => {
@@ -596,7 +956,8 @@ document.addEventListener('keydown', e => {
     if (e.key.toLowerCase() === 'c') section.enabled ? section.close() : $('#section').click()
   }
   if (e.key === 'Escape') {
-    if (!$('#lamp-panel').hidden) lamps.close()
+    if (config.opened) $('#configClose').click()
+    else if (!$('#lamp-panel').hidden) lamps.close()
     else if (!$('#panel').hidden) openPanel(false)
     else if (selected) clearSelection()
     else if (section.enabled) section.close()
@@ -622,8 +983,9 @@ canvas.addEventListener('keydown', e => {
 
 let lastFrame = performance.now()
 try {
-  view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'))
+  view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'), $('#configPanel'))
   section = sectionControls(view, () => {
+    config.close()
     openPanel(false)
     clearSelection()
   }, direction => {

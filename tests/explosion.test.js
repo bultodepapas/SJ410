@@ -20,11 +20,11 @@ const systems = scene.children.map(obj => ({
   id: obj.userData.id, end: obj.userData.offset, parts: obj.children.map(parts),
 }))
 
-test('R47 conserva la clasificación y el barrido del GLB entregado', async () => {
+test('R67 conserva la clasificación y el barrido del GLB entregado', async () => {
   const report = async name => JSON.parse(await readFile(
-    new URL('../docs/combustion/datos/' + name + '.json', import.meta.url)))
+    new URL('../docs/ballestas/datos/' + name + '.json', import.meta.url)))
   const index = await report('sistemas')
-  assert.equal(Object.keys(index).length, 9600)
+  assert.equal(Object.keys(index).length, 9666)
   assert.equal(index['Block threaded boss'], 'engine')
   assert.equal(index['Pedestal stud.003'], 'engine')
   assert.equal(index['Washer.606'], 'frame')

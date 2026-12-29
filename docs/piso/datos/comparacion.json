@@ -1,0 +1,19 @@
+{
+  "frame": 31,
+  "objetos": 9617,
+  "iguales": 9615,
+  "revisados": [
+    "Cabin pan",
+    "Cabin pan.001"
+  ],
+  "triangulos": {
+    "Cabin pan": {
+      "antes": 2376,
+      "despues": 13592
+    },
+    "Cabin pan.001": {
+      "antes": 2376,
+      "despues": 14940
+    }
+  }
+}

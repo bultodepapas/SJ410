@@ -72,6 +72,14 @@ export function lampControls(scene, invalidate, clear, reduced) {
   let prev = true
   return {
     close: () => open(false),
+    equipment({ bullbar, rack }) {
+      buttons.get('pods').disabled = !bullbar
+      buttons.get('roof').disabled = !rack
+      document.querySelector('[data-closeup="pod"]').disabled = !bullbar
+      if (!bullbar) enabled.delete('pods')
+      if (!rack) enabled.delete('roof')
+      update()
+    },
     tick(now) {
       if (!enabled.has('turn')) return
       const flash = reduced.matches || now%850 < 425

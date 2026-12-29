@@ -229,6 +229,9 @@ def tail_part(obj):
 
 def export(out):
     scene = bpy.context.scene
+    # El chasis puede quedar activo al reabrir sin interfaz. Evaluar también
+    # el portón en la capa del vehículo antes de muestrear su movimiento.
+    bpy.context.window.view_layer = next(layer for layer in scene.view_layers if layer.name.startswith('57'))
     rig = scene.objects.get('R42 / Pulsador lateral')
     if rig:
         # En el eje vertical de glTF la luneta bascula alrededor de -Z.
@@ -245,9 +248,6 @@ def export(out):
             samples.append([origin - rig.location.y, scene.objects['R13 / Rear door'].rotation_euler.z,
                             -scene.objects['R16 / Rear lift glass'].rotation_euler.y])
         GROUPS['tail']['opening'] = dict(lower=lower, upper=upper, samples=samples)
-    # Al reabrir una escena sin interfaz Blender puede activar «Rolling chassis».
-    # La capa 57 contiene el vehículo, con la cabina y sin los reflectores de estudio.
-    bpy.context.window.view_layer = next(layer for layer in scene.view_layers if layer.name.startswith('57'))
     # Se conserva el modelado base de la tornillería, sin los biseles microscópicos.
     objects = list(scene.objects)
     for obj in objects:

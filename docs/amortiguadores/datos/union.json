@@ -1,0 +1,1827 @@
+{
+  "origen": "SJ413Q R63 | Complete vehicle",
+  "frame": 31,
+  "vecinos": 1717,
+  "geometria": {
+    "Damper eye.002": {
+      "volumen_mm3": 7641.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2102.06,
+          -386.35,
+          -98.21
+        ],
+        [
+          2127.94,
+          -353.65,
+          -65.51
+        ]
+      ]
+    },
+    "Damper eye rubber.002": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2098.36,
+          -386.0,
+          -97.86
+        ],
+        [
+          2114.945,
+          -354.0,
+          -65.86
+        ]
+      ]
+    },
+    "R65 / RL / Buje inferior exterior": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2115.055,
+          -386.0,
+          -97.86
+        ],
+        [
+          2131.64,
+          -354.0,
+          -65.86
+        ]
+      ]
+    },
+    "Pivot shaft.017": {
+      "volumen_mm3": 9526.27,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2091.05,
+          -377.84,
+          -89.7
+        ],
+        [
+          2149.56,
+          -362.16,
+          -74.02
+        ]
+      ]
+    },
+    "Washer.206": {
+      "volumen_mm3": 1004.97,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2096.43,
+          -385.7,
+          -97.56
+        ],
+        [
+          2098.26,
+          -354.3,
+          -66.16
+        ]
+      ]
+    },
+    "Washer.207": {
+      "volumen_mm3": 1152.91,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2131.75,
+          -385.55,
+          -97.41
+        ],
+        [
+          2133.6,
+          -354.45,
+          -66.31
+        ]
+      ]
+    },
+    "R65 / RL / Arandela partida inferior": {
+      "volumen_mm3": 464.97,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2133.71,
+          -380.579,
+          -92.442
+        ],
+        [
+          2136.09,
+          -359.421,
+          -71.278
+        ]
+      ]
+    },
+    "Hex fastener.207": {
+      "volumen_mm3": 1805.57,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2136.21,
+          -379.5,
+          -92.83
+        ],
+        [
+          2145.95,
+          -360.5,
+          -70.89
+        ]
+      ]
+    },
+    "RL / lower thrust washer": {
+      "volumen_mm3": 2193.37,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2091.12,
+          -384.0,
+          -95.86
+        ],
+        [
+          2096.32,
+          -356.0,
+          -67.86
+        ]
+      ]
+    },
+    "Lower lug": {
+      "volumen_mm3": 4697.64,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2074.8,
+          -399.4,
+          -86.88
+        ],
+        [
+          2090.99,
+          -357.5,
+          -76.84
+        ]
+      ]
+    },
+    "RL / lug rib": {
+      "volumen_mm3": 75.29,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.9,
+          -361.9,
+          -92.85
+        ],
+        [
+          2090.97,
+          -359.0,
+          -87.02
+        ]
+      ]
+    },
+    "RL / lug rib.001": {
+      "volumen_mm3": 75.29,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.9,
+          -383.9,
+          -92.85
+        ],
+        [
+          2090.97,
+          -381.0,
+          -87.02
+        ]
+      ]
+    },
+    "Damper eye.003": {
+      "volumen_mm3": 7641.52,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2077.06,
+          -234.35,
+          204.65
+        ],
+        [
+          2102.94,
+          -201.65,
+          237.35
+        ]
+      ]
+    },
+    "Damper eye rubber.003": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2090.055,
+          -234.0,
+          205.0
+        ],
+        [
+          2106.64,
+          -202.0,
+          237.0
+        ]
+      ]
+    },
+    "R65 / RL / Buje superior exterior": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2073.36,
+          -234.0,
+          205.0
+        ],
+        [
+          2089.945,
+          -202.0,
+          237.0
+        ]
+      ]
+    },
+    "Pivot shaft.018": {
+      "volumen_mm3": 9965.6,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2055.44,
+          -225.84,
+          213.16
+        ],
+        [
+          2116.47,
+          -210.16,
+          228.84
+        ]
+      ]
+    },
+    "Washer.209": {
+      "volumen_mm3": 1004.97,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2106.74,
+          -233.7,
+          205.3
+        ],
+        [
+          2108.57,
+          -202.3,
+          236.7
+        ]
+      ]
+    },
+    "Washer.208": {
+      "volumen_mm3": 1152.91,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2071.4,
+          -233.55,
+          205.45
+        ],
+        [
+          2073.25,
+          -202.45,
+          236.55
+        ]
+      ]
+    },
+    "R65 / RL / Arandela partida superior": {
+      "volumen_mm3": 464.97,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2068.91,
+          -228.579,
+          210.418
+        ],
+        [
+          2071.29,
+          -207.421,
+          231.582
+        ]
+      ]
+    },
+    "Hex fastener.208": {
+      "volumen_mm3": 1805.57,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.05,
+          -227.5,
+          210.03
+        ],
+        [
+          2068.79,
+          -208.5,
+          231.97
+        ]
+      ]
+    },
+    "RL / support boss": {
+      "volumen_mm3": 4164.37,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2108.68,
+          -233.23,
+          205.77
+        ],
+        [
+          2116.47,
+          -202.77,
+          236.23
+        ]
+      ]
+    },
+    "RL / reinforcement": {
+      "volumen_mm3": 11409.22,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2116.56,
+          -237.4,
+          202.5
+        ],
+        [
+          2131.167,
+          -198.6,
+          239.5
+        ]
+      ]
+    },
+    "RL / foot plug": {
+      "volumen_mm3": 2600.39,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2101.732,
+          -371.161,
+          -69.346
+        ],
+        [
+          2124.995,
+          -348.941,
+          -55.011
+        ]
+      ]
+    },
+    "RL / eye collar": {
+      "volumen_mm3": 403.78,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2080.699,
+          -236.702,
+          197.958
+        ],
+        [
+          2102.183,
+          -216.816,
+          209.51
+        ]
+      ]
+    },
+    "RL / rod shoulder": {
+      "volumen_mm3": 330.45,
+      "genero": 1,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2094.226,
+          -310.596,
+          48.837
+        ],
+        [
+          2113.231,
+          -292.339,
+          60.545
+        ]
+      ]
+    },
+    "RL / damper rod": {
+      "volumen_mm3": 34237.25,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.676,
+          -315.536,
+          36.63
+        ],
+        [
+          2112.555,
+          -219.148,
+          208.886
+        ]
+      ]
+    },
+    "R65 / RL / Cordón travesaño 1": {
+      "volumen_mm3": 82.69,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2119.528,
+          -239.943,
+          208.0
+        ],
+        [
+          2125.821,
+          -237.48,
+          234.0
+        ]
+      ]
+    },
+    "R65 / RL / Cordón travesaño 2": {
+      "volumen_mm3": 82.69,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2119.528,
+          -198.52,
+          208.0
+        ],
+        [
+          2125.821,
+          -196.057,
+          234.0
+        ]
+      ]
+    },
+    "R65 / RL / Cordón placa 1": {
+      "volumen_mm3": 32.72,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2081.711,
+          -394.4,
+          -88.441
+        ],
+        [
+          2086.43,
+          -386.1,
+          -87.22
+        ]
+      ]
+    },
+    "R65 / RL / Cordón placa 2": {
+      "volumen_mm3": 32.72,
+      "genero": 0,
+      "grupo": "RL",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2081.711,
+          -394.4,
+          -76.5
+        ],
+        [
+          2086.43,
+          -386.1,
+          -75.279
+        ]
+      ]
+    },
+    "Damper eye.004": {
+      "volumen_mm3": 7641.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2102.06,
+          353.65,
+          -98.21
+        ],
+        [
+          2127.94,
+          386.35,
+          -65.51
+        ]
+      ]
+    },
+    "Damper eye rubber.004": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2098.36,
+          354.0,
+          -97.86
+        ],
+        [
+          2114.945,
+          386.0,
+          -65.86
+        ]
+      ]
+    },
+    "R65 / RR / Buje inferior exterior": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2115.055,
+          354.0,
+          -97.86
+        ],
+        [
+          2131.64,
+          386.0,
+          -65.86
+        ]
+      ]
+    },
+    "Pivot shaft.024": {
+      "volumen_mm3": 9526.27,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2091.05,
+          362.16,
+          -89.7
+        ],
+        [
+          2149.56,
+          377.84,
+          -74.02
+        ]
+      ]
+    },
+    "Washer.225": {
+      "volumen_mm3": 1004.97,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2096.43,
+          354.3,
+          -97.56
+        ],
+        [
+          2098.26,
+          385.7,
+          -66.16
+        ]
+      ]
+    },
+    "Washer.226": {
+      "volumen_mm3": 1152.91,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2131.75,
+          354.45,
+          -97.41
+        ],
+        [
+          2133.6,
+          385.55,
+          -66.31
+        ]
+      ]
+    },
+    "R65 / RR / Arandela partida inferior": {
+      "volumen_mm3": 464.97,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2133.71,
+          359.421,
+          -92.442
+        ],
+        [
+          2136.09,
+          380.579,
+          -71.278
+        ]
+      ]
+    },
+    "Hex fastener.226": {
+      "volumen_mm3": 1805.57,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2136.21,
+          360.5,
+          -92.83
+        ],
+        [
+          2145.95,
+          379.5,
+          -70.89
+        ]
+      ]
+    },
+    "RR / lower thrust washer": {
+      "volumen_mm3": 2193.37,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2091.12,
+          356.0,
+          -95.86
+        ],
+        [
+          2096.32,
+          384.0,
+          -67.86
+        ]
+      ]
+    },
+    "Lower lug.001": {
+      "volumen_mm3": 4697.64,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2074.8,
+          357.5,
+          -86.88
+        ],
+        [
+          2090.99,
+          399.4,
+          -76.84
+        ]
+      ]
+    },
+    "RR / lug rib": {
+      "volumen_mm3": 75.29,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.9,
+          359.0,
+          -92.85
+        ],
+        [
+          2090.97,
+          361.9,
+          -87.02
+        ]
+      ]
+    },
+    "RR / lug rib.001": {
+      "volumen_mm3": 75.29,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.9,
+          381.0,
+          -92.85
+        ],
+        [
+          2090.97,
+          383.9,
+          -87.02
+        ]
+      ]
+    },
+    "Damper eye.005": {
+      "volumen_mm3": 7641.52,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2077.06,
+          201.65,
+          204.65
+        ],
+        [
+          2102.94,
+          234.35,
+          237.35
+        ]
+      ]
+    },
+    "Damper eye rubber.005": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2090.055,
+          202.0,
+          205.0
+        ],
+        [
+          2106.64,
+          234.0,
+          237.0
+        ]
+      ]
+    },
+    "R65 / RR / Buje superior exterior": {
+      "volumen_mm3": 6305.5,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2073.36,
+          202.0,
+          205.0
+        ],
+        [
+          2089.945,
+          234.0,
+          237.0
+        ]
+      ]
+    },
+    "Pivot shaft.025": {
+      "volumen_mm3": 9965.6,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2055.44,
+          210.16,
+          213.16
+        ],
+        [
+          2116.47,
+          225.84,
+          228.84
+        ]
+      ]
+    },
+    "Washer.228": {
+      "volumen_mm3": 1004.97,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2106.74,
+          202.3,
+          205.3
+        ],
+        [
+          2108.57,
+          233.7,
+          236.7
+        ]
+      ]
+    },
+    "Washer.227": {
+      "volumen_mm3": 1152.91,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2071.4,
+          202.45,
+          205.45
+        ],
+        [
+          2073.25,
+          233.55,
+          236.55
+        ]
+      ]
+    },
+    "R65 / RR / Arandela partida superior": {
+      "volumen_mm3": 464.97,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2068.91,
+          207.421,
+          210.418
+        ],
+        [
+          2071.29,
+          228.579,
+          231.582
+        ]
+      ]
+    },
+    "Hex fastener.227": {
+      "volumen_mm3": 1805.57,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2059.05,
+          208.5,
+          210.03
+        ],
+        [
+          2068.79,
+          227.5,
+          231.97
+        ]
+      ]
+    },
+    "RR / support boss": {
+      "volumen_mm3": 4164.37,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2108.68,
+          202.77,
+          205.77
+        ],
+        [
+          2116.47,
+          233.23,
+          236.23
+        ]
+      ]
+    },
+    "RR / reinforcement": {
+      "volumen_mm3": 11409.22,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2116.56,
+          198.6,
+          202.5
+        ],
+        [
+          2131.167,
+          237.4,
+          239.5
+        ]
+      ]
+    },
+    "RR / foot plug": {
+      "volumen_mm3": 2600.39,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2101.732,
+          348.941,
+          -69.346
+        ],
+        [
+          2124.995,
+          371.161,
+          -55.011
+        ]
+      ]
+    },
+    "RR / eye collar": {
+      "volumen_mm3": 403.78,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2080.699,
+          216.816,
+          197.958
+        ],
+        [
+          2102.183,
+          236.702,
+          209.51
+        ]
+      ]
+    },
+    "RR / rod shoulder": {
+      "volumen_mm3": 330.45,
+      "genero": 1,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2094.226,
+          292.339,
+          48.837
+        ],
+        [
+          2113.231,
+          310.596,
+          60.545
+        ]
+      ]
+    },
+    "RR / damper rod": {
+      "volumen_mm3": 34237.25,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2083.676,
+          219.148,
+          36.63
+        ],
+        [
+          2112.555,
+          315.536,
+          208.886
+        ]
+      ]
+    },
+    "R65 / RR / Cordón travesaño 1": {
+      "volumen_mm3": 82.69,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2119.528,
+          196.057,
+          208.0
+        ],
+        [
+          2125.821,
+          198.52,
+          234.0
+        ]
+      ]
+    },
+    "R65 / RR / Cordón travesaño 2": {
+      "volumen_mm3": 82.69,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2119.528,
+          237.48,
+          208.0
+        ],
+        [
+          2125.821,
+          239.943,
+          234.0
+        ]
+      ]
+    },
+    "R65 / RR / Cordón placa 1": {
+      "volumen_mm3": 32.72,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2081.711,
+          386.1,
+          -88.441
+        ],
+        [
+          2086.43,
+          394.4,
+          -87.22
+        ]
+      ]
+    },
+    "R65 / RR / Cordón placa 2": {
+      "volumen_mm3": 32.72,
+      "genero": 0,
+      "grupo": "RR",
+      "cruces": 0,
+      "caja_mm": [
+        [
+          2081.711,
+          386.1,
+          -76.5
+        ],
+        [
+          2086.43,
+          394.4,
+          -75.279
+        ]
+      ]
+    }
+  },
+  "antes": [
+    [
+      "Axle U-bolt.003",
+      "RL / lug rib"
+    ],
+    [
+      "Axle U-bolt.003",
+      "RL / lug rib.001"
+    ],
+    [
+      "Axle U-bolt.005",
+      "RR / lug rib"
+    ],
+    [
+      "Axle U-bolt.005",
+      "RR / lug rib.001"
+    ],
+    [
+      "Boot upper ferrule.002",
+      "Damper eye.003"
+    ],
+    [
+      "Boot upper ferrule.002",
+      "RL / eye collar"
+    ],
+    [
+      "Boot upper ferrule.003",
+      "Damper eye.005"
+    ],
+    [
+      "Boot upper ferrule.003",
+      "RR / eye collar"
+    ],
+    [
+      "Cross tube.004",
+      "Pivot shaft.018"
+    ],
+    [
+      "Cross tube.004",
+      "Pivot shaft.025"
+    ],
+    [
+      "Cross tube.004",
+      "RL / reinforcement"
+    ],
+    [
+      "Cross tube.004",
+      "RL / support boss"
+    ],
+    [
+      "Cross tube.004",
+      "RR / reinforcement"
+    ],
+    [
+      "Cross tube.004",
+      "RR / support boss"
+    ],
+    [
+      "Cross tube.004",
+      "Rear shock stud"
+    ],
+    [
+      "Cross tube.004",
+      "Rear shock stud.001"
+    ],
+    [
+      "Damper eye rubber.002",
+      "Damper eye.002"
+    ],
+    [
+      "Damper eye rubber.002",
+      "Lower lug"
+    ],
+    [
+      "Damper eye rubber.002",
+      "RL / foot plug"
+    ],
+    [
+      "Damper eye rubber.002",
+      "RL / lower thrust washer"
+    ],
+    [
+      "Damper eye rubber.002",
+      "RL / lower thrust washer.001"
+    ],
+    [
+      "Damper eye rubber.002",
+      "RL / lug rib"
+    ],
+    [
+      "Damper eye rubber.002",
+      "RL / lug rib.001"
+    ],
+    [
+      "Damper eye rubber.003",
+      "Damper eye.003"
+    ],
+    [
+      "Damper eye rubber.003",
+      "RL / damper rod"
+    ],
+    [
+      "Damper eye rubber.003",
+      "Rear shock stud"
+    ],
+    [
+      "Damper eye rubber.004",
+      "Damper eye.004"
+    ],
+    [
+      "Damper eye rubber.004",
+      "Lower lug.001"
+    ],
+    [
+      "Damper eye rubber.004",
+      "RR / foot plug"
+    ],
+    [
+      "Damper eye rubber.004",
+      "RR / lower thrust washer"
+    ],
+    [
+      "Damper eye rubber.004",
+      "RR / lower thrust washer.001"
+    ],
+    [
+      "Damper eye rubber.004",
+      "RR / lug rib"
+    ],
+    [
+      "Damper eye rubber.004",
+      "RR / lug rib.001"
+    ],
+    [
+      "Damper eye rubber.005",
+      "Damper eye.005"
+    ],
+    [
+      "Damper eye rubber.005",
+      "RR / damper rod"
+    ],
+    [
+      "Damper eye rubber.005",
+      "Rear shock stud.001"
+    ],
+    [
+      "Damper eye.002",
+      "Oil damper / RL"
+    ],
+    [
+      "Damper eye.002",
+      "RL / foot plug"
+    ],
+    [
+      "Damper eye.003",
+      "RL / damper rod"
+    ],
+    [
+      "Damper eye.003",
+      "RL / eye collar"
+    ],
+    [
+      "Damper eye.003",
+      "Rubber bellows / RL"
+    ],
+    [
+      "Damper eye.004",
+      "Oil damper / RR"
+    ],
+    [
+      "Damper eye.004",
+      "RR / foot plug"
+    ],
+    [
+      "Damper eye.005",
+      "RR / damper rod"
+    ],
+    [
+      "Damper eye.005",
+      "RR / eye collar"
+    ],
+    [
+      "Damper eye.005",
+      "Rubber bellows / RR"
+    ],
+    [
+      "Hex fastener.202",
+      "RL / lug rib"
+    ],
+    [
+      "Hex fastener.202",
+      "RL / lug rib.001"
+    ],
+    [
+      "Hex fastener.206",
+      "Lower lug"
+    ],
+    [
+      "Hex fastener.206",
+      "Pivot shaft.017"
+    ],
+    [
+      "Hex fastener.206",
+      "RL / lug rib"
+    ],
+    [
+      "Hex fastener.206",
+      "RL / lug rib.001"
+    ],
+    [
+      "Hex fastener.206",
+      "Washer.206"
+    ],
+    [
+      "Hex fastener.207",
+      "Pivot shaft.017"
+    ],
+    [
+      "Hex fastener.207",
+      "Washer.207"
+    ],
+    [
+      "Hex fastener.208",
+      "Pivot shaft.018"
+    ],
+    [
+      "Hex fastener.208",
+      "Washer.208"
+    ],
+    [
+      "Hex fastener.209",
+      "Pivot shaft.018"
+    ],
+    [
+      "Hex fastener.209",
+      "RL / support boss"
+    ],
+    [
+      "Hex fastener.209",
+      "Rear shock stud"
+    ],
+    [
+      "Hex fastener.209",
+      "Washer.209"
+    ],
+    [
+      "Hex fastener.221",
+      "RR / lug rib"
+    ],
+    [
+      "Hex fastener.221",
+      "RR / lug rib.001"
+    ],
+    [
+      "Hex fastener.225",
+      "Lower lug.001"
+    ],
+    [
+      "Hex fastener.225",
+      "Pivot shaft.024"
+    ],
+    [
+      "Hex fastener.225",
+      "RR / lug rib"
+    ],
+    [
+      "Hex fastener.225",
+      "RR / lug rib.001"
+    ],
+    [
+      "Hex fastener.225",
+      "Washer.225"
+    ],
+    [
+      "Hex fastener.226",
+      "Pivot shaft.024"
+    ],
+    [
+      "Hex fastener.226",
+      "Washer.226"
+    ],
+    [
+      "Hex fastener.227",
+      "Pivot shaft.025"
+    ],
+    [
+      "Hex fastener.227",
+      "Washer.227"
+    ],
+    [
+      "Hex fastener.228",
+      "Pivot shaft.025"
+    ],
+    [
+      "Hex fastener.228",
+      "RR / support boss"
+    ],
+    [
+      "Hex fastener.228",
+      "Rear shock stud.001"
+    ],
+    [
+      "Hex fastener.228",
+      "Washer.228"
+    ],
+    [
+      "Lower lug",
+      "Pivot shaft.017"
+    ],
+    [
+      "Lower lug",
+      "RL / lower thrust washer"
+    ],
+    [
+      "Lower lug",
+      "RL / lug rib"
+    ],
+    [
+      "Lower lug",
+      "RL / lug rib.001"
+    ],
+    [
+      "Lower lug",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "Lower lug",
+      "Washer.202"
+    ],
+    [
+      "Lower lug",
+      "Washer.206"
+    ],
+    [
+      "Lower lug.001",
+      "Pivot shaft.024"
+    ],
+    [
+      "Lower lug.001",
+      "RR / lower thrust washer"
+    ],
+    [
+      "Lower lug.001",
+      "RR / lug rib"
+    ],
+    [
+      "Lower lug.001",
+      "RR / lug rib.001"
+    ],
+    [
+      "Lower lug.001",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "Lower lug.001",
+      "Washer.221"
+    ],
+    [
+      "Lower lug.001",
+      "Washer.225"
+    ],
+    [
+      "Oil damper / RL",
+      "RL / foot plug"
+    ],
+    [
+      "Oil damper / RR",
+      "RR / foot plug"
+    ],
+    [
+      "Pivot shaft.017",
+      "RL / lug rib"
+    ],
+    [
+      "Pivot shaft.017",
+      "RL / lug rib.001"
+    ],
+    [
+      "Pivot shaft.017",
+      "Washer.206"
+    ],
+    [
+      "Pivot shaft.017",
+      "Washer.207"
+    ],
+    [
+      "Pivot shaft.018",
+      "Rear shock stud"
+    ],
+    [
+      "Pivot shaft.018",
+      "Washer.208"
+    ],
+    [
+      "Pivot shaft.018",
+      "Washer.209"
+    ],
+    [
+      "Pivot shaft.024",
+      "RR / lug rib"
+    ],
+    [
+      "Pivot shaft.024",
+      "RR / lug rib.001"
+    ],
+    [
+      "Pivot shaft.024",
+      "Washer.225"
+    ],
+    [
+      "Pivot shaft.024",
+      "Washer.226"
+    ],
+    [
+      "Pivot shaft.025",
+      "Rear shock stud.001"
+    ],
+    [
+      "Pivot shaft.025",
+      "Washer.227"
+    ],
+    [
+      "Pivot shaft.025",
+      "Washer.228"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston band"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston valve"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston valve.001"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston valve.002"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston valve.003"
+    ],
+    [
+      "RL / damper rod",
+      "RL / piston valve.004"
+    ],
+    [
+      "RL / damper rod",
+      "RL / retaining nut"
+    ],
+    [
+      "RL / damper rod",
+      "RL / rod shoulder"
+    ],
+    [
+      "RL / eye collar",
+      "Rubber bellows / RL"
+    ],
+    [
+      "RL / lower thrust washer",
+      "RL / lug rib"
+    ],
+    [
+      "RL / lower thrust washer",
+      "RL / lug rib.001"
+    ],
+    [
+      "RL / lower thrust washer",
+      "Washer.206"
+    ],
+    [
+      "RL / lower thrust washer.001",
+      "Washer.207"
+    ],
+    [
+      "RL / lug rib",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "RL / lug rib",
+      "Washer.202"
+    ],
+    [
+      "RL / lug rib",
+      "Washer.206"
+    ],
+    [
+      "RL / lug rib.001",
+      "Stamped clamp plate.002"
+    ],
+    [
+      "RL / lug rib.001",
+      "Washer.202"
+    ],
+    [
+      "RL / lug rib.001",
+      "Washer.206"
+    ],
+    [
+      "RL / piston valve.002",
+      "RL / rod shoulder"
+    ],
+    [
+      "RL / piston valve.003",
+      "RL / rod shoulder"
+    ],
+    [
+      "RL / reinforcement",
+      "RL / support boss"
+    ],
+    [
+      "RL / support boss",
+      "Rear shock stud"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston band"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston valve"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston valve.001"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston valve.002"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston valve.003"
+    ],
+    [
+      "RR / damper rod",
+      "RR / piston valve.004"
+    ],
+    [
+      "RR / damper rod",
+      "RR / retaining nut"
+    ],
+    [
+      "RR / damper rod",
+      "RR / rod shoulder"
+    ],
+    [
+      "RR / eye collar",
+      "Rubber bellows / RR"
+    ],
+    [
+      "RR / lower thrust washer",
+      "RR / lug rib"
+    ],
+    [
+      "RR / lower thrust washer",
+      "RR / lug rib.001"
+    ],
+    [
+      "RR / lower thrust washer",
+      "Washer.225"
+    ],
+    [
+      "RR / lower thrust washer.001",
+      "Washer.226"
+    ],
+    [
+      "RR / lug rib",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "RR / lug rib",
+      "Washer.221"
+    ],
+    [
+      "RR / lug rib",
+      "Washer.225"
+    ],
+    [
+      "RR / lug rib.001",
+      "Stamped clamp plate.003"
+    ],
+    [
+      "RR / lug rib.001",
+      "Washer.221"
+    ],
+    [
+      "RR / lug rib.001",
+      "Washer.225"
+    ],
+    [
+      "RR / piston valve.002",
+      "RR / rod shoulder"
+    ],
+    [
+      "RR / piston valve.003",
+      "RR / rod shoulder"
+    ],
+    [
+      "RR / reinforcement",
+      "RR / support boss"
+    ],
+    [
+      "RR / support boss",
+      "Rear shock stud.001"
+    ],
+    [
+      "Rear shock stud",
+      "Washer.209"
+    ],
+    [
+      "Rear shock stud.001",
+      "Washer.228"
+    ]
+  ],
+  "despues": [],
+  "nuevos": [],
+  "retiradas": [
+    "Hex fastener.206",
+    "RL / lower thrust washer.001",
+    "Hex fastener.209",
+    "Rear shock stud",
+    "Hex fastener.225",
+    "RR / lower thrust washer.001",
+    "Hex fastener.228",
+    "Rear shock stud.001"
+  ],
+  "pernos": {
+    "Pivot shaft.017": {
+      "centro": [
+        2115.0,
+        -370.0,
+        -81.86000061035156
+      ],
+      "sentido": 1,
+      "ojo": "Damper eye.002",
+      "bujes": [
+        "Damper eye rubber.002",
+        "R65 / RL / Buje inferior exterior"
+      ],
+      "tuerca": "Hex fastener.207",
+      "arandelas": [
+        "Washer.206",
+        "Washer.207",
+        "R65 / RL / Arandela partida inferior"
+      ],
+      "extremo": "inferior",
+      "lado": "RL",
+      "obstaculos": [],
+      "radial_mm": [
+        0.196,
+        0.2005
+      ]
+    },
+    "Pivot shaft.018": {
+      "centro": [
+        2090.0,
+        -218.0,
+        221.0
+      ],
+      "sentido": -1,
+      "ojo": "Damper eye.003",
+      "bujes": [
+        "Damper eye rubber.003",
+        "R65 / RL / Buje superior exterior"
+      ],
+      "tuerca": "Hex fastener.208",
+      "arandelas": [
+        "Washer.209",
+        "Washer.208",
+        "R65 / RL / Arandela partida superior"
+      ],
+      "extremo": "superior",
+      "lado": "RL",
+      "obstaculos": [],
+      "radial_mm": [
+        0.196,
+        0.2005
+      ]
+    },
+    "Pivot shaft.024": {
+      "centro": [
+        2115.0,
+        370.0,
+        -81.86000061035156
+      ],
+      "sentido": 1,
+      "ojo": "Damper eye.004",
+      "bujes": [
+        "Damper eye rubber.004",
+        "R65 / RR / Buje inferior exterior"
+      ],
+      "tuerca": "Hex fastener.226",
+      "arandelas": [
+        "Washer.225",
+        "Washer.226",
+        "R65 / RR / Arandela partida inferior"
+      ],
+      "extremo": "inferior",
+      "lado": "RR",
+      "obstaculos": [],
+      "radial_mm": [
+        0.196,
+        0.2005
+      ]
+    },
+    "Pivot shaft.025": {
+      "centro": [
+        2090.0,
+        218.0,
+        221.0
+      ],
+      "sentido": -1,
+      "ojo": "Damper eye.005",
+      "bujes": [
+        "Damper eye rubber.005",
+        "R65 / RR / Buje superior exterior"
+      ],
+      "tuerca": "Hex fastener.227",
+      "arandelas": [
+        "Washer.228",
+        "Washer.227",
+        "R65 / RR / Arandela partida superior"
+      ],
+      "extremo": "superior",
+      "lado": "RR",
+      "obstaculos": [],
+      "radial_mm": [
+        0.196,
+        0.2005
+      ]
+    }
+  },
+  "medicion": {
+    "minimo": 0.196,
+    "maximo": 0.2005
+  }
+}

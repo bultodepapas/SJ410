@@ -1,0 +1,125 @@
+{
+  "scene": "R51 / 21 · Consola y palancas",
+  "desnuda": "R51 / 21b · Túnel descubierto",
+  "frame": 31,
+  "sha256": "2e96d6bc121bc2a285064e7b57d8645e3d61a77ba5640d96d05391d1f8413ca3",
+  "size": 4619450,
+  "objects": 94,
+  "camera": "Consola · consola",
+  "views": {
+    "consola": [
+      [
+        1.61,
+        1.55,
+        1.22
+      ],
+      [
+        0.994,
+        0,
+        0.425
+      ],
+      1.125
+    ],
+    "chapa": [
+      [
+        1.32,
+        1.79,
+        1.425
+      ],
+      [
+        0.99,
+        0,
+        0.321
+      ],
+      1.26
+    ],
+    "perfil": [
+      [
+        1.08,
+        -1.71,
+        0.763
+      ],
+      [
+        0.997,
+        0,
+        0.432
+      ],
+      1.17
+    ],
+    "planta": [
+      [
+        1.019,
+        0,
+        2.38
+      ],
+      [
+        1.019,
+        0,
+        0.34
+      ],
+      1.25
+    ],
+    "cambios": [
+      [
+        1.1,
+        0.728,
+        0.815
+      ],
+      [
+        0.784,
+        -0.037,
+        0.506
+      ],
+      0.498
+    ],
+    "bajo": [
+      [
+        1.675,
+        0.719,
+        0.852
+      ],
+      [
+        1.221,
+        0.016,
+        0.429
+      ],
+      0.428
+    ]
+  },
+  "shared": [
+    "Tunnel top",
+    "Tunnel side",
+    "Tunnel side.001",
+    "Gaiter sealing flange",
+    "Gaiter sealing flange.001",
+    "Accordion gear boot",
+    "Accordion gear boot.001",
+    "Retaining frame",
+    "Retaining frame.001",
+    "Retaining frame.002",
+    "Retaining frame.003",
+    "Retaining frame.004",
+    "Retaining frame.005",
+    "Retaining frame.006",
+    "Retaining frame.007",
+    "Hex fastener.539",
+    "Hex fastener.540",
+    "Hex fastener.541",
+    "Hex fastener.542",
+    "Hex fastener.543",
+    "Hex fastener.544",
+    "Hex fastener.545",
+    "Hex fastener.546",
+    "Washer.539",
+    "Washer.540",
+    "Washer.541",
+    "Washer.542",
+    "Washer.543",
+    "Washer.544",
+    "Washer.545",
+    "Washer.546",
+    "Tunnel brow",
+    "Tunnel bend"
+  ],
+  "escenas_vehiculo": 27
+}

@@ -1,0 +1,134 @@
+{
+  "frame": 31,
+  "objetos": 9617,
+  "iguales": 9592,
+  "revisados": [
+    "Accordion gear boot",
+    "Accordion gear boot.001",
+    "Gaiter sealing flange",
+    "Gaiter sealing flange.001",
+    "Hex fastener.543",
+    "Hex fastener.544",
+    "Hex fastener.545",
+    "Hex fastener.546",
+    "Retaining frame",
+    "Retaining frame.001",
+    "Retaining frame.002",
+    "Retaining frame.003",
+    "Retaining frame.004",
+    "Retaining frame.005",
+    "Retaining frame.006",
+    "Retaining frame.007",
+    "Tunnel bend",
+    "Tunnel brow",
+    "Tunnel side",
+    "Tunnel side.001",
+    "Tunnel top",
+    "Washer.543",
+    "Washer.544",
+    "Washer.545",
+    "Washer.546"
+  ],
+  "triangulos": {
+    "Accordion gear boot": {
+      "antes": 2112,
+      "despues": 9792
+    },
+    "Accordion gear boot.001": {
+      "antes": 2112,
+      "despues": 9792
+    },
+    "Gaiter sealing flange": {
+      "antes": 44,
+      "despues": 1552
+    },
+    "Gaiter sealing flange.001": {
+      "antes": 44,
+      "despues": 1552
+    },
+    "Hex fastener.543": {
+      "antes": 20,
+      "despues": 20
+    },
+    "Hex fastener.544": {
+      "antes": 20,
+      "despues": 20
+    },
+    "Hex fastener.545": {
+      "antes": 20,
+      "despues": 20
+    },
+    "Hex fastener.546": {
+      "antes": 20,
+      "despues": 20
+    },
+    "Retaining frame": {
+      "antes": 12,
+      "despues": 1552
+    },
+    "Retaining frame.001": {
+      "antes": 12,
+      "despues": 576
+    },
+    "Retaining frame.002": {
+      "antes": 12,
+      "despues": 432
+    },
+    "Retaining frame.003": {
+      "antes": 12,
+      "despues": 504
+    },
+    "Retaining frame.004": {
+      "antes": 12,
+      "despues": 1552
+    },
+    "Retaining frame.005": {
+      "antes": 12,
+      "despues": 576
+    },
+    "Retaining frame.006": {
+      "antes": 12,
+      "despues": 432
+    },
+    "Retaining frame.007": {
+      "antes": 12,
+      "despues": 504
+    },
+    "Tunnel bend": {
+      "antes": 44,
+      "despues": 10760
+    },
+    "Tunnel brow": {
+      "antes": 284,
+      "despues": 1868
+    },
+    "Tunnel side": {
+      "antes": 44,
+      "despues": 8636
+    },
+    "Tunnel side.001": {
+      "antes": 44,
+      "despues": 8636
+    },
+    "Tunnel top": {
+      "antes": 4808,
+      "despues": 65208
+    },
+    "Washer.543": {
+      "antes": 76,
+      "despues": 76
+    },
+    "Washer.544": {
+      "antes": 76,
+      "despues": 76
+    },
+    "Washer.545": {
+      "antes": 76,
+      "despues": 76
+    },
+    "Washer.546": {
+      "antes": 76,
+      "despues": 76
+    }
+  }
+}

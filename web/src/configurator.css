@@ -1,0 +1,151 @@
+#configure, #compare {
+  background: var(--ink);
+  color: white;
+}
+#configure:enabled:hover, #compare:enabled:hover { background: #314555 }
+#configure small { color: var(--ink); background: var(--paper); border-radius: 5px; padding: 1px 5px }
+#heading:has(#configPanel:not([hidden])) > :not(#configPanel) { visibility: hidden }
+#configPanel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: auto;
+  width: min(334px, 100vw - 2 * var(--edge));
+  max-height: calc(100dvh - var(--top) - 185px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 13px 18px 18px;
+  font-size: 14px;
+}
+#configPanel .row { gap: 4px }
+#configPanel h3, .equipment { font-size: 14px; font-weight: 800 }
+#configClose { margin-right: -8px }
+#paintName, .equipment small, #springNote, #configStatus {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.finish { margin: 15px 0 13px }
+#paints { display: flex; justify-content: space-between; margin-top: 8px }
+#paints > * {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 13.6%;
+  max-width: 40px;
+  height: 42px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+#paints button::before, #paints label::before {
+  content: '';
+  width: 80%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--paint);
+  box-shadow: inset 0 0 0 1px #15243529;
+}
+#paints button:hover { background: transparent }
+#paints button[aria-pressed=true]::before, #paints label.custom::before {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+#paints label:not(.custom)::before { background: var(--fog) }
+#paints label svg { position: absolute; width: 17px; height: 17px }
+#paints .custom svg { color: white; mix-blend-mode: difference }
+#paints input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; margin: 0 }
+#paints label:focus-within { outline: 3px solid #1164a4; outline-offset: 3px }
+@media (hover: hover) {
+  #paints button[aria-pressed=false]:hover::before, #paints label:not(.custom):hover::before {
+    outline: 1px solid var(--muted); outline-offset: 2px;
+  }
+}
+.equipment {
+  width: 100%;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+  text-align: left;
+  padding: 12px 0;
+}
+.equipment:hover { background: transparent }
+.equipment + .equipment { border-bottom: 1px solid var(--line) }
+.equipment small { margin-left: auto; margin-right: 5px; white-space: normal }
+.toggle {
+  width: 42px;
+  height: 24px;
+  border-radius: 12px;
+  padding: 3px;
+  background: #73808c;
+  flex-shrink: 0;
+}
+.toggle::before { content: ''; display: block; width: 18px; height: 18px; border-radius: 50%; background: white }
+.equipment[aria-checked=true] .toggle { background: var(--ink) }
+.equipment[aria-checked=true] .toggle::before { transform: translateX(18px) }
+@media (prefers-reduced-motion: no-preference) {
+  .toggle::before { transition: transform .18s ease-out }
+  .toggle { transition: background-color .18s ease-out }
+}
+.suspension { padding: 9px 0 16px }
+#focusAxles { width: auto; padding: 0 8px; margin-right: -8px; gap: 6px; font-size: 13px; color: #26587a; height: 37px }
+#focusAxles svg { width: 17px }
+#springs { display: flex; gap: 3px; background: var(--fog); padding: 3px; border-radius: 10px; margin: 4px 0 9px }
+#springs button { font-size: 13px; flex: 1; height: 36px; border-radius: 8px }
+#springs button[aria-pressed=true] { background: var(--ink); color: white }
+#springNote { min-height: 2.9em; text-wrap: pretty }
+#configStatus:not(:empty) { margin-bottom: 12px; font-weight: 750 }
+#configPanel:has(#compare[aria-pressed=true]) #configStatus {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+}
+.configActions { display: flex; gap: 8px; align-items: center }
+.configActions button { height: 42px; width: 42px; background: var(--fog) }
+.configActions button:hover:enabled { background: var(--line) }
+.configActions svg { width: 18px }
+#compare { flex: 1; padding: 0 10px; font-size: 13px }
+#compare[aria-pressed=true] { background: #ac1523 }
+#configLink { width: 100%; margin-top: 10px; font: inherit; padding: 6px }
+@media (max-width: 760px), (max-height: 550px) {
+  #configPanel { padding: 7px 13px 12px }
+  #configPanel h2 { font-size: 17px }
+  #configPanel h3, .equipment { font-size: 13px }
+  #configPanel .row button { height: 33px }
+  #paints { margin-top: 1px }
+  .finish { margin: 6px 0 7px }
+  .equipment { padding: 9px 0 }
+  .equipment small { margin-top: 0 }
+  .suspension { padding: 4px 0 8px }
+  #springs { margin: 1px 0 5px }
+  #springs button { height: 32px }
+  #paintName, .equipment small, #springNote, #configStatus { font-size: 12px }
+  .configActions button { width: 37px; height: 37px }
+  #configStatus:not(:empty) { margin-bottom: 6px }
+  #viewer:has(#configPanel:not([hidden])) :is(footer, #rail) { display: none }
+}
+@media (max-width: 760px) and (orientation: portrait), (max-width: 760px) and (min-height: 551px) {
+  #viewer:is([data-mode=car],[data-mode=exploded]) #inspectionTools { flex-wrap: wrap; margin-top: 24px }
+  #configPanel {
+    top: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(100%, 390px);
+    max-height: 59dvh;
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  #configPanel { width: min(310px, 47vw); max-height: calc(100dvh - var(--top) - 24px) }
+  #inspectionTools { flex-wrap: wrap; max-width: 245px }
+}
+@media (max-height: 670px) and (orientation: portrait), (max-height: 430px) and (orientation: landscape) {
+  #configPanel { padding-block: 4px 9px }
+  .finish { margin: 0 }
+  #paints { height: 38px; align-items: center }
+  #paints button::before, #paints label::before { max-width: 27px }
+  .equipment { padding-block: 5px }
+  .equipment small { display: none }
+  #springNote { min-height: 0 }
+  #configPanel .row button { height: 30px }
+  #springs { margin-block: 0 4px }
+  .suspension { padding-block: 0 6px }
+}
