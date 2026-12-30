@@ -8,9 +8,39 @@ export const paints = [
   { name: 'Rojo óxido', hex: '#b73624' },
 ]
 
+const graphite = { name: 'Grafito', hex: '#353b40' }
+const bronze = { name: 'Bronce', hex: '#b88751' }
+const titanium = { name: 'Titanio', hex: '#888c90' }
+const midnight = { name: 'Negro carbón', hex: '#17191c' }
+const copper = { name: 'Cobre', hex: '#b9633e' }
+export const paintTargets = {
+  paint: { label: 'Carrocería', base: paints[0].hex, colors: paints },
+  rims: { label: 'Rines', base: '#62666b', colors: [midnight, titanium, bronze,
+    { name: 'Oro viejo', hex: '#d9b35e' }, paints[1], copper] },
+  roof: { label: 'Techo', base: '#1a1c1f', colors: [graphite, paints[1], paints[2],
+    { name: 'Verde pino', hex: '#264e43' }, { name: 'Azul noche', hex: '#193349' }, paints[5]] },
+  flareColor: { label: 'Aletines', base: '#292d32', colors: [midnight, paints[1], paints[2], paints[3], titanium, paints[5]] },
+  bumper: { label: 'Defensas', base: '#1d1e20', colors: [midnight, graphite, titanium, bronze, paints[3], copper] },
+}
+
+export const metals = {
+  cromo: { name: 'Cromo', hex: '#c5c9ce' },
+  inox: { name: 'Acero inoxidable', hex: '#b6b4ae' },
+}
+
 // R15 identifica la chapa, incluidos los dos paneles móviles del portón.
 // El esmalte R32 de las bisagras y la fibra del techo tienen acabado propio.
 export const body = 'R15 / Onyx body'
+
+// La inspección puede mostrar copias resaltadas por pieza o por sistema.
+// Conservar su emisión, los grupos de caras y los bordes de corte.
+export function syncPaint(mesh, material) {
+  if (mesh.material === material) return
+  const visible = Array.isArray(mesh.material) ? mesh.material : [mesh.material]
+  for (const current of visible) {
+    if (current.name === material.name) current.color.copy(material.color)
+  }
+}
 
 export function bodyPaint(scene) {
   const panels = []
@@ -28,13 +58,7 @@ export function bodyPaint(scene) {
       if (restore) material.color.copy(original)
       else material.color.set(hex)
 
-      // La inspección puede mostrar copias resaltadas por pieza o por sistema.
-      // Conservar su emisión, los grupos de caras y los bordes de corte.
-      if (mesh.material === material) continue
-      const visible = Array.isArray(mesh.material) ? mesh.material : [mesh.material]
-      for (const current of visible) {
-        if (current.name === body) current.color.copy(material.color)
-      }
+      syncPaint(mesh, material)
     }
   }
 }

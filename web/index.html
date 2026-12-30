@@ -111,43 +111,65 @@
             <h2 id="configTitle">Configurar SJ413Q</h2>
             <button id="configClose" aria-label="Cerrar configuración"><i data-lucide="x"></i></button>
           </div>
-          <div class="finish">
-            <div class="row"><h3 id="paintTitle">Pintura</h3><span id="paintName"></span></div>
+          <div id="configPages" role="group" aria-label="Sección de configuración">
+            <button aria-controls="colorsPanel" aria-pressed="true">Colores y acabados</button>
+            <button aria-controls="equipmentPanel" aria-pressed="false">Equipamiento</button>
+          </div>
+          <div class="finish" id="colorsPanel">
+            <div id="paintTargets" role="group" aria-label="Pieza para pintar"></div>
+            <div class="row colorHeader">
+              <h3 id="paintTitle">Pintura</h3>
+              <span id="paintName" aria-live="polite"></span>
+              <button id="restorePaint" title="Restaurar el acabado de esta pieza" aria-label="Restaurar el acabado de esta pieza"><i data-lucide="rotate-ccw"></i></button>
+            </div>
+            <div class="choices" id="bumperFinishes" role="group" aria-label="Acabado de las defensas" hidden>
+              <button value="color">Pintura</button>
+              <button value="cromo">Cromo</button>
+              <button value="inox" aria-label="Acero inoxidable">Inoxidable</button>
+              <button value="rugoso">Rugosa</button>
+            </div>
             <div id="paints" role="group" aria-labelledby="paintTitle">
               <label title="Elegir otro color"><i data-lucide="pipette"></i><input type="color" id="customPaint" aria-label="Elegir otro color"></label>
+            </div>
+            <div id="paintTools" hidden>
+              <button id="useBody">Igualar carrocería</button>
+              <button id="mountFlares" hidden>Montar aletines</button>
+              <span id="bumperNote" hidden>Incluye el mataburros</span>
             </div>
             <div class="finishes">
               <button id="satinPaint" role="switch" aria-checked="false">Pintura satinada<span class="toggle"></span></button>
               <button id="wheelDust" role="switch" aria-checked="true">Polvo en ruedas<span class="toggle"></span></button>
             </div>
           </div>
-          <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros" aria-describedby="bullbarNote">
-            <span>Mataburros</span><small id="bullbarNote">2 exploradoras</small>
-            <span class="toggle"></span>
-          </button>
-          <button class="equipment" id="roofRack" role="switch" aria-checked="true" aria-label="Parrilla de techo" aria-describedby="roofNote">
-            <span>Parrilla de techo</span><small id="roofNote">4 luces</small>
-            <span class="toggle"></span>
-          </button>
-          <div class="row flareHeading">
-            <h3 id="flareTitle">Aletines</h3>
-            <span id="flareNote" aria-live="polite"></span>
-          </div>
-          <div class="choices" id="flares" role="group" aria-labelledby="flareTitle" aria-describedby="flareNote">
-            <button value="on" aria-pressed="true">Montados</button>
-            <button value="off" aria-pressed="false">Retirados</button>
-            <button value="plain" aria-pressed="false">Chapa original</button>
-          </div>
-          <div class="suspension">
-            <div class="row">
-              <h3 id="suspensionTitle">Suspensión</h3>
-              <button id="focusAxles" aria-pressed="false"><i data-lucide="focus"></i><span>Ver ejes</span></button>
+          <div id="equipmentPanel" hidden>
+            <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros" aria-describedby="bullbarNote">
+              <span>Mataburros</span><small id="bullbarNote">2 exploradoras</small>
+              <span class="toggle"></span>
+            </button>
+            <button class="equipment" id="roofRack" role="switch" aria-checked="true" aria-label="Parrilla de techo" aria-describedby="roofNote">
+              <span>Parrilla de techo</span><small id="roofNote">4 luces</small>
+              <span class="toggle"></span>
+            </button>
+            <div class="row flareHeading">
+              <h3 id="flareTitle">Aletines</h3>
+              <span id="flareNote" aria-live="polite"></span>
             </div>
-            <div class="choices" id="springs" role="group" aria-labelledby="suspensionTitle">
-              <button value="stock" aria-pressed="true">Ballestas</button>
-              <button value="r75" aria-pressed="false">Espirales R75</button>
+            <div class="choices" id="flares" role="group" aria-labelledby="flareTitle" aria-describedby="flareNote">
+              <button value="on" aria-pressed="true">Montados</button>
+              <button value="off" aria-pressed="false">Retirados</button>
+              <button value="plain" aria-pressed="false">Chapa original</button>
             </div>
-            <p id="springNote"></p>
+            <div class="suspension">
+              <div class="row">
+                <h3 id="suspensionTitle">Suspensión</h3>
+                <button id="focusAxles" aria-pressed="false"><i data-lucide="focus"></i><span>Ver ejes</span></button>
+              </div>
+              <div class="choices" id="springs" role="group" aria-labelledby="suspensionTitle">
+                <button value="stock" aria-pressed="true">Ballestas</button>
+                <button value="r75" aria-pressed="false">Espirales R75</button>
+              </div>
+              <p id="springNote"></p>
+            </div>
           </div>
           <div id="configStatus" role="status"></div>
           <div class="configActions">
@@ -360,7 +382,8 @@
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
       <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
-      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige un tono o usa el cuentagotas. Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
+      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
+      <p>Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
       <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
       <p>Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
       <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>

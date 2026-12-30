@@ -51,6 +51,18 @@ test('el acabado y el polvo se comparten y restablecen de forma independiente', 
   assert.deepEqual(readConfig('https://example.org/?polvo=no&satinado=2'), original)
 })
 
+test('los enlaces de pintura guardan cada pieza y validan los acabados', () => {
+  const base = 'https://example.org/?lang=es#visor'
+  const colors = { rims: '#ba824f', roof: '#eee6cd', flareColor: '#152835', bumper: '#000000' }
+  for (const finish of ['color', 'inox', 'cromo', 'rugoso']) {
+    const config = { ...original, ...colors, finish, flares: 'plain', bullbar: false }
+    const url = configUrl(base, config)
+    assert.deepEqual(readConfig(url), config)
+    assert.equal(configUrl(url, original), base)
+  }
+  assert.deepEqual(readConfig('https://example.org/?rines=red&techo=fff&colorAletines=1234567&defensas=0&acabado=constructor'), original)
+})
+
 test('los tres estados de los aletines conservan las demás opciones en el enlace', () => {
   const base = 'https://example.org/sj/?lang=es&satinado=1&polvo=0&suspension=r75#visor'
   const initial = readConfig(base)

@@ -1,4 +1,4 @@
-import { paints } from './paint.js'
+import { paints, metals, paintTargets } from './paint.js'
 import { configUrl, differences, original, readConfig } from './configuration.js'
 
 const $ = id => document.getElementById(id)
@@ -14,29 +14,67 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   let options = readConfig(location.href)
   let preview = false, loading = false, attached = false, ready = false, error = false
   let axes = false, notice
-  const swatches = paints.map(({name, hex}) => {
+  let target = 'paint'
+  const targets = Object.entries(paintTargets).map(([key, { label }]) => {
     const button = document.createElement('button')
-    button.value = hex
-    button.title = name
-    button.setAttribute('aria-label', name)
-    button.style.setProperty('--paint', hex)
+    button.value = key
+    button.textContent = label
+    button.onclick = () => { target = key; sync() }
+    $('paintTargets').append(button)
+    return button
+  })
+  const finishes = $('bumperFinishes').querySelectorAll('button')
+  const swatches = paints.map(() => {
+    const button = document.createElement('button')
     $('paints').insertBefore(button, custom.parentNode)
-    button.onclick = () => change({ paint: hex })
+    button.onclick = () => color(button.value)
     return button
   })
   const effective = () => preview ? original : options
+  function color(hex) {
+    const delta = { [target]: hex }
+    if (target === 'bumper' && options.finish !== 'rugoso') delta.finish = 'color'
+    change(delta)
+  }
+  function palette(state) {
+    const bumper = target === 'bumper'
+    const metal = bumper && metals[state.finish]
+    const { colors, base, label } = paintTargets[target]
+    const hex = state[target]
+    for (const button of targets) {
+      const key = button.value
+      const finish = key === 'bumper' && metals[state.finish]
+      button.style.setProperty('--sample', finish?.hex || state[key] || paintTargets[key].base)
+      pressed(button, target === key)
+    }
+    $('paintTitle').textContent = label
+    $('bumperFinishes').hidden = !bumper
+    for (const button of finishes) pressed(button, button.value === state.finish)
+    $('paintTools').hidden = target === 'paint'
+    $('mountFlares').hidden = target !== 'flareColor' || state.flares === 'on'
+    $('bumperNote').hidden = !bumper || !state.bullbar
+    $('restorePaint').disabled = hex === original[target] && (!bumper || state.finish === 'color')
+    const paint = colors.find(entry => entry.hex === hex)
+    $('paintName').textContent = metal?.name || paint?.name || hex.toUpperCase() || 'Original'
+    swatches.forEach((button, i) => {
+      const sample = colors[i]
+      button.value = sample.hex
+      button.title = sample.name
+      button.setAttribute('aria-label', sample.name)
+      button.style.setProperty('--paint', sample.hex)
+      pressed(button, !metal && sample.hex === hex)
+    })
+    if (custom.value !== (hex || base)) custom.value = hex || base
+    custom.parentNode.classList.toggle('custom', !!hex && !paint && !metal)
+    custom.parentNode.style.setProperty('--paint', hex || base)
+  }
   function sync() {
     const state = effective()
     const count = differences(options).length
     badge.hidden = !count
     badge.textContent = count
     trigger.title = count ? 'Configurar · ' + count + (count === 1 ? ' cambio' : ' cambios') : 'Configurar el vehículo'
-    const paint = paints.find(entry => entry.hex === state.paint)
-    $('paintName').textContent = paint?.name ?? state.paint.toUpperCase()
-    for (const button of swatches) pressed(button, button.value === state.paint)
-    if (custom.value !== state.paint) custom.value = state.paint
-    custom.parentNode.classList.toggle('custom', !paint)
-    custom.parentNode.style.setProperty('--paint', state.paint)
+    palette(state)
     for (const [key, button] of Object.entries(switches)) button.setAttribute('aria-checked', String(state[key]))
     for (const [key, buttons] of choices) {
       for (const button of buttons) pressed(button, button.value === state[key])
@@ -114,8 +152,23 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   }
 
   trigger.onclick = () => open(true)
+  const pages = $('configPages').querySelectorAll('button')
+  for (const page of pages) page.onclick = () => {
+    if (axes && page.getAttribute('aria-controls') === 'colorsPanel') focus(false)
+    for (const item of pages) {
+      pressed(item, item === page)
+      $(item.getAttribute('aria-controls')).hidden = item !== page
+    }
+    panel.scrollTop = 0
+    layout()
+  }
   $('configClose').onclick = () => { open(false); trigger.focus() }
-  custom.oninput = () => change({ paint: custom.value })
+  custom.oninput = () => color(custom.value)
+  $('useBody').onclick = () => color(options.paint)
+  $('restorePaint').onclick = () => change(target === 'bumper'
+    ? { bumper: original.bumper, finish: original.finish } : { [target]: original[target] })
+  $('mountFlares').onclick = () => change({ flares: 'on' })
+  for (const button of finishes) button.onclick = () => change({ finish: button.value })
   for (const [key, button] of Object.entries(switches)) button.onclick = () => change({ [key]: !effective()[key] })
   for (const [key, buttons] of choices) {
     for (const button of buttons) button.onclick = () => change({ [key]: button.value })
@@ -126,7 +179,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     sync()
   }
   comparison.onclick = () => { preview = !preview; render() }
-  reset.onclick = () => change(original)
+  reset.onclick = () => { target = 'paint'; change(original) }
   $('shareConfig').onclick = async () => {
     const url = configUrl(location.href, options)
     try {

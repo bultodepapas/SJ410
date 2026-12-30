@@ -81,13 +81,13 @@ export function vehicleFinish(model, skyData) {
       }
     }
   })
-  const wheelDust = finishTrim(model)
+  const trim = finishTrim(model)
   finishGlass(model, lacquer)
   const visibility = skyVisibility(model, skyData)
   return {
     apply(options) {
       satin.value = options.satin ? 1 : 0
-      wheelDust(options.dust !== false)
+      trim(options)
     },
     pose(assembled, opening) {
       visibility.value = assembled ? .85 * (1 - .72 * opening) : 0

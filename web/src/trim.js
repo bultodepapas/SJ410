@@ -1,4 +1,5 @@
 import { Data3DTexture, LinearFilter, LinearMipmapLinearFilter, RepeatWrapping, Vector3 } from 'three'
+import { metals, syncPaint } from './paint.js'
 
 // Acabados ilustrativos según las fotos 01, 68, 69, 72 y 74 de la unidad.
 // El GLB conserva el color lineal. Ajustar su reflectancia sin perder el
@@ -42,6 +43,7 @@ finish(['R22 / Charcoal EPDM  |  extruded',
         'R16 / Moulded window lip'],           0, .48, 1,     .5, .11, .13)
 finish(['R25 / Satin graphite gelcoat',
         'R15 / Black moulded roof'],           0, .41, 1.15, 1.2, .13, .14)
+finish(['R25 / Polished gelcoat edge'],      .07, .23, 1,     .4, .04, .04)
 
 // El grano del vinilo y del polipropileno sigue las escalas de los nodos
 // Noise Texture de model/seats/geometry.py, en ciclos por metro.
@@ -153,11 +155,40 @@ function treadProfile(geometry) {
   return [span.x < span.z ? center.z : center.x, center.y, span.y / 2, span.x < span.z ? 1 : 0]
 }
 
+// El aro pulido, las válvulas, el emblema y las tuercas conservan su metal.
+// Mantener el contraste entre el frente torneado y las cavidades del rin.
+const rimGain = new Map([
+  ['R20 / Smoked graphite casting', .72], ['R20 / Turned aluminium', 1],
+  ['R20 / Graphite recess', .23], ['R20 / Cap scallops', .45],
+  ['R20 / Satin centre cap', .92], ['R15 / Graphite wheel casting', .55],
+])
+function targetOf(mesh) {
+  const name = mesh.material.name
+  if (rimGain.has(name)) return 'rims'
+  if (['R25 / Satin graphite gelcoat', 'R15 / Black moulded roof', 'R25 / Polished gelcoat edge'].includes(name)) return 'roof'
+  if (name === 'A45 / Fibra de vidrio · grafito granulado') return 'flareColor'
+  // El soporte de la antena comparte el material del parachoques trasero.
+  if (name === 'R15 / Textured guard' && mesh.parent.name !== 'body_screen') return 'bumper'
+  if (['R30 / Guard powder coat', 'R25 / Guard / fine black powder coat',
+       'R25 / Bumper / pebble grain'].includes(name)) return 'bumper'
+}
+
+// Metalicidad, rugosidad y ganancia. El segundo vector ajusta el tamaño
+// del grano en mm, la amplitud de su normal y la variación de tono.
+const bumperFinishes = {
+  cromo:  { surface: [1, .074, 1], grain: [.32, .009, .012] },
+  inox:   { surface: [.94, .31, 1], grain: [.42, .095, .085] },
+  rugoso: { surface: [.04, .77, 1], grain: [1.9, .66, .48] },
+}
+// El pigmento cubre parte del moteado de la fibra sin alisar el laminado.
+const paintedFlare = { surface: [.015, .49, 1], grain: [1000/1020, .23, .11] }
+
 const prepared = new WeakSet()
-const dustControls = new WeakMap()
+const controls = new WeakMap()
 export function finishTrim(scene) {
-  const wheelDust = dustControls.get(scene) ?? { value: true }
-  dustControls.set(scene, wheelDust)
+  if (controls.has(scene)) return controls.get(scene)
+  const wheelDust = { value: true }
+  const parts = []
   const profiles = new Map()
   scene.traverse(mesh => {
     if (mesh.isMesh && mesh.material.name === tread) {
@@ -166,21 +197,39 @@ export function finishTrim(scene) {
   })
   scene.traverse(mesh => {
     let m = mesh.material
-    if (!mesh.isMesh || !m.isMeshStandardMaterial || prepared.has(m)) return
+    if (!mesh.isMesh || !m.isMeshStandardMaterial) return
     const recipe = finishes.get(m.name)
     if (!recipe) return
-    const compile = m.onBeforeCompile
-    const key = m.customProgramCacheKey()
+    const target = targetOf(mesh)
+    if (!target && prepared.has(m)) return
     // Las cuatro ruedas comparten material, pero tienen centros distintos.
     const profile = recipe.dust && profiles.get(mesh.parent)
-    if (profile) m = mesh.material = m.clone()
+    if (profile || target) m = mesh.material = m.clone()
+    const compile = m.onBeforeCompile
+    const key = m.customProgramCacheKey()
+    const surface = { value: recipe.surface }, grain = { value: recipe.grain }
+    if (target) {
+      const base = m.color.clone()
+      const gain = rimGain.get(m.name) ?? 1
+      parts.push(options => {
+        const finish = target === 'bumper' ? options.finish : 'color'
+        const preset = target === 'flareColor' && options.flareColor
+          ? paintedFlare : bumperFinishes[finish] ?? recipe
+        surface.value = preset.surface
+        grain.value = preset.grain
+        const hex = metals[finish]?.hex || options[target]
+        if (hex) m.color.set(hex).multiplyScalar(gain)
+        else m.color.copy(base)
+        syncPaint(mesh, m)
+      })
+    }
     prepared.add(m)
     m.customProgramCacheKey = () => key + (profile ? '/trim/wheel' : '/trim')
     m.onBeforeCompile = function (shader, renderer) {
       compile.call(this, shader, renderer)
       shader.uniforms.trimVolume = { value: surfaceGrain() }
-      shader.uniforms.trimSurface = { value: recipe.surface }
-      shader.uniforms.trimGrain = { value: recipe.grain }
+      shader.uniforms.trimSurface = surface
+      shader.uniforms.trimGrain = grain
       if (profile) {
         shader.uniforms.wheelDust = wheelDust
         shader.uniforms.trimProfile = { value: profile }
@@ -195,7 +244,10 @@ export function finishTrim(scene) {
     }
     m.needsUpdate = true
   })
-  return function setWheelDust(enabled) {
-    wheelDust.value = enabled
+  function apply(options) {
+    wheelDust.value = options.dust !== false
+    for (const update of parts) update(options)
   }
+  controls.set(scene, apply)
+  return apply
 }

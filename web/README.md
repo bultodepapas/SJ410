@@ -2,11 +2,21 @@
 
 [Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=r75)
 
-En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los siete ajustes.
+En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular junto al botón de enlace restablece todos los ajustes.
 
-- **Pintura** incluye el negro del modelo y cinco propuestas. El cuentagotas abre el selector del navegador. Se conserva el acabado del techo de fibra, las molduras, las manijas y las bisagras.
+## Colores y acabados
+
+Elige **Carrocería**, **Rines**, **Techo**, **Aletines** o **Defensas**. Cada pieza tiene una paleta y un cuentagotas. La flecha junto al nombre del tono restaura solo la pieza activa. **Igualar carrocería** copia el color actual de la chapa. Puedes cambiarlo después por separado.
+
+- **Rines** incluye el repuesto. Se conservan el borde pulido, el emblema, las válvulas y el contraste de los radios.
+- **Techo** cambia la fibra del techo y los laterales alrededor del vidrio. La parrilla, el tapizado y los sellos mantienen su acabado.
+- **Aletines** cambia las cuatro extensiones de fibra. El color se conserva al desmontarlas. Puedes volver a montarlas desde la paleta.
+- **Defensas** agrupa los dos parachoques y el mataburros si está montado. **Pintura** y **Rugosa** admiten cualquier tono. **Cromo** y **Acero inoxidable** usan sus propios tonos y reflejos. Tocar una muestra en un acabado metálico vuelve a la pintura. [Probar rines bronce, techo marfil y defensas cromadas](https://sj410.vercel.app/?color=264e43&rines=b88751&techo=eee6cd&acabado=cromo).
 - **Pintura satinada** aumenta la rugosidad de la chapa y difumina los reflejos del barniz. El acabado inicial es brillante.
 - **Polvo en ruedas** aplica por defecto una capa ligera en las llantas y los rines. El repuesto recoge menos polvo. Desactívala para limpiar las cinco ruedas. [Comparar con pintura satinada y ruedas limpias](https://sj410.vercel.app/?satinado=1&polvo=0).
+
+## Equipamiento
+
 - **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
 - **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
 - **Aletines** cambia los cuatro pasos de rueda a la vez. **Montados** incluye la fibra, los burletes y las fijaciones. [Retirados](https://sj410.vercel.app/?aletines=0) deja seis orificios por arco. [Chapa original](https://sj410.vercel.app/?aletines=original) muestra el panel sin perforar. Para apreciar la diferencia, elige la vista lateral y acerca la cámara.
