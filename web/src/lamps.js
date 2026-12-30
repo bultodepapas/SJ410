@@ -72,12 +72,12 @@ export function lampControls(scene, invalidate, clear, reduced) {
   let prev = true
   return {
     close: () => open(false),
-    equipment({ bullbar, rack }) {
-      buttons.get('pods').disabled = !bullbar
-      buttons.get('roof').disabled = !rack
-      document.querySelector('[data-closeup="pod"]').disabled = !bullbar
-      if (!bullbar) enabled.delete('pods')
-      if (!rack) enabled.delete('roof')
+    equipment(mounted) {
+      for (const [id, present] of Object.entries(mounted)) {
+        buttons.get(id).disabled = !present
+        if (!present) enabled.delete(id)
+      }
+      document.querySelector('[data-closeup="pod"]').disabled = !mounted.pods
       update()
     },
     tick(now) {

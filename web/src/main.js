@@ -9,7 +9,8 @@ import {
   SlidersHorizontal, Pipette, Link, Mountain, Warehouse,
 } from 'lucide'
 import { configurator } from './configurator.js'
-import { bullbarPieces } from './bullbar.js'
+import { mountedSpots, spotGroups } from './configuration.js'
+import { bullbarPieces, spotPieces } from './bullbar.js'
 import { loadSky } from './sky.js'
 import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
@@ -153,7 +154,7 @@ const config = configurator({
     active.finish.apply(options)
     active.flares(options)
     if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs ||
-        previous?.flares !== options.flares) {
+        previous?.flares !== options.flares || spotGroups.some(({ key }) => previous?.[key] !== options[key])) {
       clearSelection()
       if (rackChanged) {
         active.rack.visible = options.rack && all
@@ -164,9 +165,13 @@ const config = configurator({
         buildPanel()
       }
       const excluded = new Set(options.bullbar ? [] : active.guard)
+      const mounted = mountedSpots(options)
+      for (const [channel, parts] of Object.entries(active.spots)) {
+        if (!mounted[channel]) for (const piece of parts) excluded.add(piece)
+      }
       active.suspension?.(options.springs === 'r75', excluded)
       pieces.exclude(excluded)
-      lamps.equipment(options)
+      lamps.equipment(mounted)
       section.reframe()
       view.ground(mode === 'exploded' || visible().length !== groups().length)
     }
@@ -452,6 +457,7 @@ function display(gltf) {
     active.index ??= indexVehicle(active.scene)
     active.paint ??= bodyPaint(active.scene)
     active.guard ??= bullbarPieces(active.index)
+    active.spots ??= spotPieces(active.index)
     active.rack ??= active.scene.children.find(g => g.userData.id === 'rack')
     active.withoutRack ??= active.scene.children.filter(g => g !== active.rack)
   }

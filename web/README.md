@@ -17,6 +17,7 @@ Elige **Carrocería**, **Rines**, **Techo**, **Aletines** o **Defensas**. Cada p
 
 ## Equipamiento
 
+- **Exploradoras** permite montar o quitar las dos de la defensa, las dos del parabrisas y las cuatro del techo, por grupo o juntas. Si retiras un soporte, se conserva la selección de ese grupo. En **Luces** solo se pueden encender los grupos montados. [Ver sin exploradoras](https://sj410.vercel.app/?exploradoras=0) · [Solo las del parabrisas](https://sj410.vercel.app/?exploradoras=parabrisas).
 - **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
 - **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
 - **Aletines** cambia los cuatro pasos de rueda a la vez. **Montados** incluye la fibra, los burletes y las fijaciones. [Retirados](https://sj410.vercel.app/?aletines=0) deja seis orificios por arco. [Chapa original](https://sj410.vercel.app/?aletines=original) muestra el panel sin perforar. Para apreciar la diferencia, elige la vista lateral y acerca la cámara.

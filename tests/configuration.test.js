@@ -5,7 +5,7 @@ import { createHash } from 'node:crypto'
 import { Box3, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
-import { configUrl, differences, original, readConfig } from '../web/src/configuration.js'
+import { configUrl, differences, original, readConfig, mountedSpots } from '../web/src/configuration.js'
 import { bodyPaint, paints } from '../web/src/paint.js'
 import { bullbarPieces } from '../web/src/bullbar.js'
 import { indexVehicle, inspection } from '../web/src/pieces.js'
@@ -213,4 +213,19 @@ test('R75 sustituye el sistema de ejes sin superponer ballestas y conserva el í
   vehicle.scene.traverseVisible(mesh => {
     if (mesh.isMesh) assert.equal(Array.isArray(mesh.material), false)
   })
+})
+
+test('las exploradoras conservan su selección por grupo incluso sin el soporte', () => {
+  const base = 'https://example.org/sj/'
+  for (let i = 0; i < 32; i++) {
+    const pods = !!(i & 1), pillar = !!(i & 2), roofLights = !!(i & 4)
+    const bullbar = !!(i & 8), rack = !!(i & 16)
+    const state = { ...original, pods, pillar, roofLights, bullbar, rack }
+    const link = configUrl(base, state)
+    assert.deepEqual(readConfig(link), state)
+    assert.deepEqual(mountedSpots(state), { pods: pods && bullbar, pillar, roof: roofLights && rack })
+    assert.equal(configUrl(link, original), base)
+  }
+  assert.deepEqual(readConfig(base + '?exploradoras=techo,x'), original)
+  assert.deepEqual(mountedSpots(readConfig(base + '?exploradoras=0')), { pods: false, pillar: false, roof: false })
 })

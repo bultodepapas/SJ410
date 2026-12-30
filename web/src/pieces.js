@@ -61,8 +61,8 @@ function redraw({ mesh, material, spans }, hidden, excluded, selected, tint) {
   const geometry = mesh.geometry
   geometry.clearGroups()
   let last
-  for (const { piece, start, count } of spans) {
-    if (hidden.has(piece) || excluded.has(piece)) continue
+  for (const { piece, assembly, start, count } of spans) {
+    if (hidden.has(piece) || excluded.has(piece ?? assembly)) continue
     const index = selected && piece === selected ? 1 : 0
     if (last && last.materialIndex === index && last.start + last.count === start) last.count += count
     else {

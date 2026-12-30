@@ -4,7 +4,7 @@ import test from 'node:test'
 import { Raycaster, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
-import { bullbarPieces } from '../web/src/bullbar.js'
+import { bullbarPieces, spotPieces } from '../web/src/bullbar.js'
 import { offsetAt } from '../web/src/explosion.js'
 import { indexVehicle, inspection } from '../web/src/pieces.js'
 
@@ -29,6 +29,23 @@ test('el mataburros se desmonta sin perder parachoques, placa, faros ni ocultaci
   scene.updateMatrixWorld(true)
   assert.equal(name(.645, .07), 'R30 / Guard / top tube')
   assert.equal(name(.42, .121), 'R17 / Worklamp glass.001')
+  const spots = spotPieces(index)
+  for (const [id, pieces] of Object.entries(spots)) {
+    state.exclude(pieces)
+    for (const [mesh, material] of originals) {
+      const channel = material.userData.lamp
+      if (channel === id || (id === 'pillar' && ['R31 / Anodized rail', 'R31 / Reflector'].includes(material.name))) {
+        assert.ok(Array.isArray(mesh.material))
+        assert.deepEqual(mesh.geometry.groups, [], material.name)
+      } else if (channel) assert.equal(mesh.material, material)
+    }
+    assert.equal(name(.645, .07), 'R30 / Guard / top tube')
+    assert.equal(name(.42, .121), id === 'pods' ? 'R30 / Grille / open honeycomb screen' : 'R17 / Worklamp glass.001')
+  }
+  assert.ok([...spots.pods].every(p => guard.has(p)))
+  const roof = new Set([...spots.roof].map(p => p.label))
+  assert.ok(roof.has('R21 / Wrap clamp • lower') && roof.has('R21 / Washer.085'))
+  assert.ok(!roof.has('R21 / Washer.053') && !roof.has('R21 / Lamp bearer • 28 × 20'))
   state.exclude(guard)
   assert.equal(state.hidden.size, 0)
   for (const [mesh, material] of originals) {

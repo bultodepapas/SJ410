@@ -1,5 +1,5 @@
 import { paints, metals, paintTargets } from './paint.js'
-import { configUrl, differences, original, readConfig } from './configuration.js'
+import { configUrl, differences, original, readConfig, spotGroups, mountedSpots } from './configuration.js'
 
 const $ = id => document.getElementById(id)
 const pressed = (node, value) => node.setAttribute('aria-pressed', String(value))
@@ -11,6 +11,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   const choices = ['flares', 'springs'].map(key => [key, $(key).querySelectorAll('button')])
   const flareNotes = { on: '4 de fibra de vidrio', off: '6 orificios por arco', plain: 'Sin perforaciones' }
   const switches = { satin: $('satinPaint'), dust: $('wheelDust'), bullbar: $('bullbar'), rack: $('roofRack') }
+  const availableSpots = state => spotGroups.filter(({ support }) => !support || state[support])
   let options = readConfig(location.href)
   let preview = false, loading = false, attached = false, ready = false, error = false
   let axes = false, notice
@@ -76,6 +77,14 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     trigger.title = count ? 'Configurar · ' + count + (count === 1 ? ' cambio' : ' cambios') : 'Configurar el vehículo'
     palette(state)
     for (const [key, button] of Object.entries(switches)) button.setAttribute('aria-checked', String(state[key]))
+    const mounted = mountedSpots(state)
+    for (const { key, channel, support } of spotGroups) {
+      const button = $(key)
+      button.disabled = !!support && !state[support]
+      button.setAttribute('aria-checked', String(mounted[channel]))
+      button.title = button.disabled ? 'Monta primero ' + (support === 'rack' ? 'la parrilla' : 'el mataburros') : ''
+    }
+    $('allSpots').textContent = Object.values(mounted).some(Boolean) ? 'Quitar todas' : 'Montar todas'
     for (const [key, buttons] of choices) {
       for (const button of buttons) pressed(button, button.value === state[key])
     }
@@ -172,6 +181,13 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   for (const [key, button] of Object.entries(switches)) button.onclick = () => change({ [key]: !effective()[key] })
   for (const [key, buttons] of choices) {
     for (const button of buttons) button.onclick = () => change({ [key]: button.value })
+  }
+  for (const { key } of spotGroups) $(key).onclick = () => change({ [key]: !effective()[key] })
+  $('allSpots').onclick = () => {
+    const state = effective()
+    const available = availableSpots(state)
+    const install = !available.some(({ key }) => state[key])
+    change(Object.fromEntries(available.map(({ key }) => [key, install])))
   }
   $('focusAxles').onclick = () => {
     axes = !axes

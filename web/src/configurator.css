@@ -20,7 +20,7 @@
 #configPanel .row { gap: 4px }
 #configPanel h3, .equipment { font-size: 14px; font-weight: 800 }
 #configClose { margin-right: -8px }
-#paintName, .equipment small, #flareNote, #springNote, #configStatus {
+#paintName, #flareNote, #springNote, #configStatus {
   color: var(--muted);
   font-size: 13px;
   font-weight: 600;
@@ -134,7 +134,15 @@
 }
 .equipment:hover { background: transparent }
 .equipment + .equipment { border-bottom: 1px solid var(--line) }
-.equipment small { margin-left: auto; margin-right: 5px; white-space: normal }
+#spots { display: grid; grid-template-columns: 1fr 1.16fr 1fr; gap: 4px }
+#spots button {
+  flex-direction: column;
+  padding: 7px 0;
+  gap: 5px;
+  font-size: clamp(11px, 3.3vw, 13px);
+  background: var(--fog);
+}
+#spots button:enabled:hover { background: var(--line) }
 .toggle {
   --knob: 18px;
   width: calc(2 * var(--knob) + 6px);
@@ -143,7 +151,7 @@
   background: #73808c;
   flex-shrink: 0;
 }
-.finishes .toggle { --knob: 14px }
+#spots .toggle, .finishes .toggle { --knob: 14px }
 .toggle::before { content: ''; display: block; width: var(--knob); height: var(--knob); border-radius: 50%; background: white }
 [aria-checked=true] .toggle { background: var(--ink) }
 [aria-checked=true] .toggle::before { transform: translateX(100%) }
@@ -153,7 +161,7 @@
 }
 .flareHeading { margin: 11px 0 6px }
 .suspension { padding: 5px 0 16px }
-#focusAxles { width: auto; padding: 0 8px; margin-right: -8px; gap: 6px; font-size: 13px; color: #26587a; height: 37px }
+#allSpots, #focusAxles { width: auto; padding: 0 8px; margin-right: -8px; gap: 6px; font-size: 13px; color: #26587a; height: 37px }
 #focusAxles svg { width: 17px }
 .choices { display: flex; gap: 3px; background: var(--fog); padding: 3px; border-radius: 10px }
 .choices button { font-size: 13px; flex: 1; min-height: 36px; border-radius: 8px }
@@ -187,12 +195,11 @@
   .finishes { margin-top: 0 }
   .finishes button { min-height: 36px }
   .equipment { padding: 9px 0 }
-  .equipment small { margin-top: 0 }
   .flareHeading { margin: 6px 0 3px }
   .suspension { padding: 2px 0 8px }
   #springs { margin: 1px 0 5px }
   .choices button { min-height: 32px }
-  #paintName, .equipment small, #flareNote, #springNote, #configStatus { font-size: 12px }
+  #paintName, #flareNote, #springNote, #configStatus { font-size: 12px }
   .configActions button { width: 37px; height: 37px }
   #configStatus:not(:empty) { margin-bottom: 6px }
   #viewer:has(#configPanel:not([hidden])) :is(footer, #rail) { display: none }
@@ -218,7 +225,6 @@
   #paints { height: 38px; align-items: center }
   #paints button::before, #paints label::before { max-width: 27px }
   .equipment { padding-block: 5px }
-  .equipment small { display: none }
   #springNote { min-height: 0 }
   #configPanel .row button { height: 30px }
   #springs { margin-block: 0 4px }

@@ -1,7 +1,20 @@
 import { paints } from './paint.js'
 
+export const spotGroups = [
+  { key: 'pods', channel: 'pods', name: 'defensa', support: 'bullbar' },
+  { key: 'pillar', channel: 'pillar', name: 'parabrisas' },
+  { key: 'roofLights', channel: 'roof', name: 'techo', support: 'rack' },
+]
+
+// Guardamos la preferencia aunque se desmonte temporalmente el soporte.
+export function mountedSpots(options) {
+  return Object.fromEntries(spotGroups.map(({ key, channel, support }) =>
+    [channel, options[key] && (!support || options[support])]))
+}
+
 export const original = Object.freeze({
   paint: paints[0].hex, satin: false, dust: true, bullbar: true, rack: true, flares: 'on', springs: 'stock',
+  pods: true, pillar: true, roofLights: true,
   rims: '', roof: '', flareColor: '', bumper: '', finish: 'color',
 })
 
@@ -13,7 +26,11 @@ export function readConfig(url) {
   }
   const finish = params.get('acabado')
   const flares = params.get('aletines')
+  const spots = params.get('exploradoras')?.split(',')
+  const valid = spots?.every(name => spotGroups.some(group => group.name === name))
   return {
+    ...Object.fromEntries(spotGroups.map(({ key, name }) =>
+      [key, valid ? spots.includes(name) : params.get('exploradoras') !== '0'])),
     paint: color('color') || original.paint,
     rims: color('rines'),
     roof: color('techo'),
@@ -31,7 +48,9 @@ export function readConfig(url) {
 
 export function configUrl(url, options) {
   const link = new URL(url)
+  const spots = spotGroups.filter(({ key }) => options[key]).map(group => group.name)
   const attrs = {
+    exploradoras: spots.length === spotGroups.length ? null : spots.join(',') || '0',
     color: options.paint === original.paint ? null : options.paint.slice(1),
     rines: options.rims.slice(1),
     techo: options.roof.slice(1),

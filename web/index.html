@@ -142,14 +142,23 @@
             </div>
           </div>
           <div id="equipmentPanel" hidden>
-            <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros" aria-describedby="bullbarNote">
-              <span>Mataburros</span><small id="bullbarNote">2 exploradoras</small>
+            <button class="equipment" id="bullbar" role="switch" aria-checked="true" aria-label="Mataburros">
+              <span>Mataburros</span>
               <span class="toggle"></span>
             </button>
-            <button class="equipment" id="roofRack" role="switch" aria-checked="true" aria-label="Parrilla de techo" aria-describedby="roofNote">
-              <span>Parrilla de techo</span><small id="roofNote">4 luces</small>
+            <button class="equipment" id="roofRack" role="switch" aria-checked="true" aria-label="Parrilla de techo">
+              <span>Parrilla de techo</span>
               <span class="toggle"></span>
             </button>
+            <div class="row">
+              <h3 id="spotsTitle">Exploradoras</h3>
+              <button id="allSpots">Quitar todas</button>
+            </div>
+            <div id="spots" role="group" aria-labelledby="spotsTitle">
+              <button id="pods" role="switch" aria-checked="true">Defensa · 2<span class="toggle"></span></button>
+              <button id="pillar" role="switch" aria-checked="true">Parabrisas · 2<span class="toggle"></span></button>
+              <button id="roofLights" role="switch" aria-checked="true">Techo · 4<span class="toggle"></span></button>
+            </div>
             <div class="row flareHeading">
               <h3 id="flareTitle">Aletines</h3>
               <span id="flareNote" aria-live="polite"></span>
@@ -385,7 +394,8 @@
       <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
       <p>Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
       <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
-      <p>Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
+      <p>En <b>Equipamiento → Exploradoras</b> puedes quitar y montar las luces de la defensa, el parabrisas y el techo. Al retirar el mataburros o la parrilla se guarda la selección para cuando vuelvas a montarlos.</p>
+      <p>Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
       <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>
       <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
