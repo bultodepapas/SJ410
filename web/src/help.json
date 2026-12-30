@@ -4,8 +4,8 @@
     "ja": "SJ410は独立した3Dビューアです。BlenderモデルはR67版を基にしており、黒いボディ、ハンドル、鍵は実車の写真を参考にしています。"
   },
   "trail": {
-    "en": "Select Test drive for an 84 m dirt loop with your current setup. Drag to look around or choose the driver or axle cameras. Open the doors or hide the frame or body. Pause with the button or space bar and scrub to compare suspensions at the same point. Millimeters show each wheel moving up (+) or down (−) relative to the body. The motion is illustrative and does not predict actual vehicle behavior.",
-    "ja": "「試走する」で現在の設定のまま全長84 mの未舗装路を周回します。ドラッグで視点を動かし、運転席や前後の車軸カメラを選べます。ドアの開閉やフレーム、ボディの非表示も可能です。ボタンまたはスペースキーで一時停止し、スライダーで同じ位置のサスペンションを比較できます。数値は車体に対する各車輪の上昇（＋）と下降（−）をmmで示します。動きは説明用で、実車の挙動を予測するものではありません。"
+    "en": "Select Test drive for an 84 m dirt loop with your current setup. Drag to look around or choose the driver or axle cameras. Open the doors or hide the frame or body. Pause with the button or space bar and scrub to compare suspensions at the same point. Millimeters show each wheel moving up (+) or down (−) relative to the body. Open the chart to compare floor vibration by section or over a full lap. These simulations use estimated parameters.",
+    "ja": "「試走する」で現在の設定のまま全長84 mの未舗装路を周回します。ドラッグで視点を動かし、運転席や前後の車軸カメラを選べます。ドアの開閉やフレーム、ボディの非表示も可能です。ボタンまたはスペースキーで一時停止し、スライダーで同じ位置のサスペンションを比較できます。数値は車体に対する各車輪の上昇（＋）と下降（−）をmmで示します。グラフを開くと、区間別または一周分の床の振動を比較できます。推定値を使ったシミュレーションです。"
   },
   "paint": {
     "en": "Open Customize in Vehicle or Exploded. Choose a part, then a swatch or the eyedropper. The arrow beside the color resets that part alone. Rims include the spare. Bumpers lets you apply chrome, stainless steel or textured paint to both bumpers and the bull bar.",
@@ -32,8 +32,8 @@
     "ja": "「装備」→「補助灯」でバンパー、フロントガラス側、屋根のライトを着脱します。グリルガードやルーフラックを外しても、再装着時にライトの設定が復元されます。"
   },
   "springs": {
-    "en": "In Vehicle, switch between Stock leaf springs and Modified D79 coils. Under Equipment, View axles lets you examine each axle. The D79 concept also changes the steering, driveshafts, brakes and exhaust at rest. This is a static fit study without physical validation.",
-    "ja": "「車両」で「純正」の板ばねと「改造」のD79コイルばねを切り替えます。「装備」→「車軸を見る」で各車軸を拡大できます。D79ではステアリング、駆動軸、ブレーキ、排気系の変更も静止状態で表示します。取付検討用のモデルで、実車での検証は行っていません。"
+    "en": "In Vehicle, switch between Stock leaf springs and Modified D84 coils. Under Equipment, View axles lets you examine each axle. The D84 concept also changes the steering, driveshafts, brakes and exhaust at rest. This is a static fit study without physical validation.",
+    "ja": "「車両」で「純正」の板ばねと「改造」のD84コイルばねを切り替えます。「装備」→「車軸を見る」で各車軸を拡大できます。D84ではステアリング、駆動軸、ブレーキ、排気系の変更も静止状態で表示します。取付検討用のモデルで、実車での検証は行っていません。"
   },
   "compare": {
     "en": "View stock compares the reference vehicle with your changes at the same angle. Copy the link to share your setup or use the circular arrow to reset it. Test benches use separate models.",

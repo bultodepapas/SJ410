@@ -2,14 +2,14 @@ import trace from './espirales.json' with { type: 'json' }
 import { indexVehicle } from './pieces.js'
 import { sectionEdges } from './section.js'
 
-// Las ramas D79 se cuelgan de las raíces animadas de R67. Sólo los ejes y
+// Las ramas D84 se cuelgan de las raíces animadas de R67. Sólo los ejes y
 // la dirección se cambian completos. El resto conserva las piezas comunes.
 export function mountSuspension(vehicle, extraScene) {
   const extra = indexVehicle(extraScene, trace)
   const roots = new Map(vehicle.scene.children.map(group => [group.userData.id, group]))
   if (!extra || !vehicle.index || extraScene.children.length !== Object.keys(trace.branches).length ||
-      extraScene.children.some(g => g.userData.revision !== 'D79' || !roots.has(g.userData.id))) {
-    throw new Error('El índice de suspensión no corresponde a Confort D79')
+      extraScene.children.some(g => g.userData.revision !== 'D84' || !roots.has(g.userData.id))) {
+    throw new Error('El índice de suspensión no corresponde a Confort D84')
   }
 
   const branches = extraScene.children.map(group => {
@@ -21,7 +21,7 @@ export function mountSuspension(vehicle, extraScene) {
   const labels = new Set([...extra.objects.values()].filter(p => !p.group.userData.swap).map(p => p.label))
   const replaced = [...vehicle.index.objects.values()].filter(p => labels.has(p.label))
   extraScene.traverse(mesh => { if (mesh.isMesh) sectionEdges(mesh.material) })
-  vehicle.index.include(extra, roots, 'd79')
+  vehicle.index.include(extra, roots, 'd84')
   for (const { group, root } of branches) {
     group.visible = false
     root.add(group)

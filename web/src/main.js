@@ -192,7 +192,7 @@ const config = configurator({
       for (const [channel, parts] of Object.entries(active.spots)) {
         if (!mounted[channel]) for (const piece of parts) excluded.add(piece)
       }
-      active.suspension?.(options.springs === 'd79', excluded)
+      active.suspension?.(options.springs === 'd84', excluded)
       pieces.exclude(excluded)
       lamps.equipment(mounted)
       section.reframe()
@@ -1003,7 +1003,7 @@ canvas.addEventListener('pointerup', e => {
   pointerDown = null
 })
 document.addEventListener('keydown', e => {
-  if (!active || $('#info').open || $('#wiring').open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (!active || document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey) return
   if (trail.active) {
     if (e.key === 'Escape') $('#trailClose').click()
     if (e.code === 'Space' && !e.repeat && !e.target.closest('button, select, input')) {

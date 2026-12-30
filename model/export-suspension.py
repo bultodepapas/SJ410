@@ -1,4 +1,4 @@
-"""Extrae el montaje estático de Confort D79 con los mismos ejes y unidades del visor."""
+"""Extrae el montaje estático de Confort D84 con los mismos ejes y unidades del visor."""
 from collections import defaultdict
 from hashlib import sha256
 import json
@@ -15,8 +15,8 @@ from export import GROUPS, pbr, triangles
 out = Path(sys.argv[-1])
 out.mkdir(exist_ok=True, parents=True)
 source = bpy.context.scene
-assert source.frame_current == 31 and 'Confort D79' in source.name
-assert sha256(Path(bpy.data.filepath).read_bytes()).hexdigest() == '04d5a70d27b91ab866febf592a0a02460bbbf0e1882b3ecad06aa23dba38d343'
+assert source.frame_current == 31 and 'Confort D84' in source.name
+assert sha256(Path(bpy.data.filepath).read_bytes()).hexdigest() == '669e1e7bf33a00df6f3afe38c5ea851b87dfffc5414b4fd388ab5e952f131bd5'
 stock = json.loads((here.parent / 'docs/ballestas/datos/sistemas.json').read_text())
 # Sustituir las ramas completas que pierden piezas del montaje de ballestas.
 names = {n: group for n, group in stock.items()
@@ -109,7 +109,7 @@ groups = [g for g in GROUPS.values() if g['parts']]
 # Calcular el inventario nominal en Blender, antes de la simplificación.
 for group in groups:
     key = group['id']
-    group['revision'] = 'D79'
+    group['revision'] = 'D84'
     group['swap'] = key in ('axles', 'steer')
     group['replaced'] = sum(system == key and (group['swap'] or n in names)
                             for n, system in stock.items())

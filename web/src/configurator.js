@@ -142,7 +142,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     }
     $('flareNote').textContent = flareNotes[state.flares]
     $('axleViews').hidden = focused !== 'axles'
-    const coils = state.springs === 'd79'
+    const coils = state.springs === 'd84'
     $('springNote').textContent = coils ? 'Cuatro espirales, soportes divididos y cardán trasero revisado. Prototipo en reposo.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
     for (const [id, system, text] of [['focusAxles', 'axles', 'Ver ejes'], ['focusCabin', 'cabin', 'Ver interior']]) {
@@ -153,9 +153,9 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     comparison.querySelector('span').textContent = preview ? 'Ver mis cambios' : 'Ver original'
     reset.disabled = comparison.disabled = !count
     $('shareConfig').hidden = location.protocol === 'file:'
-    $('shareConfig').disabled = loading && options.springs === 'd79'
+    $('shareConfig').disabled = loading && options.springs === 'd84'
     status.textContent = error ? 'No se cargaron los espirales. Pulsa Modificada para reintentar.' :
-      loading && coils ? 'Cargando la suspensión D79…' :
+      loading && coils ? 'Cargando la suspensión D84…' :
       preview ? 'Ves el original. Tus cambios siguen guardados.' : ''
     quickStatus.hidden = !(loading && coils)
     quickStatus.textContent = quickStatus.hidden ? '' : status.textContent
@@ -168,7 +168,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
   function render() {
     if (!attached) return
     const state = effective()
-    if (state.springs === 'd79' && !ready && !loading) {
+    if (state.springs === 'd84' && !ready && !loading) {
       loading = true
       prepare().then(() => {
         ready = true
@@ -177,7 +177,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
       }).catch(reason => {
         console.error(reason)
         loading = false
-        if (options.springs !== 'd79') return
+        if (options.springs !== 'd84') return
         options = { ...options, springs: 'stock' }
         error = true
         save()

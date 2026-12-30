@@ -36,7 +36,7 @@ export function trailView({vehicle, road, scene, renderer, lighting, invalidate}
       // Reservar la franja superior y el mando de reproducción en pantallas verticales.
       camera.aspect = aspect
       camera.fov = cabin ? 74 : axle ? 67 : 38
-      camera.setViewOffset(width,height,0,width<=760 && height>width ? 26 : height<500 ? 15 : 25,width,height)
+      camera.setViewOffset(width,height,0,width<=760 && height>width ? -6 : height<500 ? 4 : 14,width,height)
       orbit.minDistance = cabin ? .01 : axle ? .075 : 1.1
       orbit.maxDistance = cabin ? .01 : axle ? 3.6 : 13
       orbit.enableZoom = !cabin
@@ -51,7 +51,7 @@ export function trailView({vehicle, road, scene, renderer, lighting, invalidate}
       rig.bind()
       batches = vehicle.index.batches.size
     }
-    const state = sample(distance,vehicle.configuration.springs==='d79')
+    const state = sample(distance,vehicle.configuration.springs==='d84')
     rig.pose(distance,state)
     body.updateMatrixWorld(true)
     const middle = (state.front+state.rear)/2

@@ -104,3 +104,78 @@ html:lang(ja) #trailReadout div { grid-template-columns: 29px 64px 29px 57px }
   #viewer.driving #openings button { width: 28px }
   html:lang(ja) #trailReadout div { grid-template-columns: 21px 46px 21px 44px }
 }
+
+#rideChart, #rideReport { font-variant-numeric: tabular-nums }
+#rideChart {
+  position: absolute; top: 22px; left: calc(50% - 34px); transform: translateX(-50%);
+  z-index: 2; display: grid; grid-template-columns: 1fr; width: min(400px,100% - 2 * var(--edge) - 490px);
+  padding: 9px 13px; font-size: 12px; gap: 4px; color: var(--ink);
+}
+#rideChart:hover { background: white; box-shadow: 0 4px 16px #1c343848 }
+.rideHeading, .rideLegend, #rideTicks, #rideDelta, .rideOptions {
+  display: flex; align-items: center; gap: 9px; justify-content: space-between;
+}
+.rideHeading { font-weight: 800 }
+.rideHeading > span:nth-child(2) { margin-left: auto; color: var(--muted); font-size: 11px }
+.rideOpen { font-size: 17px; line-height: 1 }
+.ridePlot { display: block; position: relative }
+.ridePlot canvas { display: block; width: 100%; height: 49px }
+.rideCursor { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--ink) }
+.rideCursor::before { content: ''; position: absolute; left: -2px; width: 5px; height: 5px; border-radius: 50%; background: inherit }
+#rideChart .leaf, #rideReport .leaf { color: #006b74 }
+#rideChart .coil, #rideReport .coil { color: #a3380e }
+#trail :is(.leaf,.coil)::before { content: ''; display: inline-block; width: 15px; border-top: 2px solid; margin: 0 4px 3px 0 }
+#trail .leaf::before { border-top-style: dashed }
+#rideChart[data-active=coil] .coil, #rideChart[data-active=leaf] .leaf {
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+}
+.rideLegend strong { background: var(--fog); border-radius: 5px; padding: 2px 5px }
+#rideReport { width: 610px; max-width: 94vw; max-height: 94dvh; padding: clamp(14px,3vw,26px); font-size: 14px }
+#rideClose { font-size: 24px; width: 36px; height: 36px; line-height: 1 }
+.rideOptions { margin: 15px 0 }
+#rideReport select { background: var(--fog); font-weight: 750; padding: 0 8px; border-radius: 8px; height: 40px }
+#rideReport canvas { height: clamp(100px,19vh,175px); margin-top: 8px }
+#rideTicks { color: var(--muted); font-size: 11px; border-top: 1px solid var(--line); padding-top: 3px }
+#rideReport table { width: 100%; border-collapse: collapse; text-align: right; margin: 14px 0 }
+#rideReport :is(td,th) { padding: 6px 0; border-bottom: 1px solid var(--line) }
+#rideReport th:first-child { text-align: left }
+#rideReport small { color: var(--muted) }
+#rideDelta { background: var(--fog); border-radius: 8px; padding: 9px 12px; flex-wrap: wrap; gap: 3px 9px }
+#rideDelta strong { margin-left: auto; font-size: 17px }
+#rideReport p { font-size: 13px; line-height: 1.5 }
+#rideReport #rideWarning { border-left: 4px solid #cf8018; color: #794300; padding-left: 10px }
+#rideExport { padding: 10px 14px; margin-top: 16px; background: var(--ink); color: white }
+@media(max-width:900px) {
+  #rideChart { font-size: 11px; padding: 7px; gap: 3px }
+  .rideLegend { gap: 4px }
+  #trail :is(.leaf,.coil)::before { width: 10px; margin-right: 3px }
+}
+@media(max-width:760px) and (min-height:551px), (max-width:760px) and (orientation:portrait) {
+  #rideChart { left: var(--edge); width: calc(100% - 2 * var(--edge)); transform: none; top: 114px; padding-inline: 12px }
+  #rideChart canvas { height: clamp(24px,5vh,48px) }
+  .driving #quickSuspension:has(p:not([hidden])) { z-index: 3 }
+}
+@media(max-height:550px) and (orientation:landscape) {
+  #rideChart { top: 10px; width: min(360px,100% - 2 * var(--edge) - 320px); left: calc(50% - 13px); padding: 5px 7px }
+  #rideChart canvas { height: 27px }
+}
+@media(max-height:550px) and (orientation:landscape) and (max-width:620px), (max-height:640px) and (orientation:portrait) {
+  #rideChart .rideHeading { display: none }
+  #rideChart canvas { height: 21px }
+  #rideChart { font-size: 10px }
+}
+@media(max-height:550px) and (orientation:landscape) and (max-width:580px) {
+  #rideChart .rideLegend { display: none }
+  #rideChart .rideHeading { display: flex }
+  #rideChart .rideHeading > span:nth-child(2) { display: none }
+}
+@media(max-width:500px) {
+  #rideReport { font-size: 12px }
+  #rideReport h2 { font-size: 19px }
+  #rideDelta > span:last-child { width: 100% }
+  #rideReport th small { display: block }
+}
+#trailReadout div span { white-space: nowrap }
+@media(max-width:350px) {
+  html:lang(ja) #trailReadout div span { font-size: 10px }
+}

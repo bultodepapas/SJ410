@@ -1,6 +1,6 @@
 # Configurador del SJ413Q
 
-[Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=d79)
+[Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=d84)
 
 En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular junto al botón de enlace restablece todos los ajustes.
 
@@ -12,7 +12,9 @@ Para comparar los montajes, pausa, pulsa **Cruce de ejes** y elige **Eje delante
 
 El circuito de 84 m tiene cuatro sectores de 21 m. La referencia visual viene de las [fotos del Jimny en montículos alternados](https://clicccar.com/2018/07/29/613294/) y la [pista todoterreno de Balocco](https://www.baloccoprovingground.com/en-us/Pages/Track/Off-Road.aspx). La geometría es propia. El suelo usa [Rocky Trail de Poly Haven](https://polyhaven.com/a/rocky_trail) con [licencia CC0](https://polyhaven.com/license). Los PNG de color y normales OpenGL se derivan de los mapas JPG de 1K, con las normales reducidas a 512 píxeles.
 
-Los milímetros indican el recorrido vertical estimado de cada rueda respecto a la carrocería. La pista y las ruedas comparten un perfil. El cálculo aproxima el apoyo con un arco circular y filtra la altura y la inclinación con dos respuestas amortiguadas ilustrativas. El control de velocidad cambia la reproducción del ensayo a 2,8 m/s. Las poses se repiten al volver al mismo punto. Se supone contacto continuo y se aproximan los anclajes por pesos de vértice. No se calculan pérdida de contacto, impactos, cargas, interferencias ni resistencia de los componentes.
+Pulsa **Vibración simulada**. La gráfica pequeña compara la aceleración del piso del conductor por tramo. El subrayado identifica el montaje activo. La línea vertical sigue al carro y las bandas ámbar señalan dónde la D84 sale del recorrido provisional. En el informe puedes elegir la vuelta completa, un tramo, un hueco o un lomo aislado, seleccionar conductor o banca trasera y descargar los datos en CSV. Los milímetros del visor indican el recorrido de cada rueda respecto a la caja. La velocidad de reproducción conserva el ensayo de pista a 10,08 km/h.
+
+Consulta el [método, los parámetros y los resultados](ensayo-suspension.md). Las ballestas tienen una rigidez supuesta. La D84 usa las curvas del estudio R75. Faltan ensayos instrumentados del vehículo.
 
 Para verificar el ensayo en WebKit, genera la copia con `pnpm offline`, instala el motor con `pnpm exec playwright install webkit` y ejecuta `node tests/trail.mjs`. El mismo comando admite la URL del visor como argumento.
 
@@ -38,7 +40,7 @@ Elige **Carrocería**, **Rines**, **Techo**, **Aletines**, **Defensas** o **Asie
 - **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
 - **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
 - **Aletines** cambia los cuatro pasos de rueda a la vez. **Montados** incluye la fibra, los burletes y las fijaciones. [Retirados](https://sj410.vercel.app/?aletines=0) deja seis orificios por arco. [Chapa original](https://sj410.vercel.app/?aletines=original) muestra el panel sin perforar. Para apreciar la diferencia, elige la vista lateral y acerca la cámara.
-- **Suspensión** alterna entre las ballestas de R67 y los espirales de Confort D79. Pulsa **Ver ejes** para comparar ambos montajes sin carrocería ni ruedas. **Delantero** y **Trasero** acercan la cámara al eje elegido. **Ambos** vuelve a encuadrar el conjunto y **Ver carro** recupera el vehículo. Los enlaces anteriores con `suspension=r75` abren D79.
+- **Suspensión** alterna entre las ballestas de R67 y los espirales de Confort D84. Pulsa **Ver ejes** para comparar ambos montajes sin carrocería ni ruedas. **Delantero** y **Trasero** acercan la cámara al eje elegido. **Ambos** vuelve a encuadrar el conjunto y **Ver carro** recupera el vehículo. Los enlaces anteriores con `suspension=r75` o `suspension=d79` abren D84.
 
 El botón de enlace copia la combinación. La dirección conserva las opciones al recargar el sitio. No incluye la cámara, las luces encendidas ni las piezas ocultas manualmente. Los bancos mecánicos y eléctricos siguen siendo modelos de referencia independientes.
 
@@ -48,7 +50,7 @@ El vehículo completo abre en **Exterior**. El sol proyecta sombras sobre el SJ 
 
 El capó cerrado y brillante recibe además el reflejo de la cabina desde una segunda cámara. La penumbra de la sombra solar crece con la distancia al suelo. Una sombra de contacto separada sigue las huellas de las llantas y los bajos del vehículo. La rugosidad, el polvo, el polarizado y las luces son aproximaciones visuales. El paisaje es un escenario virtual, sin relación con la ubicación de la unidad.
 
-Además de la oclusión de pantalla, `sky.bin` guarda la fracción de luz ambiental visible en cada vértice del SJ armado. El cálculo usa 80 direcciones y excluye el vidrio y los accesorios que se pueden retirar. Se atenúa al abrir paneles y se desactiva al aislar, cortar, ocultar piezas o separar el vehículo. La variante D79 conserva la estimación del R67 para las superficies comunes. Si el mapa falta o cambia la distribución de vértices, sigue disponible la oclusión de pantalla.
+Además de la oclusión de pantalla, `sky.bin` guarda la fracción de luz ambiental visible en cada vértice del SJ armado. El cálculo usa 80 direcciones y excluye el vidrio y los accesorios que se pueden retirar. Se atenúa al abrir paneles y se desactiva al aislar, cortar, ocultar piezas o separar el vehículo. La variante D84 conserva la estimación del R67 para las superficies comunes. Si el mapa falta o cambia la distribución de vértices, sigue disponible la oclusión de pantalla.
 
 Los recursos de iluminación están en `web/public/light/` y se incluyen en la copia portátil. Las dos texturas PNG se generan a partir de recursos de [Poly Haven con licencia CC0](https://polyhaven.com/license).
 
@@ -86,9 +88,9 @@ cmp "$trial/web/public/model/sj413q.glb" web/public/model/aletines.glb
 cmp "$trial/web/src/pieces.json" web/src/aletines.json
 ```
 
-El montaje Confort D79 se exporta en reposo (F31). Sustituye los ejes y la dirección completos y actualiza los cardanes, la columna, las mangueras de freno, el escape, las líneas de combustible y los pasos en la carrocería. Las piezas siguen a su sistema durante el despiece. Los trazos de juntas del banco de estudio se omiten. La comparación es visual y no simula el recorrido ni valida el prototipo para fabricación.
+El montaje Confort D84 se exporta en reposo (F31). Sustituye los ejes y la dirección completos y actualiza los cardanes, la columna, las mangueras de freno, el escape, las líneas de combustible y los pasos en la carrocería. Las piezas siguen a su sistema durante el despiece. Los trazos de juntas del banco de estudio se omiten. La pista aplica una deformación visual a la geometría de reposo. El cálculo dinámico no valida interferencias, resistencia ni fabricación.
 
-El archivo de espirales se descarga solo al pedir la variante. Para reproducirlo en el taller hace falta el editable local SJ413Q_1984_Confort_D79.blend de Blender 5.3. El exportador verifica la copia por SHA-256. El repositorio público del visor conserva los editables anteriores de R47 y las pruebas de los GLB publicados.
+El archivo de espirales se descarga solo al pedir la variante. Para reproducirlo en el taller hace falta el editable local SJ413Q_1984_Confort_D84.blend de Blender 5.3. El exportador verifica la copia por SHA-256. El repositorio público del visor conserva los editables anteriores de R47 y las pruebas de los GLB publicados.
 
 Desde la raíz, con Blender en el PATH y Node 24, crea una carpeta temporal y empaqueta allí la variante para mantener intactos el carro y su índice.
 
@@ -97,7 +99,7 @@ root="$PWD"
 mkdir -p .work
 trial=$(mktemp -d "$root/.work/espirales.XXXXXXXX")
 mkdir -p "$trial/web/src" "$trial/scripts"
-cp model/SJ413Q_1984_Confort_D79.blend "$trial/car.blend"
+cp model/SJ413Q_1984_Confort_D84.blend "$trial/car.blend"
 cp scripts/piece-index.mjs "$trial/scripts/"
 blender -b -t 4 --factory-startup --offline-mode --disable-autoexec \
   --disable-depsgraph-on-file-load "$trial/car.blend" --python-exit-code 1 \

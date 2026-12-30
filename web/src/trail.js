@@ -1,3 +1,4 @@
+import { rideChart } from './ride-chart.js'
 import { createElement, Play, Pause } from 'lucide'
 import { length, pace, sectors, wrap } from './trail-motion.js'
 
@@ -7,6 +8,7 @@ export function trailPanel(view) {
   const shot = id('trailCamera'), mask = id('trailMask')
   const stages = [...id('trailStages').children]
   const values = document.querySelectorAll('#trailReadout div span')
+  const chart = rideChart()
   let distance = 0, playing = false, sector, grid, previousMask
 
   function play(on) {
@@ -64,18 +66,20 @@ export function trailPanel(view) {
     },
     stop() {
       if (panel.hidden) return
+      id('rideReport').close()
       panel.hidden = true
       id('viewer').classList.remove('driving')
       view.stopTrail()
       view.grid.visible = grid
     },
     tick(dt) {
-      const advance = playing && !id('wiring').open && !id('info').open && id('quickSuspension').querySelector('p').hidden
+      const advance = playing && !document.querySelector('dialog[open]') && id('quickSuspension').querySelector('p').hidden
       if (advance) distance += dt*pace*Number(id('trailSpeed').value)
       const pose = view.drive(distance,shot.value,mask.value,advance)
       if (!pose) return
       const s = wrap(distance)
       const i = Math.floor(s*stages.length/length)
+      chart(s,i,pose.coils)
       if (i !== sector) {
         stages.forEach((button,k)=>button.setAttribute('aria-pressed',String(i===k)))
         sector = i

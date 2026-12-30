@@ -61,7 +61,7 @@ export function readConfig(url) {
     bullbar: params.get('mataburros') !== '0',
     rack: params.get('parrilla') !== '0',
     flares: flares === '0' ? 'off' : flares === 'original' ? 'plain' : original.flares,
-    springs: ['d79', 'r75'].includes(params.get('suspension')) ? 'd79' : 'stock',
+    springs: ['d84', 'd79', 'r75'].includes(params.get('suspension')) ? 'd84' : 'stock',
   }
 }
 
@@ -87,7 +87,7 @@ export function configUrl(url, options) {
     mataburros: options.bullbar ? null : '0',
     parrilla: options.rack ? null : '0',
     aletines: options.flares === 'off' ? '0' : options.flares === 'plain' ? 'original' : null,
-    suspension: options.springs === 'd79' ? 'd79' : null,
+    suspension: options.springs === 'd84' ? 'd84' : null,
   }
   for (const [key, value] of Object.entries(attrs)) {
     if (value) link.searchParams.set(key, value)

@@ -1,8 +1,10 @@
+import { runLap, tracks, wheelbase } from './ride.js'
+
 // Circuito circular en metros. El origen longitudinal es el centro del carro.
 // El borde exterior de la pista queda a la izquierda (+Z en el GLB).
 export const length = 84
 export const radius = length / (2 * Math.PI)
-export const wheelbase = 2.03
+export { wheelbase }
 export const tire = .354
 export const pace = 2.8
 export const sectors = ['Baches', 'Cruce de ejes', 'Serrucho', 'Lomos']
@@ -49,42 +51,31 @@ export function contact(s, x, z) {
   return y
 }
 
-// Dos respuestas amortiguadas ilustrativas, sin datos medidos de rigidez.
-// Integrar por distancia fija a la velocidad del ensayo permite comparar exactamente
-// la misma pose al retroceder, pausar, cambiar de montaje o reproducir a 0,25×.
-const samples = 4200
+// Tabla común de las cuatro huellas, interpolada cada centímetro.
+const samples = length*100
+let surface
+export function roadAt(fraction,out) {
+  if (!surface) surface = Array.from({length:samples},(_,i) => [
+    contact(i/100,0,tracks[0]),contact(i/100,0,-tracks[0]),
+    contact(i/100,wheelbase,tracks[1]),contact(i/100,wheelbase,-tracks[1]),
+  ])
+  const u = fraction*samples, i = Math.floor(u)
+  const a = surface[i%samples], b = surface[(i+1)%samples]
+  for (let j=0;j<4;j++) out[j] = a[j]+(b[j]-a[j])*(u-i)
+}
+
 const paths = new Map()
-function solve(coils) {
-  const step = length/samples
-  const dt = step/pace
-  const omega = tau * (coils ? 1.35 : 2.1)
-  const damping = coils ? .38 : .53
-  const track = Array.from({length:samples}, (_,i) => {
-    const s = i*step
-    const wheels = [contact(s,0,.61),contact(s,0,-.61),contact(s,wheelbase,.61),contact(s,wheelbase,-.61)]
-    const [a,b,c,d] = wheels
-    return { wheels, target: [(a+b)/2,(c+d)/2,(a-b+c-d)/2.44] }
-  })
-  const state = [0,0,0], velocity = [0,0,0]
-  // La primera vuelta estabiliza el filtro en la unión del recorrido.
-  for (let lap=0;lap<2;lap++) for (const pose of track) {
-    for (let j=0;j<3;j++) {
-      const w = j===2 ? omega*1.12 : omega
-      velocity[j] += (w*w*(pose.target[j]-state[j])-2*damping*w*velocity[j])*dt
-      state[j] += velocity[j]*dt
-    }
-    if (lap) pose.body = state.slice()
-  }
-  return track
+export function lap(coils) {
+  if (!paths.has(coils)) paths.set(coils,runLap(roadAt,length/pace,coils))
+  return paths.get(coils)
 }
 
 export function sample(distance, coils) {
-  if (!paths.has(coils)) paths.set(coils, solve(coils))
-  const track = paths.get(coils), u = wrap(distance)*samples/length
-  const i = Math.floor(u), a = track[i%samples], b = track[(i+1)%samples]
-  const mix = (x,y) => x.map((v,j) => v+(y[j]-v)*(u-i))
-  const wheels = mix(a.wheels,b.wheels)
-  const [front,rear,roll] = mix(a.body,b.body)
-  const travel = wheels.map((y,k) => y-(k<2?front:rear)-(k%2?-.61:.61)*roll)
-  return { wheels, front, rear, roll, travel }
+  const track = lap(coils), count = track.front.length
+  const u = wrap(distance)*count/length, i = Math.floor(u)
+  const mix = data => data[i%count]+(data[(i+1)%count]-data[i%count])*(u-i)
+  const wheels = track.wheels.map(mix)
+  const front = mix(track.front), rear = mix(track.rear), roll = mix(track.roll)
+  const travel = wheels.map((y,k) => y-(k<2?front:rear)-(k%2?-1:1)*tracks[k>>1]*roll)
+  return { wheels, front, rear, roll, travel, coils }
 }
