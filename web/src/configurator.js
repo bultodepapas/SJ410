@@ -1,8 +1,39 @@
 import { paints, metals, paintTargets, piping } from './paint.js'
-import { configUrl, differences, original, readConfig, spotGroups, mountedSpots } from './configuration.js'
+import { glazingPresets, configUrl, differences, original, readConfig, spotGroups, mountedSpots } from './configuration.js'
 
 const $ = id => document.getElementById(id)
 const pressed = (node, value) => node.setAttribute('aria-pressed', String(value))
+
+const tints = [
+  { name: 'Humo', hex: '#33383e' }, { name: 'Grafito', hex: '#111318' },
+  { name: 'Bronce', hex: '#ac7144' }, { name: 'Verde botella', hex: '#328164' },
+  { name: 'Azul acero', hex: '#487eb3' }, { name: 'Violeta', hex: '#84569a' },
+]
+
+function swatchPicker(container, custom, select) {
+  const buttons = paints.map(() => {
+    const button = document.createElement('button')
+    container.insertBefore(button, custom.parentNode)
+    button.onclick = () => select(button.value)
+    return button
+  })
+  custom.oninput = () => select(custom.value)
+  return (colors, base, hex, metal) => {
+    const sample = colors.find(entry => entry.hex === hex)
+    buttons.forEach((button, i) => {
+      const color = colors[i]
+      button.value = color.hex
+      button.title = color.name
+      button.setAttribute('aria-label', color.name)
+      button.style.setProperty('--paint', color.hex)
+      pressed(button, !metal && color.hex === hex)
+    })
+    if (custom.value !== (hex || base)) custom.value = hex || base
+    custom.parentNode.classList.toggle('custom', !!hex && !sample && !metal)
+    custom.parentNode.style.setProperty('--paint', hex || base)
+    return metal?.name || sample?.name || hex.toUpperCase() || 'Original'
+  }
+}
 
 export function configurator({ apply, focus, prepare, onOpen, layout }) {
   const panel = $('configPanel'), trigger = $('configure'), status = $('configStatus')
@@ -33,12 +64,14 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     return button
   })
   const finishes = $('bumperFinishes').querySelectorAll('button')
-  const swatches = paints.map(() => {
-    const button = document.createElement('button')
-    $('paints').insertBefore(button, custom.parentNode)
-    button.onclick = () => color(button.value)
-    return button
-  })
+  const paintPicker = swatchPicker($('paints'), custom, color)
+  const tintPicker = swatchPicker($('tints'), $('customTint'), tint => change({ tint }))
+  const shades = $('shadePresets').querySelectorAll('button')
+  const levels = $('shadeLevels').querySelectorAll('input')
+  for (const button of shades) button.onclick = () => change(glazingPresets[button.value])
+  for (const slider of levels) slider.oninput = () => change({ [slider.id]: slider.valueAsNumber })
+  $('restoreTint').onclick = () => change({ tint: original.tint })
+  $('restoreGlass').onclick = () => change({ ...glazingPresets.stock, tint: original.tint })
   const effective = () => preview ? original : options
   function color(hex) {
     const delta = { [colorKey()]: hex }
@@ -66,19 +99,22 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     $('mountFlares').hidden = target !== 'flareColor' || state.flares === 'on'
     $('bumperNote').hidden = !bumper || !state.bullbar
     $('restorePaint').disabled = hex === original[key] && (!bumper || state.finish === 'color')
-    const paint = colors.find(entry => entry.hex === hex)
-    $('paintName').textContent = metal?.name || paint?.name || hex.toUpperCase() || 'Original'
-    swatches.forEach((button, i) => {
-      const sample = colors[i]
-      button.value = sample.hex
-      button.title = sample.name
-      button.setAttribute('aria-label', sample.name)
-      button.style.setProperty('--paint', sample.hex)
-      pressed(button, !metal && sample.hex === hex)
-    })
-    if (custom.value !== (hex || base)) custom.value = hex || base
-    custom.parentNode.classList.toggle('custom', !!hex && !paint && !metal)
-    custom.parentNode.style.setProperty('--paint', hex || base)
+    $('paintName').textContent = paintPicker(colors, base, hex, metal)
+  }
+  function glazing(state) {
+    for (const slider of levels) {
+      const level = state[slider.id]
+      if (slider.valueAsNumber !== level) slider.valueAsNumber = level
+      slider.setAttribute('aria-valuetext', level + '%')
+      slider.nextElementSibling.textContent = level + '%'
+    }
+    for (const button of shades) {
+      const preset = glazingPresets[button.value]
+      pressed(button, Object.keys(preset).every(key => state[key] === preset[key]))
+    }
+    $('tintName').textContent = tintPicker(tints, '#171721', state.tint)
+    $('restoreTint').disabled = !state.tint
+    $('restoreGlass').disabled = !state.tint && Object.keys(glazingPresets.stock).every(key => state[key] === original[key])
   }
   function sync() {
     const state = effective()
@@ -87,6 +123,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     badge.textContent = count
     trigger.title = count ? 'Configurar · ' + count + (count === 1 ? ' cambio' : ' cambios') : 'Configurar el vehículo'
     palette(state)
+    glazing(state)
     for (const [key, button] of Object.entries(switches)) button.setAttribute('aria-checked', String(state[key]))
     const mounted = mountedSpots(state)
     for (const { key, channel, support } of spotGroups) {
@@ -175,8 +212,8 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   trigger.onclick = () => open(true)
   const pages = $('configPages').querySelectorAll('button')
   for (const page of pages) page.onclick = () => {
-    const colors = page.getAttribute('aria-controls') === 'colorsPanel'
-    if ((focused === 'axles' && colors) || (focused === 'cabin' && !colors)) focus(null)
+    const next = page.getAttribute('aria-controls')
+    if ((focused === 'axles' && next !== 'equipmentPanel') || (focused === 'cabin' && next !== 'colorsPanel')) focus(null)
     for (const item of pages) {
       pressed(item, item === page)
       $(item.getAttribute('aria-controls')).hidden = item !== page
@@ -185,7 +222,6 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     layout()
   }
   $('configClose').onclick = () => { open(false); trigger.focus() }
-  custom.oninput = () => color(custom.value)
   $('useBody').onclick = () => color(options.paint)
   $('restorePaint').onclick = () => change(target === 'bumper'
     ? { bumper: original.bumper, finish: original.finish } : { [colorKey()]: original[colorKey()] })

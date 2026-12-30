@@ -7,6 +7,7 @@ const offline = source.protocol === 'file:'
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsafe-swiftshader'] })
 const errors = []
 const custom = {
+  parabrisas: '25', puertas: '51', traseros: '60', tinte: 'ac7144',
   color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', aletines: '0', suspension: 'r75',
   asientos: 'b66c37', ribetes: 'eee6cd', rines: 'b88751', techo: 'eee6cd', colorAletines: 'c89d64', acabado: 'inox', exploradoras: 'defensa,techo',
 }
@@ -45,6 +46,10 @@ async function status(page, configured) {
   const stock = !configured
   await page.waitForFunction(() => !document.querySelector('#configStatus').textContent.startsWith('Cargando'))
   assert.equal(await page.inputValue('#customPaint'), stock ? '#161b22' : '#' + custom.color)
+  assert.equal(await page.inputValue('#windshield'), stock ? '48' : custom.parabrisas)
+  assert.equal(await page.inputValue('#sideGlass'), stock ? '64' : custom.puertas)
+  assert.equal(await page.inputValue('#rearGlass'), stock ? '77' : custom.traseros)
+  assert.equal(await page.textContent('#tintName'), stock ? 'Original' : 'Bronce')
   assert.equal(await page.getAttribute('#satinPaint', 'aria-checked'), String(configured))
   for (const id of ['wheelDust', 'bullbar', 'roofRack', 'pods', 'pillar', 'roofLights']) {
     assert.equal(await page.getAttribute('#' + id, 'aria-checked'), String(stock), id)
@@ -133,6 +138,23 @@ try {
   assert.equal(await page.textContent('#paintName'), 'Original')
   await click('#compare')
   assert.equal(await page.inputValue('#customPaint'), '#' + custom.asientos)
+  await click('#configPages [aria-controls=glassPanel]')
+  assert.equal(await page.locator('#items .off').count(), 0)
+  await click('#shadePresets [value=clear]')
+  const clear = await frame(page, 'e2e-vidrios-claros')
+  await click('#shadePresets [value=dark]')
+  assert.ok(!clear.equals(await frame(page, 'e2e-vidrios-oscuros')))
+  await click('#shadePresets [value=medium]')
+  await page.locator('#sideGlass').press('ArrowRight')
+  assert.equal(await page.locator('#shadePresets [aria-pressed=true]').count(), 0)
+  const neutral = await frame(page, 'e2e-vidrios')
+  await page.fill('#customTint', '#7753be')
+  assert.ok(!neutral.equals(await frame(page, 'e2e-tinte')))
+  await click('#restoreTint')
+  assert.equal(await page.textContent('#tintName'), 'Original')
+  assert.equal(await page.inputValue('#sideGlass'), '51')
+  await click('#tints [aria-label=Bronce]')
+  await click('#configPages [aria-controls=colorsPanel]')
   await click('#paintTargets [value=paint]')
   assert.equal(await page.locator('#items .off').count(), 0)
   await click('#configPages [aria-controls=equipmentPanel]')
@@ -178,7 +200,7 @@ try {
   await click('#roofRack')
   await click('#springs [value=r75]')
   await status(page, true)
-  assert.equal(await page.textContent('#configure small'), '14')
+  assert.equal(await page.textContent('#configure small'), '18')
   await click('#focusAxles')
   assert.equal(await page.locator('#items .off').count(), 18)
   assert.match(await page.textContent('#items .on'), /ejes/i)
@@ -223,7 +245,7 @@ try {
   assert.ok(await page.isDisabled('#compare'))
   assert.equal(page.url(), base.href)
   await page.close()
-  console.log('Escritorio · pintura, tapicería, accesorios, exploradoras, luces, suspensión, comparación, despiece y restauración')
+  console.log('Escritorio · pintura, tapicería, vidrios, accesorios, exploradoras, luces, suspensión, comparación, despiece y restauración')
 
   // Un contexto nuevo evita que la sesión anterior enmascare errores del enlace.
   const phone = await open(link, true)
@@ -234,7 +256,7 @@ try {
   await phone.waitForSelector('#viewer.outdoors')
   await phone.tap('#configure')
   await status(phone, true)
-  assert.equal(await phone.textContent('#configure small'), '14')
+  assert.equal(await phone.textContent('#configure small'), '18')
   assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
   await phone.screenshot({ path: '.work/configurador/e2e-movil.png' })
   for (const [part, key] of [['rims','rines'], ['roof','techo'], ['flareColor','colorAletines']]) {
@@ -255,6 +277,12 @@ try {
   assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
   await phone.tap('#focusCabin')
   assert.equal(await phone.getAttribute('#focusCabin', 'aria-pressed'), 'false')
+  await phone.tap('#configPages [aria-controls=glassPanel]')
+  assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
+  assert.equal(await phone.inputValue('#customTint'), '#' + custom.tinte)
+  await phone.tap('#restoreGlass')
+  assert.equal(await phone.locator('#shadePresets [aria-pressed=true]').getAttribute('value'), 'stock')
+  assert.equal(await phone.textContent('#tintName'), 'Original')
   await phone.tap('#configPages [aria-controls=equipmentPanel]')
   await phone.tap('#pillar')
   assert.ok(await phone.isEnabled('[data-lamp=pillar]'))

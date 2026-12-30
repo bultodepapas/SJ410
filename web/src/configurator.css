@@ -20,7 +20,7 @@
 #configPanel .row { gap: 4px }
 #configPanel h3, .equipment { font-size: 14px; font-weight: 800 }
 #configClose { margin-right: -8px }
-#paintName, #flareNote, #springNote, #configStatus {
+#paintName, #tintName, #flareNote, #springNote, #configStatus {
   color: var(--muted);
   font-size: 13px;
   font-weight: 600;
@@ -68,9 +68,24 @@
   box-shadow: 0 1px 5px #1223322b;
 }
 .colorHeader { margin-top: 6px }
-#paintName { margin-left: auto }
-#configPanel #restorePaint { width: 31px; height: 31px; margin-right: -6px }
-#restorePaint svg { width: 15px }
+#tintName, #paintName { margin-left: auto }
+#configPanel :is(#restorePaint, #restoreGlass, #restoreTint) { width: 31px; height: 31px; margin-right: -6px }
+#restorePaint svg, #restoreGlass svg, #restoreTint svg { width: 15px }
+#shadePresets { margin: 5px 0 8px }
+#shadePresets button { font-size: 12px }
+#shadeLevels {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 5px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 9px;
+  margin-bottom: 7px;
+}
+#shadeLevels input { width: 100%; min-width: 0; cursor: pointer }
+#shadeLevels span { min-width: 38px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right }
 #seatZones, #bumperFinishes { margin: 3px 0 7px }
 #bumperFinishes button { font-size: 12px }
 #bumperFinishes button[value=inox] { flex: 1.35 }
@@ -91,8 +106,8 @@
   text-align: left;
   font-size: 12px;
 }
-#paints { display: flex; justify-content: space-between; margin-top: 2px }
-#paints > * {
+.samples { display: flex; justify-content: space-between; margin-top: 2px }
+.samples > * {
   position: relative;
   display: flex;
   align-items: center;
@@ -103,7 +118,7 @@
   cursor: pointer;
   border-radius: 50%;
 }
-#paints button::before, #paints label::before {
+.samples button::before, .samples label::before {
   content: '';
   width: 80%;
   aspect-ratio: 1;
@@ -111,18 +126,18 @@
   background: var(--paint);
   box-shadow: inset 0 0 0 1px #15243529;
 }
-#paints button:hover { background: transparent }
-#paints button[aria-pressed=true]::before, #paints label.custom::before {
+.samples button:hover { background: transparent }
+.samples button[aria-pressed=true]::before, .samples label.custom::before {
   outline: 2px solid var(--red);
   outline-offset: 2px;
 }
-#paints label:not(.custom)::before { background: var(--fog) }
-#paints label svg { position: absolute; width: 17px; height: 17px }
-#paints .custom svg { color: white; mix-blend-mode: difference }
-#paints input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; margin: 0 }
-#paints label:focus-within { outline: 3px solid #1164a4; outline-offset: 3px }
+.samples label:not(.custom)::before { background: var(--fog) }
+.samples label svg { position: absolute; width: 17px; height: 17px }
+.samples .custom svg { color: white; mix-blend-mode: difference }
+.samples input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; margin: 0 }
+.samples label:focus-within { outline: 3px solid #1164a4; outline-offset: 3px }
 @media (hover: hover) {
-  #paints button[aria-pressed=false]:hover::before, #paints label:not(.custom):hover::before {
+  .samples button[aria-pressed=false]:hover::before, .samples label:not(.custom):hover::before {
     outline: 1px solid var(--muted); outline-offset: 2px;
   }
 }
@@ -192,7 +207,7 @@
   #configPanel h2 { font-size: 17px }
   #configPanel h3, .equipment { font-size: 13px }
   #configPanel .row button { height: 33px }
-  #paints { margin-top: 1px }
+  .samples { margin-top: 1px }
   .finish { margin: 10px 0 7px }
   .finishes { margin-top: 0 }
   .finishes button { min-height: 36px }
@@ -201,7 +216,7 @@
   .suspension { padding: 2px 0 8px }
   #springs { margin: 1px 0 5px }
   .choices button { min-height: 32px }
-  #paintName, #flareNote, #springNote, #configStatus { font-size: 12px }
+  #paintName, #tintName, #flareNote, #springNote, #configStatus { font-size: 12px }
   .configActions button { width: 37px; height: 37px }
   #configStatus:not(:empty) { margin-bottom: 6px }
   #viewer:has(#configPanel:not([hidden])) :is(footer, #rail) { display: none }
@@ -224,8 +239,8 @@
   #configPages button { height: 34px; font-size: 12px }
   #configPanel { padding-block: 4px 9px }
   .finish { margin: 0 }
-  #paints { height: 38px; align-items: center }
-  #paints button::before, #paints label::before { max-width: 27px }
+  .samples { height: 38px; align-items: center }
+  .samples button::before, .samples label::before { max-width: 27px }
   .equipment { padding-block: 5px }
   #springNote { min-height: 0 }
   #configPanel .row button { height: 30px }

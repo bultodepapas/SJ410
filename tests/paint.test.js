@@ -148,3 +148,35 @@ test('la tapicería y los ribetes cambian por separado en ambas filas y se resta
   apply(original)
   assert.deepEqual(changed(), [])
 })
+
+test('polarizar cambia los cinco lotes de vidrio sin tocar espejos, ópticas ni tapicería', async () => {
+  const data = await readFile(new URL('../web/public/model/sj413q.glb', import.meta.url))
+  const { scene } = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
+    .parseAsync(data.buffer.slice(data.byteOffset, data.byteOffset + data.byteLength), '')
+  const finish = vehicleFinish(scene)
+  const index = indexVehicle(scene)
+  const pieces = inspection(scene.children, index)
+  const before = new Map()
+  scene.traverse(m => {
+    if (m.isMesh) before.set(m, { color: m.material.color.clone(), opacity: m.material.opacity })
+  })
+  const changed = () => [...before].filter(([mesh, base]) =>
+    !mesh.material.color.equals(base.color) || mesh.material.opacity !== base.opacity).map(([mesh]) => mesh)
+  finish.apply({ ...original, sideGlass: 37 })
+  const doors = changed()
+  assert.equal(doors.length, 2)
+  assert.ok(doors.every(m => m.material.name.startsWith('R22 / Drop glass') && m.material.opacity === .37))
+  pieces.select({ object: doors[0], faceIndex: 0 }, doors[0].parent, false)
+  finish.apply({ ...original, windshield: 0, sideGlass: 50, rearGlass: 100, tint: '#ac7144' })
+  assert.ok(doors[0].material.every(m => m.opacity === .5 && m.color.r > m.color.b))
+  pieces.clear()
+  assert.equal(changed().length, 5)
+  for (const mesh of changed()) {
+    const m = mesh.material
+    assert.match(m.name, /^R22 \/ (Laminated|Drop glass|Quarter|Tailgate)/)
+    assert.equal(m.opacity, m.name.includes('Laminated') ? .035 : doors.includes(mesh) ? .5 : .975)
+    assert.ok(m.transparent && !m.depthWrite && m.color.r > m.color.b)
+  }
+  finish.apply(original)
+  assert.deepEqual(changed(), [])
+})

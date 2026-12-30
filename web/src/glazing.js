@@ -1,4 +1,5 @@
 import { FrontSide } from 'three'
+import { glazingPresets } from './configuration.js'
 
 // MeshStandard ya calcula la reflexión del entorno y de las luces. Al mezclar
 // con la cabina, la absorción del vidrio solo debe atenuar lo que hay detrás.
@@ -71,14 +72,16 @@ function prisms(material) {
   }
 }
 
-function finish(material, light) {
+// Tonos estimados de las fotos 00 y 72. La luneta y los dos cristales
+// laterales fijos comparten el ajuste trasero, incluso con el portón abierto.
+const windows = [
+  { match: /^R22 \/ Laminated/, key: 'windshield', color: 0x171721, roughness: .082 },
+  { match: /^R22 \/ Drop glass/, key: 'sideGlass', color: 0x0b1113, roughness: .069 },
+  { match: /^R22 \/ (Quarter|Tailgate)/, key: 'rearGlass', color: 0x080d0f, roughness: .072 },
+]
+
+function finish(material) {
   const name = material.name
-  // Tonos estimados de las fotos 00 y 72. El polarizado aumenta hacia atrás.
-  if (name.startsWith('R22 / Laminated')) return pane(material, 0x171721, .48, .082, light)
-  if (name.startsWith('R22 / Drop glass')) return pane(material, 0x0b1113, .64, .069, light)
-  if (name.startsWith('R22 / Quarter') || name.startsWith('R22 / Tailgate')) {
-    return pane(material, 0x080d0f, .77, .072, light)
-  }
 
   // Conservar separados los canales de lamps.js y la cubierta de cada óptica.
   if (/Headlamp • charged cover|Bumper beam cover|Sealed polycarbonate/.test(name)) {
@@ -105,8 +108,32 @@ function finish(material, light) {
 
 export function finishGlass(scene, light) {
   const materials = new Set()
+  const panes = []
   scene.traverse(mesh => {
-    if (mesh.isMesh) materials.add(mesh.material)
+    if (!mesh.isMesh) return
+    const m = mesh.material
+    const zone = windows.find(item => item.match.test(m.name))
+    if (zone) panes.push({ mesh, m, zone })
+    if (materials.has(m)) return
+    materials.add(m)
+    if (zone) pane(m, zone.color, glazingPresets.stock[zone.key] / 100, zone.roughness, light)
+    else finish(m)
   })
-  for (const material of materials) finish(material, light)
+  return options => {
+    for (const { mesh, m, zone } of panes) {
+      const level = (options[zone.key] ?? glazingPresets.stock[zone.key]) / 100
+      // Incluso el vidrio sin película refleja el entorno. Atenuar el pigmento
+      // en los extremos para evitar que la lámina parezca pintura opaca.
+      m.opacity = Math.max(.035, Math.min(.975, level))
+      if (options.tint) m.color.set(options.tint).multiplyScalar(.012 + .13 * level * (1 - level))
+      else m.color.setHex(zone.color)
+      // La inspección usa copias resaltadas o grupos de caras.
+      if (mesh.material === m) continue
+      for (const copy of Array.isArray(mesh.material) ? mesh.material : [mesh.material]) {
+        if (copy.name !== m.name) continue
+        copy.color.copy(m.color)
+        copy.opacity = m.opacity
+      }
+    }
+  }
 }

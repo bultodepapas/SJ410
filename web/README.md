@@ -4,6 +4,10 @@
 
 En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular junto al botón de enlace restablece todos los ajustes.
 
+## Vidrios
+
+En **Configurar → Vidrios** elige **Claro**, **Original**, **Medio** u **Oscuro**, o mueve los tres controles por separado. **Traseros** incluye los dos vidrios fijos y la luneta del portón. Los porcentajes representan la oscuridad visual simulada. **Tinte** aplica un tono común. La flecha junto al tinte quita solo el color y la de arriba restablece todos los vidrios. [Ver tinte bronce con asientos coñac](https://sj410.vercel.app/?asientos=b66c37&parabrisas=25&puertas=50&traseros=60&tinte=ac7144).
+
 ## Colores y acabados
 
 Elige **Carrocería**, **Rines**, **Techo**, **Aletines**, **Defensas** o **Asientos**. Cada pieza tiene una paleta y un cuentagotas. La flecha junto al nombre del tono restaura solo la pieza activa. **Igualar carrocería** copia el color actual de la chapa. Puedes cambiarlo después por separado.

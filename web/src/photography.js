@@ -82,12 +82,13 @@ export function vehicleFinish(model, skyData) {
     }
   })
   const trim = finishTrim(model)
-  finishGlass(model, lacquer)
+  const glass = finishGlass(model, lacquer)
   const visibility = skyVisibility(model, skyData)
   return {
     apply(options) {
       satin.value = options.satin ? 1 : 0
       trim(options)
+      glass(options)
     },
     pose(assembled, opening) {
       visibility.value = assembled ? .85 * (1 - .72 * opening) : 0

@@ -229,3 +229,12 @@ test('las exploradoras conservan su selección por grupo incluso sin el soporte'
   assert.deepEqual(readConfig(base + '?exploradoras=techo,x'), original)
   assert.deepEqual(mountedSpots(readConfig(base + '?exploradoras=0')), { pods: false, pillar: false, roof: false })
 })
+
+test('el enlace conserva cada nivel de polarizado, incluido cero, y valida el tinte', () => {
+  const base = 'https://example.org/?lang=es#carro'
+  const options = { ...original, windshield: 0, sideGlass: 47, rearGlass: 100, tint: '#ac7144' }
+  const link = configUrl(base, options)
+  assert.deepEqual(readConfig(link), options)
+  assert.equal(configUrl(link, original), base)
+  assert.deepEqual(readConfig(base.split('#')[0] + '&parabrisas=-1&puertas=101&traseros=&tinte=red'), original)
+})

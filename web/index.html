@@ -112,7 +112,8 @@
             <button id="configClose" aria-label="Cerrar configuración"><i data-lucide="x"></i></button>
           </div>
           <div id="configPages" role="group" aria-label="Sección de configuración">
-            <button aria-controls="colorsPanel" aria-pressed="true">Colores y acabados</button>
+            <button aria-controls="colorsPanel" aria-pressed="true">Colores</button>
+            <button aria-controls="glassPanel" aria-pressed="false">Vidrios</button>
             <button aria-controls="equipmentPanel" aria-pressed="false">Equipamiento</button>
           </div>
           <div class="finish" id="colorsPanel">
@@ -132,7 +133,7 @@
               <button value="inox" aria-label="Acero inoxidable">Inoxidable</button>
               <button value="rugoso">Rugosa</button>
             </div>
-            <div id="paints" role="group" aria-labelledby="paintTitle">
+            <div id="paints" class="samples" role="group" aria-labelledby="paintTitle">
               <label title="Elegir otro color"><i data-lucide="pipette"></i><input type="color" id="customPaint" aria-label="Elegir otro color"></label>
             </div>
             <div id="paintTools" hidden>
@@ -144,6 +145,34 @@
             <div class="finishes">
               <button id="satinPaint" role="switch" aria-checked="false">Pintura satinada<span class="toggle"></span></button>
               <button id="wheelDust" role="switch" aria-checked="true">Polvo en ruedas<span class="toggle"></span></button>
+            </div>
+          </div>
+          <div class="finish" id="glassPanel" hidden>
+            <div class="row">
+              <h3 id="shadeTitle">Polarizado</h3>
+              <button id="restoreGlass" aria-label="Restaurar vidrios originales" title="Restaurar vidrios originales"><i data-lucide="rotate-ccw"></i></button>
+            </div>
+            <div class="choices" id="shadePresets" role="group" aria-labelledby="shadeTitle">
+              <button value="clear">Claro</button>
+              <button value="stock">Original</button>
+              <button value="medium">Medio</button>
+              <button value="dark">Oscuro</button>
+            </div>
+            <div id="shadeLevels">
+              <label for="windshield">Parabrisas</label>
+              <input type="range" id="windshield" min="0" max="100"><span aria-hidden="true"></span>
+              <label for="sideGlass">Puertas</label>
+              <input type="range" id="sideGlass" min="0" max="100"><span aria-hidden="true"></span>
+              <label for="rearGlass">Traseros</label>
+              <input type="range" id="rearGlass" min="0" max="100"><span aria-hidden="true"></span>
+            </div>
+            <div class="row">
+              <h3 id="tintTitle">Tinte</h3>
+              <span id="tintName" aria-live="polite"></span>
+              <button id="restoreTint" aria-label="Restaurar tinte original" title="Restaurar tinte original"><i data-lucide="rotate-ccw"></i></button>
+            </div>
+            <div id="tints" class="samples" role="group" aria-labelledby="tintTitle">
+              <label title="Elegir otro tinte"><i data-lucide="pipette"></i><input type="color" id="customTint" aria-label="Elegir otro tinte"></label>
             </div>
           </div>
           <div id="equipmentPanel" hidden>
@@ -397,6 +426,7 @@
       <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
       <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
+      <p>En <b>Vidrios</b> elige un tinte y ajusta el polarizado del parabrisas, las puertas y los vidrios traseros, incluida la luneta. El porcentaje indica la oscuridad simulada. Usa <b>Claro</b> para quitar el polarizado y la flecha superior para recuperar los vidrios originales.</p>
       <p>En <b>Asientos</b> elige un color para la tapicería y otro para los ribetes. Usa <b>Ver interior</b> para mirar las dos filas de cerca y <b>Ver carro</b> para volver.</p>
       <p>Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
       <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
