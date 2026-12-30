@@ -1,3 +1,4 @@
+import { setupLanguage } from './language.js'
 import { AnimationMixer, Box3, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
@@ -6,7 +7,7 @@ import {
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
   Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2, Gauge, StepBack, StepForward, Repeat,
-  SlidersHorizontal, Pipette, Link, Mountain, Warehouse,
+  SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe,
 } from 'lucide'
 import { configurator } from './configurator.js'
 import { mountedSpots, spotGroups } from './configuration.js'
@@ -49,11 +50,12 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
+createIcons({ icons: { SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
   Gauge, StepBack, StepForward, Repeat, EyeOff, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
   CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
 
 let view, active, mode, request = 0, selected, pieces, section, pointerDown
+setupLanguage(() => view?.layout())
 let cycles = 0, chosenPlug = 1
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
 let tail = 0, tailTarget = 0

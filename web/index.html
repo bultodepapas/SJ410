@@ -3,17 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Suzuki SJ413Q · 1984 | Visor 3D</title>
+    <title>SJ410 · Visor 3D del SJ413Q</title>
     <meta name="description" content="Configura el Suzuki SJ413Q de 1984 en 3D. Prueba colores, quita el mataburros y compara la suspensión de ballestas con la de espirales.">
     <meta name="theme-color" content="#eef1f2">
-    <link rel="icon" href="./suzuki.svg">
+    <link rel="icon" href="./sj410.svg">
     <link rel="stylesheet" href="./src/style.css">
     <link rel="stylesheet" href="./src/inspection.css">
     <link rel="stylesheet" href="./src/configurator.css">
   </head>
   <body>
     <header>
-      <div class="brand"><img src="./suzuki.svg" width="32" height="32" alt="">SUZUKI</div>
+      <div class="brand">SJ<span>410</span></div>
       <nav aria-label="Modo de inspección">
         <button data-mode="car" aria-pressed="true"><i data-lucide="box"></i>Vehículo</button>
         <button data-mode="exploded" aria-pressed="false"><i data-lucide="layers"></i>Despiece</button>
@@ -22,6 +22,14 @@
         <button data-mode="parts" aria-pressed="false"><i data-lucide="bolt"></i>Herrajes</button>
       </nav>
       <div class="tools">
+        <label class="language">
+          <i data-lucide="globe"></i><span aria-hidden="true">ES</span><i data-lucide="chevron-down"></i>
+          <select id="language" aria-label="Idioma">
+            <option value="es" lang="es">Español</option>
+            <option value="en" lang="en">English</option>
+            <option value="ja" lang="ja">日本語</option>
+          </select>
+        </label>
         <button id="electric" disabled title="Circuitos eléctricos" aria-label="Electricidad"><i data-lucide="zap"></i><span>Electricidad</span></button>
         <button id="help" aria-label="Información y controles" title="Información y controles"><i data-lucide="circle-help"></i></button>
         <button id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa"><i data-lucide="maximize"></i></button>
@@ -208,8 +216,8 @@
                 <button id="focusAxles" aria-pressed="false"><i data-lucide="focus"></i><span>Ver ejes</span></button>
               </div>
               <div class="choices" id="springs" role="group" aria-labelledby="suspensionTitle">
-                <button value="stock" aria-pressed="true">Ballestas</button>
-                <button value="d79" aria-pressed="false">Confort D79</button>
+                <button value="stock" aria-pressed="true">Original<small>Ballestas</small></button>
+                <button value="d79" aria-pressed="false">Modificada<small>Espirales D79</small></button>
               </div>
               <div class="choices" id="axleViews" role="group" aria-label="Acercar la cámara al eje" hidden>
                 <button value="front">Delantero</button>
@@ -381,6 +389,20 @@
         <button value="road" aria-pressed="true" aria-label="Exterior" title="Exterior"><i data-lucide="mountain"></i><span>Exterior</span></button>
         <button value="room" aria-pressed="false" aria-label="Estudio" title="Estudio"><i data-lucide="warehouse"></i><span>Estudio</span></button>
       </div>
+      <section class="floating" id="quickSuspension" aria-labelledby="quickTitle">
+        <h2 id="quickTitle">Suspensión</h2>
+        <div class="choices" role="group" aria-labelledby="quickTitle">
+          <button value="stock" aria-pressed="true">
+            <svg viewBox="0 0 36 24" aria-hidden="true"><circle cx="4" cy="7" r="2"/><circle cx="32" cy="7" r="2"/><path d="M5 9Q18 17 31 9M7 13Q18 20 29 13M12 19Q18 21 24 19M16 13v7m4-7v7"/></svg>
+            <span>Original<small>Ballestas</small></span>
+          </button>
+          <button value="d79" aria-pressed="false">
+            <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M10 2h16c5 0 5 3 0 4L10 9c-5 1-5-3 0-3l16 4c5 1 5 3 0 4l-16 3c-5 1-5-3 0-3l16 4c5 1 5 4 0 4H10"/></svg>
+            <span>Modificada<small>Espirales D79</small></span>
+          </button>
+        </div>
+        <p role="status" hidden></p>
+      </section>
       <div id="rail" class="floating" role="group" aria-label="Controles de vista">
         <button id="near" title="Acercar (+)" aria-label="Acercar"><i data-lucide="plus"></i></button>
         <button id="far" title="Alejar (−)" aria-label="Alejar"><i data-lucide="minus"></i></button>
@@ -428,39 +450,39 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p data-help="about">SJ410 es un visor independiente. Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
-      <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
-      <p>En <b>Vidrios</b> elige un tinte y ajusta el polarizado del parabrisas, las puertas y los vidrios traseros, incluida la luneta. El porcentaje indica la oscuridad simulada. Usa <b>Claro</b> para quitar el polarizado y la flecha superior para recuperar los vidrios originales.</p>
-      <p>En <b>Asientos</b> elige un color para la tapicería y otro para los ribetes. Usa <b>Ver interior</b> para mirar las dos filas de cerca y <b>Ver carro</b> para volver.</p>
-      <p>Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
-      <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
-      <p>En <b>Equipamiento → Exploradoras</b> puedes quitar y montar las luces de la defensa, el parabrisas y el techo. Al retirar el mataburros o la parrilla se guarda la selección para cuando vuelvas a montarlos.</p>
-      <p>Con <b>Ver ejes</b> puedes comparar las ballestas con los espirales Confort D79 y acercarte a cada eje. La variante incorpora los cambios de dirección, cardanes, frenos y escape en reposo. Es un estudio de montaje, sin validación física.</p>
-      <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
+      <p data-help="paint">En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
+      <p data-help="glass">En <b>Vidrios</b> elige un tinte y ajusta el polarizado del parabrisas, las puertas y los vidrios traseros, incluida la luneta. El porcentaje indica la oscuridad simulada. Usa <b>Claro</b> para quitar el polarizado y la flecha superior para recuperar los vidrios originales.</p>
+      <p data-help="seats">En <b>Asientos</b> elige un color para la tapicería y otro para los ribetes. Usa <b>Ver interior</b> para mirar las dos filas de cerca y <b>Ver carro</b> para volver.</p>
+      <p data-help="finish">Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
+      <p data-help="flares">En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
+      <p data-help="lamps">En <b>Equipamiento → Exploradoras</b> puedes quitar y montar las luces de la defensa, el parabrisas y el techo. Al retirar el mataburros o la parrilla se guarda la selección para cuando vuelvas a montarlos.</p>
+      <p data-help="springs">En <b>Vehículo</b>, cambia entre <b>Original</b> (ballestas) y <b>Modificada</b> (espirales D79). En <b>Equipamiento</b>, con <b>Ver ejes</b> puedes comparar las ballestas con los espirales Confort D79 y acercarte a cada eje. La variante incorpora los cambios de dirección, cardanes, frenos y escape en reposo. Es un estudio de montaje, sin validación física.</p>
+      <p data-help="compare"><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>
-      <p>Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
-      <p>Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
+      <p data-help="navigation">Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>
+      <p data-help="systems">Toca una pieza para identificarla. En <b>Sistemas</b>, usa el ojo para ocultar un conjunto o elige su nombre para verlo aislado. En la vista del vehículo puedes abrir el capó, las puertas y el portón. El portón gira con el repuesto antes de elevar la luneta.</p>
       <h3>Motor</h3>
-      <p>Cada paso en Motor equivale a 2° de cigüeñal y 1° de levas. Pulsa 1, 3, 4 o 2 para detener la animación en la chispa de ese cilindro. <b>Arco</b> acerca los electrodos y <b>Calado</b> muestra las marcas con el cilindro 4 en compresión. <b>Todo</b> recupera el conjunto. El avance fijo de 10° corresponde a un manual de referencia. La curva de válvulas es ilustrativa, basada en la leva Isky L-110.</p>
-      <p>En <b>Motor</b> sigue los cuatro pistones durante dos vueltas del cigüeñal. En <b>Internos → Pistón y biela</b>, mueve el control hasta F112 para inspeccionar el bulón, las ranuras y los cinco elementos del paquete de aros.</p>
-      <p>En <b>Internos → Bujía, carburador y agua</b>, compara el arranque en frío (F1) con la apertura del termostato (F105) y la entrada del segundo cuerpo (F168). Aísla las mariposas para ver los tres ejes. La secuencia ilustra una variante con arranque automático.</p>
-      <p>En <b>Internos → Alternador</b> mira cómo giran juntos la polea, el ventilador y el rotor. Detén el despiece en F121 y aísla el estator o el rectificador. El montaje toma como referencia varias versiones del SJ413.</p>
-      <p>En <b>Internos → Colector de escape</b>, lleva el recorrido a F121 para ver los dos escudos y la unión de la bajante. Aísla <b>Fundición y apoyos</b> y activa el corte 3D para seguir los cuatro conductos.</p>
+      <p data-help="timing">Cada paso en Motor equivale a 2° de cigüeñal y 1° de levas. Pulsa 1, 3, 4 o 2 para detener la animación en la chispa de ese cilindro. <b>Arco</b> acerca los electrodos y <b>Calado</b> muestra las marcas con el cilindro 4 en compresión. <b>Todo</b> recupera el conjunto. El avance fijo de 10° corresponde a un manual de referencia. La curva de válvulas es ilustrativa, basada en la leva Isky L-110.</p>
+      <p data-help="piston">En <b>Motor</b> sigue los cuatro pistones durante dos vueltas del cigüeñal. En <b>Internos → Pistón y biela</b>, mueve el control hasta F112 para inspeccionar el bulón, las ranuras y los cinco elementos del paquete de aros.</p>
+      <p data-help="combustion">En <b>Internos → Bujía, carburador y agua</b>, compara el arranque en frío (F1) con la apertura del termostato (F105) y la entrada del segundo cuerpo (F168). Aísla las mariposas para ver los tres ejes. La secuencia ilustra una variante con arranque automático.</p>
+      <p data-help="alternator">En <b>Internos → Alternador</b> mira cómo giran juntos la polea, el ventilador y el rotor. Detén el despiece en F121 y aísla el estator o el rectificador. El montaje toma como referencia varias versiones del SJ413.</p>
+      <p data-help="exhaust">En <b>Internos → Colector de escape</b>, lleva el recorrido a F121 para ver los dos escudos y la unión de la bajante. Aísla <b>Fundición y apoyos</b> y activa el corte 3D para seguir los cuatro conductos.</p>
       <h3>Transmisión 4×4</h3>
-      <p>En <b>Internos → Transmisión 4×4</b> elige una marcha y pulsa <b>Acoplar</b> para observar la selección y el cierre del embrague. Los puntos de las guías siguen la inclinación de las palancas. En <b>Cambios</b> mira el recorrido en H. Usa <b>Trabas</b> para aislar las varillas y <b>Reductora</b> para ver la palanca del bajo. Prueba <b>4L → Acoplar</b> a 0,25× para seguir el paso por neutro. En tercera, compara los semiejes en curva. En 2H los cubos delanteros están libres. 4H usa segunda y 4L usa primera. <b>N·T</b> libera la entrada de la reductora y mantiene las salidas unidas. <b>Ruta de giro</b> marca en azul las piezas acopladas durante la fase de tracción. El valor de salida indica las vueltas del motor por vuelta media del eje trasero con el embrague cerrado.</p>
+      <p data-help="transmission">En <b>Internos → Transmisión 4×4</b> elige una marcha y pulsa <b>Acoplar</b> para observar la selección y el cierre del embrague. Los puntos de las guías siguen la inclinación de las palancas. En <b>Cambios</b> mira el recorrido en H. Usa <b>Trabas</b> para aislar las varillas y <b>Reductora</b> para ver la palanca del bajo. Prueba <b>4L → Acoplar</b> a 0,25× para seguir el paso por neutro. En tercera, compara los semiejes en curva. En 2H los cubos delanteros están libres. 4H usa segunda y 4L usa primera. <b>N·T</b> libera la entrada de la reductora y mantiene las salidas unidas. <b>Ruta de giro</b> marca en azul las piezas acopladas durante la fase de tracción. El valor de salida indica las vueltas del motor por vuelta media del eje trasero con el embrague cerrado.</p>
       <h3>Luces delanteras</h3>
-      <p>En <b>Vehículo → Luces</b>, prueba los aros, bajas, altas, exploradoras y los intermitentes delanteros. El encendido es ilustrativo e independiente de la prueba de fallos eléctricos.</p>
+      <p data-help="lights">En <b>Vehículo → Luces</b>, prueba los aros, bajas, altas, exploradoras y los intermitentes delanteros. El encendido es ilustrativo e independiente de la prueba de fallos eléctricos.</p>
       <h3>Corte 3D y piezas</h3>
-      <p>Activa <b>Corte 3D</b> con el botón o la tecla C. Elige el plano y mueve el control, arrastra sobre el modelo con Mayús o pulsa reproducir para hacer un barrido. El signo menos minimiza el panel y la X quita el corte.</p>
-      <p>La línea naranja marca la intersección. <b>Rayado</b> resalta los volúmenes cortados y puede mostrar huecos en mallas abiertas. Usa <b>Franja</b> para aislar una sección con espesor ajustable en milímetros del modelo.</p>
-      <p>Toca una pieza y pulsa <b>Ocultar</b> o H. Recupera la última con la flecha de deshacer. Usa <b>Sistemas → Mostrar todo</b> para restablecer la visibilidad. Las piezas conservan los nombres del archivo de Blender. Algunas caras simplificadas solo identifican el conjunto.</p>
+      <p data-help="section">Activa <b>Corte 3D</b> con el botón o la tecla C. Elige el plano y mueve el control, arrastra sobre el modelo con Mayús o pulsa reproducir para hacer un barrido. El signo menos minimiza el panel y la X quita el corte.</p>
+      <p data-help="slice">La línea naranja marca la intersección. <b>Rayado</b> resalta los volúmenes cortados y puede mostrar huecos en mallas abiertas. Usa <b>Franja</b> para aislar una sección con espesor ajustable en milímetros del modelo.</p>
+      <p data-help="parts">Toca una pieza y pulsa <b>Ocultar</b> o H. Recupera la última con la flecha de deshacer. Usa <b>Sistemas → Mostrar todo</b> para restablecer la visibilidad. Las piezas conservan los nombres del archivo de Blender. Algunas caras simplificadas solo identifican el conjunto.</p>
       <h3>Electricidad</h3>
-      <p>Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
+      <p data-help="electric">Usa el rayo para seguir un circuito. Elige la llave y simula una avería. Cada prueba supone su mando accionado. La instalación de referencia del Samurai 1986–87 puede diferir de este SJ413Q de 1984.</p>
       <h3>Despiece y herrajes</h3>
-      <p><b>Internos</b> permite elegir entre tren motriz, arranque, tuerca de rueda, limpiaparabrisas, refrigeración, filtro de aire y filtro de aceite. En refrigeración se muestran dos vueltas lentas del ventilador. Aísla el núcleo para ver los tubos y las aletas. En el filtro de aire puedes ver cómo se sueltan las grapas y se extrae el cartucho. El indicador muestra el avance en milímetros o el ángulo de barrido de los limpiaparabrisas. Aísla un sistema y recorre los fotogramas de Blender. El arranque se reproduce a cámara lenta.</p>
-      <p>Mueve el control de separación o reproduce la animación. <b>Herrajes</b> muestra siete conjuntos de la puerta delantera izquierda, con vistas de ambos lados de la manija.</p>
-      <p>Las separaciones son ilustrativas. Las dimensiones internas y algunos recorridos son aproximados. Para reparar el carro, consulta el manual de su versión.</p>
+      <p data-help="rigs"><b>Internos</b> permite elegir entre tren motriz, arranque, tuerca de rueda, limpiaparabrisas, refrigeración, filtro de aire y filtro de aceite. En refrigeración se muestran dos vueltas lentas del ventilador. Aísla el núcleo para ver los tubos y las aletas. En el filtro de aire puedes ver cómo se sueltan las grapas y se extrae el cartucho. El indicador muestra el avance en milímetros o el ángulo de barrido de los limpiaparabrisas. Aísla un sistema y recorre los fotogramas de Blender. El arranque se reproduce a cámara lenta.</p>
+      <p data-help="hardware">Mueve el control de separación o reproduce la animación. <b>Herrajes</b> muestra siete conjuntos de la puerta delantera izquierda, con vistas de ambos lados de la manija.</p>
+      <p data-help="limits">Las separaciones son ilustrativas. Las dimensiones internas y algunos recorridos son aproximados. Para reparar el carro, consulta el manual de su versión.</p>
     </dialog>
     <script type="module" src="./src/main.js"></script>
   </body>

@@ -1,0 +1,102 @@
+{
+  "about": {
+    "en": "SJ410 is an independent viewer. This Blender model is based on revision R67. Photos of the vehicle guided the black bodywork, handles and locks.",
+    "ja": "SJ410は独立した3Dビューアです。BlenderモデルはR67版を基にしており、黒いボディ、ハンドル、鍵は実車の写真を参考にしています。"
+  },
+  "paint": {
+    "en": "Open Customize in Vehicle or Exploded. Choose a part, then a swatch or the eyedropper. The arrow beside the color resets that part alone. Rims include the spare. Bumpers lets you apply chrome, stainless steel or textured paint to both bumpers and the bull bar.",
+    "ja": "「車両」または「分解図」で「カスタム」を開き、部品と色見本を選ぶかスポイトを使います。色の横の矢印はその部品だけを元に戻します。ホイールにはスペアも含みます。「バンパー」で前後バンパーとグリルガードをクローム、ステンレス、粗目塗装に変更できます。"
+  },
+  "glass": {
+    "en": "Under Glass, choose a tint and adjust shading for the windshield, doors and rear glass, including the tailgate. The percentage shows simulated darkness. Clear removes shading. The top arrow restores the original glass.",
+    "ja": "「ガラス」で色を選び、フロント、ドア、バックドアを含むリアガラスの濃さを調整します。％はシミュレーション上の暗さです。「透明」でスモークを外し、上の矢印で純正に戻します。"
+  },
+  "seats": {
+    "en": "Under Seats, choose separate upholstery and piping colors. View interior brings both rows closer. View vehicle returns to the exterior.",
+    "ja": "「シート」で表皮とパイピングの色を別々に選べます。「車内を見る」で前後の座席を拡大し、「車両を見る」で外観に戻ります。"
+  },
+  "finish": {
+    "en": "Turn on Satin paint for softer body reflections. Turn off Wheel dust for clean tires.",
+    "ja": "「半つや塗装」でボディの反射を抑えます。「タイヤの汚れ」をオフにするときれいな状態になります。"
+  },
+  "flares": {
+    "en": "Fender flares changes all four arches together. Removed reveals the six mounting holes in each arch. Undrilled shows the original sheet metal.",
+    "ja": "「オーバーフェンダー」は4輪同時に切り替わります。「取り外し」で各アーチの6個の取付穴を表示し、「穴なし」で加工前のボディに戻します。"
+  },
+  "lamps": {
+    "en": "Under Equipment → Auxiliary lights, fit or remove the bumper, windshield and roof lights. When you remove the bull bar or roof rack, the viewer remembers your light choices for reinstallation.",
+    "ja": "「装備」→「補助灯」でバンパー、フロントガラス側、屋根のライトを着脱します。グリルガードやルーフラックを外しても、再装着時にライトの設定が復元されます。"
+  },
+  "springs": {
+    "en": "In Vehicle, switch between Stock leaf springs and Modified D79 coils. Under Equipment, View axles lets you examine each axle. The D79 concept also changes the steering, driveshafts, brakes and exhaust at rest. This is a static fit study without physical validation.",
+    "ja": "「車両」で「純正」の板ばねと「改造」のD79コイルばねを切り替えます。「装備」→「車軸を見る」で各車軸を拡大できます。D79ではステアリング、駆動軸、ブレーキ、排気系の変更も静止状態で表示します。取付検討用のモデルで、実車での検証は行っていません。"
+  },
+  "compare": {
+    "en": "View stock compares the reference vehicle with your changes at the same angle. Copy the link to share your setup or use the circular arrow to reset it. Test benches use separate models.",
+    "ja": "「純正と比較」で視点を保ったまま変更前後を切り替えます。リンクで設定を共有し、円形の矢印でリセットできます。試験画面には別のモデルを使います。"
+  },
+  "navigation": {
+    "en": "Drag to rotate. Scroll or pinch to zoom. Pan with the right mouse button or two fingers. You can also use the arrow keys, +, − and Home on the viewer.",
+    "ja": "ドラッグで回転、スクロールまたはピンチで拡大・縮小します。右ドラッグまたは2本指で平行移動します。矢印キー、＋、−、Homeも使えます。"
+  },
+  "systems": {
+    "en": "Tap a part to identify it. In Systems, tap the eye to hide an assembly or its name to isolate it. In Vehicle, open the hood, doors and tailgate. The tailgate swings out with the spare before the rear glass rises.",
+    "ja": "部品をタップすると名前が表示されます。「系統」の目のアイコンで非表示、名前で単独表示になります。「車両」でボンネット、ドア、バックドアを開けられます。スペアタイヤと一緒にバックドアが回転し、その後リアガラスが上がります。"
+  },
+  "timing": {
+    "en": "Each Engine step turns the crankshaft 2° and the camshaft 1°. Press 1, 3, 4 or 2 to pause at that cylinder’s spark. Arc zooms in on the electrodes. Timing shows the marks with cylinder 4 on compression. All restores the full assembly. The fixed 10° advance comes from a reference manual. The illustrative valve curve uses the Isky L-110 cam as a reference.",
+    "ja": "「エンジン」の1ステップはクランク軸2°、カム軸1°です。1、3、4、2で各気筒の点火時に停止します。「火花」は電極を拡大し、「タイミング」は4番気筒の圧縮時に合いマークを表示します。「全体」で戻ります。固定進角10°は参考マニュアルに基づき、バルブ曲線はIsky L-110カムを参考にした概略です。"
+  },
+  "piston": {
+    "en": "In Engine, follow the four pistons over two crankshaft revolutions. Under Internals → Piston and rod, move to F112 to inspect the pin, grooves and all five ring pack elements.",
+    "ja": "「エンジン」でクランク軸2回転分の4つのピストンを観察できます。「内部機構」→「ピストンとコンロッド」のF112でピン、溝、リング一式の5部品を確認できます。"
+  },
+  "combustion": {
+    "en": "Under Internals → Plug, carburetor and coolant, compare cold start (F1), thermostat opening (F105) and secondary barrel activation (F168). Isolate the throttle plates to see the three shafts. This sequence illustrates an automatic choke variant.",
+    "ja": "「内部機構」→「プラグ・キャブレター・冷却水」で冷間始動（F1）、サーモスタット開弁（F105）、二次側作動（F168）を比較します。バタフライを単独表示すると3本の軸が見えます。自動チョーク仕様の例です。"
+  },
+  "alternator": {
+    "en": "Under Internals → Alternator, see the pulley, fan and rotor turn together. Pause at F121 and isolate the stator or rectifier. The assembly draws on several SJ413 versions.",
+    "ja": "「内部機構」→「オルタネーター」でプーリー、ファン、ローターの連動を観察します。F121で止め、ステーターや整流器を単独表示できます。複数のSJ413仕様を参考にしています。"
+  },
+  "exhaust": {
+    "en": "Under Internals → Exhaust manifold, go to F121 to see both heat shields and the downpipe joint. Isolate Casting and supports, then enable 3D section to trace all four passages.",
+    "ja": "「内部機構」→「排気マニホールド」のF121で遮熱板2枚と排気管の接合部を確認します。「鋳物と支持部」を単独表示し、「3D断面」で4本の通路をたどります。"
+  },
+  "transmission": {
+    "en": "Under Internals → 4×4 transmission, choose a gear and press Engage to watch gear selection and clutch engagement. The guide dots follow the lever angles. Shift shows the H pattern, Locks isolates the rods and Transfer shows the range lever. Try 4L → Engage at 0.25× to see the shift through neutral. Compare axle shafts in a turn in third gear. In 2H the front hubs are free. 4H uses second and 4L first. N·T frees the transfer input while keeping the outputs connected. Power flow highlights engaged parts in blue under drive. Output shows engine turns per average rear axle revolution with the clutch engaged.",
+    "ja": "「内部機構」→「4WD変速機」でギアを選び、「接続」で変速とクラッチ接続を観察します。ガイドの点はレバーの傾きに連動します。「変速」でHパターン、「ロック」でロッドのみ、「副変速機」でレンジレバーを表示します。4Lで「接続」を0.25倍速で再生すると中立を通る動きがわかります。3速では旋回中の左右の車軸を比較できます。2Hは前輪ハブがフリー、4Hは2速、4Lは1速です。N·Tは副変速機の入力を切り、出力同士の接続を保ちます。「動力経路」は駆動中の接続部品を青く示します。出力はクラッチ接続時の後輪軸平均1回転あたりのエンジン回転数です。"
+  },
+  "lights": {
+    "en": "Under Vehicle → Lights, try halos, low and high beams, auxiliary lights and front indicators. This lighting preview runs independently of the electrical fault tests.",
+    "ja": "「車両」→「ライト」でリング灯、ロー・ハイビーム、補助灯、前方ウインカーを試せます。点灯表示は電装の故障試験とは独立しています。"
+  },
+  "section": {
+    "en": "Press C or choose 3D section. Select a plane, then use the slider, Shift-drag over the model or press play to sweep. Minus minimizes the controls and X removes the cut.",
+    "ja": "Cキーまたは「3D断面」で開始します。面を選び、スライダーかShift＋ドラッグで移動し、再生ボタンで自動移動します。−で最小化、Xで断面を解除します。"
+  },
+  "slice": {
+    "en": "The orange line marks the intersection. Hatching highlights cut volumes and may show gaps in open meshes. Slice isolates a section with adjustable thickness in model millimeters.",
+    "ja": "オレンジの線が交差位置です。「斜線」で切断部分を強調します。閉じていないメッシュには隙間が生じることがあります。「スライス」でモデル上の厚さをmm単位で調整できます。"
+  },
+  "parts": {
+    "en": "Select a part and press Hide or H. Undo restores the last part. Systems → Show all restores visibility. Parts retain their Blender file names. Some simplified surfaces identify only the assembly.",
+    "ja": "部品を選び「非表示」またはHを押します。戻る矢印で直前の部品が復元され、「系統」→「すべて表示」で全体が戻ります。部品名はBlenderファイルのままです。簡略化した面ではユニット名だけを表示する場合があります。"
+  },
+  "electric": {
+    "en": "Use the lightning bolt to trace a circuit. Choose a key position and simulate a fault. Each test assumes its switch is on. The reference 1986–87 Samurai wiring may differ from this 1984 SJ413Q.",
+    "ja": "稲妻のボタンで回路をたどり、キー位置と故障を選びます。各試験では対象のスイッチが入っています。参考にした1986～87年式Samuraiと1984年式SJ413Qでは配線が異なる場合があります。"
+  },
+  "rigs": {
+    "en": "Internals also includes the powertrain, starter, wheel nut, wipers, cooling, air filter and oil filter. Cooling shows two slow fan revolutions. Isolate the core to see the tubes and fins. The air filter view shows clip release and element removal. The readout shows travel in millimeters or wiper sweep angle. Isolate a system and step through Blender frames. The starter plays in slow motion.",
+    "ja": "「内部機構」では駆動系、スターター、ホイールナット、ワイパー、冷却系、エアフィルター、オイルフィルターも選べます。冷却系はファンの低速2回転を示し、コアを単独表示するとチューブとフィンが見えます。エアフィルターではクリップとエレメントの取り外しを確認できます。表示値は移動量（mm）またはワイパーの角度です。系統を単独表示してBlenderのフレームを順に確認できます。スターターはスロー再生です。"
+  },
+  "hardware": {
+    "en": "Move the separation slider or play the animation. Hardware shows seven assemblies from the front left door, with views of both sides of the handle.",
+    "ja": "分解量のスライダーを動かすか、アニメーションを再生します。「金具」では左前ドアの7ユニットとハンドルの両面を確認できます。"
+  },
+  "limits": {
+    "en": "Exploded distances are illustrative. Internal dimensions and some movements are approximate. For repairs, use the manual for your vehicle version.",
+    "ja": "分解時の距離は説明用で、内部寸法や一部の動きは概算です。整備には該当する車種・仕様のマニュアルを参照してください。"
+  }
+}

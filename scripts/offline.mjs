@@ -20,7 +20,7 @@ for (const file of ['sj413q', 'espirales', 'parts', 'internals', 'starter', 'thr
 }
 
 const page = read('index.html').toString()
-  .replaceAll('./suzuki.svg', () => data('suzuki.svg', 'image/svg+xml'))
+  .replaceAll('./sj410.svg', () => data('sj410.svg', 'image/svg+xml'))
   .replace(/<link rel="stylesheet"[^>]* href="([^"]+)">/, (_, path) => {
     const css = read(path).toString().replace(/url\(\.\/([\w.-]+\.woff2)\)/g,
       (_, file) => 'url(' + data('assets/' + file, 'font/woff2') + ')')

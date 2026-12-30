@@ -389,7 +389,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
       // Conservar contraste entre los rieles cromados y el fondo del banco.
       scene.environmentIntensity = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .46 : .94
       renderer.toneMappingExposure = ['piston','combustion','escape','alternador','engine','transmission','axles','chain','freewheel','pedals'].includes(mode) ? .81 : 1.04
-      mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : mode==='pedals' ? 280 : mode==='transmission' ? 277 : ['axles','chain','freewheel','pedals'].includes(mode) ? 257 : mode === 'engine' ? 211 : 137
+      mobileTop = ['air','cooling','fender','thread','oil','wipers'].includes(mode) ? 172 : mode==='pedals' ? 280 : mode==='transmission' ? 277 : ['axles','chain','freewheel','pedals'].includes(mode) ? 257 : ['engine','car'].includes(mode) ? 211 : 137
       measurePanel()
       if (active) scene.remove(active)
       active = model

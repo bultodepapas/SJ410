@@ -39,7 +39,11 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
   const panel = $('configPanel'), trigger = $('configure'), status = $('configStatus')
   const custom = $('customPaint'), comparison = $('compare'), reset = $('configReset')
   const link = $('configLink'), badge = trigger.querySelector('small')
-  const choices = ['flares', 'springs'].map(key => [key, $(key).querySelectorAll('button')])
+  const quickStatus = $('quickSuspension').querySelector('p')
+  const choices = [
+    ['flares', $('flares').querySelectorAll('button')],
+    ['springs', document.querySelectorAll('#springs button, #quickSuspension button')],
+  ]
   const flareNotes = { on: '4 de fibra de vidrio', off: '6 orificios por arco', plain: 'Sin perforaciones' }
   const switches = { satin: $('satinPaint'), dust: $('wheelDust'), bullbar: $('bullbar'), rack: $('roofRack') }
   const availableSpots = state => spotGroups.filter(({ support }) => !support || state[support])
@@ -150,9 +154,11 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     reset.disabled = comparison.disabled = !count
     $('shareConfig').hidden = location.protocol === 'file:'
     $('shareConfig').disabled = loading && options.springs === 'd79'
-    status.textContent = error ? 'No se cargaron los espirales. Pulsa Confort D79 para reintentar.' :
+    status.textContent = error ? 'No se cargaron los espirales. Pulsa Modificada para reintentar.' :
       loading && coils ? 'Cargando la suspensión D79…' :
       preview ? 'Ves el original. Tus cambios siguen guardados.' : ''
+    quickStatus.hidden = !(loading && coils)
+    quickStatus.textContent = quickStatus.hidden ? '' : status.textContent
     link.hidden = true
     clearTimeout(notice)
   }
@@ -255,7 +261,9 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     layout()
   }
   $('shareConfig').onclick = async () => {
-    const url = configUrl(location.href, options)
+    const share = new URL(configUrl(location.href, options))
+    if (document.documentElement.lang !== 'es') share.searchParams.set('lang', document.documentElement.lang)
+    const url = share.href
     try {
       await navigator.clipboard.writeText(url)
       status.textContent = 'Enlace copiado'
