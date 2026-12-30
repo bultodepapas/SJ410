@@ -47,7 +47,11 @@ finish(['R25 / Polished gelcoat edge'],      .07, .23, 1,     .4, .04, .04)
 
 // El grano del vinilo y del polipropileno sigue las escalas de los nodos
 // Noise Texture de model/seats/geometry.py, en ciclos por metro.
-finish(['SJ · Vinilo negro · grano fino',
+const seatVinyl = 'SJ · Vinilo negro · grano fino'
+const piping = ['SJ · Vivo rojo carmín', 'SJ · Vivo grafito']
+finish([piping[0]],                            0, .315, 1,    .6, .12, .08)
+finish([piping[1]],                            0, .36, 1,     .6, .12, .08)
+finish([seatVinyl,
         'R26 / Black grain vinyl',
         'R54 · Vinilo gris'],                  0, .41, 1, 1000/835, .25, .15)
 finish(['SJ · Polipropileno',
@@ -164,6 +168,8 @@ const rimGain = new Map([
 ])
 function targetOf(mesh) {
   const name = mesh.material.name
+  if (name === seatVinyl) return 'seats'
+  if (piping.includes(name)) return 'piping'
   if (rimGain.has(name)) return 'rims'
   if (['R25 / Satin graphite gelcoat', 'R15 / Black moulded roof', 'R25 / Polished gelcoat edge'].includes(name)) return 'roof'
   if (name === 'A45 / Fibra de vidrio · grafito granulado') return 'flareColor'

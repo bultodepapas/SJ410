@@ -1,4 +1,4 @@
-import { paints, metals, paintTargets } from './paint.js'
+import { paints, metals, paintTargets, piping } from './paint.js'
 import { configUrl, differences, original, readConfig, spotGroups, mountedSpots } from './configuration.js'
 
 const $ = id => document.getElementById(id)
@@ -14,13 +14,21 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   const availableSpots = state => spotGroups.filter(({ support }) => !support || state[support])
   let options = readConfig(location.href)
   let preview = false, loading = false, attached = false, ready = false, error = false
-  let axes = false, notice
+  let focused = null, notice
+  let seatZone = 'seats'
+  const seatZones = $('seatZones').querySelectorAll('button')
+  const colorKey = () => target === 'seats' ? seatZone : target
   let target = 'paint'
   const targets = Object.entries(paintTargets).map(([key, { label }]) => {
     const button = document.createElement('button')
     button.value = key
     button.textContent = label
-    button.onclick = () => { target = key; sync() }
+    button.onclick = () => {
+      if (focused === 'cabin' && key !== 'seats') focus(null)
+      target = key
+      sync()
+      layout()
+    }
     $('paintTargets').append(button)
     return button
   })
@@ -33,15 +41,18 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   })
   const effective = () => preview ? original : options
   function color(hex) {
-    const delta = { [target]: hex }
+    const delta = { [colorKey()]: hex }
     if (target === 'bumper' && options.finish !== 'rugoso') delta.finish = 'color'
     change(delta)
   }
   function palette(state) {
     const bumper = target === 'bumper'
     const metal = bumper && metals[state.finish]
-    const { colors, base, label } = paintTargets[target]
-    const hex = state[target]
+    const key = colorKey()
+    const { colors, base, label } = key === 'piping' ? piping : paintTargets[key]
+    const hex = state[key]
+    $('seatZones').hidden = $('focusCabin').hidden = target !== 'seats'
+    for (const button of seatZones) pressed(button, button.value === seatZone)
     for (const button of targets) {
       const key = button.value
       const finish = key === 'bumper' && metals[state.finish]
@@ -54,7 +65,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     $('paintTools').hidden = target === 'paint'
     $('mountFlares').hidden = target !== 'flareColor' || state.flares === 'on'
     $('bumperNote').hidden = !bumper || !state.bullbar
-    $('restorePaint').disabled = hex === original[target] && (!bumper || state.finish === 'color')
+    $('restorePaint').disabled = hex === original[key] && (!bumper || state.finish === 'color')
     const paint = colors.find(entry => entry.hex === hex)
     $('paintName').textContent = metal?.name || paint?.name || hex.toUpperCase() || 'Original'
     swatches.forEach((button, i) => {
@@ -92,9 +103,10 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     const coils = state.springs === 'r75'
     $('springNote').textContent = coils ? 'Prototipo con cuatro espirales, brazos y barras Panhard.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
-    const axleBtn = $('focusAxles')
-    pressed(axleBtn, axes)
-    axleBtn.querySelector('span').textContent = axes ? 'Ver carro' : 'Ver ejes'
+    for (const [id, system, text] of [['focusAxles', 'axles', 'Ver ejes'], ['focusCabin', 'cabin', 'Ver interior']]) {
+      pressed($(id), focused === system)
+      $(id).querySelector('span').textContent = focused === system ? 'Ver carro' : text
+    }
     pressed(comparison, preview)
     comparison.querySelector('span').textContent = preview ? 'Ver mis cambios' : 'Ver original'
     reset.disabled = comparison.disabled = !count
@@ -138,7 +150,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     if (location.protocol !== 'file:' && location.href !== url) history.replaceState(history.state, '', url)
   }
   function change(delta) {
-    if (axes && !delta.springs) focus(false)
+    if (focused === 'axles' && !delta.springs) focus(null)
     options = { ...options, ...delta }
     preview = error = false
     save()
@@ -163,7 +175,8 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   trigger.onclick = () => open(true)
   const pages = $('configPages').querySelectorAll('button')
   for (const page of pages) page.onclick = () => {
-    if (axes && page.getAttribute('aria-controls') === 'colorsPanel') focus(false)
+    const colors = page.getAttribute('aria-controls') === 'colorsPanel'
+    if ((focused === 'axles' && colors) || (focused === 'cabin' && !colors)) focus(null)
     for (const item of pages) {
       pressed(item, item === page)
       $(item.getAttribute('aria-controls')).hidden = item !== page
@@ -175,7 +188,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   custom.oninput = () => color(custom.value)
   $('useBody').onclick = () => color(options.paint)
   $('restorePaint').onclick = () => change(target === 'bumper'
-    ? { bumper: original.bumper, finish: original.finish } : { [target]: original[target] })
+    ? { bumper: original.bumper, finish: original.finish } : { [colorKey()]: original[colorKey()] })
   $('mountFlares').onclick = () => change({ flares: 'on' })
   for (const button of finishes) button.onclick = () => change({ finish: button.value })
   for (const [key, button] of Object.entries(switches)) button.onclick = () => change({ [key]: !effective()[key] })
@@ -189,13 +202,17 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     const install = !available.some(({ key }) => state[key])
     change(Object.fromEntries(available.map(({ key }) => [key, install])))
   }
-  $('focusAxles').onclick = () => {
-    axes = !axes
-    focus(axes)
-    sync()
-  }
+  for (const button of seatZones) button.onclick = () => { seatZone = button.value; sync() }
+  $('focusAxles').onclick = () => focus(focused === 'axles' ? null : 'axles')
+  $('focusCabin').onclick = () => focus(focused === 'cabin' ? null : 'cabin')
   comparison.onclick = () => { preview = !preview; render() }
-  reset.onclick = () => { target = 'paint'; change(original) }
+  reset.onclick = () => {
+    if (focused === 'cabin') focus(null)
+    target = 'paint'
+    seatZone = 'seats'
+    change(original)
+    layout()
+  }
   $('shareConfig').onclick = async () => {
     const url = configUrl(location.href, options)
     try {
@@ -216,13 +233,14 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     show(active) {
       trigger.hidden = !active
       attached = active
-      axes = preview = false
+      focused = null
+      preview = false
       open(false)
       if (active) render()
     },
-    setAxles(onlyAxles) {
-      if (axes === onlyAxles) return
-      axes = onlyAxles
+    setFocus(system) {
+      if (focused === system) return
+      focused = system
       sync()
     },
   }

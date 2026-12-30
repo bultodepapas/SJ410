@@ -122,6 +122,10 @@
               <span id="paintName" aria-live="polite"></span>
               <button id="restorePaint" title="Restaurar el acabado de esta pieza" aria-label="Restaurar el acabado de esta pieza"><i data-lucide="rotate-ccw"></i></button>
             </div>
+            <div class="choices" id="seatZones" role="group" aria-label="Parte del asiento" hidden>
+              <button value="seats" aria-pressed="true">Tapicería</button>
+              <button value="piping" aria-pressed="false">Ribetes</button>
+            </div>
             <div class="choices" id="bumperFinishes" role="group" aria-label="Acabado de las defensas" hidden>
               <button value="color">Pintura</button>
               <button value="cromo">Cromo</button>
@@ -133,6 +137,7 @@
             </div>
             <div id="paintTools" hidden>
               <button id="useBody">Igualar carrocería</button>
+              <button id="focusCabin" aria-pressed="false" hidden><i data-lucide="focus"></i><span>Ver interior</span></button>
               <button id="mountFlares" hidden>Montar aletines</button>
               <span id="bumperNote" hidden>Incluye el mataburros</span>
             </div>
@@ -392,6 +397,7 @@
       <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
       <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
+      <p>En <b>Asientos</b> elige un color para la tapicería y otro para los ribetes. Usa <b>Ver interior</b> para mirar las dos filas de cerca y <b>Ver carro</b> para volver.</p>
       <p>Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
       <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
       <p>En <b>Equipamiento → Exploradoras</b> puedes quitar y montar las luces de la defensa, el parabrisas y el techo. Al retirar el mataburros o la parrilla se guarda la selección para cuando vuelvas a montarlos.</p>

@@ -6,8 +6,9 @@ En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el 
 
 ## Colores y acabados
 
-Elige **Carrocería**, **Rines**, **Techo**, **Aletines** o **Defensas**. Cada pieza tiene una paleta y un cuentagotas. La flecha junto al nombre del tono restaura solo la pieza activa. **Igualar carrocería** copia el color actual de la chapa. Puedes cambiarlo después por separado.
+Elige **Carrocería**, **Rines**, **Techo**, **Aletines**, **Defensas** o **Asientos**. Cada pieza tiene una paleta y un cuentagotas. La flecha junto al nombre del tono restaura solo la pieza activa. **Igualar carrocería** copia el color actual de la chapa. Puedes cambiarlo después por separado.
 
+- **Asientos** cambia el vinilo de las dos sillas delanteras, los apoyacabezas y la banca trasera. **Ribetes** permite elegir otro color para los bordes. Pulsa **Ver interior** para aislar la cabina y **Ver carro** para volver. [Probar tapicería coñac con ribetes de lino](https://sj410.vercel.app/?asientos=b66c37&ribetes=e0cdb0).
 - **Rines** incluye el repuesto. Se conservan el borde pulido, el emblema, las válvulas y el contraste de los radios.
 - **Techo** cambia la fibra del techo y los laterales alrededor del vidrio. La parrilla, el tapizado y los sellos mantienen su acabado.
 - **Aletines** cambia las cuatro extensiones de fibra. El color se conserva al desmontarlas. Puedes volver a montarlas desde la paleta.

@@ -128,14 +128,14 @@ const config = configurator({
     if (mode === 'exploded') pause()
   },
   layout: () => view.layout(),
-  focus(axes) {
+  focus(system) {
     spin(false)
     section.close()
     clearSelection()
-    for (const group of groups()) group.visible = !axes || group.userData.id === 'axles'
+    for (const group of groups()) group.visible = !system || group.userData.id === system
     visibilityChanged(false)
-    setView(axes ? -1 : 0)
-    view.fit(axes ? [-.64,.63,1] : cameras[0][1])
+    setView(system ? -1 : 0)
+    view.fit(system === 'cabin' ? [-.68,.65,1] : system === 'axles' ? [-.64,.63,1] : cameras[0][1])
   },
   async prepare() {
     const vehicle = active
@@ -191,7 +191,7 @@ function openPanel(show) {
 function syncPanel() {
   const shown = visible()
   const count = shown.length
-  config.setAxles(count === 1 && shown[0].userData.id === 'axles')
+  config.setFocus(count === 1 ? shown[0].userData.id : null)
   const hidden = pieces.hidden.size
   $('#showAll').disabled = count === groups().length && !hidden
   $('#mechanics').hidden = inside() || parts()

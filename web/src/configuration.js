@@ -15,7 +15,7 @@ export function mountedSpots(options) {
 export const original = Object.freeze({
   paint: paints[0].hex, satin: false, dust: true, bullbar: true, rack: true, flares: 'on', springs: 'stock',
   pods: true, pillar: true, roofLights: true,
-  rims: '', roof: '', flareColor: '', bumper: '', finish: 'color',
+  rims: '', roof: '', seats: '', piping: '', flareColor: '', bumper: '', finish: 'color',
 })
 
 export function readConfig(url) {
@@ -33,6 +33,8 @@ export function readConfig(url) {
       [key, valid ? spots.includes(name) : params.get('exploradoras') !== '0'])),
     paint: color('color') || original.paint,
     rims: color('rines'),
+    seats: color('asientos'),
+    piping: color('ribetes'),
     roof: color('techo'),
     flareColor: color('colorAletines'),
     bumper: color('defensas'),
@@ -53,6 +55,8 @@ export function configUrl(url, options) {
     exploradoras: spots.length === spotGroups.length ? null : spots.join(',') || '0',
     color: options.paint === original.paint ? null : options.paint.slice(1),
     rines: options.rims.slice(1),
+    asientos: options.seats.slice(1),
+    ribetes: options.piping.slice(1),
     techo: options.roof.slice(1),
     colorAletines: options.flareColor.slice(1),
     defensas: options.bumper.slice(1),

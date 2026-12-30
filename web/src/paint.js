@@ -13,6 +13,12 @@ const bronze = { name: 'Bronce', hex: '#b88751' }
 const titanium = { name: 'Titanio', hex: '#888c90' }
 const midnight = { name: 'Negro carbón', hex: '#17191c' }
 const copper = { name: 'Cobre', hex: '#b9633e' }
+const leather = { name: 'Coñac', hex: '#b66c37' }
+const burgundy = { name: 'Borgoña', hex: '#782736' }
+export const piping = {
+  label: 'Ribetes', base: '#ba161f',
+  colors: [midnight, paints[1], leather, { name: 'Carmín', hex: '#ba161f' }, paints[3], paints[4]],
+}
 export const paintTargets = {
   paint: { label: 'Carrocería', base: paints[0].hex, colors: paints },
   rims: { label: 'Rines', base: '#62666b', colors: [midnight, titanium, bronze,
@@ -21,6 +27,8 @@ export const paintTargets = {
     { name: 'Verde pino', hex: '#264e43' }, { name: 'Azul noche', hex: '#193349' }, paints[5]] },
   flareColor: { label: 'Aletines', base: '#292d32', colors: [midnight, paints[1], paints[2], paints[3], titanium, paints[5]] },
   bumper: { label: 'Defensas', base: '#1d1e20', colors: [midnight, graphite, titanium, bronze, paints[3], copper] },
+  seats: { label: 'Asientos', base: '#282626', colors: [midnight, { name: 'Lino', hex: '#e0cdb0' },
+    leather, burgundy, { name: 'Verde bosque', hex: '#34544a' }, { name: 'Azul índigo', hex: '#314562' }] },
 }
 
 export const metals = {

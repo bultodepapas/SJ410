@@ -8,7 +8,7 @@ const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsa
 const errors = []
 const custom = {
   color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', aletines: '0', suspension: 'r75',
-  rines: 'b88751', techo: 'eee6cd', colorAletines: 'c89d64', acabado: 'inox', exploradoras: 'defensa,techo',
+  asientos: 'b66c37', ribetes: 'eee6cd', rines: 'b88751', techo: 'eee6cd', colorAletines: 'c89d64', acabado: 'inox', exploradoras: 'defensa,techo',
 }
 const ready = mode => '#viewer[data-mode=' + mode + ']:not(.loading)'
 
@@ -113,7 +113,28 @@ try {
   await click('#bumperFinishes [value=inox]')
   const inox = await frame(page, 'e2e-inox')
   assert.ok(!previous.equals(rough) && !previous.equals(inox) && !rough.equals(inox))
+  await click('#paintTargets [value=seats]')
+  await click('#focusCabin')
+  assert.equal(await page.getAttribute('#focusCabin', 'aria-pressed'), 'true')
+  assert.equal(await page.locator('#items .on').count(), 1)
+  const vinyl = await frame(page, 'e2e-vinilo')
+  await click('#paints [aria-label=Coñac]')
+  const seats = await frame(page, 'e2e-asientos')
+  assert.ok(!vinyl.equals(seats))
+  await click('#seatZones [value=piping]')
+  await page.fill('#customPaint', '#' + custom.ribetes)
+  assert.ok(!seats.equals(await frame(page, 'e2e-ribetes')))
+  await click('#restorePaint')
+  assert.equal(await page.textContent('#paintName'), 'Original')
+  await click('#paints [aria-label=Marfil]')
+  await click('#seatZones [value=seats]')
+  assert.equal(await page.inputValue('#customPaint'), '#' + custom.asientos)
+  await click('#compare')
+  assert.equal(await page.textContent('#paintName'), 'Original')
+  await click('#compare')
+  assert.equal(await page.inputValue('#customPaint'), '#' + custom.asientos)
   await click('#paintTargets [value=paint]')
+  assert.equal(await page.locator('#items .off').count(), 0)
   await click('#configPages [aria-controls=equipmentPanel]')
   await click('#flares [value=plain]')
   const plain = await frame(page, 'e2e-chapa')
@@ -157,7 +178,7 @@ try {
   await click('#roofRack')
   await click('#springs [value=r75]')
   await status(page, true)
-  assert.equal(await page.textContent('#configure small'), '12')
+  assert.equal(await page.textContent('#configure small'), '14')
   await click('#focusAxles')
   assert.equal(await page.locator('#items .off').count(), 18)
   assert.match(await page.textContent('#items .on'), /ejes/i)
@@ -202,7 +223,7 @@ try {
   assert.ok(await page.isDisabled('#compare'))
   assert.equal(page.url(), base.href)
   await page.close()
-  console.log('Escritorio · pintura, accesorios, exploradoras, luces, suspensión, comparación, despiece y restauración')
+  console.log('Escritorio · pintura, tapicería, accesorios, exploradoras, luces, suspensión, comparación, despiece y restauración')
 
   // Un contexto nuevo evita que la sesión anterior enmascare errores del enlace.
   const phone = await open(link, true)
@@ -213,7 +234,7 @@ try {
   await phone.waitForSelector('#viewer.outdoors')
   await phone.tap('#configure')
   await status(phone, true)
-  assert.equal(await phone.textContent('#configure small'), '12')
+  assert.equal(await phone.textContent('#configure small'), '14')
   assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
   await phone.screenshot({ path: '.work/configurador/e2e-movil.png' })
   for (const [part, key] of [['rims','rines'], ['roof','techo'], ['flareColor','colorAletines']]) {
@@ -225,6 +246,15 @@ try {
   assert.equal(await phone.textContent('#paintName'), 'Original')
   await phone.tap('#paintTargets [value=rims]')
   assert.equal(await phone.inputValue('#customPaint'), '#' + custom.rines)
+  await phone.tap('#paintTargets [value=seats]')
+  assert.equal(await phone.inputValue('#customPaint'), '#' + custom.asientos)
+  await phone.tap('#seatZones [value=piping]')
+  assert.equal(await phone.inputValue('#customPaint'), '#' + custom.ribetes)
+  await phone.tap('#focusCabin')
+  assert.equal(await phone.getAttribute('#focusCabin', 'aria-pressed'), 'true')
+  assert.ok(await phone.locator('#configPanel').evaluate(panel => panel.scrollWidth <= panel.clientWidth))
+  await phone.tap('#focusCabin')
+  assert.equal(await phone.getAttribute('#focusCabin', 'aria-pressed'), 'false')
   await phone.tap('#configPages [aria-controls=equipmentPanel]')
   await phone.tap('#pillar')
   assert.ok(await phone.isEnabled('[data-lamp=pillar]'))
@@ -240,7 +270,7 @@ try {
   await phone.tap('#configClose')
   assert.ok(await phone.isHidden('#configPanel'))
   assert.deepEqual(errors, [])
-  console.log('Móvil · configuración por enlace, ejes y restauración')
+  console.log('Móvil · configuración por enlace, cabina, ejes y restauración')
 } finally {
   await browser.close()
   if (errors.length) console.error(errors)
