@@ -186,6 +186,8 @@
 #flares button { font-size: 12px; white-space: normal; line-height: 1.2 }
 #flares button:last-child { flex: 1.3 }
 #springs { margin: 4px 0 9px }
+#axleViews { margin-bottom: 8px }
+#axleViews button { font-size: 12px }
 #springNote { min-height: 2.9em; text-wrap: pretty }
 #configStatus:not(:empty) { margin-bottom: 12px; font-weight: 750 }
 #configPanel:has(#compare[aria-pressed=true]) #configStatus {
@@ -212,6 +214,7 @@
   .finishes { margin-top: 0 }
   .finishes button { min-height: 36px }
   .equipment { padding: 9px 0 }
+  #equipmentPanel:has(#focusAxles[aria-pressed=true]) > :not(.suspension) { display: none }
   .flareHeading { margin: 6px 0 3px }
   .suspension { padding: 2px 0 8px }
   #springs { margin: 1px 0 5px }

@@ -1,4 +1,4 @@
-import { AnimationMixer, LoopOnce, Vector3 } from 'three'
+import { AnimationMixer, Box3, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import {
@@ -137,13 +137,31 @@ const config = configurator({
     setView(system ? -1 : 0)
     view.fit(system === 'cabin' ? [-.68,.65,1] : system === 'axles' ? [-.64,.63,1] : cameras[0][1])
   },
+  axleView(end) {
+    spin(false)
+    setView(-1)
+    if (end === 'both') return view.fit([-.64,.63,1])
+    // Encuadres en metros alrededor de los dos puentes de F31. Compartir
+    // el encuadre de ambos montajes también a mitad del despiece.
+    const rear = end === 'rear'
+    const center = groups().find(g => g.userData.id === 'axles').position.clone()
+    center.add(new Vector3(rear ? 2.03 : 0, .14, 0))
+    const box = new Box3().setFromCenterAndSize(center, new Vector3(.86, .68, 1.42))
+    view.fit([rear ? 1 : -1, .46, .55], true, { box, pieces: [box] })
+  },
   async prepare() {
     const vehicle = active
     const extra = await loader.loadAsync(asset('model/espirales.glb'))
     extra.scene.traverse(o => {
       if (o.isMesh) o.castShadow = o.receiveShadow = true
     })
+    const finish = vehicleFinish(extra.scene)
+    const paint = bodyPaint(extra.scene)
     vehicle.suspension = mountSuspension(vehicle, extra.scene)
+    vehicle.finishSuspension = options => {
+      finish.apply(options)
+      paint(options.paint)
+    }
   },
   apply(options) {
     const previous = active.configuration
@@ -153,6 +171,7 @@ const config = configurator({
     active.paint(options.paint)
     active.finish.apply(options)
     active.flares(options)
+    active.finishSuspension?.(options)
     if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs ||
         previous?.flares !== options.flares || spotGroups.some(({ key }) => previous?.[key] !== options[key])) {
       clearSelection()
@@ -169,7 +188,7 @@ const config = configurator({
       for (const [channel, parts] of Object.entries(active.spots)) {
         if (!mounted[channel]) for (const piece of parts) excluded.add(piece)
       }
-      active.suspension?.(options.springs === 'r75', excluded)
+      active.suspension?.(options.springs === 'd79', excluded)
       pieces.exclude(excluded)
       lamps.equipment(mounted)
       section.reframe()

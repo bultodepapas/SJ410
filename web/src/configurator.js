@@ -35,7 +35,7 @@ function swatchPicker(container, custom, select) {
   }
 }
 
-export function configurator({ apply, focus, prepare, onOpen, layout }) {
+export function configurator({ apply, focus, axleView, prepare, onOpen, layout }) {
   const panel = $('configPanel'), trigger = $('configure'), status = $('configStatus')
   const custom = $('customPaint'), comparison = $('compare'), reset = $('configReset')
   const link = $('configLink'), badge = trigger.querySelector('small')
@@ -137,8 +137,9 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
       for (const button of buttons) pressed(button, button.value === state[key])
     }
     $('flareNote').textContent = flareNotes[state.flares]
-    const coils = state.springs === 'r75'
-    $('springNote').textContent = coils ? 'Prototipo con cuatro espirales, brazos y barras Panhard.' :
+    $('axleViews').hidden = focused !== 'axles'
+    const coils = state.springs === 'd79'
+    $('springNote').textContent = coils ? 'Cuatro espirales, soportes divididos y cardán trasero revisado. Prototipo en reposo.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
     for (const [id, system, text] of [['focusAxles', 'axles', 'Ver ejes'], ['focusCabin', 'cabin', 'Ver interior']]) {
       pressed($(id), focused === system)
@@ -148,9 +149,9 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     comparison.querySelector('span').textContent = preview ? 'Ver mis cambios' : 'Ver original'
     reset.disabled = comparison.disabled = !count
     $('shareConfig').hidden = location.protocol === 'file:'
-    $('shareConfig').disabled = loading && options.springs === 'r75'
-    status.textContent = error ? 'No se cargaron los espirales. Pulsa Espirales R75 para reintentar.' :
-      loading && coils ? 'Cargando la suspensión R75…' :
+    $('shareConfig').disabled = loading && options.springs === 'd79'
+    status.textContent = error ? 'No se cargaron los espirales. Pulsa Confort D79 para reintentar.' :
+      loading && coils ? 'Cargando la suspensión D79…' :
       preview ? 'Ves el original. Tus cambios siguen guardados.' : ''
     link.hidden = true
     clearTimeout(notice)
@@ -161,7 +162,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   function render() {
     if (!attached) return
     const state = effective()
-    if (state.springs === 'r75' && !ready && !loading) {
+    if (state.springs === 'd79' && !ready && !loading) {
       loading = true
       prepare().then(() => {
         ready = true
@@ -170,7 +171,7 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
       }).catch(reason => {
         console.error(reason)
         loading = false
-        if (options.springs !== 'r75') return
+        if (options.springs !== 'd79') return
         options = { ...options, springs: 'stock' }
         error = true
         save()
@@ -239,7 +240,11 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     change(Object.fromEntries(available.map(({ key }) => [key, install])))
   }
   for (const button of seatZones) button.onclick = () => { seatZone = button.value; sync() }
-  $('focusAxles').onclick = () => focus(focused === 'axles' ? null : 'axles')
+  $('focusAxles').onclick = () => {
+    focus(focused === 'axles' ? null : 'axles')
+    layout()
+  }
+  for (const button of $('axleViews').querySelectorAll('button')) button.onclick = () => axleView(button.value)
   $('focusCabin').onclick = () => focus(focused === 'cabin' ? null : 'cabin')
   comparison.onclick = () => { preview = !preview; render() }
   reset.onclick = () => {

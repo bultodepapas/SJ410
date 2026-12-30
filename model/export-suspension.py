@@ -1,4 +1,4 @@
-"""Extrae el montaje estático de Unificada R75 con los mismos ejes y unidades del visor."""
+"""Extrae el montaje estático de Confort D79 con los mismos ejes y unidades del visor."""
 from collections import defaultdict
 from hashlib import sha256
 import json
@@ -15,23 +15,46 @@ from export import GROUPS, pbr, triangles
 out = Path(sys.argv[-1])
 out.mkdir(exist_ok=True, parents=True)
 source = bpy.context.scene
-assert source.frame_current == 31
-assert sha256(Path(bpy.data.filepath).read_bytes()).hexdigest() == '8b1885c2a5b0e8aa41648a822e0adbf8df67450cf37ab3761900faa4544e23c5'
+assert source.frame_current == 31 and 'Confort D79' in source.name
+assert sha256(Path(bpy.data.filepath).read_bytes()).hexdigest() == '04d5a70d27b91ab866febf592a0a02460bbbf0e1882b3ecad06aa23dba38d343'
 stock = json.loads((here.parent / 'docs/ballestas/datos/sistemas.json').read_text())
-# Sustituir la rama completa de ejes evita restos de ballestas en caras sin traza.
-axles = {name for name, group in stock.items() if group == 'axles'}
-names = {name: 'axles' for name in axles if name in source.objects}
-assert len(axles) - len(names) == 675 and len(names) == 478
-conversion = bpy.data.collections['UNIFICADA | Conversión']
-for obj in conversion.all_objects:
-    if obj.type == 'MESH' and not obj.hide_render:
-        names[obj.name] = 'axles'
-assert len(names) == 478 + 435
-# Mismas modificaciones de paso de torretas y tubos que unificada75/carro.py.
-for name in ('Rear exhaust', 'Return line', 'Fuel hard line', 'Pipe retainer.004',
-             'Pipe retainer foot.004', 'Washer.509', 'Hex fastener.509',
-             'Wheelhouse inner', 'Wheelhouse inner.002'):
-    names[name] = stock[name]
+# Sustituir las ramas completas que pierden piezas del montaje de ballestas.
+names = {n: group for n, group in stock.items()
+         if group in ('axles', 'steer') and n in source.objects}
+assert list(names.values()).count('axles') == 478
+assert list(names.values()).count('steer') == 156
+
+# Soportes, largueros de los brazos y dirección. Las líneas de junta de S75
+# son anotaciones del estudio, no piezas del conjunto instalado.
+for col in bpy.data.collections:
+    if col.name.startswith(('U | 01', 'U | 02', 'DI · ', 'DD · ', 'TI · ', 'TD · ')):
+        system = 'axles'
+    elif col.name.startswith(('04.2 ', 'R75 · ')):
+        system = 'cabin' if col.name.startswith('R75 · 06') else 'steer'
+    elif col.name.startswith(('14.2 ', '14.3 ')):
+        system = 'drive'
+    elif col.name.startswith(('09.1 ', '09.2 ')):
+        system = 'brakes'
+    else:
+        continue
+    for obj in col.objects:
+        if obj.type not in ('MESH', 'CURVE') or obj.hide_render or obj.name not in source.objects:
+            continue
+        if system == 'brakes' and not obj.name.startswith('U · D78 line '):
+            continue
+        names[obj.name] = system
+
+# Variantes locales en el resto del vehículo. La suspensión incluye el paso
+# de las torretas, los alojamientos traseros y los terminales de los latiguillos.
+for name, group in stock.items():
+    if (group == 'cabin' and name.startswith(('R26 / Column / ', 'R26 / Wheel / ')) or
+        group == 'brakes' and name.startswith(('Front flex', 'Rear flex', 'Crimp groove', 'Crimp sleeve')) or
+        name in ('Rear exhaust', 'Hanger rod.003', 'Return line', 'Fuel hard line',
+                 'Pipe retainer.004', 'Pipe retainer foot.004', 'Washer.509', 'Hex fastener.509',
+                 'Wheelhouse inner', 'Wheelhouse inner.002', 'Steering pass-through boot',
+                 'Cargo rib', 'Cargo rib.001', 'Cargo rib.006', 'Cargo rib.007',
+                 'Luggage deck', 'Under seat riser')):
+        names[name] = group
 
 # Evaluar solamente la geometría que va a viajar y sus dependencias.
 stage = bpy.data.scenes.new('Visor · Espirales')
@@ -53,7 +76,7 @@ def link(obj):
         obj.data.resolution_u = min(obj.data.resolution_u, 4)
         obj.data.bevel_resolution = min(obj.data.bevel_resolution, 1)
 
-for name in names:
+for name in sorted(names):
     link(source.objects[name])
 bpy.context.window.scene = stage
 stage.frame_set(31)
@@ -82,5 +105,13 @@ with (out / 'triangles.bin').open('wb') as stream:
                                               count=len(data)//12, sources=sources[key]))
         stream.write(data)
 groups = [g for g in GROUPS.values() if g['parts']]
+# El GLB base simplifica algunas piezas pequeñas hasta perder su etiqueta.
+# Calcular el inventario nominal en Blender, antes de la simplificación.
+for group in groups:
+    key = group['id']
+    group['revision'] = 'D79'
+    group['swap'] = key in ('axles', 'steer')
+    group['replaced'] = sum(system == key and (group['swap'] or n in names)
+                            for n, system in stock.items())
 (out / 'scene.json').write_text(json.dumps(dict(groups=groups, materials=materials)), encoding='utf-8')
 print([(g['id'], g['parts']) for g in groups])
