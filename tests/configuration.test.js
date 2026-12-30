@@ -6,10 +6,12 @@ import { Box3, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js'
 import { configUrl, differences, original, readConfig } from '../web/src/configuration.js'
-import { paints } from '../web/src/paint.js'
+import { bodyPaint, paints } from '../web/src/paint.js'
 import { bullbarPieces } from '../web/src/bullbar.js'
 import { indexVehicle, inspection } from '../web/src/pieces.js'
 import { mountSuspension } from '../web/src/suspension.js'
+import { mountFlares } from '../web/src/flares.js'
+import { vehicleFinish } from '../web/src/photography.js'
 import { offsetAt } from '../web/src/explosion.js'
 import trace from '../web/src/espirales.json' with { type: 'json' }
 
@@ -49,12 +51,88 @@ test('el acabado y el polvo se comparten y restablecen de forma independiente', 
   assert.deepEqual(readConfig('https://example.org/?polvo=no&satinado=2'), original)
 })
 
+test('los tres estados de los aletines conservan las demás opciones en el enlace', () => {
+  const base = 'https://example.org/sj/?lang=es&satinado=1&polvo=0&suspension=r75#visor'
+  const initial = readConfig(base)
+  assert.equal(initial.flares, 'on')
+  for (const [flares, param] of [['on', null], ['off', '0'], ['plain', 'original']]) {
+    const options = { ...initial, flares }
+    const url = configUrl(base, options)
+    assert.equal(new URL(url).searchParams.get('aletines'), param)
+    assert.deepEqual(readConfig(url), options)
+    assert.equal(differences(options).length, flares === 'on' ? 3 : 4)
+    assert.equal(configUrl(url, initial), base)
+  }
+  assert.deepEqual(readConfig('https://example.org/?aletines=xyz'), original)
+})
+
 async function model(name) {
   const bytes = await readFile(new URL('../web/public/model/'+name+'.glb', import.meta.url))
   if (name === 'espirales') assert.equal(createHash('sha256').update(bytes).digest('hex'), trace.sha256)
   return new GLTFLoader().setMeshoptDecoder(MeshoptDecoder)
     .parseAsync(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength), '')
 }
+
+test('los aletines siguen a la carrocería y conservan la pintura, la selección y los espirales', async () => {
+  const [vehicle, arches, coils] = await Promise.all(['sj413q', 'aletines', 'espirales'].map(model))
+  const scene = vehicle.scene
+  const electrical = scene.clone()
+  vehicleFinish(scene)
+  const index = vehicle.index = indexVehicle(scene)
+  const body = scene.getObjectByName('body')
+  const stock = body.userData.parts
+  const oldCount = index.objects.size
+  const set = mountFlares(vehicle, arches.scene)
+  assert.ok(indexVehicle(electrical), 'El banco eléctrico conserva las caras originales')
+  assert.equal(index.objects.size, oldCount - 172 + 112)
+  const panels = [...index.objects.values()].filter(p => /^(Front wing|Quarter panel)(\.001)?( · sin perforar)?$/.test(p.label))
+  assert.equal(panels.length, 8)
+  const paint = bodyPaint(scene)
+  const select = inspection(scene.children, index)
+  const springs = mountSuspension(vehicle, coils.scene)
+  const kit = [...index.objects.values()].filter(p => p.label.startsWith('A45 / '))
+  assert.equal(kit.length, 104)
+  assert.ok(![...index.objects.values()].some(p => /^(Arch \/ push rivet|Flared wheel lip|R41 \/ Allen )/.test(p.label)))
+  for (const batch of index.batches.values()) {
+    let cursor = 0
+    for (const span of batch.spans) {
+      assert.equal(span.start, cursor)
+      cursor += span.count
+    }
+    assert.equal(cursor, batch.mesh.geometry.index.count)
+  }
+  const visible = piece => {
+    const [{ mesh }] = piece.batches
+    for (let o = mesh; o; o = o.parent) if (!o.visible) return false
+    return true
+  }
+  const shell = kit.find(p => p.label.endsWith('Aletín de fibra'))
+  const [batch] = shell.batches
+  const hit = { object: batch.mesh, faceIndex: batch.spans.find(s => s.piece === shell).start / 3 }
+  assert.equal(select.select(hit, body, false), shell)
+  select.hide()
+  for (const [flares, t] of [['off', 0], ['plain', .4], ['on', 1], ['on', 0]]) {
+    body.position.fromArray(offsetAt('body', t))
+    const excluded = bullbarPieces(index)
+    springs(t > 0, excluded)
+    select.exclude(excluded)
+    paint('#c89d64')
+    set({ ...original, flares, satin: true })
+    assert.equal(kit.filter(visible).length, flares === 'on' ? 104 : 0)
+    assert.equal(body.userData.parts, stock - 172 + 4 + (flares === 'on' ? 104 : 0))
+    assert.equal(panels.filter(visible).length, 4)
+    for (const p of panels.filter(visible)) {
+      assert.equal(p.label.endsWith('sin perforar'), flares === 'plain')
+      const [panel] = p.batches
+      assert.equal(panel.material.color.getHexString(), 'c89d64')
+      assert.deepEqual(panel.mesh.getWorldPosition(new Vector3()), body.position)
+    }
+    assert.ok(select.hidden.has(shell))
+  }
+  select.undo()
+  assert.equal(select.hidden.size, 0)
+  assert.equal(index.find(hit), shell)
+})
 
 test('R75 sustituye el sistema de ejes sin superponer ballestas y conserva el índice de selección', async () => {
   const [vehicle, extra] = await Promise.all([model('sj413q'), model('espirales')])

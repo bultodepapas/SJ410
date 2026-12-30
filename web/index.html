@@ -129,12 +129,21 @@
             <span>Parrilla de techo</span><small id="roofNote">4 luces</small>
             <span class="toggle"></span>
           </button>
+          <div class="row flareHeading">
+            <h3 id="flareTitle">Aletines</h3>
+            <span id="flareNote" aria-live="polite"></span>
+          </div>
+          <div class="choices" id="flares" role="group" aria-labelledby="flareTitle" aria-describedby="flareNote">
+            <button value="on" aria-pressed="true">Montados</button>
+            <button value="off" aria-pressed="false">Retirados</button>
+            <button value="plain" aria-pressed="false">Chapa original</button>
+          </div>
           <div class="suspension">
             <div class="row">
               <h3 id="suspensionTitle">Suspensión</h3>
               <button id="focusAxles" aria-pressed="false"><i data-lucide="focus"></i><span>Ver ejes</span></button>
             </div>
-            <div id="springs" role="group" aria-labelledby="suspensionTitle">
+            <div class="choices" id="springs" role="group" aria-labelledby="suspensionTitle">
               <button value="stock" aria-pressed="true">Ballestas</button>
               <button value="r75" aria-pressed="false">Espirales R75</button>
             </div>
@@ -352,6 +361,7 @@
       <p>Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Configurar el SJ413Q</h3>
       <p>En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige un tono o usa el cuentagotas. Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
+      <p>En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
       <p>Al retirar el mataburros o la parrilla de techo se quitan también sus luces. Con <b>Ver ejes</b> puedes comparar las ballestas con la suspensión experimental Unificada R75 de Blender en reposo. La integración en R67 es ilustrativa.</p>
       <p><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>

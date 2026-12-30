@@ -33,11 +33,11 @@ export function indexVehicle(scene, trace = stockTrace) {
     // Una variante comparte las raíces del carro y suma sus propios lotes.
     // Las piezas retiradas siguen disponibles para deshacer y comparar.
     batches,
-    include(extra, roots) {
+    include(extra, roots, prefix = 'extra') {
       for (const [mesh, batch] of extra.batches) batches.set(mesh, batch)
       for (const [id, piece] of extra.objects) {
         piece.group = roots.get(piece.group.userData.id)
-        objects.set('extra-' + id, piece)
+        objects.set(prefix + '-' + id, piece)
       }
     },
     find({ object, faceIndex }) {

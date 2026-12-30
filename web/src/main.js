@@ -14,6 +14,7 @@ import { loadSky } from './sky.js'
 import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
 import { mountSuspension } from './suspension.js'
+import { mountFlares } from './flares.js'
 import { indexVehicle, inspection } from './pieces.js'
 import { sectionControls } from './section.js'
 import { advance, engineLabel, pistonGauge } from './engine.js'
@@ -150,7 +151,9 @@ const config = configurator({
     active.configuration = options
     active.paint(options.paint)
     active.finish.apply(options)
-    if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs) {
+    active.flares(options)
+    if (rackChanged || previous?.bullbar !== options.bullbar || previous?.springs !== options.springs ||
+        previous?.flares !== options.flares) {
       clearSelection()
       if (rackChanged) {
         active.rack.visible = options.rack && all
@@ -579,13 +582,17 @@ async function load(next) {
         return {scene,animations:raw.animations}
       }).catch(error=>{cache.delete('manualHubs');throw error}))
     }
-    const gltf=file==='chain' ? await cache.get('powertrain') :
-      file==='freewheel' ? await cache.get('manualHubs') : await model(file)
-    const skylight = file === 'sj413q' ? await skyData : undefined
+    const [gltf, skylight, arches] = file === 'sj413q'
+      ? await Promise.all([model(file), skyData, model('aletines')])
+      : [await (file === 'chain' ? cache.get('powertrain') :
+          file === 'freewheel' ? cache.get('manualHubs') : model(file))]
     if (file === 'sj413q' && !circuitViewer) {
       // Instantánea armada antes de aplicar las aperturas o el despiece.
-      circuitViewer = wireViewer(gltf.scene.clone())
+      const original = gltf.scene.clone()
       gltf.finish = vehicleFinish(gltf.scene, skylight)
+      gltf.index = indexVehicle(gltf.scene)
+      gltf.flares = mountFlares(gltf, arches.scene)
+      circuitViewer = wireViewer(original)
       lamps = lampControls(gltf.scene, () => view.invalidate(), clearSelection, reduced)
       $('#electric').disabled = false
       $('#electric').onclick = circuitViewer

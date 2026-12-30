@@ -24,6 +24,10 @@ finish(['R20 / Polished alloy edge'],        .95, .19, .93,   .3, .02, .04, [.03
 finish(['R20 / Satin centre cap'],           .87, .28, 1.1,   .5, .06, .08, [.065, 0, 0])
 
 finish(['R41 / Grafito texturado'],            0, .54, .37,  1.8, .17, .18)
+finish(['A45 / Fibra de vidrio · grafito granulado'], .015, .54, .9, 1000/1020, .32, .29)
+finish(['A45 / Nitrilo'],                     0, .61, 1,     .5, .15, .12)
+finish(['A45 / Acero satinado'],             .9, .25, 1,     .3, .05, .05)
+finish(['A45 / Casquillo pavonado'],        .61, .32, 1,     .4, .07, .06)
 finish(['R25 / Bumper / pebble grain',
         'R15 / Textured guard'],               0, .51, 1.3,  1.1, .32, .22)
 finish(['R30 / Guard powder coat',

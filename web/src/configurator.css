@@ -20,7 +20,7 @@
 #configPanel .row { gap: 4px }
 #configPanel h3, .equipment { font-size: 14px; font-weight: 800 }
 #configClose { margin-right: -8px }
-#paintName, .equipment small, #springNote, #configStatus {
+#paintName, .equipment small, #flareNote, #springNote, #configStatus {
   color: var(--muted);
   font-size: 13px;
   font-weight: 600;
@@ -98,12 +98,16 @@
   .toggle::before { transition: transform .18s ease-out }
   .toggle { transition: background-color .18s ease-out }
 }
-.suspension { padding: 9px 0 16px }
+.flareHeading { margin: 11px 0 6px }
+.suspension { padding: 5px 0 16px }
 #focusAxles { width: auto; padding: 0 8px; margin-right: -8px; gap: 6px; font-size: 13px; color: #26587a; height: 37px }
 #focusAxles svg { width: 17px }
-#springs { display: flex; gap: 3px; background: var(--fog); padding: 3px; border-radius: 10px; margin: 4px 0 9px }
-#springs button { font-size: 13px; flex: 1; height: 36px; border-radius: 8px }
-#springs button[aria-pressed=true] { background: var(--ink); color: white }
+.choices { display: flex; gap: 3px; background: var(--fog); padding: 3px; border-radius: 10px }
+.choices button { font-size: 13px; flex: 1; min-height: 36px; border-radius: 8px }
+.choices button[aria-pressed=true] { background: var(--ink); color: white }
+#flares button { font-size: 12px; white-space: normal; line-height: 1.2 }
+#flares button:last-child { flex: 1.3 }
+#springs { margin: 4px 0 9px }
 #springNote { min-height: 2.9em; text-wrap: pretty }
 #configStatus:not(:empty) { margin-bottom: 12px; font-weight: 750 }
 #configPanel:has(#compare[aria-pressed=true]) #configStatus {
@@ -127,10 +131,11 @@
   .finishes button { min-height: 36px }
   .equipment { padding: 9px 0 }
   .equipment small { margin-top: 0 }
-  .suspension { padding: 4px 0 8px }
+  .flareHeading { margin: 6px 0 3px }
+  .suspension { padding: 2px 0 8px }
   #springs { margin: 1px 0 5px }
-  #springs button { height: 32px }
-  #paintName, .equipment small, #springNote, #configStatus { font-size: 12px }
+  .choices button { min-height: 32px }
+  #paintName, .equipment small, #flareNote, #springNote, #configStatus { font-size: 12px }
   .configActions button { width: 37px; height: 37px }
   #configStatus:not(:empty) { margin-bottom: 6px }
   #viewer:has(#configPanel:not([hidden])) :is(footer, #rail) { display: none }

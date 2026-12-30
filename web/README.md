@@ -2,13 +2,14 @@
 
 [Ver el carro original](https://sj410.vercel.app/) · [Probar el color arena sin mataburros y con espirales](https://sj410.vercel.app/?color=c89d64&mataburros=0&suspension=r75)
 
-En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los seis ajustes.
+En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular restablece los siete ajustes.
 
 - **Pintura** incluye el negro del modelo y cinco propuestas. El cuentagotas abre el selector del navegador. Se conserva el acabado del techo de fibra, las molduras, las manijas y las bisagras.
 - **Pintura satinada** aumenta la rugosidad de la chapa y difumina los reflejos del barniz. El acabado inicial es brillante.
 - **Polvo en ruedas** aplica por defecto una capa ligera en las llantas y los rines. El repuesto recoge menos polvo. Desactívala para limpiar las cinco ruedas. [Comparar con pintura satinada y ruedas limpias](https://sj410.vercel.app/?satinado=1&polvo=0).
 - **Mataburros** retira la defensa tubular con sus dos exploradoras. El parachoques, las direccionales y la placa siguen en el carro.
 - **Parrilla de techo** retira la estructura y sus cuatro luces. La antena queda en la carrocería.
+- **Aletines** cambia los cuatro pasos de rueda a la vez. **Montados** incluye la fibra, los burletes y las fijaciones. [Retirados](https://sj410.vercel.app/?aletines=0) deja seis orificios por arco. [Chapa original](https://sj410.vercel.app/?aletines=original) muestra el panel sin perforar. Para apreciar la diferencia, elige la vista lateral y acerca la cámara.
 - **Suspensión** alterna entre las ballestas de R67 y los espirales de Unificada R75. Pulsa **Ver ejes** para comparar ambos montajes sin carrocería ni ruedas. **Ver carro** recupera el vehículo.
 
 El botón de enlace copia la combinación. La dirección conserva las opciones al recargar el sitio. No incluye la cámara, las luces encendidas ni las piezas ocultas manualmente. Los bancos mecánicos y eléctricos siguen siendo modelos de referencia independientes.
@@ -40,7 +41,24 @@ La [guía de realismo](investigacion-realismo.md) reúne las referencias y las c
 
 El modelo web principal es el R67 de 9.666 objetos. La conversión de suspensión es una visualización experimental en reposo. Sustituye la rama de ejes de 1.153 objetos por 478 elementos de los puentes y 435 piezas de la conversión, incluidos cuatro resortes y dos barras Panhard. También intercambia los dos pasos interiores de rueda y siete elementos de combustible y escape. El resto del carro conserva la geometría del visor. No simula el recorrido o las cargas ni valida un montaje físico.
 
-El archivo adicional se descarga solo al pedir la variante. Para reproducirlo en el taller hace falta el editable local SJ413Q_1984_Unificada_R75.blend de Blender 5.3. El exportador verifica la copia por SHA-256. El repositorio público del visor conserva los editables anteriores de R47 y las pruebas de los GLB publicados.
+Los aletines se cargan junto con el SJ. El visor sustituye 168 elementos antiguos y cuatro paneles de R67 por las 104 piezas de fibra, burletes y fijaciones del banco de aletines R75 y cuatro paneles. El banco aporta dos versiones de la chapa, una con orificios y otra sin ellos. Las posiciones de las fijaciones son aproximadas. Para reproducir la exportación con Blender 5.3 y el banco local, usa una carpeta nueva y compara ambos archivos con los publicados.
+
+```sh
+root="$PWD"
+mkdir -p .work
+trial=$(mktemp -d "$root/.work/aletines.XXXXXXXX")
+mkdir -p "$trial/web/src" "$trial/scripts"
+cp model/SJ413Q_1984_Aletines_Banco.blend "$trial/banco.blend"
+cp scripts/piece-index.mjs "$trial/scripts/"
+blender -b -t 3 --factory-startup --offline-mode --disable-autoexec \
+  --disable-depsgraph-on-file-load "$trial/banco.blend" --python-exit-code 1 \
+  -P model/export-aletines.py -- "$trial/.work/raw"
+(cd "$trial" && node "$root/model/pack.mjs" --trace && node scripts/piece-index.mjs)
+cmp "$trial/web/public/model/sj413q.glb" web/public/model/aletines.glb
+cmp "$trial/web/src/pieces.json" web/src/aletines.json
+```
+
+El archivo de espirales se descarga solo al pedir la variante. Para reproducirlo en el taller hace falta el editable local SJ413Q_1984_Unificada_R75.blend de Blender 5.3. El exportador verifica la copia por SHA-256. El repositorio público del visor conserva los editables anteriores de R47 y las pruebas de los GLB publicados.
 
 Desde la raíz, con Blender en el PATH y Node 24, crea una carpeta temporal y empaqueta allí la variante para mantener intactos el carro y su índice.
 

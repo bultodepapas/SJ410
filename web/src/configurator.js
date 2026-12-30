@@ -8,7 +8,8 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   const panel = $('configPanel'), trigger = $('configure'), status = $('configStatus')
   const custom = $('customPaint'), comparison = $('compare'), reset = $('configReset')
   const link = $('configLink'), badge = trigger.querySelector('small')
-  const springs = [...$('springs').querySelectorAll('button')]
+  const choices = ['flares', 'springs'].map(key => [key, $(key).querySelectorAll('button')])
+  const flareNotes = { on: '4 de fibra de vidrio', off: '6 orificios por arco', plain: 'Sin perforaciones' }
   const switches = { satin: $('satinPaint'), dust: $('wheelDust'), bullbar: $('bullbar'), rack: $('roofRack') }
   let options = readConfig(location.href)
   let preview = false, loading = false, attached = false, ready = false, error = false
@@ -37,7 +38,10 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
     custom.parentNode.classList.toggle('custom', !paint)
     custom.parentNode.style.setProperty('--paint', state.paint)
     for (const [key, button] of Object.entries(switches)) button.setAttribute('aria-checked', String(state[key]))
-    for (const button of springs) pressed(button, button.value === state.springs)
+    for (const [key, buttons] of choices) {
+      for (const button of buttons) pressed(button, button.value === state[key])
+    }
+    $('flareNote').textContent = flareNotes[state.flares]
     const coils = state.springs === 'r75'
     $('springNote').textContent = coils ? 'Prototipo con cuatro espirales, brazos y barras Panhard.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
@@ -113,7 +117,9 @@ export function configurator({ apply, focus, prepare, onOpen, layout }) {
   $('configClose').onclick = () => { open(false); trigger.focus() }
   custom.oninput = () => change({ paint: custom.value })
   for (const [key, button] of Object.entries(switches)) button.onclick = () => change({ [key]: !effective()[key] })
-  for (const button of springs) button.onclick = () => change({ springs: button.value })
+  for (const [key, buttons] of choices) {
+    for (const button of buttons) button.onclick = () => change({ [key]: button.value })
+  }
   $('focusAxles').onclick = () => {
     axes = !axes
     focus(axes)

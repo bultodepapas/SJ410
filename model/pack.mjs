@@ -5,7 +5,7 @@ import { MeshoptEncoder, MeshoptSimplifier } from 'meshoptimizer'
 import { offsetAt } from '../web/src/explosion.js'
 
 await Promise.all([MeshoptEncoder.ready, MeshoptSimplifier.ready])
-const { groups, materials } = JSON.parse(await readFile('.work/raw/scene.json', 'utf8'))
+const { groups, materials, targetTriangles = 700_000 } = JSON.parse(await readFile('.work/raw/scene.json', 'utf8'))
 const raw = await readFile('.work/raw/triangles.bin')
 const stride = 12
 const unit = 0.0001 // metros por unidad entera
@@ -15,7 +15,7 @@ const trace = process.argv.includes('--trace') ? { objects: [''], faces: {} } : 
 const objectIds = new Map()
 let faceIds
 // El simplificador se detiene antes cuando alcanza el error geométrico.
-const ratio = Math.min(1, 700_000 / (raw.length / stride / 3))
+const ratio = Math.min(1, targetTriangles / (raw.length / stride / 3))
 const extensions = ['EXT_meshopt_compression', 'KHR_mesh_quantization']
 const gltf = {
   asset: { version: '2.0', generator: 'SJ413Q · Blender + meshoptimizer' },
