@@ -2,6 +2,12 @@ import trace from './espirales.json' with { type: 'json' }
 import { indexVehicle } from './pieces.js'
 import { sectionEdges } from './section.js'
 
+// Cada exportación tiene su propia URL. El HTML portátil ya incluye el GLB.
+export function suspensionAsset(embedded) {
+  const path = 'model/espirales.glb'
+  return embedded[path] || './' + path + '?v=' + trace.sha256
+}
+
 // Las ramas D84 se cuelgan de las raíces animadas de R67. Sólo los ejes y
 // la dirección se cambian completos. El resto conserva las piezas comunes.
 export function mountSuspension(vehicle, extraScene) {

@@ -61,7 +61,7 @@ export function readConfig(url) {
     bullbar: params.get('mataburros') !== '0',
     rack: params.get('parrilla') !== '0',
     flares: flares === '0' ? 'off' : flares === 'original' ? 'plain' : original.flares,
-    springs: ['d84', 'd79', 'r75'].includes(params.get('suspension')) ? 'd84' : 'stock',
+    springs: ['latest', 'd84', 'd79', 'r75'].includes(params.get('suspension')) ? 'd84' : 'stock',
   }
 }
 

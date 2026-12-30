@@ -16,7 +16,7 @@ import { bullbarPieces, spotPieces } from './bullbar.js'
 import { loadSky } from './sky.js'
 import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
-import { mountSuspension } from './suspension.js'
+import { mountSuspension, suspensionAsset } from './suspension.js'
 import { mountFlares } from './flares.js'
 import { indexVehicle, inspection } from './pieces.js'
 import { sectionControls } from './section.js'
@@ -155,7 +155,7 @@ const config = configurator({
   },
   async prepare() {
     const vehicle = active
-    const extra = await loader.loadAsync(asset('model/espirales.glb'))
+    const extra = await loader.loadAsync(suspensionAsset(embedded))
     extra.scene.traverse(o => {
       if (o.isMesh) o.castShadow = o.receiveShadow = true
     })

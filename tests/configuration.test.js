@@ -9,11 +9,22 @@ import { configUrl, differences, original, readConfig, mountedSpots } from '../w
 import { bodyPaint, paints } from '../web/src/paint.js'
 import { bullbarPieces } from '../web/src/bullbar.js'
 import { indexVehicle, inspection } from '../web/src/pieces.js'
-import { mountSuspension } from '../web/src/suspension.js'
+import { mountSuspension, suspensionAsset } from '../web/src/suspension.js'
 import { mountFlares } from '../web/src/flares.js'
 import { vehicleFinish } from '../web/src/photography.js'
 import { offsetAt } from '../web/src/explosion.js'
 import trace from '../web/src/espirales.json' with { type: 'json' }
+
+test('el enlace a la última suspensión carga el GLB del índice actual y respeta la copia sin conexión', () => {
+  const base = 'https://sj410.vercel.app/'
+  assert.equal(readConfig(base).springs, 'stock')
+  const latest = readConfig(base + '?suspension=latest')
+  assert.equal(latest.springs, 'd84')
+  assert.equal(configUrl(base, latest), base + '?suspension=d84')
+  assert.equal(suspensionAsset({}), './model/espirales.glb?v=' + trace.sha256)
+  const local = 'data:model/gltf-binary;base64,AA=='
+  assert.equal(suspensionAsset({'model/espirales.glb':local}), local)
+})
 
 test('las combinaciones se comparten sin perder la ruta ni los demás parámetros', () => {
   const base = 'https://example.org/sj/?lang=es#visor'
@@ -180,6 +191,8 @@ test('D84 sustituye el sistema de ejes sin superponer ballestas y conserva el í
     assert.equal(updates.get('D79 | Reaction bridge ' + corner), 'axles')
     assert.equal(updates.get('U · D78 ' + corner + ' lower carrier'), 'axles')
   }
+  assert.equal(updates.get('D84 | PH diagonal'), 'axles')
+  assert.equal(updates.get('D84 | PH apoyo opuesto'), 'axles')
   assert.equal(updates.get('D79 | Female tooth band car'), 'drive')
   assert.equal(updates.get('Hanger rod.003'), 'fuel')
   assert.equal(updates.get('Rear exhaust'), 'fuel')

@@ -143,7 +143,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     $('flareNote').textContent = flareNotes[state.flares]
     $('axleViews').hidden = focused !== 'axles'
     const coils = state.springs === 'd84'
-    $('springNote').textContent = coils ? 'Cuatro espirales, soportes divididos y cardán trasero revisado. Prototipo en reposo.' :
+    $('springNote').textContent = coils ? 'D84 con cuatro espirales, torres unificadas y un nuevo apoyo para la barra Panhard delantera. Conserva la altura de reposo.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
     for (const [id, system, text] of [['focusAxles', 'axles', 'Ver ejes'], ['focusCabin', 'cabin', 'Ver interior']]) {
       pressed($(id), focused === system)
