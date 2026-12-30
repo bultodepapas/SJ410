@@ -2,6 +2,8 @@ import * as THREE from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js'
 import { sectionEdges } from './section.js'
+import { trailRoad } from './trail-road.js'
+import { trailView } from './trail-view.js'
 import { daylight } from './photography.js'
 import { hoodMirror } from './hood.js'
 import { ambientContact } from './contact.js'
@@ -168,6 +170,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   scene.add(key, rim, grid)
   const camera = new THREE.PerspectiveCamera(30, 1, .004, 100)
   const hatch = hatching(renderer, scene, camera, grid)
+  let road, trail
   let hatched = false
   const controls = new OrbitControls(camera, canvas)
   controls.enableDamping = true
@@ -284,6 +287,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   // Conservar el zoom relativo y el punto elegido con el ratón al abrir o
   // minimizar el panel. La orientación no cambia al alternar los planos.
   function layout() {
+    if (trail) return invalidate()
     if (!active) return
     const dir = direction()
     const before = framing(dir).distance
@@ -313,6 +317,7 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   function resize() {
     resolution()
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
+    if (trail) return invalidate()
     measurePanel()
     // Si cambia la orientación con la polea recogida, reservar espacio para F121.
     fit(null, false, expanded && expanded.pieces.length === bounds().pieces.length ? expanded : undefined)
@@ -370,6 +375,27 @@ export function studio(canvas, onNavigate, sectionPanel, configPanel, asset) {
   }
   return {
     fit, draw, grid, controls, invalidate, layout,
+    startTrail(vehicle) {
+      flight = null
+      controls.enabled = false
+      shadow.plane.visible = grid.visible = false
+      road ??= trailRoad(asset,invalidate)
+      trail = trailView({vehicle,road,scene,renderer,lighting,invalidate})
+      dirty = true
+    },
+    drive(distance,shot,mask,playing) {
+      const changed = dirty || playing
+      dirty = false
+      return trail.render(distance,shot,mask,changed)
+    },
+    stopTrail() {
+      trail.close()
+      trail = null
+      controls.enabled = true
+      shadowDirty = dirty = true
+      measurePanel()
+      fit(null,false)
+    },
     rememberExpanded() { expanded = bounds() },
     bounds: () => bounds().box,
     clip(planes, fill = false) {

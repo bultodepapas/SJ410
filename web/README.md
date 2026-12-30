@@ -4,6 +4,18 @@
 
 En **Vehículo** o **Despiece**, abre **Configurar**. Puedes girar y acercar el carro mientras eliges opciones. **Ver original** conserva la cámara y tu combinación. Para regresar, elige **Ver mis cambios**. La flecha circular junto al botón de enlace restablece todos los ajustes.
 
+## Pista de obstáculos
+
+En **Vehículo**, pulsa **Probar en pista** (en móvil, **Pista**). El recorrido usa los colores, accesorios, cristales, luces, aperturas y piezas visibles del visor. Puedes abrir las puertas, el capó o el portón durante la marcha. **Sin chasis** oculta el bastidor. **Sin carrocería** conserva el bastidor y los sistemas mecánicos. **Solo suspensión** aísla los dos puentes con sus ruedas.
+
+Para comparar los montajes, pausa, pulsa **Cruce de ejes** y elige **Eje delantero**. La cámara aísla la suspensión automáticamente y deja el carro en el metro 25. Cambia entre **Original** y **Modificada** y arrastra para mirar alrededor. Prueba también **Eje trasero** y **Conductor**. Al salir de las cámaras de eje se recupera la selección de piezas anterior si no la modificaste.
+
+El circuito de 84 m tiene cuatro sectores de 21 m. La referencia visual viene de las [fotos del Jimny en montículos alternados](https://clicccar.com/2018/07/29/613294/) y la [pista todoterreno de Balocco](https://www.baloccoprovingground.com/en-us/Pages/Track/Off-Road.aspx). La geometría es propia. El suelo usa [Rocky Trail de Poly Haven](https://polyhaven.com/a/rocky_trail) con [licencia CC0](https://polyhaven.com/license). Los PNG de color y normales OpenGL se derivan de los mapas JPG de 1K, con las normales reducidas a 512 píxeles.
+
+Los milímetros indican el recorrido vertical estimado de cada rueda respecto a la carrocería. La pista y las ruedas comparten un perfil. El cálculo aproxima el apoyo con un arco circular y filtra la altura y la inclinación con dos respuestas amortiguadas ilustrativas. El control de velocidad cambia la reproducción del ensayo a 2,8 m/s. Las poses se repiten al volver al mismo punto. Se supone contacto continuo y se aproximan los anclajes por pesos de vértice. No se calculan pérdida de contacto, impactos, cargas, interferencias ni resistencia de los componentes.
+
+Para verificar el ensayo en WebKit, genera la copia con `pnpm offline`, instala el motor con `pnpm exec playwright install webkit` y ejecuta `node tests/trail.mjs`. El mismo comando admite la URL del visor como argumento.
+
 ## Vidrios
 
 En **Configurar → Vidrios** elige **Claro**, **Original**, **Medio** u **Oscuro**, o mueve los tres controles por separado. **Traseros** incluye los dos vidrios fijos y la luneta del portón. Los porcentajes representan la oscuridad visual simulada. **Tinte** aplica un tono común. La flecha junto al tinte quita solo el color y la de arriba restablece todos los vidrios. [Ver tinte bronce con asientos coñac](https://sj410.vercel.app/?asientos=b66c37&parabrisas=25&puertas=50&traseros=60&tinte=ac7144).
@@ -38,7 +50,7 @@ El capó cerrado y brillante recibe además el reflejo de la cabina desde una se
 
 Además de la oclusión de pantalla, `sky.bin` guarda la fracción de luz ambiental visible en cada vértice del SJ armado. El cálculo usa 80 direcciones y excluye el vidrio y los accesorios que se pueden retirar. Se atenúa al abrir paneles y se desactiva al aislar, cortar, ocultar piezas o separar el vehículo. La variante D79 conserva la estimación del R67 para las superficies comunes. Si el mapa falta o cambia la distribución de vértices, sigue disponible la oclusión de pantalla.
 
-Los tres recursos están en `web/public/light/` y se incluyen en la copia portátil. Las dos texturas PNG se generan a partir de recursos de [Poly Haven con licencia CC0](https://polyhaven.com/license).
+Los recursos de iluminación están en `web/public/light/` y se incluyen en la copia portátil. Las dos texturas PNG se generan a partir de recursos de [Poly Haven con licencia CC0](https://polyhaven.com/license).
 
 - [Red Hill Curve](https://polyhaven.com/a/red_hill_curve) de Greg Zaal aporta la panorámica HDR de 2048 × 1024. Se limita su radiancia para almacenarla en RGB de 8 bits por canal y el sol se representa por separado con una luz direccional.
 - [Asphalt 01](https://polyhaven.com/a/asphalt_01) de Charlotte Baglioni y Dario Barresi aporta la luminosidad y las normales del asfalto a 1024 × 1024. La textura principal se repite cada 2,1 m.
@@ -55,7 +67,7 @@ La [guía de realismo](investigacion-realismo.md) reúne las referencias y las c
 
 ## Procedencia y alcance
 
-El modelo web principal es el R67 de 9.666 objetos. La conversión de suspensión es una visualización experimental en reposo. Sustituye la rama de ejes de 1.153 objetos por 478 elementos de los puentes y 435 piezas de la conversión, incluidos cuatro resortes y dos barras Panhard. También intercambia los dos pasos interiores de rueda y siete elementos de combustible y escape. El resto del carro conserva la geometría del visor. No simula el recorrido o las cargas ni valida un montaje físico.
+El modelo web principal es el R67 de 9.666 objetos. La conversión de suspensión se exporta en su posición de reposo. Sustituye la rama de ejes de 1.153 objetos por 478 elementos de los puentes y 435 piezas de la conversión, incluidos cuatro resortes y dos barras Panhard. También intercambia los dos pasos interiores de rueda y siete elementos de combustible y escape. El resto del carro conserva la geometría del visor. La animación de pista solo ilustra el recorrido y no valida un montaje físico.
 
 Los aletines se cargan junto con el SJ. El visor sustituye 168 elementos antiguos y cuatro paneles de R67 por las 104 piezas de fibra, burletes y fijaciones del banco de aletines R75 y cuatro paneles. El banco aporta dos versiones de la chapa, una con orificios y otra sin ellos. Las posiciones de las fijaciones son aproximadas. Para reproducir la exportación con Blender 5.3 y el banco local, usa una carpeta nueva y compara ambos archivos con los publicados.
 

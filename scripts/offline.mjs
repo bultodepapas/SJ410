@@ -7,6 +7,10 @@ const read = path => readFileSync(join('web/dist', path))
 const data = (path, mime) => 'data:' + mime + ';base64,' + read(path).toString('base64')
 const assets = {}
 assets['model/aletines.glb'] = data('model/aletines.glb', 'model/gltf-binary')
+for (const name of ['trail', 'trail-normal']) {
+  const path = 'light/' + name + '.png'
+  assets[path] = data(path, 'image/png')
+}
 assets['light/sky.bin'] = data('light/sky.bin', 'application/octet-stream')
 assets['light/pavement.png'] = data('light/pavement.png', 'image/png')
 assets['light/red_hill_2k.png'] = data('light/red_hill_2k.png', 'image/png')

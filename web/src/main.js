@@ -1,3 +1,4 @@
+import { trailPanel } from './trail.js'
 import { setupLanguage } from './language.js'
 import { AnimationMixer, Box3, LoopOnce, Vector3 } from 'three'
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js'
@@ -7,7 +8,7 @@ import {
   ListTree, ChevronDown, Plus, Minus, CarFront, Scan, Grid3x3, Rotate3d, Mouse,
   DoorOpen, DoorClosed, PanelRightOpen, X, RotateCcw, Play, Pause, Eye, EyeOff, Focus,
   Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2, Gauge, StepBack, StepForward, Repeat,
-  SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe,
+  SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe, Camera,
 } from 'lucide'
 import { configurator } from './configurator.js'
 import { mountedSpots, spotGroups } from './configuration.js'
@@ -50,11 +51,11 @@ const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
 const small = matchMedia('(max-width:760px)')
 const icon = (symbol) => createElement(symbol, { 'aria-hidden': 'true' })
-createIcons({ icons: { SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
+createIcons({ icons: { SlidersHorizontal, Pipette, Link, Mountain, Warehouse, Globe, Camera, Focus, Slice, ArrowLeftRight, Crosshair, BetweenVerticalStart, Undo2,
   Gauge, StepBack, StepForward, Repeat, EyeOff, Box, Layers, Cog, Bolt, Zap, Lightbulb, CircleHelp, Maximize, ListTree, ChevronDown, Plus, Minus,
-  CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play }, attrs: { 'aria-hidden': 'true' } })
+  CarFront, Scan, Grid3x3, Rotate3d, Mouse, DoorOpen, PanelRightOpen, X, RotateCcw, Play, Pause }, attrs: { 'aria-hidden': 'true' } })
 
-let view, active, mode, request = 0, selected, pieces, section, pointerDown
+let trail, view, active, mode, request = 0, selected, pieces, section, pointerDown
 setupLanguage(() => view?.layout())
 let cycles = 0, chosenPlug = 1
 let distance = 0, doors = 0, doorTarget = 0, hood = 0, hoodTarget = 0, playing = false, direction = 1
@@ -123,6 +124,7 @@ cameras.forEach(([label], index) => {
 
 const config = configurator({
   onOpen() {
+    trail?.stop()
     openPanel(false)
     section.collapse()
     clearSelection()
@@ -570,6 +572,7 @@ function display(gltf) {
 }
 
 async function load(next) {
+  trail?.stop()
   if(mode==='axles') axles.reset()
   const token = ++request
   config.show(false)
@@ -681,7 +684,7 @@ function loop(now) {
       needsFrame = !inside() || ['thread','oil','air','fender'].includes(mode)
     }
     const poseChanged = mode === 'car' && needsFrame
-    if (needsFrame) {
+    if (needsFrame && !trail.active) {
       view.fit(null, false)
       section.reframe()
       needsFrame = false
@@ -692,7 +695,10 @@ function loop(now) {
     section.tick(dt)
     active.finish?.pose(mode === 'car' && !section.enabled && !pieces.hidden.size &&
       visible().length === groups().length, Math.max(hood, tail, doors))
-    view.draw(dt, poseChanged)
+    if (trail.active) {
+      needsFrame = false
+      trail.tick(dt)
+    } else view.draw(dt, poseChanged)
   }
   requestAnimationFrame(loop)
 }
@@ -721,7 +727,7 @@ $('#loader button').onclick = () => load(mode)
 $('#tailgate').onclick = () => {
   // Desde el frente la carrocería oculta el portón. Respetar las vistas laterales y traseras.
   const { object, target } = view.controls
-  if (!tailTarget && object.position.x < target.x - .05) {
+  if (!trail.active && !tailTarget && object.position.x < target.x - .05) {
     spin(false)
     setView(-1)
     view.fit([1,.34,.53], false)
@@ -983,11 +989,12 @@ document.addEventListener('fullscreenchange', () => {
   controlName($('#fullscreen'), full ? 'Salir de pantalla completa' : 'Pantalla completa')
 })
 canvas.addEventListener('pointerdown', e => {
+  if (trail?.active) return
   pointerDown = e.button === 0 && e.isPrimary ? [e.clientX, e.clientY] : null
   openPanel(false)
 })
 canvas.addEventListener('pointerup', e => {
-  if (!active || !pointerDown) return
+  if (trail?.active || !active || !pointerDown) return
   if (Math.hypot(e.clientX-pointerDown[0],e.clientY-pointerDown[1]) < 5) {
     const hit = view.pick(e)
     config.close()
@@ -997,6 +1004,14 @@ canvas.addEventListener('pointerup', e => {
 })
 document.addEventListener('keydown', e => {
   if (!active || $('#info').open || $('#wiring').open || e.metaKey || e.ctrlKey || e.altKey) return
+  if (trail.active) {
+    if (e.key === 'Escape') $('#trailClose').click()
+    if (e.code === 'Space' && !e.repeat && !e.target.closest('button, select, input')) {
+      e.preventDefault()
+      $('#trailPlay').click()
+    }
+    return
+  }
   if (!e.repeat && !e.target.matches('select, input:not([type=range])')) {
     if (e.key.toLowerCase() === 'h') hidePiece()
     if (e.key.toLowerCase() === 'c') section.enabled ? section.close() : $('#section').click()
@@ -1011,7 +1026,7 @@ document.addEventListener('keydown', e => {
   }
 })
 canvas.addEventListener('keydown', e => {
-  if (!active) return
+  if (!active || trail.active) return
   const step = .14
   const shortcuts = {
     ArrowLeft: () => view.rotate(-step,0), ArrowRight: () => view.rotate(step,0),
@@ -1030,6 +1045,20 @@ canvas.addEventListener('keydown', e => {
 let lastFrame = performance.now()
 try {
   view = studio(canvas, () => { spin(false); setView(-1) }, $('#sectionPanel'), $('#configPanel'), asset)
+  trail = trailPanel(view)
+  $('#trailStart').onclick = () => {
+    config.close()
+    openPanel(false)
+    clearSelection()
+    section.close()
+    spin(false)
+    trail.start(active)
+  }
+  $('#trailClose').onclick = () => {
+    trail.stop()
+    view.ground(visible().length !== groups().length)
+    $('#trailStart').focus({preventScroll:true})
+  }
   section = sectionControls(view, () => {
     config.close()
     openPanel(false)

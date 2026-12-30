@@ -3,6 +3,10 @@
     "en": "SJ410 is an independent viewer. This Blender model is based on revision R67. Photos of the vehicle guided the black bodywork, handles and locks.",
     "ja": "SJ410は独立した3Dビューアです。BlenderモデルはR67版を基にしており、黒いボディ、ハンドル、鍵は実車の写真を参考にしています。"
   },
+  "trail": {
+    "en": "Select Test drive for an 84 m dirt loop with your current setup. Drag to look around or choose the driver or axle cameras. Open the doors or hide the frame or body. Pause with the button or space bar and scrub to compare suspensions at the same point. Millimeters show each wheel moving up (+) or down (−) relative to the body. The motion is illustrative and does not predict actual vehicle behavior.",
+    "ja": "「試走する」で現在の設定のまま全長84 mの未舗装路を周回します。ドラッグで視点を動かし、運転席や前後の車軸カメラを選べます。ドアの開閉やフレーム、ボディの非表示も可能です。ボタンまたはスペースキーで一時停止し、スライダーで同じ位置のサスペンションを比較できます。数値は車体に対する各車輪の上昇（＋）と下降（−）をmmで示します。動きは説明用で、実車の挙動を予測するものではありません。"
+  },
   "paint": {
     "en": "Open Customize in Vehicle or Exploded. Choose a part, then a swatch or the eyedropper. The arrow beside the color resets that part alone. Rims include the spare. Bumpers lets you apply chrome, stainless steel or textured paint to both bumpers and the bull bar.",
     "ja": "「車両」または「分解図」で「カスタム」を開き、部品と色見本を選ぶかスポイトを使います。色の横の矢印はその部品だけを元に戻します。ホイールにはスペアも含みます。「バンパー」で前後バンパーとグリルガードをクローム、ステンレス、粗目塗装に変更できます。"

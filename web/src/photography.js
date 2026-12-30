@@ -226,9 +226,10 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
     renderer.shadowMap.needsUpdate = false
   }
 
-  function light(car, full, ground, camera, changed) {
+  function light(car, full, ground, camera, changed, heading = null) {
+    const trail = heading !== null
     const available = !!sky && full && camera.position.y > ground.y + .02
-    const outside = available && selected
+    const outside = available && (selected || trail)
     lacquer.outdoor.value = outside
     buttons.hidden = !available
     viewer.classList.toggle('outdoors', outside)
@@ -239,12 +240,16 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
     key.castShadow = renderer.shadowMap.enabled = shadows
     if (sky) {
       sky.visible = outside
+      if (sky.userData.heading !== heading) {
+        sky.userData.heading = heading
+        sky.material.uniforms.rotation.value.setFromMatrix4(new THREE.Matrix4().makeRotationY(-yaw-(heading||0)))
+      }
       sky.material.uniforms.origin.value.set(1.02, ground.y, 0)
     }
-    floor.visible = outside
+    floor.visible = outside && !trail
     floor.position.copy(ground)
     scene.environment = outside ? reflections : room
-    scene.environmentRotation.y = outside ? yaw : 0
+    scene.environmentRotation.y = outside ? yaw+(heading||0) : 0
     if (car) {
       scene.environmentIntensity = outside ? 8.15 : .86
       renderer.toneMappingExposure = outside ? 1.28 : 1.04
@@ -253,7 +258,7 @@ export function daylight(renderer, scene, key, rim, asset, invalidate) {
     key.color.setHex(outside ? 0xffefda : 0xfff8ee)
     key.intensity = outside ? 3.55 : 2.4
     key.target.position.set(car ? 1 : 0, car ? .48 : 0, 0)
-    if (outside) key.position.copy(key.target.position).add(sun)
+    if (outside) key.position.copy(sun).applyAxisAngle(scene.up,heading||0).add(key.target.position)
     else key.position.copy(indoor).add(key.target.position)
     if (outside) rim.position.set(-4.7, 2.8, 2.75)
     else rim.position.set(2, 3, -4)

@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./src/style.css">
     <link rel="stylesheet" href="./src/inspection.css">
     <link rel="stylesheet" href="./src/configurator.css">
+    <link rel="stylesheet" href="./src/trail.css">
   </head>
   <body>
     <header>
@@ -403,6 +404,50 @@
         </div>
         <p role="status" hidden></p>
       </section>
+      <button id="trailStart" class="floating" aria-controls="trail">
+        <i data-lucide="play"></i><span>Probar en pista</span><span>Pista</span>
+      </button>
+      <section id="trail" hidden aria-label="Pista de obstáculos">
+        <div id="trailTools">
+          <button class="floating" id="trailClose"><i data-lucide="x"></i>Salir de pista</button>
+          <label class="floating"><i data-lucide="camera"></i>
+            <select id="trailCamera" aria-label="Cámara de pista">
+              <option value="orbit">Exterior</option>
+              <option value="follow">Seguimiento</option>
+              <option value="side">Lateral</option>
+              <option value="driver">Conductor</option>
+              <option value="front">Eje delantero</option>
+              <option value="rear">Eje trasero</option>
+            </select>
+          </label>
+          <label class="floating"><i data-lucide="layers"></i>
+            <select id="trailMask" aria-label="Piezas visibles">
+              <option value="all">Mi vehículo</option>
+              <option value="frame">Sin chasis</option>
+              <option value="bare">Sin carrocería</option>
+              <option value="gear">Solo suspensión</option>
+            </select>
+          </label>
+        </div>
+        <div id="trailReadout" aria-label="Recorrido ilustrativo de las ruedas">
+          <span>Recorrido simulado</span>
+          <div><small>DI</small><span></span><small>DD</small><span></span></div>
+          <div><small>TI</small><span></span><small>TD</small><span></span></div>
+        </div>
+        <div id="trailDock" class="floating">
+          <button id="trailPlay" aria-label="Pausar recorrido"><i data-lucide="pause"></i></button>
+          <div id="trailStages" role="group" aria-label="Tramo de pista">
+            <button value="0">Baches</button><button value="1">Cruce de ejes</button>
+            <button value="2">Serrucho</button><button value="3">Lomos</button>
+          </div>
+          <input type="range" id="trailDistance" min="0" max="84" step="0.01" value="0" aria-label="Posición en la pista">
+          <span id="trailMeters"></span>
+          <select id="trailSpeed" aria-label="Velocidad de reproducción">
+            <option value=".25">0.25×</option><option value=".5">0.5×</option>
+            <option value="1" selected>1×</option><option value="2">2×</option>
+          </select>
+        </div>
+      </section>
       <div id="rail" class="floating" role="group" aria-label="Controles de vista">
         <button id="near" title="Acercar (+)" aria-label="Acercar"><i data-lucide="plus"></i></button>
         <button id="far" title="Alejar (−)" aria-label="Alejar"><i data-lucide="minus"></i></button>
@@ -451,6 +496,8 @@
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
       <p data-help="about">SJ410 es un visor independiente. Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <h3>Pista de obstáculos</h3>
+      <p data-help="trail">Pulsa <b>Probar en pista</b> para recorrer 84 m de destapado con tu configuración. Arrastra para mirar alrededor y elige la cámara del conductor o la de cada eje. Puedes abrir las puertas y ocultar el chasis o la carrocería. Pausa con el botón o la barra espaciadora y arrastra el control de posición para comparar las dos suspensiones en el mismo punto. Los milímetros indican cuánto sube (+) o baja (−) cada rueda respecto a la carrocería. El movimiento es ilustrativo y no predice el comportamiento real del carro.</p>
       <h3>Configurar el SJ413Q</h3>
       <p data-help="paint">En <b>Vehículo</b> o <b>Despiece</b>, abre <b>Configurar</b>. Elige la pieza y luego un tono o el cuentagotas. La flecha junto al color restaura solo esa pieza. Los rines incluyen el repuesto. En <b>Defensas</b> puedes cambiar ambos parachoques y el mataburros a cromo, acero inoxidable o pintura rugosa.</p>
       <p data-help="glass">En <b>Vidrios</b> elige un tinte y ajusta el polarizado del parabrisas, las puertas y los vidrios traseros, incluida la luneta. El porcentaje indica la oscuridad simulada. Usa <b>Claro</b> para quitar el polarizado y la flecha superior para recuperar los vidrios originales.</p>
