@@ -18,6 +18,7 @@ import { vehicleFinish } from './photography.js'
 import { bodyPaint } from './paint.js'
 import { mountSuspension, suspensionAsset } from './suspension.js'
 import { mountFlares } from './flares.js'
+import vehicleTrace from './pieces.json' with { type: 'json' }
 import { indexVehicle, inspection } from './pieces.js'
 import { sectionControls } from './section.js'
 import { advance, engineLabel, pistonGauge } from './engine.js'
@@ -45,7 +46,8 @@ let circuitViewer, lamps
 // El HTML portátil incluye los recursos. La versión web los descarga a demanda.
 const embedded = JSON.parse($('#embedded')?.textContent || '{}')
 $('#embedded')?.remove()
-const asset = path => embedded[path] || './' + path
+const asset = path => embedded[path] || './' + path + (
+  path === 'model/sj413q.glb' || path === 'light/sky.bin' ? '?v=' + vehicleTrace.sha256 : '')
 const skyData = loadSky(asset('light/sky.bin'))
 const initialSubtitle = $('#subtitle').innerHTML
 const reduced = matchMedia('(prefers-reduced-motion: reduce)')
@@ -192,7 +194,7 @@ const config = configurator({
       for (const [channel, parts] of Object.entries(active.spots)) {
         if (!mounted[channel]) for (const piece of parts) excluded.add(piece)
       }
-      active.suspension?.(options.springs === 'd84', excluded)
+      active.suspension?.(options.springs === 'd86', excluded)
       pieces.exclude(excluded)
       lamps.equipment(mounted)
       section.reframe()

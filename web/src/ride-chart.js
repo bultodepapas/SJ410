@@ -80,7 +80,7 @@ function percent(value) {
 
 function download({runs,seat,start,end,speed}) {
   const [a,b] = runs
-  const rows = ['s,m,leaf_'+seat+'_m_s2,d84_'+seat+'_m_s2,leaf_min_load_N,d84_min_load_N,d84_margin_mm']
+  const rows = ['s,m,leaf_'+seat+'_m_s2,d86_'+seat+'_m_s2,leaf_min_load_N,d86_min_load_N,d86_margin_mm']
   for (let i=start;i<end;i++) rows.push([
     (i*a.dt).toFixed(3),(i*speed*a.dt).toFixed(4),a[seat][i].toFixed(6),b[seat][i].toFixed(6),
     a.minLoad[i].toFixed(2),b.minLoad[i].toFixed(2),(b.margin[i]*1000).toFixed(3),

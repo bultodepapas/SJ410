@@ -48,7 +48,7 @@ test('ocultar respeta los tramos del GLB y deja seleccionar lo que hay debajo si
   // Los ocho cordones de los amortiguadores en R65 también deben ser seleccionables.
   const welds = [...vehicle.objects.values()].filter(p => /^R65 \/ R[LR] \/ Cordón /.test(p.label))
   assert.equal(welds.length, 8)
-  assert.equal(vehicle.objects.size, 8913 - 2 + 48 + welds.length - 32)
+  assert.equal(vehicle.objects.size, 9771)
   const model = inspection(scene.children, vehicle)
   scene.updateMatrixWorld(true)
   const meshes = []

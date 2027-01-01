@@ -4,7 +4,6 @@ from pathlib import Path
 import argparse
 import hashlib
 import json
-import re
 import struct
 import sys
 
@@ -55,36 +54,32 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--modelo", action="store_true", help="Imprime solo la ruta del editable verificado")
     args = parser.parse_args()
-    text = Path("README.md").read_text(encoding="utf-8")
-    paths = set(re.findall(r"\]\((model/SJ413Q_1984_R\d+\.blend)\)", text))
-    require(len(paths) == 1, f"Revisa el enlace al editable en README.md. Candidatos: {sorted(paths)}")
-    model = Path(paths.pop())
-    reports = list(Path("docs").glob(f"*/datos/{model.stem}.json"))
-    require(len(reports) == 1, f"Se esperaba un registro único en docs/*/datos/{model.stem}.json")
-    report = reports[0]
-    data = report.parent
+    data = Path("docs/visor-u87")
     vehicle = read(data / "vehiculo.json")
-    copy = read(report)
-    for key in ("sha256", "scene", "frame", "view_layer"):
-        require(copy[key] == vehicle[key], f"{report} y vehiculo.json difieren en {key}")
-    manifest = data.parent / "SHA256SUMS"
+    model = Path(vehicle["model"])
+    manifest = data / "SHA256SUMS"
     hashes = {name: sha for sha, name in (line.split(maxsplit=1)
               for line in manifest.read_text().splitlines() if line.strip())}
     glb = Path("web/public/model/sj413q.glb")
-    require(hashes[str(model)] == vehicle["sha256"], f"{manifest} difiere de vehiculo.json")
-    for path in (model, glb):
-        require(digest(path) == hashes[str(path)], f"{path} difiere de {manifest}")
+    for name, expected in hashes.items():
+        require(digest(Path(name)) == expected, f"{name} difiere de {manifest}")
+    # Los editables del taller no forman parte de la distribución pública.
+    for item in (vehicle, vehicle["alternative"]):
+        source = Path(item["model"])
+        if source.exists():
+            require(digest(source) == item["sha256"], f"{source} difiere de vehiculo.json")
     mapping = data / "sistemas.json"
     require(digest(mapping) == vehicle["raw"]["systems.json"], f"{mapping} difiere de vehiculo.json")
     systems = read(mapping)
     require(len(systems) == vehicle["objects"], "El total de objetos difiere de vehiculo.json")
     groups = check_groups(glb, systems)
     if args.modelo:
+        require(model.exists(), f"Editable disponible solo en el taller: {model}")
         print(model)
         return
-    print(f"{model} · Blender {vehicle['blender']} · {vehicle['scene']} · F{vehicle['frame']}")
+    print(f"{model if model.exists() else 'U87 (editable local)'} · Blender {vehicle['blender']} · {vehicle['scene']} · F{vehicle['frame']}")
     print(f"{glb} · {len(systems)} objetos · {groups} sistemas · huellas e inventario coherentes")
-    print(f"Informe en {data.parent}/README.md · mapa en {mapping}")
+    print(f"Informe en {data}/README.md · mapa en {mapping}")
 
 
 if __name__ == "__main__":

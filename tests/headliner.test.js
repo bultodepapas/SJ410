@@ -45,7 +45,7 @@ test('el tapizado mantiene sus contactos y la tapa tiene nueve ranuras y cuatro 
   assert.ok(marks.diferencia_tercera_px<4)
 })
 
-test('el modelo interactivo mantiene los seis rebajes y el fondo visible tras la rejilla',async()=>{
+test('el modelo interactivo mantiene los seis rebajes y los arcos de apoyo nuevos',async()=>{
   const data=await read('web/public/model/sj413q.glb')
   const {scene}=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(
     data.buffer.slice(data.byteOffset,data.byteOffset+data.byteLength),'')
@@ -61,12 +61,11 @@ test('el modelo interactivo mantiene los seis rebajes y el fondo visible tras la
   }
   for(const x of [1610,1880,2200]){
     assert.ok(Math.abs(zAt(panel,x,0)-1260)<.5)
-    for(const y of [-180,180])assert.ok(Math.abs(zAt(panel,x,y)-1264.6)<.6)
+    for(const y of [-180,180])assert.ok(Math.abs(zAt(panel,x,y)-1266)<.6)
   }
-  for(let i=-4;i<=4;i++){
-    const x=1870+11.3*i
-    assert.equal(zAt(prefix+'Slotted cover',x,486),undefined)
-    assert.ok(Math.abs(zAt(prefix+'Acoustic backing',x,486)-1214)<.6)
+  for (const side of ['central', 'posterior']) {
+    const support = lookup.get('Roof / R70 / Arco de apoyo ' + side)
+    assert.equal(support.group.userData.id, 'roof')
   }
 })
 

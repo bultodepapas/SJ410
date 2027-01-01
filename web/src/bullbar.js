@@ -17,7 +17,7 @@ const pods = new Set([
 const flood = /^R44 \/ (Fundición|Mejilla|Tornillo|Aleta|Talón|Copa|LED|Prensaestopa|Latiguillo|Conector auxiliar|Empaque auxiliar|Pestaña auxiliar) /
 
 function isPod(name) {
-  return pods.has(name) || flood.test(name)
+  return name.startsWith('E46 · D-') || pods.has(name) || flood.test(name)
 }
 
 export function bullbarPieces(index) {
@@ -54,7 +54,7 @@ export function spotPieces(index) {
     const id = piece.group.userData.id
     if (id === 'front' && isPod(piece.label.replace(/\.\d+$/, ''))) groups.pods.add(piece)
     if (id === 'rack' && roofLight(piece.label)) groups.roof.add(piece)
-    if (id === 'body' && piece.label.startsWith('R31 / ')) groups.pillar.add(piece)
+    if (id === 'body' && /^(R31 \/ |E46 · P-|O86 \/ (Pillar amber filter|Filter retaining lip))/.test(piece.label)) groups.pillar.add(piece)
   }
   // En el riel y los reflectores hay caras compartidas sin ID de pieza.
   // Se retiran solo con el conjunto completo, nunca al ocultar una pieza.

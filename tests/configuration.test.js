@@ -19,8 +19,8 @@ test('el enlace a la última suspensión carga el GLB del índice actual y respe
   const base = 'https://sj410.vercel.app/'
   assert.equal(readConfig(base).springs, 'stock')
   const latest = readConfig(base + '?suspension=latest')
-  assert.equal(latest.springs, 'd84')
-  assert.equal(configUrl(base, latest), base + '?suspension=d84')
+  assert.equal(latest.springs, 'd86')
+  assert.equal(configUrl(base, latest), base + '?suspension=d86')
   assert.equal(suspensionAsset({}), './model/espirales.glb?v=' + trace.sha256)
   const local = 'data:model/gltf-binary;base64,AA=='
   assert.equal(suspensionAsset({'model/espirales.glb':local}), local)
@@ -30,7 +30,7 @@ test('las combinaciones se comparten sin perder la ruta ni los demás parámetro
   const base = 'https://example.org/sj/?lang=es#visor'
   const links = new Set()
   for (const {hex: paint} of paints) for (const bullbar of [false,true]) {
-    for (const rack of [false,true]) for (const springs of ['stock','d84']) {
+    for (const rack of [false,true]) for (const springs of ['stock','d86']) {
       const options = { ...original, paint, bullbar, rack, springs }
       const url = configUrl(base, options)
       links.add(url)
@@ -41,9 +41,10 @@ test('las combinaciones se comparten sin perder la ruta ni los demás parámetro
   }
   assert.equal(links.size, 48)
   const old = 'https://example.org/?suspension=r75&techo=e3aa12'
-  assert.equal(readConfig(old.replace('r75', 'd79')).springs, 'd84')
-  assert.equal(readConfig(old).springs, 'd84')
-  assert.equal(configUrl(old, readConfig(old)), old.replace('r75', 'd84'))
+  assert.equal(readConfig(old.replace('r75', 'd79')).springs, 'd86')
+  assert.equal(readConfig(old.replace('r75', 'd84')).springs, 'd86')
+  assert.equal(readConfig(old).springs, 'd86')
+  assert.equal(configUrl(old, readConfig(old)), old.replace('r75', 'd86'))
   assert.equal(readConfig('https://example.org/?color=AaFF8C').paint, '#aaff8c')
   assert.deepEqual(readConfig('https://example.org/?color=fff&mataburros=no&parrilla=2&suspension=xyz'), original)
 })
@@ -79,7 +80,7 @@ test('los enlaces de pintura guardan cada pieza y validan los acabados', () => {
 })
 
 test('los tres estados de los aletines conservan las demás opciones en el enlace', () => {
-  const base = 'https://example.org/sj/?lang=es&satinado=1&polvo=0&suspension=d84#visor'
+  const base = 'https://example.org/sj/?lang=es&satinado=1&polvo=0&suspension=d86#visor'
   const initial = readConfig(base)
   assert.equal(initial.flares, 'on')
   for (const [flares, param] of [['on', null], ['off', '0'], ['plain', 'original']]) {
@@ -111,7 +112,7 @@ test('los aletines siguen a la carrocería y conservan la pintura, la selección
   const oldCount = index.objects.size
   const set = mountFlares(vehicle, arches.scene)
   assert.ok(indexVehicle(electrical), 'El banco eléctrico conserva las caras originales')
-  assert.equal(index.objects.size, oldCount - 172 + 112)
+  assert.equal(index.objects.size, oldCount - 4 + 112)
   const panels = [...index.objects.values()].filter(p => /^(Front wing|Quarter panel)(\.001)?( · sin perforar)?$/.test(p.label))
   assert.equal(panels.length, 8)
   const paint = bodyPaint(scene)
@@ -146,7 +147,7 @@ test('los aletines siguen a la carrocería y conservan la pintura, la selección
     paint('#c89d64')
     set({ ...original, flares, satin: true })
     assert.equal(kit.filter(visible).length, flares === 'on' ? 104 : 0)
-    assert.equal(body.userData.parts, stock - 172 + 4 + (flares === 'on' ? 104 : 0))
+    assert.equal(body.userData.parts, stock - 4 + 4 + (flares === 'on' ? 104 : 0))
     assert.equal(panels.filter(visible).length, 4)
     for (const p of panels.filter(visible)) {
       assert.equal(p.label.endsWith('sin perforar'), flares === 'plain')
@@ -161,14 +162,14 @@ test('los aletines siguen a la carrocería y conservan la pintura, la selección
   assert.equal(index.find(hit), shell)
 })
 
-test('D84 sustituye el sistema de ejes sin superponer ballestas y conserva el índice de selección', async () => {
+test('D86 sustituye el sistema de ejes sin superponer ballestas y conserva el índice de selección', async () => {
   const [vehicle, extra] = await Promise.all([model('sj413q'), model('espirales')])
   const groups = vehicle.scene.children
   const axle = groups.find(g => g.userData.id === 'axles')
   const stock = axle.children[0]
   const count = axle.userData.parts
   const rack = groups.find(g => g.userData.id === 'rack')
-  assert.equal(rack.userData.parts, 644)
+  assert.equal(rack.userData.parts, 626)
   vehicle.scene.traverse(o => {
     if (o.material?.userData.lamp === 'roof') assert.ok(rack.getObjectById(o.id))
   })
@@ -178,28 +179,32 @@ test('D84 sustituye el sistema de ejes sin superponer ballestas y conserva el í
   const size = index.objects.size
   const apply = mountSuspension(vehicle, extra.scene)
   const alternative = axle.children[1]
-  const springs = [...index.objects.values()].filter(p => p.label.endsWith('/ Resorte helicoidal'))
+  const springs = [...index.objects.values()].filter(p => p.label.endsWith('/ Resorte unico'))
   assert.equal(springs.length, 4)
   assert.equal(groups.length, 20)
   assert.equal(alternative.visible, false)
-  assert.equal(index.objects.size, size + 1772)
+  assert.equal(index.objects.size, size + 2882)
   const steering = groups.find(g => g.userData.id === 'steer')
-  const updates = new Map([...index.objects].filter(([id]) => String(id).startsWith('d84-'))
+  const updates = new Map([...index.objects].filter(([id]) => String(id).startsWith('d86-'))
     .map(([, p]) => [p.label, p.group.userData.id]))
+  assert.equal([...updates.keys()].filter(n => n.startsWith('D86 | ')).length, 435)
   for (const corner of ['DI', 'DD', 'TI', 'TD']) {
-    assert.equal(updates.get('D84 | ' + corner + ' hombro 1'), 'axles')
-    assert.equal(updates.get('D79 | Reaction bridge ' + corner), 'axles')
-    assert.equal(updates.get('U · D78 ' + corner + ' lower carrier'), 'axles')
+    for (const name of ['Resorte unico', 'Amortiguador cuerpo', 'Amortiguador vastago']) {
+      assert.equal(updates.get('D86 | ' + corner + ' / ' + name), 'axles')
+    }
   }
-  assert.equal(updates.get('D84 | PH diagonal'), 'axles')
-  assert.equal(updates.get('D84 | PH apoyo opuesto'), 'axles')
-  assert.equal(updates.get('D79 | Female tooth band car'), 'drive')
+  for (const side of ['I','D']) {
+    assert.equal(updates.get('D86 | E1 placa principal ' + side), 'axles')
+    assert.equal(updates.get('D86 | T24 oreja exterior ' + side), 'axles')
+  }
+  assert.equal(updates.get('D86 | PH diagonal cara superior'), 'axles')
+  assert.equal(updates.get('Front channel'), 'frame')
   assert.equal(updates.get('Hanger rod.003'), 'fuel')
   assert.equal(updates.get('Rear exhaust'), 'fuel')
   assert.equal(updates.get('R75 / Anillo del cubo'), 'cabin')
   for (let i = 0; i < 3; i++) assert.equal(updates.get('U · D78 line ' + i + ' adaptor'), 'brakes')
   const baseParts = new Map(groups.map(g => [g, g.userData.parts]))
-  const deltas = { axles: -27, steer: 99, cabin: 1, drive: 1, brakes: 3 }
+  const deltas = { axles: -245, steer: 32, frame: -38, drive: -6, brakes: 3, fuel: -264 }
   const centers = []
   for (const piece of springs) {
     assert.equal(piece.group, axle)
@@ -228,17 +233,17 @@ test('D84 sustituye el sistema de ejes sin superponer ballestas y conserva el í
       for (const [group, parts] of baseParts) {
         assert.equal(group.userData.parts, parts + (coils ? deltas[group.userData.id] || 0 : 0))
         for (const child of group.children) {
-          if (child.userData.revision === 'D84') assert.equal(child.visible, coils)
+          if (child.userData.revision === 'D86') assert.equal(child.visible, coils)
         }
       }
       for (const [id, piece] of index.objects) {
-        if (!updates.has(piece.label) || ['axles','steer'].includes(piece.group.userData.id)) continue
-        assert.equal(excluded.has(piece), coils && !String(id).startsWith('d84-'), piece.label)
+        if (!updates.has(piece.label) || ['axles','steer','frame','drive','fuel'].includes(piece.group.userData.id)) continue
+        assert.equal(excluded.has(piece), coils && !String(id).startsWith('d86-'), piece.label)
       }
       assert.equal(stock.visible, !coils)
       assert.equal(alternative.visible, coils)
-      assert.equal(axle.userData.parts, coils ? 1126 : count)
-      assert.equal(excluded.size, guard.size + (coils ? 350 : 0))
+      assert.equal(axle.userData.parts, coils ? 962 : count)
+      assert.equal(excluded.size, guard.size + (coils ? 82 : 0))
       assert.deepEqual(alternative.getWorldPosition(new Vector3()), stock.getWorldPosition(new Vector3()))
       if (coils) {
         const piece = springs[0], [batch] = piece.batches

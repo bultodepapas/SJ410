@@ -56,7 +56,7 @@ function vector(values, id) {
   return new Vector3().fromArray(values)
 }
 
-test('el SJ413Q agrupa 9.666 objetos y ambas puertas giran hacia afuera', async () => {
+test('el SJ413Q agrupa 10.627 objetos y ambas puertas giran hacia afuera', async () => {
   const { scene } = await loadModel('sj413q.glb')
   const systems = new Map(scene.children.map(group => [group.userData.id, group]))
   assert.equal(scene.children.length, 20)
@@ -72,9 +72,8 @@ test('el SJ413Q agrupa 9.666 objetos y ambas puertas giran hacia afuera', async 
     total += parts
     assert.equal(vector(offset, id).length() === 0, id === 'frame', id)
   }
-  // R58 reemplaza dos argollas y añade 48 piezas de chasis. R65 añade ocho cordones.
-  // R67 integra los 32 anillos de rosca en las cuatro grapas del eje trasero.
-  assert.equal(total, 9644 - 2 + 48 + 8 - 32)
+  assert.ok(scene.children.every(g => g.userData.revision === 'U87'))
+  assert.equal(total, 10627)
 
   // Eje Y vertical, lado izquierdo en +Z. El eje de giro atraviesa la puerta.
   for (const [id, side] of [['left', 1], ['right', -1]]) {

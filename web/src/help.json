@@ -1,7 +1,7 @@
 {
   "about": {
-    "en": "SJ410 is an independent viewer. This Blender model is based on revision R67. Photos of the vehicle guided the black bodywork, handles and locks.",
-    "ja": "SJ410は独立した3Dビューアです。BlenderモデルはR67版を基にしており、黒いボディ、ハンドル、鍵は実車の写真を参考にしています。"
+    "en": "SJ410 is an independent viewer. This Blender model is based on revision U87. Photos of the vehicle guided the black bodywork, handles and locks.",
+    "ja": "SJ410は独立した3Dビューアです。BlenderモデルはU87版を基にしており、黒いボディ、ハンドル、鍵は実車の写真を参考にしています。"
   },
   "trail": {
     "en": "Select Test drive for an 84 m dirt loop with your current setup. Drag to look around or choose the driver or axle cameras. Open the doors or hide the frame or body. Pause with the button or space bar and scrub to compare suspensions at the same point. Millimeters show each wheel moving up (+) or down (−) relative to the body. Open the chart to compare floor vibration by section or over a full lap. These simulations use estimated parameters.",
@@ -32,8 +32,8 @@
     "ja": "「装備」→「補助灯」でバンパー、フロントガラス側、屋根のライトを着脱します。グリルガードやルーフラックを外しても、再装着時にライトの設定が復元されます。"
   },
   "springs": {
-    "en": "In Vehicle, switch between Stock leaf springs and Modified D84 coils. Under Equipment, View axles lets you examine each axle. The D84 concept also changes the steering, driveshafts, brakes and exhaust at rest. This is a static fit study without physical validation.",
-    "ja": "「車両」で「純正」の板ばねと「改造」のD84コイルばねを切り替えます。「装備」→「車軸を見る」で各車軸を拡大できます。D84ではステアリング、駆動軸、ブレーキ、排気系の変更も静止状態で表示します。取付検討用のモデルで、実車での検証は行っていません。"
+    "en": "In Vehicle, switch between Stock leaf springs and Modified D86 coils. Under Equipment, View axles lets you examine each axle. The D86 concept also changes the steering, driveshafts, brakes and exhaust at rest. This is a static fit study without physical validation.",
+    "ja": "「車両」で「純正」の板ばねと「改造」のD86コイルばねを切り替えます。「装備」→「車軸を見る」で各車軸を拡大できます。D86ではステアリング、駆動軸、ブレーキ、排気系の変更も静止状態で表示します。取付検討用のモデルで、実車での検証は行っていません。"
   },
   "compare": {
     "en": "View stock compares the reference vehicle with your changes at the same angle. Copy the link to share your setup or use the circular arrow to reset it. Test benches use separate models.",

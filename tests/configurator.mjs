@@ -8,7 +8,7 @@ const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-unsa
 const errors = []
 const custom = {
   parabrisas: '25', puertas: '51', traseros: '60', tinte: 'ac7144',
-  color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', aletines: '0', suspension: 'd84',
+  color: '386f54', satinado: '1', polvo: '0', mataburros: '0', parrilla: '0', aletines: '0', suspension: 'd86',
   asientos: 'b66c37', ribetes: 'eee6cd', rines: 'b88751', techo: 'eee6cd', colorAletines: 'c89d64', acabado: 'inox', exploradoras: 'defensa,techo',
 }
 const ready = mode => '#viewer[data-mode=' + mode + ']:not(.loading)'
@@ -54,7 +54,7 @@ async function status(page, configured) {
   for (const id of ['wheelDust', 'bullbar', 'roofRack', 'pods', 'pillar', 'roofLights']) {
     assert.equal(await page.getAttribute('#' + id, 'aria-checked'), String(stock), id)
   }
-  assert.equal(await page.getAttribute('#springs [aria-pressed=true]', 'value'), stock ? 'stock' : 'd84')
+  assert.equal(await page.getAttribute('#springs [aria-pressed=true]', 'value'), stock ? 'stock' : 'd86')
   assert.equal(await page.getAttribute('#flares [aria-pressed=true]', 'value'), stock ? 'on' : 'off')
   assert.equal(await page.getAttribute('#bumperFinishes [aria-pressed=true]', 'value'), stock ? 'color' : 'inox')
   assert.equal(await page.locator('#items .item').count(), stock ? 20 : 19)
@@ -198,16 +198,16 @@ try {
   await click('#pillar')
   await click('#bullbar')
   await click('#roofRack')
-  await click('#springs [value=d84]')
+  await click('#springs [value=d86]')
   await status(page, true)
   assert.equal(await page.textContent('#configure small'), '18')
   await click('#focusAxles')
   assert.equal(await page.locator('#items .off').count(), 18)
   assert.match(await page.textContent('#items .on'), /ejes/i)
   await click('#axleViews [value=front]')
-  const front = await frame(page, 'e2e-d84-delantero')
+  const front = await frame(page, 'e2e-d86-delantero')
   await click('#axleViews [value=rear]')
-  const rear = await frame(page, 'e2e-d84-trasero')
+  const rear = await frame(page, 'e2e-d86-trasero')
   assert.ok(!front.equals(rear))
   await click('#axleViews [value=both]')
   const coils = await frame(page, 'e2e-espirales')

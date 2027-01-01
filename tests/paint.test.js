@@ -84,7 +84,7 @@ test('la pintura solo cambia la chapa y restaura el negro lineal exacto tras el 
         assert.ok(material.color.equals(panel && custom ? tinted : color), material.name)
       }
     }
-    assert.deepEqual(moved.sort(), ['body','body','front','hood','left','right','roof','tail','tail'])
+    assert.deepEqual(moved.sort(), ['body','body','front','hood','left','right','roof','tail'])
   }
 })
 
@@ -124,7 +124,7 @@ test('cambiar el tono conserva la selección y las caras ocultas de una pieza co
   assert.ok(panel.mesh.material.color.equals(original))
 })
 
-test('la tapicería y los ribetes cambian por separado en ambas filas y se restauran sin tocar los herrajes', async () => {
+test('la tapicería y los ribetes cambian por separado en los asientos delanteros y se restauran sin tocar los herrajes', async () => {
   const scene = await car()
   const apply = finishTrim(scene)
   const index = indexVehicle(scene)
@@ -133,18 +133,18 @@ test('la tapicería y los ribetes cambian por separado en ambas filas y se resta
   const changed = () => [...originalColors].filter(([mesh, base]) => !mesh.material.color.equals(base)).map(([mesh]) => mesh)
   apply({ ...original, seats: '#b66c37' })
   const seats = changed()
-  assert.equal(seats.length, 2)
+  assert.equal(seats.length, 1)
   const labels = seats.flatMap(mesh => index.batches.get(mesh).spans.map(span => span.piece.label.replace(/\.\d+$/, '')))
-  assert.deepEqual(new Set(labels), new Set(['Seat base', 'Backrest', 'Head restraint', 'Rear bench', 'Rear backrest']))
+  assert.deepEqual(new Set(labels), new Set(['Seat base', 'Backrest', 'Head restraint']))
   for (const mesh of seats) assert.equal(mesh.material.color.getHexString(), 'b66c37')
   apply({ ...original, piping: '#eee6cd' })
-  assert.deepEqual(changed().map(m => m.material.name).sort(), ['SJ · Vivo grafito', 'SJ · Vivo grafito', 'SJ · Vivo rojo carmín'])
+  assert.deepEqual(changed().map(m => m.material.name).sort(), ['SJ · Vivo grafito', 'SJ · Vivo rojo carmín'])
   const pieces = inspection(scene.children, index)
   pieces.select({ object: seats[0], faceIndex: 0 }, scene.getObjectByName('cabin'), false)
   apply({ ...original, seats: '#782736', piping: '#eee6cd' })
   assert.ok(seats[0].material.every(m => m.color.getHexString() === '782736'))
   pieces.clear()
-  assert.equal(changed().length, 5)
+  assert.equal(changed().length, 3)
   apply(original)
   assert.deepEqual(changed(), [])
 })
@@ -165,7 +165,7 @@ test('polarizar cambia los cinco lotes de vidrio sin tocar espejos, ópticas ni 
   finish.apply({ ...original, sideGlass: 37 })
   const doors = changed()
   assert.equal(doors.length, 2)
-  assert.ok(doors.every(m => m.material.name.startsWith('R22 / Drop glass') && m.material.opacity === .37))
+  assert.ok(doors.every(m => m.material.name.startsWith('R74 · Vidrio') && m.material.opacity === .37))
   pieces.select({ object: doors[0], faceIndex: 0 }, doors[0].parent, false)
   finish.apply({ ...original, windshield: 0, sideGlass: 50, rearGlass: 100, tint: '#ac7144' })
   assert.ok(doors[0].material.every(m => m.opacity === .5 && m.color.r > m.color.b))
@@ -173,7 +173,7 @@ test('polarizar cambia los cinco lotes de vidrio sin tocar espejos, ópticas ni 
   assert.equal(changed().length, 5)
   for (const mesh of changed()) {
     const m = mesh.material
-    assert.match(m.name, /^R22 \/ (Laminated|Drop glass|Quarter|Tailgate)/)
+    assert.match(m.name, /^(R22 \/ (Laminated|Quarter)|R74 · Vidrio|O86 [|] Smoked safety glass)/)
     assert.equal(m.opacity, m.name.includes('Laminated') ? .035 : doors.includes(mesh) ? .5 : .975)
     assert.ok(m.transparent && !m.depthWrite && m.color.r > m.color.b)
   }

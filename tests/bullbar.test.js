@@ -15,7 +15,7 @@ test('el mataburros se desmonta sin perder parachoques, placa, faros ni ocultaci
   const front = scene.children.find(g => g.userData.id === 'front')
   const index = indexVehicle(scene)
   const guard = bullbarPieces(index)
-  assert.equal(guard.size, 171)
+  assert.equal(guard.size, 227)
   assert.ok([...guard].every(piece => piece.group === front))
   const originals = new Map()
   scene.traverse(mesh => { if (mesh.isMesh) originals.set(mesh, mesh.material) })

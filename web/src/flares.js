@@ -3,15 +3,10 @@ import trace from './aletines.json' with { type: 'json' }
 import { indexVehicle } from './pieces.js'
 import { vehicleFinish } from './photography.js'
 
-// Los retornos de chapa del banco ya incorporan el labio y la pestaña.
-// Conservar los repetidores R41 y el alojamiento de combustible del R67.
-const stock = new Set([
-  'Front wing', 'Quarter panel', 'Flared wheel lip', 'Fender bead',
-  'R16 / Flare rubber backing', 'Arch / folded edge', 'Arch / weld flange', 'Arch / push rivet',
-])
+// El U87 ya lleva los paneles de la versión con aletines. El banco añade
+// la opción sin perforar y la tornillería, que se exporta una sola vez.
 function oldArch(piece) {
-  return piece.group.userData.id === 'body' && (stock.has(piece.label.replace(/\.\d+$/, '')) ||
-    /^R41 \/ (Allen|Inserto|Arandela|Cazoleta) (0[1-9]|1\d|2[0-8])$/.test(piece.label))
+  return piece.group.userData.id === 'body' && /^(Front wing|Quarter panel)(\.001)?$/.test(piece.label)
 }
 
 // Tras la simplificación hay caras sin etiqueta. Quitar sólo las conectadas
@@ -82,7 +77,7 @@ export function mountFlares(vehicle, scene) {
   const finish = vehicleFinish(scene)
   const extra = indexVehicle(scene, trace)
   const removed = new Set([...vehicle.index.objects.values()].filter(oldArch))
-  if (removed.size !== 172 || extra?.objects.size !== 112) throw new Error('Índice de aletines incompatible')
+  if (removed.size !== 4 || extra?.objects.size !== 112) throw new Error('Índice de aletines incompatible')
   const body = vehicle.scene.children.find(group => group.userData.id === 'body')
   const [kit, drilled, plain] = scene.children[0].children
   const count = body.userData.parts - removed.size + 4

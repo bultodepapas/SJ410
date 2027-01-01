@@ -142,8 +142,8 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     }
     $('flareNote').textContent = flareNotes[state.flares]
     $('axleViews').hidden = focused !== 'axles'
-    const coils = state.springs === 'd84'
-    $('springNote').textContent = coils ? 'D84 con cuatro espirales, torres unificadas y un nuevo apoyo para la barra Panhard delantera. Conserva la altura de reposo.' :
+    const coils = state.springs === 'd86'
+    $('springNote').textContent = coils ? 'D86 con cuatro espirales, torres de chapa y dos barras Panhard. Conserva la altura de reposo.' :
       'Suspensión estándar con cuatro paquetes de ballestas.'
     for (const [id, system, text] of [['focusAxles', 'axles', 'Ver ejes'], ['focusCabin', 'cabin', 'Ver interior']]) {
       pressed($(id), focused === system)
@@ -153,9 +153,9 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
     comparison.querySelector('span').textContent = preview ? 'Ver mis cambios' : 'Ver original'
     reset.disabled = comparison.disabled = !count
     $('shareConfig').hidden = location.protocol === 'file:'
-    $('shareConfig').disabled = loading && options.springs === 'd84'
+    $('shareConfig').disabled = loading && options.springs === 'd86'
     status.textContent = error ? 'No se cargaron los espirales. Pulsa Modificada para reintentar.' :
-      loading && coils ? 'Cargando la suspensión D84…' :
+      loading && coils ? 'Cargando la suspensión D86…' :
       preview ? 'Ves el original. Tus cambios siguen guardados.' : ''
     quickStatus.hidden = !(loading && coils)
     quickStatus.textContent = quickStatus.hidden ? '' : status.textContent
@@ -168,7 +168,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
   function render() {
     if (!attached) return
     const state = effective()
-    if (state.springs === 'd84' && !ready && !loading) {
+    if (state.springs === 'd86' && !ready && !loading) {
       loading = true
       prepare().then(() => {
         ready = true
@@ -177,7 +177,7 @@ export function configurator({ apply, focus, axleView, prepare, onOpen, layout }
       }).catch(reason => {
         console.error(reason)
         loading = false
-        if (options.springs !== 'd84') return
+        if (options.springs !== 'd86') return
         options = { ...options, springs: 'stock' }
         error = true
         save()

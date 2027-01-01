@@ -218,7 +218,7 @@
               </div>
               <div class="choices" id="springs" role="group" aria-labelledby="suspensionTitle">
                 <button value="stock" aria-pressed="true">Original<small>Ballestas</small></button>
-                <button value="d84" aria-pressed="false">Modificada<small>Espirales D84</small></button>
+                <button value="d86" aria-pressed="false">Modificada<small>Espirales D86</small></button>
               </div>
               <div class="choices" id="axleViews" role="group" aria-label="Acercar la cámara al eje" hidden>
                 <button value="front">Delantero</button>
@@ -397,9 +397,9 @@
             <svg viewBox="0 0 36 24" aria-hidden="true"><circle cx="4" cy="7" r="2"/><circle cx="32" cy="7" r="2"/><path d="M5 9Q18 17 31 9M7 13Q18 20 29 13M12 19Q18 21 24 19M16 13v7m4-7v7"/></svg>
             <span>Original<small>Ballestas</small></span>
           </button>
-          <button value="d84" aria-pressed="false">
+          <button value="d86" aria-pressed="false">
             <svg viewBox="0 0 36 24" aria-hidden="true"><path d="M10 2h16c5 0 5 3 0 4L10 9c-5 1-5-3 0-3l16 4c5 1 5 3 0 4l-16 3c-5 1-5-3 0-3l16 4c5 1 5 4 0 4H10"/></svg>
-            <span>Modificada<small>Espirales D84</small></span>
+            <span>Modificada<small>Espirales D86</small></span>
           </button>
         </div>
         <p role="status" hidden></p>
@@ -434,7 +434,7 @@
           <span class="ridePlot"><canvas aria-hidden="true"></canvas><span class="rideCursor"></span></span>
           <span class="rideLegend">
             <span class="leaf"><span>Ballestas</span> <b></b></span>
-            <span class="coil">D84 <b></b></span>
+            <span class="coil">D86 <b></b></span>
             <strong></strong>
           </span>
         </button>
@@ -458,18 +458,18 @@
           <div class="ridePlot"><canvas aria-hidden="true"></canvas><span class="rideCursor"></span></div>
           <div id="rideTicks" aria-hidden="true"></div>
           <table>
-            <thead><tr><th></th><th><span class="leaf">Ballestas</span></th><th><span class="coil">D84</span></th></tr></thead>
+            <thead><tr><th></th><th><span class="leaf">Ballestas</span></th><th><span class="coil">D86</span></th></tr></thead>
             <tbody>
               <tr><th><span>Vibración RMS</span> <small>m/s²</small></th><td></td><td></td></tr>
               <tr><th><span>Pico absoluto</span> <small>m/s²</small></th><td></td><td></td></tr>
               <tr><th><span>Sin contacto</span> <small>ms</small></th><td></td><td></td></tr>
             </tbody>
           </table>
-          <div id="rideDelta"><span>D84 frente a ballestas</span> <strong></strong> <span></span></div>
-          <p id="rideWarning" hidden>La D84 supera el recorrido de referencia en las zonas sombreadas. El resultado es una extrapolación.</p>
+          <div id="rideDelta"><span>D86 frente a ballestas</span> <strong></strong> <span></span></div>
+          <p id="rideWarning" hidden>La D86 supera el recorrido de referencia en las zonas sombreadas. El resultado es una extrapolación.</p>
           <p>El RMS resume la vibración del piso durante todo el intervalo. Sin contacto indica el tiempo con al menos una rueda descargada.</p>
           <p id="rideConditions"></p>
-          <p>Modelo de siete grados de libertad con rigidez estimada de las ballestas y curvas R75 para la D84. Sin mediciones del vehículo ni ponderación ISO.</p>
+          <p>Modelo de siete grados de libertad con rigidez estimada de las ballestas y resortes D86 y amortiguamiento estimado. Sin mediciones del vehículo ni ponderación ISO.</p>
           <button id="rideExport">Descargar datos CSV</button>
         </dialog>
         <div id="trailReadout" aria-label="Recorrido ilustrativo de las ruedas">
@@ -538,7 +538,7 @@
     </main>
     <dialog id="info">
       <div class="row"><h2>Suzuki SJ413Q · 1984</h2><button aria-label="Cerrar información" onclick="this.closest('dialog').close()"><i data-lucide="x"></i></button></div>
-      <p data-help="about">SJ410 es un visor independiente. Modelo de Blender de la revisión R67. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
+      <p data-help="about">SJ410 es un visor independiente. Modelo de Blender de la revisión U87. La carrocería negra, las manijas y las cerraduras toman como referencia las fotos del vehículo.</p>
       <h3>Pista de obstáculos</h3>
       <p data-help="trail">Pulsa <b>Probar en pista</b> para recorrer 84 m de destapado con tu configuración. Arrastra para mirar alrededor y elige la cámara del conductor o la de cada eje. Puedes abrir las puertas y ocultar el chasis o la carrocería. Pausa con el botón o la barra espaciadora y arrastra el control de posición para comparar las dos suspensiones en el mismo punto. Los milímetros indican cuánto sube (+) o baja (−) cada rueda respecto a la carrocería. Pulsa la gráfica para comparar la vibración del piso en cada tramo o en la vuelta completa. Son simulaciones con parámetros estimados.</p>
       <h3>Configurar el SJ413Q</h3>
@@ -548,7 +548,7 @@
       <p data-help="finish">Activa <b>Pintura satinada</b> para suavizar los reflejos de la carrocería o desactiva <b>Polvo en ruedas</b> para verlas limpias.</p>
       <p data-help="flares">En <b>Aletines</b> cambias los cuatro pasos de rueda a la vez. Con <b>Retirados</b> se ven los seis orificios de montaje de cada arco. <b>Chapa original</b> muestra la carrocería antes de perforarla.</p>
       <p data-help="lamps">En <b>Equipamiento → Exploradoras</b> puedes quitar y montar las luces de la defensa, el parabrisas y el techo. Al retirar el mataburros o la parrilla se guarda la selección para cuando vuelvas a montarlos.</p>
-      <p data-help="springs">En <b>Vehículo</b>, cambia entre <b>Original</b> (ballestas) y <b>Modificada</b> (espirales D84). En <b>Equipamiento</b>, con <b>Ver ejes</b> puedes comparar las ballestas con los espirales Confort D84 y acercarte a cada eje. La variante incorpora los cambios de dirección, cardanes, frenos y escape en reposo. Es un estudio de montaje, sin validación física.</p>
+      <p data-help="springs">En <b>Vehículo</b>, cambia entre <b>Original</b> (ballestas) y <b>Modificada</b> (espirales D86). En <b>Equipamiento</b>, con <b>Ver ejes</b> puedes comparar las ballestas con los espirales Confort D86 y acercarte a cada eje. La variante incorpora los cambios de dirección, cardanes, frenos y escape en reposo. Es un estudio de montaje, sin validación física.</p>
       <p data-help="compare"><b>Ver original</b> permite alternar entre el carro de referencia y tus cambios sin perder el ángulo. Usa el enlace para compartir la combinación y la flecha circular para restablecerla. Los bancos de ensayo conservan sus propios modelos.</p>
       <h3>Explorar el modelo</h3>
       <p data-help="navigation">Arrastra para girar. Usa la rueda o dos dedos para acercarte. Desplaza el centro con el botón derecho o con dos dedos. También puedes usar las flechas, +, − e Inicio sobre el visor.</p>

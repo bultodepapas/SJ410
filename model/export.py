@@ -80,6 +80,24 @@ def system(obj, col, position):
         if parent.name in ('R13 / Rear door', 'R16 / Rear lift glass'):
             return 'tail'
         parent = parent.parent
+    # Las colecciones U87 y O86 agrupan piezas por zona fotografiada.
+    if col.startswith('U87 | '):
+        return {'01': 'frame', '02': 'steer', '03': 'axles', '04': 'axles',
+                '05': 'axles', '06': 'drive', '07': 'fuel'}[col[6:8]]
+    if col.startswith('O86 | '):
+        if obj.name.startswith('O86 / Front foot lip'):
+            return 'rack'
+        return {'01':'tail', '02':'roof', '03':'body', '04':'body', '05':'cabin',
+                '06':'cabin', '07':'roof', '08':'cabin', '09':'body', '10':'engine',
+                '11':'body', '12':'fuel', '13':'axles'}[col[6:8]]
+    if col.startswith(('E46 · Techo', 'E46 / Techo')):
+        return 'rack'
+    if col.startswith(('E46 · Defensa', 'E46 / Defensa', 'F47 /')):
+        return 'front'
+    if col.startswith('44b · Montaje'):
+        return 'cabin' if obj.name.startswith(('R26 /', 'R75 / Anillo del cubo')) else 'steer'
+    if col.startswith('15.2 · 09') or col.startswith('15.2 · 10'):
+        return 'engine'
     code = col[:2]
     # Los resaltes roscados y la fijación superior acompañan al bloque.
     # El pedestal inferior y el terminal de masa derecho quedan en el larguero.
@@ -165,11 +183,14 @@ def pbr(mat):
             rough = bsdf.inputs['Roughness'].default_value
     if name.startswith('R22 / Laminated'):
         color, alpha = [.13, .18, .22], .24
-    elif name.startswith('R22 / Drop glass'):
+    elif name.startswith(('R22 / Drop glass', 'R74 · Vidrio')):
         color, alpha = [.07, .1, .13], .29
-    elif 'privacy' in name:
+    elif 'privacy' in name or name == 'O86 | Smoked safety glass':
         color, alpha = [.036, .054, .065], .46
-    elif name.startswith(('R17 / Optical poly', 'R31 / Sealed poly', 'R17 / Headlamp', 'R17 / Projector')):
+    elif name == 'O86 | Amber polycarbonate':
+        color, alpha = [.8, .28, .025], .48
+    elif name.startswith(('F47 / Cubierta curva', 'F47 / Alta · vidrio', 'F47 / Baja · vidrio',
+                           'E46 · Tornasol', 'R17 / Optical poly', 'R31 / Sealed poly', 'R17 / Headlamp', 'R17 / Projector')):
         color, alpha = [.53, .62, .67], .29
     elif name.startswith(('R17 / Bumper beam cover','R17 / Dichroic driving lens')):
         # Las dos cubiertas R17 eran opacas en el GLB y tapaban los reflectores.
@@ -250,6 +271,14 @@ def export(out):
         GROUPS['tail']['opening'] = dict(lower=lower, upper=upper, samples=samples)
     # Se conserva el modelado base de la tornillería, sin los biseles microscópicos.
     objects = list(scene.objects)
+    if 'Underbody 87' in scene.name:
+        # El configurador carga estas 104 piezas y las cuatro chapas en aletines.glb.
+        kit = {o.name for o in objects if o.name.startswith('A45 /') and o.type == 'MESH'
+               and not o.hide_render and o.visible_get()}
+        assert len(kit) == 104, len(kit)
+        objects = [o for o in objects if o.name not in kit]
+        for group in GROUPS.values():
+            group['revision'] = 'U87'
     for obj in objects:
         for mod in obj.modifiers:
             if mod.type == 'BEVEL':

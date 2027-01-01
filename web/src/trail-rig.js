@@ -14,8 +14,18 @@ export function linkage(id, label, coils) {
   if (id === 'steer') return (x,y) => clamp((.17-y)/.12)
   if (id === 'drive') return (x,y,z) => y < .115 && z < -.05 ?
     Math.max(clamp((1.075-x)/.85),clamp((x-1.36)/.445)) : 0
-  if (/^D80 .*frame gusset|^D84 .*alma/.test(label)) return () => 0
-  if (/^D84 .*hombro|^D84 .*PH /.test(label)) return () => 1
+  // Placas D86 y apoyos de los cuatro resortes a la altura de reposo.
+  if (coils && label.startsWith('D86 | ')) {
+    if (/^D86 [|] (E[0-9]|R[0-9]|PH )/.test(label)) return () => 1
+    if (/^D86 [|] (F[0-9]|T[0-9]|L[0-9])/.test(label)) return () => 0
+    if (label.endsWith('/ Resorte unico')) return (x,y) =>
+      x < 1 ? clamp((.362-y)/.250) : clamp((.344-y)/.251)
+    if (/Aro de altura|Amortiguador cuerpo|inferior$| eje( |$)/.test(label)) return () => 1
+    if (/Tope |Amortiguador (vastago|cubierta)|superior$| chasis( |$)/.test(label)) return () => 0
+    if (/Panhard/.test(label)) return (x,y,z) => x<1 ? clamp((.290-z)/.556) : clamp((z+.391)/.754)
+    if (/Inferior|Superior/.test(label)) return (x,y,z,d) => clamp(1-(d-.04)/(x < 1 ? .59 : .63))
+  }
+  if (label.startsWith('D80 | ')) return () => 0
   if (/Jounce|Bump stop|R60 |shackle|fixed (eye|bush)|isolator cup|top stem|damper rod|piston (valve|band)|rod (abutment|shoulder)|Vástago/.test(label)) return () => 0
   if (/Resorte helicoidal/.test(label)) return (x,y) => x<1 ? clamp((.418-y)/.318) : clamp((.404-y)/.351)
   if (/Leaf 0|Pressed clamp/.test(label)) return (x,y,z,d) => {
@@ -38,7 +48,7 @@ function weights(batch) {
   let root = mesh.parent
   while (!root.userData.id) root = root.parent
   for (const {piece,start,count} of spans) {
-    const weight = linkage(root.userData.id, piece?.label || '',root.userData.revision==='D84')
+    const weight = linkage(root.userData.id, piece?.label || '',root.userData.revision==='D86')
     for (let j=start; j<start+count; j++) {
       const i = geo.index.getX(j)
       const x = p.getX(i)*.0001, front = x < wheelbase/2

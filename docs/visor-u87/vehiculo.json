@@ -1,0 +1,17 @@
+{
+  "model": "model/SJ413Q_1984_U87_Travesano_Delantero.blend",
+  "sha256": "0a5a01c96ec5a93876b7d1c21bc6cf9550150740908d82229895fdeeb4537071",
+  "scene": "SJ413Q | Underbody 87 | Complete vehicle",
+  "frame": 31,
+  "view_layer": "57  |  SJ413Q  |  Cabin R26",
+  "blender": "5.3.0",
+  "objects": 10627,
+  "raw": {
+    "systems.json": "fb4cc888fdce37923255cd3a54513f032278540d449fe5dca99e16c8502140cf"
+  },
+  "alternative": {
+    "model": "model/SJ413Q_1984_Confort_D86.blend",
+    "sha256": "1f76917b3f9562a2948bcc34c73c0dbd3bd8fe7240dc64c8ec2ea6168bbc3d69",
+    "frame": 31
+  }
+}

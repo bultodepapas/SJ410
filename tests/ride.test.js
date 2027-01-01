@@ -16,7 +16,7 @@ test('RMS de una senoide sin rectificar y tiempo sin carga en el intervalo selec
 })
 
 for (const coils of [false,true]) {
-  const name = coils ? 'D84' : 'Ballestas'
+  const name = coils ? 'D86' : 'Ballestas'
   test(name+' en reposo y en compresión simétrica',()=>{
     const car = suspension(coils), road = [0,0,0,0]
     car.step(road,road,.001,(q,a,loads)=>{
@@ -33,16 +33,16 @@ for (const coils of [false,true]) {
     }
   })
 
-  // Valores independientes de prueba(..., 'dos', pista, dt=.001) del taller
-  // (Unificada, Ballesta supuesta y Unificada R75). Sin envolvente de rueda.
+  // Regresión del integrador y referencia de prueba(..., 'dos', pista, dt=.001) del taller
+  // (Unificada, Ballesta supuesta y Confort D86). Sin envolvente de rueda.
   test(name+' reproduce el hueco unilateral a 24 km/h y el lomo a 25 km/h',()=>{
     for (const hole of [true,false]) {
-      const expected = coils ? (hole ? [.71273,3.73186,175] : [.46208,1.58544,0])
+      const expected = coils ? (hole ? [.70836,3.74050,175] : [.47992,1.71716,0])
         : (hole ? [.77617,4.24667,170] : [.65377,2.51720,0])
       const run = obstacle(hole,coils)
       const result = metrics(run.driver,run.minLoad,run.dt)
       close(metrics(run.bench,run.minLoad,run.dt).rms,
-        coils ? (hole ? .92886 : .97887) : (hole ? 1.02029 : 1.49807))
+        coils ? (hole ? .92768 : .97232) : (hole ? 1.02029 : 1.49807))
       close(result.rms,expected[0])
       close(result.peak,expected[1])
       close(result.unloaded,expected[2])

@@ -51,7 +51,7 @@ export function trailView({vehicle, road, scene, renderer, lighting, invalidate}
       rig.bind()
       batches = vehicle.index.batches.size
     }
-    const state = sample(distance,vehicle.configuration.springs==='d84')
+    const state = sample(distance,vehicle.configuration.springs==='d86')
     rig.pose(distance,state)
     body.updateMatrixWorld(true)
     const middle = (state.front+state.rear)/2

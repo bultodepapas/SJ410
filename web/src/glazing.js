@@ -76,31 +76,31 @@ function prisms(material) {
 // laterales fijos comparten el ajuste trasero, incluso con el portón abierto.
 const windows = [
   { match: /^R22 \/ Laminated/, key: 'windshield', color: 0x171721, roughness: .082 },
-  { match: /^R22 \/ Drop glass/, key: 'sideGlass', color: 0x0b1113, roughness: .069 },
-  { match: /^R22 \/ (Quarter|Tailgate)/, key: 'rearGlass', color: 0x080d0f, roughness: .072 },
+  { match: /^(R22 \/ Drop glass|R74 · Vidrio)/, key: 'sideGlass', color: 0x0b1113, roughness: .069 },
+  { match: /^(R22 \/ (Quarter|Tailgate)|O86 [|] Smoked safety glass)/, key: 'rearGlass', color: 0x080d0f, roughness: .072 },
 ]
 
 function finish(material) {
   const name = material.name
 
   // Conservar separados los canales de lamps.js y la cubierta de cada óptica.
-  if (/Headlamp • charged cover|Bumper beam cover|Sealed polycarbonate/.test(name)) {
+  if (/Cubierta curva|Headlamp • charged cover|Bumper beam cover|Sealed polycarbonate/.test(name)) {
     return pane(material, 0x273038, .085, .078)
   }
-  if (name.includes('Projector crown glass')) return pane(material, 0x40546a, .59, .23)
-  if (name.includes('Dichroic driving lens')) return pane(material, 0x6d69bc, .35, .095)
+  if (/Projector crown glass|vidrio óptico/.test(name)) return pane(material, 0x40546a, .59, .23)
+  if (/Dichroic driving lens|E46 · Tornasol/.test(name)) return pane(material, 0x6d69bc, .35, .095)
   if (name.includes('Optical polycarbonate')) return pane(material, 0x38404c, .11, .12)
 
   // Los prismas y retrorreflectores ya existen debajo de las tulipas.
   if (name.includes('Clear moulded internal prisms')) return prisms(material)
-  if (/signal polycarbonate|Policarbonato ámbar/.test(name)) return pane(material, 0xe46303, .48, .12)
+  if (/signal polycarbonate|Policarbonato ámbar|Amber polycarbonate/.test(name)) return pane(material, 0xe46303, .48, .12)
   if (name.includes('Rear • red PMMA')) return pane(material, 0xad0406, .5, .13)
   if (name.includes('Rear • clear PMMA')) return pane(material, 0x9a9fa1, .26, .14)
 
   if (/Silvered mirror face|First surface mirror/.test(name)) {
     material.metalness = 1
     material.roughness = .055
-  } else if (/Vacuum metallized reflector|R44 \/ Aluminio óptico|R31 \/ Reflector/.test(name)) {
+  } else if (/Vacuum metallized reflector|Reflector aluminizado|R44 \/ Aluminio óptico|R31 \/ Reflector/.test(name)) {
     material.metalness = .98
     material.roughness = .105
   }

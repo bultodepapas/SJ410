@@ -15,7 +15,7 @@ const leaf = {
   c:sprung.map((m,i)=>2*.34*Math.sqrt([24000,28000][i]*m/2)),
 }
 const coil = {
-  k:[15500,15000], spring:[.412,.325], damper:[.404,.320], gap:[.055,.057],
+  k:[13250,14800], spring:[.422,.325], damper:[.409,.320], gap:[.045,.057],
   stop:3.5e6, compression:.825, slope:.90, friction:0, c:[1500,1350],
 }
 
@@ -101,7 +101,7 @@ export function runLap(road, seconds, coils, count=30000, warmup=true) {
       for (let i=0;i<2;i++) {
         const dz = q[3+2*i]-q[0]-lever[i]*q[1]
         const tilt = stopArm[i]*Math.abs(q[4+2*i]-q[2])
-        reserve = Math.min(reserve,(i ? .090 : .067)-dz-tilt,(i ? .092 : .088)+dz-tilt)
+        reserve = Math.min(reserve,(i ? .090 : .067)-dz-tilt,(i ? .084 : .098)+dz-tilt)
       }
       margin[n] = reserve
     }

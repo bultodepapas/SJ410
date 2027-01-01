@@ -133,6 +133,12 @@ test('la copia reabierta en Blender y los modelos de entrega coinciden con los r
   // La distribución del visor actualiza los GLB sobre los editables públicos
   // R47. El taller conserva además la serie completa de Blender hasta R67.
   const files = new Map(paths)
+  // El manifiesto de ballestas conserva la revisión histórica. El visor usa U87.
+  const published = (await load('docs/visor-u87/SHA256SUMS')).toString().trim().split(/\r?\n/)
+  for (const row of published) {
+    const [hash,name] = row.split('  ')
+    files.set(name,hash)
+  }
   if (!existsSync(new URL('../model/SJ413Q_1984_R67.blend', import.meta.url))) {
     const base = new Map((await load('docs/combustion/SHA256SUMS')).toString().trim()
       .split(/\r?\n/).map(line => line.split('  ').reverse()))

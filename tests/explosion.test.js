@@ -20,7 +20,7 @@ const systems = scene.children.map(obj => ({
   id: obj.userData.id, end: obj.userData.offset, parts: obj.children.map(parts),
 }))
 
-test('R67 conserva la clasificación y el barrido del GLB entregado', async () => {
+test('R67 conserva su informe histórico de clasificación y barrido', async () => {
   const report = async name => JSON.parse(await readFile(
     new URL('../docs/ballestas/datos/' + name + '.json', import.meta.url)))
   const index = await report('sistemas')
@@ -34,7 +34,7 @@ test('R67 conserva la clasificación y el barrido del GLB entregado', async () =
   assert.equal(index['Footwell mat'], 'cabin_mats')
   assert.equal(index['Map light'], 'roof')
   const trace = await report('despiece-objetos')
-  assert.equal(createHash('sha256').update(data).digest('hex'), trace.sha256)
+  assert.equal(trace.sha256, 'dc8bfa25df8a8b0b95beb0794d9cf30c33233f89b04026047674e3812b581c2f')
   assert.deepEqual(trace.systems.added, [])
   assert.deepEqual(trace.borderline, [])
   assert.equal(Object.keys(trace.components).length, 11)
@@ -44,9 +44,26 @@ test('R67 conserva la clasificación y el barrido del GLB entregado', async () =
   }
 })
 
-test('los seis subconjuntos se apartan y vuelven a su sistema', () => {
+test('U87 vincula las nuevas piezas a su sistema y conserva los recuentos', async () => {
+  const load = async path => JSON.parse(await readFile(new URL('../' + path, import.meta.url)))
+  const map = await load('docs/visor-u87/sistemas.json')
+  const index = await load('web/src/pieces.json')
+  assert.equal(createHash('sha256').update(data).digest('hex'), index.sha256)
+  for (const group of scene.children) {
+    const { id, parts } = group.userData
+    assert.equal(parts, Object.values(map).filter(v => v.split('_')[0] === id).length)
+  }
+  for (const label of ['CF / Travesaño delantero', 'CF / Espárrago delantero', 'CF / Placa del travesaño LH', 'CF / Placa del travesaño RH']) {
+    assert.equal(map[label], 'frame')
+    assert.ok(index.objects.includes(label))
+  }
+  assert.ok(!index.objects.includes('Front channel'))
+  assert.equal(map['U87 / FR relieved side plate'], 'axles')
+})
+
+test('los cinco subconjuntos se apartan y vuelven a su sistema', () => {
   const lines = systems.flatMap(o => o.parts.map(p => p.relative)).filter(Boolean)
-  assert.deepEqual(lines.sort(), ['body_screen', 'brakes_parking', 'brakes_rearpipe', 'brakes_service', 'cabin_mats', 'cabin_rear'])
+  assert.deepEqual(lines.sort(), ['body_screen', 'brakes_parking', 'brakes_rearpipe', 'brakes_service', 'cabin_mats'])
   for (const id of lines) {
     const values = Array.from({ length: stroke + 1 }, (_, i) => relativeOffsetAt(id, i / stroke))
     assert.deepEqual(values[0], [0, 0, 0])

@@ -1,5 +1,7 @@
 # Suzuki SJ413Q · 1984
 
+[Ver el U87 con ballestas](https://sj410.vercel.app/) · [Abrir Confort D86 con espirales](https://sj410.vercel.app/?suspension=d86) · [Versiones y comprobaciones del visor](docs/visor-u87/README.md)
+
 En el visor, abre **Corte 3D → Transversal** y mueve el deslizador desde el frente hasta el portón. Activa **Franja** para ver una sección delgada o **Rayado** para distinguir las superficies cortadas. En **Motor** puedes hacer el [mismo corte con los pistones en movimiento](docs/visor-motor.png).
 
 ![Corte longitudinal del SJ413Q con rayado de las superficies](docs/visor-corte.png)
@@ -47,7 +49,7 @@ El [visor de Three.js](web/) abre el carro completo. El archivo local `SJ413Q.ht
 
 ## Blender
 
-Para editar el carro completo, abre [SJ413Q_1984_R47.blend](model/SJ413Q_1984_R47.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
+El último editable incluido en el repositorio público es histórico. Abre [SJ413Q_1984_R47.blend](model/SJ413Q_1984_R47.blend) en Blender 5.3. La escena principal abre en F31. Usa el selector de escenas para elegir marchas y accesos, arranque, dirección, curva en 2H, compresión en 4H, articulación en 4L, extracción de la tuerca de rueda, [guardabarros](docs/carroceria/README.md), [limpiaparabrisas](docs/parabrisas/README.md), [refrigeración](docs/refrigeracion/README.md), [filtro de aire](docs/admision/README.md) o [filtro de aceite](docs/lubricacion/README.md). La [guía de inspección](docs/precision/README.md) incluye los controles y las posiciones de prueba.
 
 Para revisar los mecanismos de la puerta izquierda, abre [SJ413Q_1984_Herrajes.blend](model/SJ413Q_1984_Herrajes.blend). Compara F1, F34, F66 y F137.
 
@@ -71,7 +73,7 @@ La skill local [`$blender-sj413q`](.agents/skills/blender-sj413q/SKILL.md) reún
 
 El [archivo de referencias](references/README.md) conserva los originales, las fotos de repuestos y los planos fuera de la rama pública actual. Consulta [las fuentes y medidas](docs/porton/README.md) y el [manifiesto de Drive](references/SHA256SUMS).
 
-El visor agrupa los 9.600 objetos visibles del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 17,82 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
+El visor agrupa los 10.627 objetos exportados del fotograma 31 en 20 conjuntos por sistema y material. El GLB del carro ocupa 19,25 MB. La conversión reduce triángulos y biseles y adapta los materiales para la luz del navegador. La apertura del capó usa el eje R13 y los 58° de la guía R30. Las puertas usan los pivotes y giros entre los fotogramas 31 y 119. Los herrajes se exportan por separado con su animación hasta el fotograma 66.
 
 Las distancias del despiece son ilustrativas. Los recorridos y las medidas de piezas ocultas requieren contraste físico. Las [referencias de SJ410, SJ413, Jimny y Samurai](docs/referencias.md) identifican las diferencias de versión que conviene revisar antes de modelar o comprar piezas.
 
@@ -96,7 +98,7 @@ Las pruebas comprueban los originales, la geometría, las trayectorias, el repar
 
 ### Selección de piezas
 
-El GLB del vehículo agrupa la geometría por sistema y material. El [índice de selección](web/src/pieces.json) asocia los tramos de triángulos a 8.869 objetos identificables de R47. Las caras sin procedencia inequívoca siguen disponibles por sistema. El visor conserva el nombre de origen de Blender y oculta los tramos sin desarmar las mallas.
+El GLB del vehículo agrupa la geometría por sistema y material. El [índice de selección](web/src/pieces.json) asocia los tramos de triángulos a 9.771 objetos identificables de U87. Las caras sin procedencia inequívoca siguen disponibles por sistema. El visor conserva el nombre de origen de Blender y oculta los tramos sin desarmar las mallas.
 
 Al publicar otra exportación del vehículo, usa `node model/pack.mjs --trace` en la carpeta de empaquetado con sus datos de entrada. Una vez copiado el GLB al visor, ejecuta desde la raíz `node scripts/piece-index.mjs ruta/a/trace.json` antes de compilar. Si omites la ruta se usa `.work/raw/trace.json`. El generador comprueba que la huella del GLB coincide con la de la traza.
 

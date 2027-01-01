@@ -51,12 +51,14 @@ test('el visor conserva la selección individual de la tapicería, las guías y 
   const {created} = await report('asientos')
   const {objects,branches} = JSON.parse(await readFile(new URL('../web/src/pieces.json', import.meta.url)))
   const labels = new Set()
-  for (const branch of ['cabin','cabin_rear']) {
-    for (const runs of branches[branch]) {
-      for (let i = 0; i < runs.length; i += 2) labels.add(objects[runs[i]])
-    }
+  for (const runs of branches.cabin) {
+    for (let i = 0; i < runs.length; i += 2) labels.add(objects[runs[i]])
   }
-  assert.deepEqual(created.filter(name => !labels.has(name)).sort(), [
+  // La unidad fotografiada U87 tiene la zona de carga despejada.
+  const rear = created.filter(name => /^Rear (bench|backrest)/.test(name))
+  assert.equal(rear.length, 18)
+  assert.ok(rear.every(name => !labels.has(name)))
+  assert.deepEqual(created.filter(name => !rear.includes(name) && !labels.has(name)).sort(), [
     'SJ D / Ranura 0','SJ D / Ranura 1','SJ I / Ranura 0','SJ I / Ranura 1',
   ])
 })
